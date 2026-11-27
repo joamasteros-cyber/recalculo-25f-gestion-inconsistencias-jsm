@@ -1,0 +1,42 @@
+# Gestión y cierre de inconsistencias del recálculo 25-F
+
+Durante el recálculo de compensaciones asociado al evento 25-F se identificaron inconsistencias en la base de cálculo. Las solicitudes extraordinarias a las empresas distribuidoras buscan obtener la información faltante, las correcciones y los respaldos técnicos necesarios para resolverlas.
+
+El proyecto gestionará la recepción de antecedentes, su evaluación, la aplicación de los tratamientos aceptados y la verificación del cierre de las inconsistencias originales.
+
+## Producto final principal
+
+El producto final principal será la **planilla completa de recálculo del evento 25-F**, disponible como archivo Excel descargable y actualizada con los antecedentes aceptados de las empresas distribuidoras, los resultados de los tratamientos automáticos y las conclusiones aceptadas de las evaluaciones manuales de los ingenieros.
+
+La planilla deberá:
+
+- Incorporar correctamente la información faltante y las correcciones aceptadas. Cuando corresponda, ratificar la información existente con el respaldo aceptado.
+- Sustituir los comentarios de inconsistencia por los comentarios y respaldos aceptados cuando corresponda, conservando la trazabilidad del comentario original.
+- Preservar las fórmulas, las hojas auxiliares, la estructura y las funcionalidades necesarias para el cálculo.
+- Contener los resultados efectivamente recalculados y verificados.
+- Mantener identificables las inconsistencias que sigan pendientes de resolución.
+- Poder regenerarse a medida que se reciban nuevas respuestas, se aprueben nuevas reglas de negocio o se incorporen conclusiones de los ingenieros.
+
+El criterio principal de éxito es el **cierre efectivo y verificable de las inconsistencias originales en la base de recálculo**. La recepción, consolidación y evaluación de respuestas son hitos intermedios. Los consolidados, las planillas de trabajo manual, las matrices de tratamiento, los scripts, los registros de trazabilidad y el dashboard son productos de apoyo para gestionar, aplicar y verificar la actualización de la planilla.
+
+## Componentes funcionales previstos
+
+| Componente | Alcance |
+| --- | --- |
+| A. Recepción y consolidación | Identificar el universo consultado, los formularios y registros esperados, y las respuestas recibidas y pendientes. Evaluar completitud, homologar empresas cuando corresponda y gestionar entregas sucesivas. |
+| B. Evaluación, tratamiento y cierre | Evaluar la calidad y suficiencia de las respuestas, aplicar reglas aprobadas a los casos automatizables y preparar planillas de trabajo para los ingenieros. Validar sus conclusiones e incorporar automáticamente los tratamientos y las conclusiones aceptadas, con trazabilidad del cambio y verificación del cierre. |
+| C. Reportería dinámica | Alimentar un dashboard con los resultados del procesamiento para seguir recepción, completitud, calidad, avance de ambos tratamientos, incorporación y cierre verificado por empresa y eje. |
+
+Las planillas de trabajo deberán presentar al ingeniero la información original, la consulta, la respuesta y los respaldos pertinentes, y permitir registrar la decisión técnica con identificadores que vinculen el caso a los registros de cálculo. El sistema deberá recuperar y validar las conclusiones antes de aplicarlas, identificar las pendientes o contradictorias y evitar aplicaciones duplicadas o basadas en antecedentes desactualizados.
+
+La trazabilidad deberá vincular la inconsistencia y el comentario originales con los registros afectados, la consulta, la respuesta, los respaldos, la regla o evaluación aplicada, la conclusión, el cambio realizado y la verificación del cierre. La reportería deberá mostrar por separado los tratamientos propuestos, los aplicados y los cierres verificados.
+
+## Repositorio y forma de trabajo
+
+- `datos/` contiene la base disponible, los formularios enviados, las respuestas recibidas y los antecedentes complementarios. [Inventario](DATOS.md)
+- La exploración, el diseño y la aprobación de reglas se realizan de forma iterativa con el usuario. Codex documenta, implementa y verifica los acuerdos en `desarrollo`. `main` reúne versiones aprobadas. [Protocolo](AGENTS.md)
+- Los principios, las decisiones y el avance se registran en [REGLAS.md](REGLAS.md), [DECISIONES.md](DECISIONES.md) y [ESTADO.md](ESTADO.md).
+
+## Alcance actual
+
+El proyecto está en inicialización documental y operativa. Las reglas específicas por eje y las funcionalidades están por desarrollar. La implementación de la actualización de la base queda pendiente hasta que se incorpore la versión completa del libro, con las hojas auxiliares, los datos y las fórmulas necesarios para reproducir el recálculo. [Estado del proyecto](ESTADO.md)

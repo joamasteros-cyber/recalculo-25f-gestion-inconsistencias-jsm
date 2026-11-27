@@ -1,0 +1,31 @@
+# Estado del proyecto
+
+Actualizado el 27 de noviembre de 2026. El proyecto se encuentra en la fase de inicialización documental y operativa.
+
+## Objetivo vigente y criterio de éxito
+
+El producto principal será la **planilla completa de recálculo del evento 25-F**, descargable en Excel. Deberá incorporar la información faltante, las correcciones aceptadas y las conclusiones procedentes de tratamientos automáticos y evaluaciones manuales. Deberá sustituir los comentarios de inconsistencia por los comentarios y respaldos aceptados cuando corresponda, conservar fórmulas, hojas auxiliares, estructura y funcionalidades, y contener resultados efectivamente recalculados y verificados. Las inconsistencias pendientes deberán seguir identificables en la planilla.
+
+Cada versión podrá regenerarse al recibir nuevas respuestas, aprobar nuevas reglas o incorporar conclusiones de los ingenieros. El avance principal se medirá por el cierre efectivo y verificable de las inconsistencias originales en la base. Los consolidados, las planillas de trabajo manual, las matrices de tratamiento, los scripts, los registros de trazabilidad y el dashboard apoyarán ese objetivo. [Definición del producto](README.md#producto-final-principal)
+
+## Avance y dependencias
+
+| Componente | Estado actual | Pendientes principales |
+| --- | --- | --- |
+| A. Recepción y consolidación | Inventario de archivos verificado. Desarrollo funcional pendiente. | Explorar formularios y respuestas. Validar universos, ejes, relaciones, completitud y vigencia de las entregas. |
+| B. Evaluación, tratamiento y cierre | Principios generales registrados. Reglas por eje, tratamientos y recálculo pendientes. | Acordar reglas y planillas de evaluación, incorporar la versión completa del libro y definir cómo aplicar y verificar el recálculo y los cierres. |
+| C. Reportería | Alcance inicial documentado. Dashboard pendiente. | Definir indicadores y denominadores. Cubrir la recepción, la calidad, el avance del tratamiento automático y manual, la incorporación efectiva y el cierre verificado. |
+
+La versión disponible contiene resultados e inconsistencias de referencia. La versión completa con hojas auxiliares, datos y fórmulas requeridos para reproducir el cálculo sigue pendiente de incorporación. Hasta disponer de ella, la implementación de la actualización de la base de cálculo queda aplazada y el producto final permanece pendiente. [Inventario y limitaciones](DATOS.md)
+
+## Hoja de ruta preliminar
+
+0. Inicializar el repositorio, la rama de trabajo, el inventario y la documentación.
+1. Explorar conjuntamente la base y los antecedentes. Validar empresas, ejes, claves, relaciones y unidades de seguimiento.
+2. Determinar lo solicitado y lo recibido. Consolidar antecedentes y evaluar completitud.
+3. Desarrollar la reportería inicial de recepción y completitud.
+4. Aprobar reglas por eje y desarrollar los tratamientos automáticos.
+5. Diseñar las planillas de trabajo manual, recuperar las conclusiones de los ingenieros y validar su aplicabilidad para incorporarlas automáticamente.
+6. Con la versión completa del libro disponible, revisar dependencias, aplicar los tratamientos con trazabilidad, recalcular, verificar los resultados y comprobar qué inconsistencias cerraron. Entregar el Excel descargable y verificar su regeneración.
+
+La hoja de ruta se ajustará con la exploración. Siguen pendientes la estrategia de recálculo y verificación, el diseño de las planillas manuales y la tecnología, alojamiento y actualización del dashboard. La posible incorporación de indicadores de energía no suministrada (EnS) queda sujeta a validación de las unidades de análisis y al control de doble contabilización. [Decisiones y propuestas](DECISIONES.md)
