@@ -18,6 +18,13 @@ Cada versión podrá regenerarse al recibir nuevas respuestas, aprobar nuevas re
 
 La versión disponible contiene resultados e inconsistencias de referencia. La versión completa con hojas auxiliares, datos y fórmulas requeridos para reproducir el cálculo sigue pendiente de incorporación. Hasta disponer de ella, la implementación de la actualización de la base de cálculo queda aplazada y el producto final permanece pendiente. [Inventario y limitaciones](DATOS.md)
 
+## Integración con Google Drive
+
+- Metodología documentada. GitHub versiona el código, la documentación, las reglas y los manifiestos. Google Drive será la fuente operativa de datos y entregables del proyecto.
+- Prueba técnica con datos sintéticos completada. Se verificó la descarga íntegra de un archivo Excel desde Drive a Python y la publicación de un Excel de resultados en una carpeta de prueba.
+- La migración de antecedentes reales está pendiente. Primero se debe confirmar la carpeta definitiva del proyecto y la autorización para almacenar allí información corporativa. El inventario inicial sigue disponible en GitHub. [Fuentes e inventario](DATOS.md)
+- Las transferencias y las verificaciones de integridad de las futuras versiones se registrarán en el manifiesto correspondiente al ejecutar cada consolidación. [Protocolo](AGENTS.md#consolidación-de-versiones)
+
 ## Hoja de ruta preliminar
 
 0. Inicializar el repositorio, la rama de trabajo, el inventario y la documentación.

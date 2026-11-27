@@ -21,8 +21,16 @@
 ### D-03 · Colaboración y control de versiones
 
 - **Estado** — Establecido en el encargo de inicialización.
-- **Decisión** — Validar el diseño y las reglas con el usuario durante la exploración. Mantener los acuerdos, antecedentes, cambios y verificaciones en el repositorio. Publicar cambios incrementales directamente en `desarrollo` y reservar `main` para versiones aprobadas.
+- **Decisión** — Validar el diseño y las reglas con el usuario durante la exploración. Mantener en GitHub los acuerdos, los cambios y los manifiestos de verificación. Aplicar D-08 para el almacenamiento de antecedentes y entregables. Publicar cambios incrementales directamente en `desarrollo` y reservar `main` para versiones aprobadas.
 - **Referencia** — [Protocolo de trabajo](AGENTS.md).
+
+### D-08 · Almacenamiento operativo y control de versiones
+
+- **Estado** — Metodología definida en el encargo del 27 de noviembre de 2026. Habilitación de la carpeta corporativa y migración pendientes.
+- **Contexto y fundamento** — Las respuestas, bases y planillas cambian durante la exploración y el recálculo. Mantener ese flujo en Drive evita duplicar archivos de trabajo y limita el crecimiento del repositorio. Mantener el código, las reglas y los manifiestos en GitHub permite identificar y revisar qué se ejecutó.
+- **Decisión** — Usar Drive para los datos operativos y los entregables, y GitHub para el conocimiento formal, el historial y las versiones consolidadas. Incorporar al repositorio únicamente las entradas y salidas pertinentes a cada cierre cuando su tamaño y naturaleza lo permitan.
+- **Consecuencia** — Los manifiestos fijan las versiones e identificadores usados y permiten verificar las transferencias por hash. Una versión con dependencias externas debe declararlas para que quien la reproduzca pueda localizar los mismos archivos.
+- **Referencias** — [Fuentes e inventario](DATOS.md) y [consolidación de versiones](AGENTS.md#consolidación-de-versiones).
 
 ## Propuestas y decisiones pendientes
 

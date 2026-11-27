@@ -2,21 +2,37 @@
 
 ## Colaboración y aprobación
 
-- ChatGPT acompaña la exploración de antecedentes, el análisis, la discusión de alternativas y el diseño de reglas con el usuario. Codex mantiene la documentación, implementa y verifica los acuerdos y publica los resultados autorizados. GitHub conserva los antecedentes y acuerdos para retomar el trabajo entre sesiones.
+- ChatGPT acompaña la exploración de antecedentes, el análisis, la discusión de alternativas y el diseño de reglas con el usuario. Codex mantiene la documentación, implementa y verifica los acuerdos y publica los resultados autorizados. GitHub versiona el código, las pruebas, la documentación, las reglas, las decisiones y los manifiestos. Google Drive es la fuente operativa vigente para explorar y procesar datos y almacenar entregables. [Responsabilidades y fuentes](DATOS.md)
 - Las reglas de negocio no se pueden modificar unilateralmente. Documentar las hipótesis y propuestas como pendientes. Si una regla resulta ambigua, informar sus efectos, conservar los criterios vigentes y registrar la decisión pendiente cuando afecte el resultado.
-- Trabajar mediante cambios incrementales. Preservar los archivos originales y registrar la procedencia de las modificaciones. Mantener los antecedentes y los resultados en el repositorio privado y en entornos autorizados por el usuario.
+- Trabajar mediante cambios incrementales. Preservar los archivos originales y registrar la procedencia de las modificaciones. Usar entornos autorizados por el usuario. Antes de migrar antecedentes reales, confirmar la carpeta definitiva del proyecto en Google Drive y la autorización para almacenar allí información corporativa.
 
 ## Ramas y publicación
 
 - Trabajar en la rama permanente `desarrollo`, creada desde `main`. Recuperar la última versión publicada de `desarrollo` antes de implementar y comprobar los cambios concurrentes antes de publicar.
-- Publicar los cambios incrementales directamente en `desarrollo`. Solicitar la revisión hacia `main` mediante un pull request cuando el usuario pida consolidar una versión. La modificación de `main` y la fusión de pull requests requieren autorización explícita.
+- En cada iteración ordinaria, consultar en Drive solo los antecedentes vigentes necesarios para la tarea, publicar los cambios de código y documentación directamente en `desarrollo` y generar o actualizar en Drive los entregables afectados. Evitar duplicar resultados intermedios en GitHub y hacer sincronizaciones completas entre plataformas. Los cambios menores se publican sin pull request.
+- Al informar el resultado, indicar qué archivos cambiaron y dónde quedaron disponibles.
 - Conservar `desarrollo`, el historial y los cambios ajenos al encargo. Usar commits que agrupen cambios relacionados.
+
+## Consolidación de versiones
+
+Cuando el usuario solicite cerrar una versión:
+
+1. Identificar el commit de código, la versión de las reglas, los antecedentes efectivamente usados y los entregables definitivos.
+2. Incorporar a GitHub las entradas y salidas necesarias para la portabilidad y reproducibilidad que puedan conservarse allí por su tamaño y naturaleza. Transferir únicamente archivos nuevos o modificados y comparar los hashes de origen y destino después de la transferencia. Para los archivos que deban permanecer en Drive, registrar ID, versión, ubicación y hash en GitHub e informar si la versión no queda autocontenida. [Gestión de archivos grandes](DATOS.md#archivos-grandes)
+3. Registrar en un manifiesto la correspondencia entre código, reglas, antecedentes y entregables. Preparar un único pull request desde `desarrollo` hacia `main`. La fusión y cualquier modificación de `main` requieren autorización explícita.
+4. Tras la aprobación confirmada, conservar en Google Drive la versión aprobada de los entregables, preservando los históricos. Declarar la consolidación completa solo después de resolver las operaciones pendientes y las discrepancias entre plataformas.
+
+## Trazabilidad y eficiencia
+
+- Para cada procesamiento relevante, versionar en GitHub un manifiesto estructurado y conciso con el ID y la fecha de ejecución, el commit de código y la versión de las reglas, las versiones de los antecedentes, los archivos generados, sus ubicaciones y enlaces, sus hashes, las verificaciones realizadas y el estado de aprobación. Registrar también los ID de Drive cuando correspondan. Usar el manifiesto como referencia y enlazarlo desde otros documentos cuando se necesite.
+- Priorizar código determinístico y reutilizable para inventariar archivos, detectar altas y modificaciones, calcular y comparar hashes, comprobar integridad, generar manifiestos y transferir archivos. Limitar descargas, revisiones y transferencias al alcance de la tarea.
+- Crear infraestructura adicional, servidores MCP, bases de datos o automatizaciones permanentes solo si la necesidad se justifica y se aprueba previamente.
 
 ## Entregables y verificación
 
 - Usar la [definición del producto principal](README.md#producto-final-principal) como referencia para la implementación y la aceptación. Verificar el cierre en la base y conservar la trazabilidad entre la inconsistencia original, sus respaldos, el tratamiento aprobado, su aplicación y la verificación.
 - Mantener identificables los pendientes y preservar las fórmulas, hojas auxiliares, formatos, estructura y funcionalidad del libro. Verificar que el cálculo se ejecutó y que los resultados están actualizados. La edición de celdas mediante una biblioteca como `openpyxl` no ejecuta las fórmulas.
-- Regenerar los entregables afectados cuando se implemente un cambio, verificar su consistencia y proporcionar los archivos solicitados con enlaces de descarga. Registrar las pruebas, los supuestos, las decisiones adoptadas y las limitaciones.
+- Cuando un cambio afecte entregables, regenerarlos en la ubicación operativa autorizada, verificar su consistencia y proporcionar enlaces de acceso o descarga. Registrar las pruebas, los supuestos, las decisiones adoptadas y las limitaciones.
 
 ## Mantenimiento documental
 

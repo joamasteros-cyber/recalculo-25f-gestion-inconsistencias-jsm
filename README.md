@@ -33,8 +33,9 @@ La trazabilidad deberá vincular la inconsistencia y el comentario originales co
 
 ## Repositorio y forma de trabajo
 
-- `datos/` contiene la base disponible, los formularios enviados, las respuestas recibidas y los antecedentes complementarios. [Inventario](DATOS.md)
-- La exploración, el diseño y la aprobación de reglas se realizan de forma iterativa con el usuario. Codex documenta, implementa y verifica los acuerdos en `desarrollo`. `main` reúne versiones aprobadas. [Protocolo](AGENTS.md)
+- Google Drive será la fuente operativa vigente para la exploración y el procesamiento de antecedentes y el almacenamiento de entregables. `datos/` conserva el inventario inicial en GitHub mientras se confirma la carpeta definitiva y se autoriza el almacenamiento de información corporativa. [Fuentes e inventario](DATOS.md)
+- GitHub versiona el código, las pruebas, la documentación, las reglas, las decisiones y los manifiestos. La exploración, el diseño y la aprobación de reglas se realizan de forma iterativa con el usuario. Codex publica los cambios incrementales de código y documentación en `desarrollo` y actualiza en Drive los entregables afectados cuando esté habilitada la carpeta.
+- Cuando el usuario solicita cerrar una versión, un manifiesto vincula el código y las reglas con los antecedentes y entregables verificados. Un único pull request desde `desarrollo` lleva la versión a revisión hacia `main`. [Protocolo](AGENTS.md#consolidación-de-versiones)
 - Los principios, las decisiones y el avance se registran en [REGLAS.md](REGLAS.md), [DECISIONES.md](DECISIONES.md) y [ESTADO.md](ESTADO.md).
 
 ## Alcance actual
