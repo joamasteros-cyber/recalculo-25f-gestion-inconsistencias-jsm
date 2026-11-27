@@ -1,0 +1,34 @@
+# Registro de decisiones
+
+## Decisiones vigentes
+
+### D-01 · Producto final y criterio de éxito
+
+- **Estado** — Definido por el usuario en el encargo del 27 de noviembre de 2026.
+- **Contexto y fundamento** — Las solicitudes y evaluaciones permiten corregir la base de recálculo. El proyecto culmina con la aplicación de los tratamientos aceptados y la verificación de su efecto en las inconsistencias originales.
+- **Decisión** — Entregar la planilla completa de recálculo 25-F en Excel descargable, con los antecedentes y conclusiones aceptados incorporados, los resultados recalculados y verificados y los pendientes identificables. Los demás productos apoyan la actualización, su seguimiento y su verificación.
+- **Consecuencia** — La planilla debe poder regenerarse ante nuevas respuestas, reglas aprobadas o conclusiones de ingeniería. La verificación debe cubrir tanto el resultado del cálculo como el cierre de cada inconsistencia tratada.
+- **Riesgo a controlar** — Una modificación de celdas o la presencia de valores almacenados puede confundirse con un recálculo ejecutado.
+- **Referencias** — [Criterios del producto](README.md#producto-final-principal) y [principios P-01, P-08 y P-12 a P-14](REGLAS.md).
+
+### D-02 · Alcance de la inicialización
+
+- **Estado** — Indicado por el usuario en el encargo del 27 de noviembre de 2026.
+- **Decisión** — Inicializar la rama, el inventario y la documentación. Aplazar la implementación de la actualización de la base hasta que esté disponible la versión completa con sus dependencias de cálculo.
+- **Consecuencia** — El libro disponible sirve de referencia para identificar resultados e inconsistencias. La capacidad de reproducir el recálculo sigue pendiente de verificación.
+- **Referencias** — [Estado y dependencias](ESTADO.md#avance-y-dependencias) e [inventario de la base](DATOS.md#base-de-cálculo).
+
+### D-03 · Colaboración y control de versiones
+
+- **Estado** — Establecido en el encargo de inicialización.
+- **Decisión** — Validar el diseño y las reglas con el usuario durante la exploración. Mantener los acuerdos, antecedentes, cambios y verificaciones en el repositorio. Publicar cambios incrementales directamente en `desarrollo` y reservar `main` para versiones aprobadas.
+- **Referencia** — [Protocolo de trabajo](AGENTS.md).
+
+## Propuestas y decisiones pendientes
+
+| ID | Tema | Estado |
+| --- | --- | --- |
+| D-04 | Conservar una versión original inmutable y usar un registro externo de modificaciones | Propuesta de diseño pendiente de evaluación con el usuario. |
+| D-05 | Elegir el mecanismo de incorporación, recálculo y verificación | Pendiente de revisar dependencias y restricciones del libro completo. |
+| D-06 | Definir los formatos y validaciones de las planillas de trabajo manual | Pendiente de acordar las unidades de evaluación y los requisitos por eje. |
+| D-07 | Definir la tecnología, alojamiento, actualización e indicadores del dashboard | Pendiente de validar las unidades, denominadores y fuentes de seguimiento. |
