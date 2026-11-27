@@ -7,21 +7,29 @@
 | Google Drive | Fuente operativa vigente para explorar y procesar datos. Aloja antecedentes originales, formularios enviados, respuestas recibidas, bases de cálculo, planillas de trabajo manual, resultados preliminares, bases de recálculo actualizadas y entregables aprobados. |
 | GitHub | Fuente de referencia para el código, las pruebas, la documentación, las reglas de negocio, las decisiones, el historial de implementaciones y los manifiestos. Conserva los antecedentes y entregables de versiones consolidadas cuando su tamaño y naturaleza lo permiten. |
 
-La carpeta definitiva del proyecto en Google Drive y la autorización para almacenar información corporativa están pendientes de confirmación. Hasta confirmarlas, los antecedentes ya incorporados a `datos/` siguen disponibles en GitHub y la migración permanece pendiente. [Estado de la integración](ESTADO.md#integración-con-google-drive)
+## Ubicaciones en Google Drive
 
-## Inventario inicial en GitHub
+La carpeta operativa del proyecto reúne los antecedentes y los entregables. [Carpeta operativa](https://drive.google.com/drive/folders/1VuzlF6XmIWzEYa8DKqI62TDbj38xiW2I)
 
-Inventario verificado el 27 de noviembre de 2026 en los cuatro directorios de `datos/`. Los archivos ZIP se contabilizaron como archivos individuales.
+| Ruta | Uso |
+| --- | --- |
+| [`datos/`](https://drive.google.com/drive/folders/1K3yargJqIjvLPnuXCSzXlVshoV13ht__) | Antecedentes vigentes para la exploración y el procesamiento. |
+| [`resultados/desarrollo/`](https://drive.google.com/drive/folders/103ImIYiBVGhmxXtwAS2HUzCPfizWyUZY) | Resultados preliminares y entregables de las iteraciones ordinarias. |
+| [`resultados/aprobados/`](https://drive.google.com/drive/folders/1xfGZ2nab1O8Lj8uOjrXjbFkcvprY6Y-p) | Entregables de versiones aprobadas. Conservar los históricos. |
 
-| Directorio | XLSX | PDF | ZIP | Total | Bytes |
+## Inventario comparado
+
+El 27 de noviembre de 2026 se comparó el árbol de `datos/` en Drive con el commit `a9bb71c` de `desarrollo` en GitHub. Los totales de la tabla corresponden a cada plataforma. Cada ZIP cuenta como un archivo.
+
+| Directorio en Drive | XLSX | PDF | ZIP | Total | Bytes |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [`01_base_calculo/`](datos/01_base_calculo/) | 1 | 0 | 0 | 1 | 4.935.143 |
-| [`02_formularios_enviados/`](datos/02_formularios_enviados/) | 44 | 41 | 0 | 85 | 23.583.868 |
-| [`03_respuestas_recibidas/`](datos/03_respuestas_recibidas/) | 45 | 23 | 4 | 72 | 14.534.211 |
-| [`04_antecedentes_complementarios/`](datos/04_antecedentes_complementarios/) | 1 | 0 | 0 | 1 | 182.928 |
+| [`01_base_calculo/`](https://drive.google.com/drive/folders/1G-GI-MERhv1f8vTIB1bWs9jFPphRL2cR) | 1 | 0 | 0 | 1 | 4.935.143 |
+| [`02_formularios_enviados/`](https://drive.google.com/drive/folders/1bztHEqeWehD6fPpjICjUYU7dxvxypA2o) | 44 | 41 | 0 | 85 | 23.583.868 |
+| [`03_respuestas_recibidas/`](https://drive.google.com/drive/folders/1OXcb3IR_jHEoTEdi1DsWAhoy701jS4wG) | 45 | 23 | 4 | 72 | 14.534.211 |
+| [`04_antecedentes_complementarios/`](https://drive.google.com/drive/folders/13LjuG4nTWO_VNNZf_x1uY-VH5MLUyOBI) | 1 | 0 | 0 | 1 | 182.928 |
 | **Total** | **91** | **64** | **4** | **159** | **43.236.150** |
 
-Las cantidades verificadas coinciden con el inventario preliminar, tanto por formato como por directorio.
+Las 46 carpetas dentro de `datos/` y los 159 archivos coinciden por ruta relativa. El tamaño en bytes coincide para cada archivo. La comprobación se hizo con metadatos de Drive y el árbol de Git, sin abrir los archivos ni comparar hashes. Las verificaciones de integridad por hash se realizan al transferir archivos para consolidar versiones. [Protocolo de consolidación](AGENTS.md#consolidación-de-versiones)
 
 ## Base de cálculo
 
@@ -35,7 +43,7 @@ Los formularios enviados se organizan por distribuidora y, cuando corresponde, p
 
 La correspondencia entre nombre de fantasía, razón social, empresa que responde y entidad asociada en la base de cálculo queda por validar. También quedan pendientes las claves y la cardinalidad entre formularios, respuestas, inconsistencias y registros de cálculo, así como la vigencia de las nuevas entregas.
 
-Una vez habilitada la carpeta definitiva, las nuevas respuestas se incorporarán a Google Drive. En cada entrega incremental se identificarán los archivos nuevos, modificados o correspondientes a nuevas versiones. El manifiesto de procesamiento registrará las versiones efectivamente utilizadas.
+Las nuevas respuestas se incorporarán al directorio operativo de respuestas en Google Drive. En cada entrega incremental se identificarán los archivos nuevos, modificados o correspondientes a nuevas versiones. El manifiesto de procesamiento registrará las versiones efectivamente utilizadas.
 
 ## Antecedentes complementarios
 

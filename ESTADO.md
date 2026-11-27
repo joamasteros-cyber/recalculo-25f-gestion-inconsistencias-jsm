@@ -20,10 +20,10 @@ La versión disponible contiene resultados e inconsistencias de referencia. La v
 
 ## Integración con Google Drive
 
-- Metodología documentada. GitHub versiona el código, la documentación, las reglas y los manifiestos. Google Drive será la fuente operativa de datos y entregables del proyecto.
-- Prueba técnica con datos sintéticos completada. Se verificó la descarga íntegra de un archivo Excel desde Drive a Python y la publicación de un Excel de resultados en una carpeta de prueba.
-- La migración de antecedentes reales está pendiente. Primero se debe confirmar la carpeta definitiva del proyecto y la autorización para almacenar allí información corporativa. El inventario inicial sigue disponible en GitHub. [Fuentes e inventario](DATOS.md)
-- Las transferencias y las verificaciones de integridad de las futuras versiones se registrarán en el manifiesto correspondiente al ejecutar cada consolidación. [Protocolo](AGENTS.md#consolidación-de-versiones)
+- Carpeta operativa confirmada como fuente de antecedentes y entregables. Se crearon y verificaron `resultados/desarrollo/` y `resultados/aprobados/`. [Carpeta operativa](https://drive.google.com/drive/folders/1VuzlF6XmIWzEYa8DKqI62TDbj38xiW2I) · [Ubicaciones](DATOS.md#ubicaciones-en-google-drive)
+- La prueba previa con datos sintéticos verificó la descarga íntegra de un Excel a Python y la publicación de un Excel de resultados en una carpeta de prueba.
+- Inventario verificado frente a `desarrollo` en GitHub. Coinciden las rutas de 46 carpetas y las rutas y tamaños de 159 archivos. La comparación cubrió metadatos. [Inventario comparado](DATOS.md#inventario-comparado)
+- Las iteraciones ordinarias utilizan los antecedentes de Drive y publican allí los entregables afectados. Al consolidar una versión, las transferencias de entradas y salidas y las verificaciones por hash se registran en el manifiesto correspondiente. [Protocolo](AGENTS.md#consolidación-de-versiones)
 
 ## Hoja de ruta preliminar
 

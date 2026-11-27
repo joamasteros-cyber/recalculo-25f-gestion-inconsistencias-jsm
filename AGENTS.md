@@ -2,14 +2,14 @@
 
 ## Colaboración y aprobación
 
-- ChatGPT acompaña la exploración de antecedentes, el análisis, la discusión de alternativas y el diseño de reglas con el usuario. Codex mantiene la documentación, implementa y verifica los acuerdos y publica los resultados autorizados. GitHub versiona el código, las pruebas, la documentación, las reglas, las decisiones y los manifiestos. Google Drive es la fuente operativa vigente para explorar y procesar datos y almacenar entregables. [Responsabilidades y fuentes](DATOS.md)
+- ChatGPT acompaña la exploración de antecedentes, el análisis, la discusión de alternativas y el diseño de reglas con el usuario. Codex mantiene la documentación, implementa y verifica los acuerdos y publica los resultados autorizados. GitHub versiona el código, las pruebas, la documentación, las reglas, las decisiones y los manifiestos. La carpeta operativa del proyecto en Google Drive es la fuente vigente de antecedentes y entregables. [Carpeta operativa](https://drive.google.com/drive/folders/1VuzlF6XmIWzEYa8DKqI62TDbj38xiW2I) · [Responsabilidades y ubicaciones](DATOS.md#ubicaciones-en-google-drive)
 - Las reglas de negocio no se pueden modificar unilateralmente. Documentar las hipótesis y propuestas como pendientes. Si una regla resulta ambigua, informar sus efectos, conservar los criterios vigentes y registrar la decisión pendiente cuando afecte el resultado.
-- Trabajar mediante cambios incrementales. Preservar los archivos originales y registrar la procedencia de las modificaciones. Usar entornos autorizados por el usuario. Antes de migrar antecedentes reales, confirmar la carpeta definitiva del proyecto en Google Drive y la autorización para almacenar allí información corporativa.
+- Trabajar mediante cambios incrementales. Preservar los archivos originales y registrar la procedencia de las modificaciones. Usar entornos autorizados por el usuario y almacenar en Drive solo la información corporativa cuyo almacenamiento esté autorizado.
 
 ## Ramas y publicación
 
 - Trabajar en la rama permanente `desarrollo`, creada desde `main`. Recuperar la última versión publicada de `desarrollo` antes de implementar y comprobar los cambios concurrentes antes de publicar.
-- En cada iteración ordinaria, consultar en Drive solo los antecedentes vigentes necesarios para la tarea, publicar los cambios de código y documentación directamente en `desarrollo` y generar o actualizar en Drive los entregables afectados. Evitar duplicar resultados intermedios en GitHub y hacer sincronizaciones completas entre plataformas. Los cambios menores se publican sin pull request.
+- En cada iteración ordinaria, consultar solo los antecedentes vigentes necesarios en `datos/`, publicar los cambios de código y documentación directamente en `desarrollo` y generar o actualizar los entregables afectados en `resultados/desarrollo/`. Evitar duplicar resultados intermedios en GitHub y hacer sincronizaciones completas entre plataformas. Los cambios menores se publican sin pull request. [Antecedentes](https://drive.google.com/drive/folders/1K3yargJqIjvLPnuXCSzXlVshoV13ht__) · [Entregables de desarrollo](https://drive.google.com/drive/folders/103ImIYiBVGhmxXtwAS2HUzCPfizWyUZY)
 - Al informar el resultado, indicar qué archivos cambiaron y dónde quedaron disponibles.
 - Conservar `desarrollo`, el historial y los cambios ajenos al encargo. Usar commits que agrupen cambios relacionados.
 
@@ -20,7 +20,7 @@ Cuando el usuario solicite cerrar una versión:
 1. Identificar el commit de código, la versión de las reglas, los antecedentes efectivamente usados y los entregables definitivos.
 2. Incorporar a GitHub las entradas y salidas necesarias para la portabilidad y reproducibilidad que puedan conservarse allí por su tamaño y naturaleza. Transferir únicamente archivos nuevos o modificados y comparar los hashes de origen y destino después de la transferencia. Para los archivos que deban permanecer en Drive, registrar ID, versión, ubicación y hash en GitHub e informar si la versión no queda autocontenida. [Gestión de archivos grandes](DATOS.md#archivos-grandes)
 3. Registrar en un manifiesto la correspondencia entre código, reglas, antecedentes y entregables. Preparar un único pull request desde `desarrollo` hacia `main`. La fusión y cualquier modificación de `main` requieren autorización explícita.
-4. Tras la aprobación confirmada, conservar en Google Drive la versión aprobada de los entregables, preservando los históricos. Declarar la consolidación completa solo después de resolver las operaciones pendientes y las discrepancias entre plataformas.
+4. Tras la aprobación confirmada, conservar la versión aprobada de los entregables en `resultados/aprobados/`, preservando los históricos. Declarar la consolidación completa solo después de resolver las operaciones pendientes y las discrepancias entre plataformas. [Entregables aprobados](https://drive.google.com/drive/folders/1xfGZ2nab1O8Lj8uOjrXjbFkcvprY6Y-p)
 
 ## Trazabilidad y eficiencia
 
