@@ -1,7 +1,6 @@
 """Las seis tablas ejecutivas, compartidas por Excel, informe e interfaz."""
 
 from collections import Counter, defaultdict
-from pathlib import Path
 
 import xlsxwriter
 from xlsxwriter.utility import xl_col_to_name
@@ -11,8 +10,8 @@ from .diagnostico import AUTO, EXTRA, INSUF, MANUAL, PENDIENTE
 
 CONSOLIDADO = '01 Consolidado de respuestas.xlsx'
 BASE = '02 Base de cálculo identificada.xlsx'
-REPORTE = '03 Reporte de estado de respuesta.xlsx'
-INFORME = 'Informe de resultados Hito 1.md'
+REPORTE = '04 Reporte de estado de respuesta.xlsx'
+INFORME = 'Informe de resultados Hito 1 V2.md'
 NO_APLICA = 'NO APLICA'
 DEFINICIONES = (
     ('Respuesta por distribuidora', ('Distribuidora', 'Consultadas', 'Respondidas', 'Pendientes', '% respuesta')),
@@ -109,57 +108,6 @@ def escribir_tabla(libro, nombre, filas, fmt, columnas=()):
     return hoja
 
 
-def excel_consolidado(destino, maestro, registros, campos, puente, reservas, excepciones, documentos,
-                     anotaciones, inventario, renglones, unidades, libros, empresas):
-    opts = {'strings_to_formulas': False, 'strings_to_urls': False}
-    with xlsxwriter.Workbook(destino, opts) as libro:
-        fmt = estilos(libro)
-        consultas = sorted(maestro, key=lambda q: (q['Distribuidora'], q['Eje'], q['DXQ']))
-        escribir_tabla(libro, 'Consultas', consultas, fmt)
-        for e in ('Alimentadores', 'Comunas', 'Mecanismos', 'SE no informadas', 'LD no informados'):
-            qs = [q for q in consultas if q['Eje'] == e]
-            escribir_tabla(libro, e, [{k: q[k] for k in ('Distribuidora', 'Subtipo', 'Consulta', 'Respuesta',
-                           'Pendiente documental', 'DXQ', 'DXI', 'Localizadores', 'Alertas')} for q in qs], fmt)
-        activos = [r for r in registros if r['Clase'] != PENDIENTE]
-        escribir_tabla(libro, 'Registros', [r for r in registros if r['Eje'] != EXTRA], fmt)
-        escribir_tabla(libro, 'Extraordinarios', [r for r in registros if r['Eje'] == EXTRA], fmt)
-        escribir_tabla(libro, 'Campos originales y recibidos', campos, fmt,
-                       ('Registro', 'Campo', 'Original', 'Recibido', 'Procedencia', 'Selector original', 'Validación recibida', 'Serial original OOXML', 'Serial recibido OOXML'))
-        escribir_tabla(libro, 'Bandeja manual', [r for r in activos if r['Clase'] in (MANUAL, INSUF)], fmt)
-        escribir_tabla(libro, 'Brechas', [
-            (r['Distribuidora'], r['Eje'], r['Tipo cliente'], campo, r['Registro'],
-             r['Archivo'], r['Hoja'], r['Fila'], r.get('DXQ', ''))
-            for r in activos if r['Afectación real'] for campo in r['Brechas']
-        ], fmt, ('Distribuidora', 'Eje', 'Tipo cliente', 'Campo faltante', 'Registro', 'Archivo', 'Hoja', 'Fila', 'DXQ'))
-        escribir_tabla(libro, 'Alertas', [(q['Distribuidora'], q['Eje'], a, q['DXQ'], q['Localizadores'])
-                          for q in consultas for a in q['Alertas']]
-                       + [(r['Distribuidora'], r['Eje'], a, r['Registro'], f"{r['Archivo']} › {r['Hoja']}!{r['Fila']}")
-                          for r in registros if r['Eje'] == EXTRA for a in r['Alertas']], fmt,
-                       ('Distribuidora', 'Eje', 'Alerta', 'Consulta o registro', 'Localizador'))
-        escribir_tabla(libro, 'Puente cálculo', puente, fmt)
-        escribir_tabla(libro, 'Emisión física', list(renglones.values()), fmt)
-        escribir_tabla(libro, 'Unidades auditadas', list(unidades.values()), fmt)
-        escribir_tabla(libro, 'Identidad de empresas', empresas, fmt)
-        escribir_tabla(libro, 'Reservas del maestro', reservas, fmt)
-        escribir_tabla(libro, 'Excepciones', excepciones, fmt, ('Archivo', 'Hoja', 'Fila', 'Motivo'))
-        escribir_tabla(libro, 'Inventario de binarios', inventario, fmt)
-        escribir_tabla(libro, 'Inventario documental', [
-            (d['grupo'], d['archivos'], d['SHA-256'], p['pagina'], p['lectura'], p.get('observaciones') or d['adjudicación'], p['texto'])
-            for d in documentos for p in d['paginas']
-        ], fmt, ('Grupo', 'Procedencias', 'SHA-256', 'Página', 'Lectura', 'Adjudicación', 'Texto extraído'))
-        escribir_tabla(libro, 'Anotaciones documentales', anotaciones, fmt)
-        escribir_tabla(libro, 'Instrucciones de emisión', [
-            (ruta, hoja, n, c + 1, valor)
-            for l in libros if l['grupo'].startswith('02_') for ruta in l['archivos']
-            for hoja, h in l['hojas'].items() if hoja.casefold() == 'instrucciones'
-            for n, fila in h['filas'] for c, valor in enumerate(fila) if valor not in (None, '')
-        ], fmt, ('Archivo', 'Hoja', 'Fila', 'Columna', 'Texto original'))
-        escribir_tabla(libro, 'Validaciones de Excel', [
-            (l['grupo'], l['archivos'], v['parte'], v['atributos'], v['expresiones'])
-            for l in libros for v in l['validaciones']
-        ], fmt, ('Grupo', 'Archivos', 'Parte XLSX', 'Atributos', 'Expresiones'))
-
-
 def excel_reportes(destino, maestro, registros):
     tablas = matriz(maestro, registros)
     with xlsxwriter.Workbook(destino, {'strings_to_formulas': False}) as libro:
@@ -181,8 +129,14 @@ def excel_reportes(destino, maestro, registros):
             hoja.set_column(1, len(encabezados) - 1, 19 if ix < 4 else 28)
             hoja.freeze_panes(4, 1)
             ficha = 'Consultas' if ix < 4 else 'Alertas' if ix == 4 else 'Brechas'
-            hoja.write_url(1, 0, f'external:{CONSOLIDADO}#{ficha}!A1', fmt['link'], 'Abrir detalle en consolidado')
+            archivo = CONSOLIDADO if ix < 4 else '03 Libro maestro de gestión.xlsx'
+            hoja.write_url(1, 0, f'external:{archivo}#{ficha}!A1', fmt['link'], 'Abrir detalle por caso')
             if ix >= 4:
+                ancho_dato = 63 if ix == 4 else 43
+                campo = len(encabezados) - 2
+                hoja.set_column(campo, campo, ancho_dato)
+                hoja.set_column(campo + 1, campo + 1, 14)
+                ajuste = libro.add_format({'text_wrap': True, 'valign': 'vcenter'})
                 hoja.autofilter(3, 0, 3 + len(filas), len(encabezados) - 1)
                 if ix == 4:
                     hoja.write(2, 0, 'Casos únicos por alerta. En Información extraordinaria se cuentan registros.')
@@ -190,6 +144,9 @@ def excel_reportes(destino, maestro, registros):
                     hoja.write(2, 0, 'Registros por campo. Un registro puede tener varias brechas.')
                 for r, fila in enumerate(filas, 4):
                     hoja.write_row(r, 0, fila)
+                    hoja.write(r, campo, fila[campo], ajuste)
+                    if len(fila[campo]) > ancho_dato:
+                        hoja.set_row(r, 31)
                 continue
             grupo = encabezados[0]
             filtro = 'Eje' if grupo == 'Distribuidora' else 'Distribuidora'

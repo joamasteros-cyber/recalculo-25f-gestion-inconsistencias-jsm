@@ -21,10 +21,15 @@
 | P-15 | Las reglas específicas se definen y aprueban incrementalmente por eje de consulta. |
 | P-16 | Las hipótesis, propuestas y supuestos requieren validación y aprobación expresa para convertirse en reglas. |
 
-## Reglas específicas
+## Diagnóstico aprobado para Hito 1 V2
 
-Estado inicial sin reglas específicas aprobadas. Quedan por definir conjuntamente los criterios por eje para calidad, suficiencia, aceptación de respaldos, aplicación de tratamientos y verificación de cierres.
+Los criterios del encargo del 30 de noviembre de 2026 rigen la clasificación y las propuestas H1. Las decisiones técnicas de edición, verificación de EnS y aplicación a la base se reservan a hitos posteriores. Los criterios de H1 V1 siguen disponibles en su historial y manifiesto.
 
-## Criterios pendientes de ratificación
+- [Alimentadores ALI-01 a ALI-09](docs/reglas_negocio/alimentadores.md)
+- [Mecanismos MEC-01 a MEC-16](docs/reglas_negocio/mecanismos.md)
+- [Comunas, SE, LD y extraordinarios](docs/reglas_negocio/otros_ejes.md)
+- [Diagnóstico, precedencia y reportería](docs/metodologia_procesabilidad.md)
+- [Parámetros de sensibilidad](docs/sensibilidad_mecanismos.md)
+- [Condiciones de auditoría futura](docs/auditoria_hito1.md)
 
-Las categorías de procesabilidad, las unidades de seguimiento, las claves de relación y los criterios de vigencia o sustitución de entregas se evaluarán con los antecedentes reales. [Estado del proyecto](ESTADO.md)
+[Diagnóstico y huellas de Hito 1 V1](manifiestos/hito1-2026-11-30.json)

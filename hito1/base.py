@@ -72,13 +72,15 @@ def verificar_puente(base, relaciones, consultas, unidades, renglones, libros, d
         n = int(ref[4:]) if re.fullmatch(r'C25-\d+', ref) else 0
         fila = filas.get(n)
         confirmada = False
+        candidato_cotejado = False
+        paños = []
         motivo = 'Rol contextual, candidato o sin fila propia'
         comentarios = ('', '', '', '')
         if fila:
             comentarios = tuple(fila[66:70])
         if not fila and ref:
             motivo = 'C25 no corresponde a fila del evento'
-        elif fila and tipo == '3' and rol == 'Registro potencialmente afectado' and dxq:
+        elif fila and tipo == '3' and rol in ('Registro potencialmente afectado', 'Registro candidato') and dxq:
             [orig] = emitidos[dxq]
             hoja = originales[orig['oficio'], orig['archivo']]['hojas'][orig['hoja']]
             v = dict(hoja['filas'])[int(orig['fila'])]
@@ -89,6 +91,9 @@ def verificar_puente(base, relaciones, consultas, unidades, renglones, libros, d
                 or xls_cotejo(v[i], fila[j]) for i, j in pairs
             )
             motivo = 'A3: cotejo B:T contra atributos, cliente y AI/AJ/AK' if confirmada else 'A3: atributos originales divergentes'
+            if rol == 'Registro candidato':
+                candidato_cotejado, confirmada = confirmada, False
+                motivo = 'A3: candidato por atributos; evaluar equivalencia' if candidato_cotejado else motivo
         elif fila and tipo == '1' and rol == 'Registro de origen' and dxi:
             clave = json.loads(unidades[dxi]['clave_natural_al_corte'])
             historico = historial.get(ref)
@@ -97,9 +102,13 @@ def verificar_puente(base, relaciones, consultas, unidades, renglones, libros, d
             confirmada = (
                 len(clave) == 2 and identidad(fila[20]) == clave[0] and identidad(fila[18]) == clave[1]
                 and bool(historico) and historico['Fila Consolidado'] == str(n) and historico['BR'] == br
-                and bool(paños)
+                and bool(br) and normalizar(br) != 'no aplica'
             )
-            motivo = 'A1: BR literal documentado y paño objetivo explícito' if confirmada else 'A1: origen sin cotejo literal o alcance explícito acreditado'
+            if confirmada:
+                motivo = ('A1: BR literal documentado y paño objetivo explícito' if paños
+                          else 'A1: origen del DXI acreditado; paño del BR sin ID numérico explícito')
+            else:
+                motivo = 'A1: BR de origen sin corroboración literal o de ficha'
         elif fila and tipo == '2' and rol == 'Registro de contexto' and dxq and dxi:
             subtipo = unidades[dxi]['subtipo']
             if subtipo in ('G1a', 'G1b'):
@@ -112,13 +121,53 @@ def verificar_puente(base, relaciones, consultas, unidades, renglones, libros, d
                 )
                 motivo = ('G1: consulta del alimentador completo y ficha exacta acreditada' if confirmada
                           else 'G1: diferencias de ficha; permanece como contexto')
+            elif subtipo == 'G3':
+                dx, se, barra, pano, alimentador, comuna = json.loads(consultas[dxq]['clave_consulta_al_corte'])
+                confirmada = (all(identidad(v) == esperado for v, esperado in zip(
+                    (fila[20], fila[12], fila[18], fila[15]), (dx, se, barra, pano)))
+                    and normalizar(fila[17]) == normalizar(alimentador))
+                motivo = ('G3: ficha completa acreditada; alcance de contexto' if confirmada
+                          else 'G3: variante de ficha en reserva; contexto sin cotejo completo')
         if confirmada:
             columnas[n][tipo].add(dxi)
         resultado.append({**r, 'fila verificada': n if fila else '', 'materializado': confirmada,
-                          'verificación': motivo, 'Comuna base': fila[54] if fila else '', 'BO': comentarios[0], 'BP': comentarios[1],
-                          'BQ': comentarios[2], 'BR': comentarios[3]})
+                          'verificación': motivo, 'candidato cotejado': candidato_cotejado, 'Paños explícitos BR': paños, 'Comuna base': fila[54] if fila else '', 'BO': comentarios[0], 'BP': comentarios[1],
+                          'BQ': comentarios[2], 'BR': comentarios[3],
+                          'AI': fila[34] if fila else '', 'AJ': fila[35] if fila else '', 'AK': fila[36] if fila else ''})
     return resultado, columnas
 
+
+def materializar_grupos(maestro, puente, columnas):
+    filas_grupo = defaultdict(list)
+    por_dxq = {q['DXQ']: q for q in maestro}
+    for r in puente:
+        q = por_dxq.get(r['id_consulta'])
+        if q and q.get('Grupo A3') and r['rol'] == 'Registro candidato':
+            filas_grupo[q['Grupo A3']].append(r)
+    for grupo, relaciones in filas_grupo.items():
+        consultas = {r['id_consulta'] for r in relaciones}
+        candidatos = {r['id_inconsistencia'] for r in relaciones}
+        filas = {r['fila verificada'] for r in relaciones}
+        qs = [por_dxq[i] for i in sorted(consultas)]
+        for q in qs:
+            q['DXI candidatos'] = sorted(candidatos - {''})
+        if not all('MEC-14' in q['Reglas'] for q in qs):
+            continue
+        if (len(candidatos) != len(filas) or len(filas) != len(consultas) or not all(filas)
+                or not all(r['candidato cotejado'] for r in relaciones)
+                or {(r['id_consulta'], r['fila verificada']) for r in relaciones}
+                   != {(q, n) for q in consultas for n in filas}):
+            for q in qs:
+                q['Respuesta'] = 'Manual'
+                q['Modo de consolidación'] = 'Manual'
+                q['Reglas'] = ['MEC-10']
+                q['Alertas'].append('Grupo A3 sin cotejo completo de base')
+            continue
+        for r in relaciones:
+            r['materializado'] = True
+            r['verificación'] = 'A3: conjunto equivalente de candidatos; sin adjudicación individual'
+            r['grupo'] = grupo
+            columnas[r['fila verificada']]['3'].update(candidatos)
 
 def parte_consolidado(z):
     workbook = xml.fromstring(z.read('xl/workbook.xml'))

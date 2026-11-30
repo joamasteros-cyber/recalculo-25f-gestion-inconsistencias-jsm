@@ -40,16 +40,18 @@ La trazabilidad deberá vincular la inconsistencia y el comentario originales co
 
 ## Hito 1 · Respuestas de distribuidoras
 
-La aplicación local inventaría los antecedentes, incorpora los maestros auditados, compara la emisión con la recepción y genera tres Excel y un informe. En una copia de la base agrega los identificadores con enlace verificado. El diagnóstico distingue la recepción, la consolidación informática y el potencial de resolución técnica. La continuidad de los análisis y el recálculo se abordan en los hitos posteriores.
+La aplicación local inventaría los antecedentes, incorpora los maestros auditados, compara la emisión con la recepción y genera cinco Excel V2, un informe y un paquete técnico. En una copia de la base agrega los identificadores con enlace verificado. El diagnóstico distingue la recepción, la consolidación informática y el potencial de resolución técnica. La continuidad de los análisis y el recálculo se abordan en los hitos posteriores.
 
 ```bash
 python -m pip install -r requirements-hito1.txt
-python -m hito1.ejecutar --datos /ruta/datos --salida /ruta/salida
+python -m hito1.ejecutar --datos /ruta/datos --salida /ruta/salida-v2 --referencia-v1 /ruta/consolidado-v1.xlsx
 python -m streamlit run hito1/interfaz.py
 python -m unittest discover -s tests -v
 ```
 
-Usar una copia local autorizada del árbol operativo y seleccionar un destino independiente. Mantener el ZIP de auditoría y los nombres de las cuatro carpetas de fuentes. La interfaz incluye filtros por Distribuidora y Eje, el detalle de resultados y descarga. Para sumar pronunciamientos documentales comprobados sin cambiar código, pasar `--anotaciones ruta.json` o indicar ese archivo en la interfaz. Usar la estructura de `hito1/anotaciones.json` con página, cita, alcance, decisión, responsable y SHA-256. Tesseract es opcional para páginas escaneadas. Se puede elegir un idioma instalado con `--ocr` o deshabilitarlo con `--ocr ""`.
+Usar una copia local autorizada del árbol operativo y un directorio nuevo por ejecución. La salida separa consolidado operativo, base identificada, maestro de gestión, seis reportes ejecutivos y sensibilidad. Guardar decisiones humanas en una copia de trabajo y descargar los Excel a la misma carpeta para seguir sus enlaces. Mantener el ZIP de auditoría y los nombres de las cuatro carpetas de fuentes. La interfaz incluye filtros por Distribuidora y Eje, el detalle de resultados y descarga. Para sumar pronunciamientos documentales comprobados sin cambiar código, pasar `--anotaciones ruta.json` o indicar ese archivo en la interfaz. Usar la estructura de `hito1/anotaciones.json` con página, cita, alcance, decisión, responsable y SHA-256. Tesseract es opcional para páginas escaneadas. Se puede elegir un idioma instalado con `--ocr` o deshabilitarlo con `--ocr ""`.
+
+[Reglas H1 V2](REGLAS.md) · [Auditoría y navegación](docs/auditoria_hito1.md)
 
 ## Alcance actual
 

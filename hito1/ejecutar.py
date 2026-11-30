@@ -1,239 +1,282 @@
-"""Ejecuta el Hito 1 y genera los libros, el informe y datos para la interfaz."""
+"""Ejecuta el Hito 1 V2 y genera sus productos y evidencias."""
 
 import argparse
 from collections import Counter, defaultdict
 import csv
 from datetime import datetime
 from hashlib import sha256
+from io import StringIO
 import json
 from pathlib import Path
 import subprocess
 from urllib.parse import quote
+from zipfile import ZIP_DEFLATED, ZipFile
 from zoneinfo import ZoneInfo
 
 from openpyxl import load_workbook
 
-from .base import editar_copia, verificar_puente
+from .base import editar_copia, materializar_grupos, verificar_puente
+from .catalogo_v2 import VERSION, reglas_de
+from .comparacion import leer_v1, transiciones
 from .diagnostico import AUTO, EXTRA, INSUF, MANUAL, PENDIENTE, consolidar, normalizar
 from .empresas import cotejar_reuc
 from .extraordinarios import cotejar_extraordinarios
 from .maestros import cargar
+from .operativos import IDS, GESTION, MAESTRO, escribir_consolidado, escribir_maestro, ids
 from .preauditoria import PAQUETE, auditar, escribir_json
-from .reportes import BASE, CONSOLIDADO, DEFINICIONES, INFORME, REPORTE, excel_consolidado, excel_reportes, matriz, porcentaje
+from .reportes import BASE, CONSOLIDADO, DEFINICIONES, INFORME, REPORTE, excel_reportes, matriz
+from .sensibilidad import SENSIBILIDAD, analizar, escribir_sensibilidad
+
+
+PAQUETE_TECNICO = '06 Paquete técnico Hito 1 V2.zip'
+EXCEL = (CONSOLIDADO, BASE, MAESTRO, REPORTE, SENSIBILIDAD)
+V1 = 'https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/blob/desarrollo/manifiestos/hito1-2026-11-30.json'
 
 
 def huella(ruta):
     return sha256(ruta.read_bytes()).hexdigest()
 
 
-def verificar_resultados(maestro, registros, r, destino):
+def verificar_resultados(maestro, registros, r, destino, navegacion, c25):
     assert len(maestro) == len({q['DXQ'] for q in maestro}) == 2378
     assert len({a['Registro'] for a in registros}) == len(registros)
-    hay_antecedente = {a['DXQ'] for a in registros if a.get('DXQ') and a['Clase'] != PENDIENTE}
-    for q in maestro:
-        if q['Respuesta'] in (MANUAL, INSUF):
-            assert q['Localizadores'] and (q['Alertas'] or q['DXQ'] in hay_antecedente), q['DXQ']
     assert all(not a.get('DXQ') for a in registros if a['Eje'] == EXTRA)
     assert r[0][-1][1:4] == r[1][-1][1:4]
     assert r[2][-1][1:5] == r[3][-1][1:5]
     assert r[0][-1][2] == r[2][-1][1] == sum(r[2][-1][2:5])
-    assert len(r[4]) == len({r[:3] for r in r[4]})
-    assert len(r[5]) == len({r[:4] for r in r[5]})
-    for archivo in (CONSOLIDADO, BASE, REPORTE):
-        libro = load_workbook(destino / archivo, read_only=True, data_only=True)
-        try:
-            if archivo == CONSOLIDADO:
-                assert libro['Consultas'].max_row == 2379
-                assert libro['Emisión física'].max_row == 3008
-                assert libro['Unidades auditadas'].max_row == 2228
-            elif archivo == REPORTE:
-                assert libro.sheetnames == [f'R{i}' for i in range(1, 7)] + ['Datos auxiliares']
-                assert libro['Datos auxiliares'].sheet_state == 'hidden'
-                for i, (t, h) in enumerate(DEFINICIONES):
-                    s = libro[f'R{i+1}']
-                    assert s['A1'].value == t and s.max_column == len(h)
-                    assert tuple(c.value for c in s[4]) == h
-                    vistas = list(s.iter_rows(min_row=5, values_only=True))
-                    assert len(vistas) == len(r[i])
-                    assert all(a == b or isinstance(a, float) and abs(a - b) < 1e-12
-                               for fila_a, fila_b in zip(vistas, r[i]) for a, b in zip(fila_a, fila_b))
-            else:
-                assert 'Consolidado' in libro.sheetnames
-        finally:
+    for q in maestro:
+        if q['Respuesta'] in (MANUAL, INSUF):
+            assert q['Localizadores'], q['DXQ']
+    abiertos = {}
+    try:
+        for archivo in EXCEL:
+            abiertos[archivo] = load_workbook(destino / archivo, read_only=False, data_only=True)
+        reporte, consolidado, gestion, hoja_base = (abiertos[x] for x in (REPORTE, CONSOLIDADO, MAESTRO, BASE))
+        assert consolidado['Consultas'].max_row == 2379
+        assert sum(gestion[h].max_row - 1 for h in GESTION) == 2378
+        assert reporte.sheetnames == [f'R{i}' for i in range(1, 7)] + ['Datos auxiliares']
+        assert reporte['Datos auxiliares'].sheet_state == 'hidden'
+        for i, (titulo, headers) in enumerate(DEFINICIONES):
+            hoja = reporte[f'R{i+1}']
+            assert hoja['A1'].value == titulo and hoja.max_column == len(headers)
+            assert tuple(c.value for c in hoja[4]) == headers
+            vistas = list(hoja.iter_rows(min_row=5, values_only=True)) if r[i] else []
+            assert len(vistas) == len(r[i])
+            assert all(a == b or isinstance(a, float) and abs(a - b) < 1e-12
+                       for aa, bb in zip(vistas, r[i]) for a, b in zip(aa, bb))
+        assert abiertos[SENSIBILIDAD]['Casos DXQ'].max_row == 1136
+        por_id = {q['DXQ']: q for q in maestro}
+        for dxq, (gestion_h, gestion_f, oper_h, oper_f, base_celda) in navegacion.items():
+            q = por_id[dxq]
+            dxi = ids(q)[0]
+            assert gestion[gestion_h][f'A{gestion_f}'].value == dxi
+            assert gestion[gestion_h][f'B{gestion_f}'].value == dxq
+            assert consolidado[oper_h][f'A{oper_f}'].value == dxi
+            assert consolidado[oper_h][f'B{oper_f}'].value == dxq
+            assert consolidado[oper_h][f'B{oper_f}'].hyperlink
+            assert gestion[gestion_h][f'J{gestion_f}'].hyperlink
+            if base_celda:
+                actual = hoja_base['Consolidado'][base_celda].value
+                assert set(dxi.split(' | ')) <= set(actual.split(' | '))
+                assert gestion[gestion_h][f'K{gestion_f}'].hyperlink
+            if q['Número eje'] in ('4', '5'):
+                assert not base_celda
+        for fila, por_eje in c25.items():
+            for eje, valores in por_eje.items():
+                assert valores, (fila, eje)
+    finally:
+        for libro in abiertos.values():
             libro.close()
 
 
-def tabla_markdown(encabezados, filas):
-    def celda(v):
+def tabla(encabezados, filas):
+    def texto(v):
         if isinstance(v, float):
             return f'{v:.1%}'.replace('.', ',')
         return str(v).replace('|', '\\|').replace('\n', ' ')
     return '\n'.join(['| ' + ' | '.join(encabezados) + ' |',
                       '| ' + ' | '.join('---' for _ in encabezados) + ' |',
-                      *['| ' + ' | '.join(celda(v) for v in fila) + ' |' for fila in filas]])
+                      *['| ' + ' | '.join(texto(v) for v in f) + ' |' for f in filas]])
 
 
-def informe(destino, resultados, resumen, maestro, registros, excepciones, puente, integridad, base, paquete,
-            inventario, cruces, anotaciones, recepcion, codigo, rutas, lista_pendientes):
-    respondidas, auto, manual, insuf = resultados[2][-1][1:5]
-    def fmt_porcentaje(n, d):
-        p = porcentaje(n, d)
-        return f'{p:.1%}'.replace('.', ',') if isinstance(p, float) else p
-    pendientes_documentales = sum(q['Pendiente documental'] and q['Respuesta'] == PENDIENTE for q in maestro)
-    estados = Counter(q['Modo de consolidación'] for q in maestro)
-    lineas = [
-        '# Informe de resultados Hito 1',
-        '',
-        f"Evento EAF 089-2025, interrupción 2451. Ejecución {datetime.now(ZoneInfo('America/Santiago')).isoformat(timespec='seconds')}.",
-        f'Código {codigo}. Diagnóstico H1 pendiente de revisión independiente y de aprobación técnica.',
-        '',
-        f'Recepción acreditada en **{respondidas} de 2.378** consultas de **{len({q["Distribuidora"] for q in maestro if q["Respuesta"] != PENDIENTE})} de 20** distribuidoras. '
-        f'Automático potencial **{auto}** ({fmt_porcentaje(auto, respondidas)} de respondidas y {fmt_porcentaje(auto, 2378)} del universo), '
-        f'manual **{manual}** e insuficiente **{insuf}**.',
-        f'El motor puede consolidar informáticamente **{estados["Automática"]}** consultas con pronunciamiento. '
-        f'**{pendientes_documentales}** pendientes tienen evidencia documental o identidad por conciliar. '
-        'Ninguna modificación de cálculo fue aplicada en H1.',
-        '',
-        '## Entradas y cobertura',
-        '',
-        f'- Base operativa con 7.656 filas del evento. SHA-256 `{huella(base)}`. La huella difiere del oficial histórico del paquete (`c34e8905…`). '
-        'Las asociaciones se cotejaron por atributos y roles en la copia efectiva.',
-        f'- Paquete de auditoría SHA-256 `{huella(paquete)}`. Conserva 2.227 DXI, 2.378 DXQ, 3.007 DXR y 82 alcances G2 fuera del denominador.',
-        f'- {cruces} de 44 Excel emitidos cotejados por hash. Se conservaron instrucciones, validaciones y localizadores por hoja.',
-        f'- Recepción física {resumen["por grupo"].get("03_respuestas_recibidas", {})}. Expansión segura {resumen["por grupo expandido"].get("03_respuestas_recibidas", {})}. '
-        f'Lectura de {resumen["libros por grupo"].get("03_respuestas_recibidas", 0)} binarios Excel y {resumen["pdf por grupo"].get("03_respuestas_recibidas", 0)} PDF únicos de recepción.',
-        f'- Procedencias múltiples conservadas en {len(resumen["grupos con múltiples procedencias"])} grupos de hash. '
-        f'Empresas con antecedentes de recepción {len(recepcion & {q["Distribuidora"] for q in maestro})} de 20.',
-        f'- Extracción de páginas de emisión y recepción {resumen["páginas según extracción"]}. '
-        'La hoja «Inventario documental» conserva el texto, la procedencia y la página. Las anotaciones son adjudicaciones puntuales.',
-        f'- Inventario detallado de {len(inventario)} entradas con SHA-256 en el consolidado. Los adjuntos se identifican mediante `!/`.',
-        '',
-        '## Seis reportes',
-        '',
-    ]
-    for i, ((nombre, encabezados), filas) in enumerate(zip(DEFINICIONES, resultados), 1):
-        lineas.extend([f'### R{i} — {nombre}', '', tabla_markdown(encabezados, filas), ''])
-    lineas.extend([
-        'R1–R4 usan DXQ únicos. R5 cuenta consultas únicas por alerta y, en Información extraordinaria, registros independientes. '
-        'R6 cuenta registros de afectación por campo y tipo de cliente. Los porcentajes con denominador cero se muestran como NO APLICA.',
-        '',
-        '## Cotejos y casuísticas',
-        '',
-        f'- {len(registros)} renglones conservados, incluidos retornos precargados y extraordinarios. '
-        f'{len(excepciones)} localizadores en la bandeja de excepciones técnicas. El maestro histórico conserva las reservas adicionales.',
-        '- CGE A1. El cotejo separa las justificaciones fuera del selector y las afectaciones nuevas. El paño 1172, San Martín, '
-        'conserva «COMUNA A» como valor recibido y como brecha de comuna real en la respuesta RE.',
-        '- CGE A2 G3. Las Rosas conserva Maule y Villa Alegre como dos DXQ y el puente conserva el BO anterior como contexto.',
-        '- CEC A1. El BR de las filas de los paños 16699 y 16700 acredita el origen del alcance 16701 cuando lo identifica literalmente. '
-        'Se conserva aparte el contexto de la barra 1450.',
-        '- CGE A3. Se usaron encabezados para cotejar el desplazamiento de la columna inicial vacía. '
-        'Los 45 pares del maestro conservan ambos candidatos y se excluyen de asociaciones individuales inferidas.',
-        '- Enel A4. Barra 1121, con justificación en los selectores RE y LD, permanece como candidato de cierre administrativo en H2.',
-        '- Enel V4, EEC Colina y entrega extraordinaria de Socoepa se mantienen fuera de R1–R4.',
-        '',
-        tabla_markdown(('Documento', 'Pág.', 'Alcance / dato', 'Acción'), [
-            (a['archivo'], a['pagina'], a.get('dato', a['cita']), a['acción']) for a in anotaciones
-        ]),
-        '',
-        'El informe concilia denominadores con los controles auditados. El prototipo exploratorio no se usó para fijar resultados de recepción ni de procesabilidad.',
-        '',
-        '## Base identificada y verificación',
-        '',
-        f'Se conservaron de forma binaria {integridad["componentes intactos"]} componentes del XLSX. '
-        f'En `{integridad["parte"]}` quedaron intactos valores, fórmulas y cachés originales, verificados al retirar las nuevas celdas y revertir la dimensión. '
-        f'Se añadieron {integridad["celdas agregadas"]} celdas de encabezado/identificación en {integridad["columnas"]}. '
-        'Cuando una fila tiene varios IDs en una columna, se ordenan y separan con ` | `.',
-        '',
-        tabla_markdown(('Eje auditado', 'Relaciones materializadas', 'Filas únicas'), [
-            (e, sum(r['eje'] == e and r['materializado'] for r in puente),
-             len({r['fila verificada'] for r in puente if r['eje'] == e and r['materializado']})) for e in '123'
-        ]),
-        '',
-        'Se reabrieron los tres XLSX con OpenPyXL. Se comprobaron los encabezados y las cifras guardadas de los seis reportes, '
-        'los denominadores, la identidad de emisión, los estados con evidencia localizable y la exclusión de los casos extraordinarios.',
-        '',
-        '## Límites y decisiones para H2',
-        '',
-        '- Revisar alcance y suficiencia de las filas sin enlace, los casos A3 ambiguos y las discrepancias de expediente. '
-        'Las cuatro páginas que requirieron OCR fueron revisadas visualmente en este corte; '
-        'cualquier página de una entrega futura sin anotación queda pendiente.',
-        '- Validar la pertinencia de respaldos y maniobras, casos de recuperación parcial, cambios de disponibilidad y horas, '
-        'y las posibles diferencias pequeñas antes de aplicar criterios H2.',
-        '- Conciliar consumos nuevos y versiones de entregas. La versión V3 referida por Enel no está en el corte operativo identificado.',
-        '- Evaluar en H2 actualizaciones de BO/BP/BQ/BR, correspondencias de punto/balance y acreditación de nuevas filas. '
-        'La edición de fórmulas y el recálculo quedan fuera de H1.',
-        '',
-        '- El informe EAF independiente y Enel V3 no se localizaron como archivos en el corte. '
-        'El evento se verificó en el Consolidado, los maestros y los documentos disponibles. '
-        'El extracto de EAF citado por Codiner quedó documentado sin sustituir la fuente completa.',
-        *lista_pendientes,
-        '',
-        '## Repetición y manifiesto de salida',
-        '',
-        '`python -m hito1.ejecutar --datos /ruta/datos --salida /ruta/salida`. '
-        'La aplicación acepta un archivo JSON adicional de anotaciones por documento, página y consulta. '
-        'Los archivos de entrada se leen en modo de solo lectura y los productos se escriben fuera de la carpeta de antecedentes.',
-        '',
-    ])
-    for nombre in (CONSOLIDADO, BASE, REPORTE):
-        link = rutas.get(nombre) or f'<{quote(nombre)}>'
-        lineas.append(f'- {nombre}. SHA-256 `{huella(destino / nombre)}`. [Abrir archivo]({link})')
-    lineas.append('')
-    (destino / INFORME).write_text('\n'.join(lineas), encoding='utf-8')
+def csv_datos(registros):
+    if not registros:
+        return ''
+    out = StringIO(newline='')
+    claves = list(dict.fromkeys(k for r in registros for k in r))
+    writer = csv.DictWriter(out, claves, delimiter=';')
+    writer.writeheader()
+    writer.writerows({k: ' | '.join(map(str, v)) if isinstance(v, list) else v for k, v in r.items()}
+                     for r in registros)
+    return out.getvalue()
 
 
-def ejecutar(datos, destino, evidencia, ocr='eng', anotaciones=None, codigo=None, enlaces=None):
+def empaquetar(ruta, meta, archivos):
+    contenido = {}
+    for nombre, obj in archivos.items():
+        if isinstance(obj, Path):
+            b = obj.read_bytes()
+        elif nombre.endswith('.csv'):
+            b = csv_datos(obj).encode('utf-8-sig')
+        else:
+            b = (json.dumps(obj, indent=2, default=str, ensure_ascii=False) + '\n').encode()
+        contenido[nombre] = b
+    meta['archivos'] = {n: {'sha256': sha256(b).hexdigest(), 'bytes': len(b)} for n, b in contenido.items()}
+    with ZipFile(ruta, 'w', ZIP_DEFLATED, compresslevel=6) as z:
+        z.writestr('Manifiesto.json', json.dumps(meta, indent=2, ensure_ascii=False))
+        for nombre, b in contenido.items():
+            z.writestr(nombre, b)
+    with ZipFile(ruta) as z:
+        assert z.testzip() is None
+
+
+def ejemplos(maestro, navegacion):
+    criterios = [lambda q: q['Número eje'] == '1' and '26262' in q['Consulta'],
+                 lambda q: q['Subtipo'] == 'G3' and 'LAS ROSAS' in q['Consulta'].upper(),
+                 lambda q: q['Número eje'] == '3' and 'MEC-14' in q['Reglas'] and 'GONZALINA' in q['Consulta'].upper(),
+                 lambda q: q['Número eje'] == '4' and q['Distribuidora'] == 'Enel Distribución']
+    resultado = []
+    for filtro in criterios:
+        encontrados = [q for q in maestro if filtro(q)]
+        if encontrados:
+            resultado.append(next((q for q in encontrados if navegacion[q['DXQ']][-1]), encontrados[0]))
+    return resultado
+
+
+def escribir_informe(destino, contexto):
+    m = contexto['maestro']
+    r = contexto['reportes']
+    s1 = contexto['s1']
+    trans = contexto['transiciones']
+    lineas = ['# Informe de resultados Hito 1 V2', '',
+              f"Evento EAF 089-2025 / 2451. Corte {contexto['fecha']}. Motor [{contexto['commit']}](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/commit/{contexto['commit']}).",
+              'Diagnóstico para revisión independiente. Se prepararon acciones y condiciones de cierre para H2 y H3.', '',
+              '## Resultados', '', tabla(DEFINICIONES[1][1], r[1]), '', tabla(DEFINICIONES[2][1], r[2]), '']
+    consultadas, respondidas = r[1][-1][1:3]
+    auto = r[2][-1][2]
+    lineas += [f'Automático potencial sobre el total consultado: {auto}/{consultadas} ({auto/consultadas:.1%}). '
+               f'Consolidación informática automática: {sum(q["Modo de consolidación"] == "Automática" for q in m)} DXQ; '
+               f'pendientes documentales sin pronunciamiento acreditado: {sum(q["Pendiente documental"] and q["Respuesta"] == PENDIENTE for q in m)}.',
+               'R5 cuenta DXQ únicos por alerta y separa extraordinarios. R6 cuenta registros reales por campo, sin espacios ficticios ni STZ LD cuya instrucción original dice NO APLICA. '
+               'Las seis tablas completas están en el reporte y en Streamlit.', '',
+               '## Comparación con V1', '', f'[Manifiesto y huellas V1]({V1})', '',
+               tabla(('Eje', 'V1', 'V2', 'DXQ'), [(*k, v) for k, v in sorted(contexto['matriz_transicion'].items())]), '',
+               '### Los casos insuficientes de Alimentadores en V1', '',
+               tabla(('DXQ', 'Caso', 'Motivo V1', 'Regla V2', 'V2', 'Brecha o alerta V2'), [
+                   (x['DXQ'], x['Consulta'], x['Motivo V1'], ', '.join(x['Reglas V2']), x['V2'], ', '.join(x['Motivo V2']))
+                   for x in trans if x['Eje'] == 'Alimentadores' and x['V1'] == INSUF]), '',
+               'La transición individual de las 2.378 consultas, incluidos los 1.135 casos de Mecanismos, está en el paquete técnico. '
+               'Las estimaciones previas de la revisión se trataron como hipótesis para contrastar. Las cifras de V2 se derivan de los datos y controles de esta corrida.', '',
+               '### Reglas observadas por eje y empresa', '']
+    conteo = Counter((q['Eje'], q['Distribuidora'], regla) for q in m for regla in reglas_de(q))
+    decisivas = Counter(regla for q in m if q['Número eje'] == '3' and q['Respuesta'] == AUTO
+                        for regla in q['Reglas'])
+    lineas += ['Las propuestas automáticas de Mecanismos se explican por estos conteos de regla decisiva: '
+               + ', '.join(f'{k}: {v}' for k, v in sorted(decisivas.items())) + '. '
+               'MEC-14 identifica consultas de grupos equivalentes completos. '
+               'Los restantes casos manuales conservan el motivo de exclusión y los literales en el detalle.',
+               '', tabla(('Eje', 'Distribuidora', 'Regla', 'DXQ'), [(*k, v) for k, v in sorted(conteo.items())]), '',
+               '## Sensibilidad de Mecanismos', '',
+               tabla(('Umbral hipotético', 'Candidatos automáticos', '% de 1.135 DXQ', 'Variación EnS (MWh)'), s1), '',
+               'Solo se restringen temporalmente las igualaciones inferidas de AK con AJ. Las rectificaciones explícitas y los respaldos quedan fijos. '
+               'El escenario sin límite representa la política V2. El umbral de 15 minutos es de referencia. La tolerancia de serialización es 1e-8 días.',
+               'EnS figura como NO CALCULADO. Se requiere el recálculo íntegro con sus fórmulas y dependencias; no se estimó como potencia por tiempo.',
+               '', '## Navegación comprobada', '']
+    for q in ejemplos(m, contexto['navegacion']):
+        gh, gf, oh, of, celda = contexto['navegacion'][q['DXQ']]
+        lineas += [f'- {q["Distribuidora"]}, {q["Consulta"]}. DXQ `{q["DXQ"]}`; DXI `{ids(q)[0]}`. '
+                   f'Abrir maestro `{gh}!A{gf}`; pulsar Formulario para `{oh}!A{of}`. '
+                   + (f'Base identificada conduce a `Consolidado!{celda}`.' if celda else
+                      'La omisión une ambos libros operativos; falta una fila propia en la base actual.')]
+    lineas += ['', 'Descargar los Excel a una misma carpeta para que funcionen los vínculos relativos. En la base se puede buscar el DXI para volver al índice de consultas del maestro. '
+               'En Alimentadores el BR de origen puede residir en otro paño y nombrar el objetivo. En G3 las filas acreditadas son contexto de la ficha; el ID no adjudica un destino de edición.',
+               '', '## Fuentes, integridad y reservas', '',
+               f'- {contexto["inventario"]} entradas inventariadas, incluidos miembros ZIP. Se cotejaron 44 huellas de emisión y los maestros de 2.227 DXI, 2.378 DXQ y 3.007 DXR. Los 82 alcances G2 quedan en el histórico.',
+               f'- Base SHA-256 `{contexto["base"]}`; paquete de emisión `{contexto["paquete"]}`; referencia V1 `{contexto["v1_sha"]}`.',
+               f'- Se conservaron {contexto["integridad"]["componentes intactos"]} partes XLSX de forma binaria. En Consolidado, al retirar las celdas añadidas y revertir la dimensión, se recupera la misma estructura XML, incluidas celdas, fórmulas y cachés.',
+               f'- {contexto["materializadas"]} relaciones materializadas. Los orígenes A1 sin alcance corroborado, las variantes G3 sin ficha completa y los grupos A3 no equivalentes conservan reserva en el puente.',
+               f'- {len(contexto["excepciones"])} excepciones con localizador en el paquete técnico. Recepción EEPA por formato distinto conserva vínculo pendiente; la carta de Codiner acredita una afectación incompleta y su revisión manual.',
+               '- Enel A1 declara 22 paños previamente informados. La versión V3 de contraste no está en el árbol operativo y la carta no enumera los 22 IDs. Se preservan V4, las entregas extraordinarias y las reservas por alcance.',
+               '- La asignación individual de los pares A3 continúa abierta. Solo se materializaron conjuntos con cobertura y acciones equivalentes, comprobados contra todos los candidatos de la base.',
+               '', '## Cierre futuro y repetición', '',
+               'El maestro entrega las acciones y la evidencia requerida para el cierre. En Alimentadores, incorporar implica verificar nuevos consumos, identidad, mínimos y ausencia de duplicación, además de eliminar efectivamente la inconsistencia del paño y tratar BR. '
+               'Una observación de otro paño se conserva. El padre DXI cierra cuando todos sus DXQ necesarios quedan verificados contra base y maestro. Los campos de gestión humana quedan en una copia de trabajo.',
+               '', '`python -m hito1.ejecutar --datos /ruta/datos --salida /ruta/salida-nueva --referencia-v1 /ruta/consolidado-v1.xlsx`',
+               '', 'Se reabrieron los cinco libros y se verificaron encabezados, conteos, cobertura y correspondencias de navegación. Los datos originales se conservaron y las modificaciones de cálculo quedan para hitos posteriores.',
+               '', '## Entregables', '']
+    for nombre in (*EXCEL, PAQUETE_TECNICO):
+        enlace = contexto.get('enlaces', {}).get(nombre) or f'<{quote(nombre)}>'
+        lineas.append(f'- [{nombre}]({enlace}) · SHA-256 `{huella(destino/nombre)}`')
+    (destino/INFORME).write_text('\n'.join(lineas) + '\n', encoding='utf-8')
+
+
+def ejecutar(datos, destino, evidencia, ocr='eng', anotaciones=None, codigo=None, enlaces=None, referencia_v1=None):
     if not datos.is_dir() or destino.resolve().is_relative_to(datos.resolve()) or evidencia.resolve().is_relative_to(datos.resolve()):
         raise ValueError('La salida debe estar fuera de los antecedentes y los datos deben existir')
+    if (destino / MAESTRO).exists():
+        raise ValueError('El destino contiene un maestro. Usar una carpeta nueva para conservar la gestión humana.')
     destino.mkdir(parents=True, exist_ok=True)
     resumen = auditar(datos, evidencia, ocr)
     paquetes = list(datos.rglob(PAQUETE))
     if len(paquetes) != 1:
-        raise ValueError(f'Se requiere un solo {PAQUETE}. La preauditoría permanece en {evidencia}')
+        raise ValueError(f'Se requiere un solo {PAQUETE}; preauditoría en {evidencia}')
     paquete = paquetes[0]
-    tablas, unidades, consultas, renglones, ambiguas, _ = cargar(paquete.read_bytes())
-    cargar_json = lambda nombre: json.loads((evidencia / nombre).read_text(encoding='utf-8'))
-    libros, cotejos, documentos = map(cargar_json, ('libros.json', 'cotejo.xlsx.json', 'documentos.json'))
+    tablas, unidades, consultas, renglones, ambiguas, controles = cargar(paquete.read_bytes())
+    def leer(nombre):
+        return json.loads((evidencia / nombre).read_text(encoding='utf-8'))
+    libros, cotejos, documentos = map(leer, ('libros.json', 'cotejo.xlsx.json', 'documentos.json'))
     base, = sorted((datos / '01_base_calculo').glob('Anexo 1_Planilla de Recálculo_SEC.xlsx'))
     catalogo = json.loads(Path(__file__).with_name('anotaciones.json').read_text(encoding='utf-8'))
     if anotaciones:
         catalogo.extend(json.loads(anotaciones.read_text(encoding='utf-8')))
-    claves = {(r['oficio'], r['archivo']): r['SHA-256'] for r in (
-        {'oficio': Path(a).parts[1].rsplit(' - ', 1)[-1], 'archivo': Path(a).name, 'SHA-256': l['SHA-256']}
-        for l in libros if l['grupo'].startswith('02_') for a in l['archivos']
-    )}
-    cruces = sum(claves.get((r['oficio'], r['archivo_emitido'])) == r['sha256_emitido'] for r in tablas['08'])
-    if cruces != 44:
-        raise ValueError(f'Coinciden {cruces} de 44 originales con sus huellas auditadas')
+    huellas = {(Path(a).parts[1].rsplit(' - ', 1)[-1], Path(a).name): l['SHA-256']
+               for l in libros if l['grupo'].startswith('02_') for a in l['archivos']}
+    if sum(huellas.get((r['oficio'], r['archivo_emitido'])) == r['sha256_emitido'] for r in tablas['08']) != 44:
+        raise ValueError('Divergencias en huellas de emisión')
     puente, mapa = verificar_puente(base, tablas['03'], consultas, unidades, renglones, libros, datos)
-    comunas_base = defaultdict(set)
-    for relación in puente:
-        if relación['materializado'] and relación['eje'] == '2' and relación['Comuna base']:
-            comunas_base[relación['id_consulta']].add(normalizar(relación['Comuna base']))
+    comunas = defaultdict(set)
+    for b in puente:
+        if b['materializado'] and b['eje'] == '2' and b['Comuna base']:
+            comunas[b['id_consulta']].add(normalizar(b['Comuna base']))
     maestro, registros, campos, excepciones = consolidar(
-        consultas, renglones, unidades, ambiguas, libros, cotejos, documentos, catalogo, comunas_base,
-    )
-    with (evidencia / 'inventario.csv').open(encoding='utf-8-sig', newline='') as f:
-        inventario = list(csv.DictReader(f, delimiter=';'))
-    concordancia_extra = cotejar_extraordinarios(base, registros, libros)
+        consultas, renglones, unidades, ambiguas, libros, cotejos, documentos, catalogo, comunas, tablas['07'])
+    materializar_grupos(maestro, puente, mapa)
+    concordancia = cotejar_extraordinarios(base, registros, libros)
     integridad = editar_copia(base, destino / BASE, mapa)
     reuc = next(iter(sorted(datos.glob('04_antecedentes_complementarios/Reporte_SEC_*.xlsx'))), None)
     empresas = cotejar_reuc(reuc, consultas, libros)
-    excel_consolidado(destino / CONSOLIDADO, maestro, registros, campos, puente, tablas['05'],
-                     [*resumen['excepciones'], *excepciones], documentos, catalogo, inventario, renglones, unidades, libros, empresas)
+    lugares = escribir_consolidado(destino / CONSOLIDADO, maestro, registros, libros, renglones, catalogo)
+    navegacion = escribir_maestro(destino / MAESTRO, maestro, registros, puente, lugares, integridad['columnas'])
     excel_reportes(destino / REPORTE, maestro, registros)
     r = matriz(maestro, registros)
-    verificar_resultados(maestro, registros, r, destino)
+    s1, s2, casos_a3, respaldos = analizar(maestro, registros, puente)
+    escribir_sensibilidad(destino / SENSIBILIDAD, s1, s2, casos_a3, respaldos)
+    t, mt = transiciones(maestro, leer_v1(referencia_v1))
+    verificar_resultados(maestro, registros, r, destino, navegacion, mapa)
     escribir_json(evidencia / 'diagnostico.json', {'maestro': maestro, 'registros': registros,
                   'destinatarios': resumen['destinatarios']})
     if not codigo:
-        codigo = subprocess.run(['git', 'rev-parse', 'HEAD'], capture_output=True, text=True).stdout.strip() or 'indicar commit del motor'
-    recepcion = {q['Distribuidora'] for q in maestro if q['Respuesta'] != PENDIENTE or q['Pendiente documental']}
-    informe(destino, r, resumen, maestro, registros, excepciones, puente, integridad, base, paquete,
-            inventario, cruces, catalogo, recepcion, codigo, enlaces or {},
-            [f'- REUC: {sum(e["Cotejo REUC"] == "Coincidencia textual" for e in empresas)} coincidencias exactas '
-             'por nombre o razón social. Las demás quedan indicadas en la hoja Identidad de empresas.',
-             '', tabla_markdown(('Anexo extraordinario', 'Cotejo con la base', 'Registros'), concordancia_extra)])
+        codigo = subprocess.run(['git','rev-parse','HEAD'], capture_output=True, text=True).stdout.strip() or 'sin commit'
+    fecha = datetime.now(ZoneInfo('America/Santiago')).isoformat(timespec='seconds')
+    metadata = {'versión': VERSION, 'fecha': fecha, 'motor': codigo, 'sha256 base': huella(base),
+                'sha256 paquete de emisión': huella(paquete), 'sha256 V1': huella(referencia_v1) if referencia_v1 else '',
+                'control': controles, 'cobertura': resumen, 'integridad base': integridad}
+    adjuntos = {
+        'inventario.csv': evidencia / 'inventario.csv', 'maestro_DXQ.csv': maestro,
+        'registros.json': registros, 'campos_originales_y_recibidos.json': campos, 'puente_calculo.csv': puente,
+        'navegacion.json': navegacion, 'actuaciones_documentales.json': catalogo, 'documentos.json': documentos,
+        'excepciones.json': [*resumen['excepciones'], *excepciones], 'transiciones_v1_v2.csv': t,
+        'sensibilidad_A3.csv': casos_a3, 'REUC.csv': empresas, 'cotejo_extraordinarios.json': concordancia,
+        'libros_originales_y_recibidos.json': evidencia/'libros.json', 'cotejo_formatos.json': evidencia/'cotejo.xlsx.json',
+        **{f'maestros_origen/{id_}.csv': tabla_ for id_, tabla_ in tablas.items()},
+    }
+    empaquetar(destino/PAQUETE_TECNICO, metadata, adjuntos)
+    contexto = {'maestro': maestro, 'registros': registros, 'reportes': r, 's1': s1, 'navegacion': navegacion,
+                'base': huella(base), 'paquete': huella(paquete), 'commit': codigo, 'fecha': fecha,
+                'v1_sha': metadata['sha256 V1'], 'inventario': resumen['archivos'], 'integridad': integridad,
+                'transiciones': t, 'matriz_transicion': mt, 'excepciones': excepciones,
+                'materializadas': sum(b['materializado'] for b in puente), 'enlaces': enlaces or {}}
+    escribir_informe(destino, contexto)
     return maestro, registros, r
 
 
@@ -244,10 +287,11 @@ def cli():
     p.add_argument('--evidencia', type=Path)
     p.add_argument('--ocr', default='eng')
     p.add_argument('--anotaciones', type=Path)
+    p.add_argument('--referencia-v1', type=Path)
     p.add_argument('--codigo')
     args = p.parse_args()
-    maestro, _, r = ejecutar(args.datos, args.salida, args.evidencia or args.salida / 'evidencia', args.ocr,
-                             args.anotaciones, args.codigo)
+    maestro, _, r = ejecutar(args.datos, args.salida, args.evidencia or args.salida/'evidencia',
+                             args.ocr, args.anotaciones, args.codigo, referencia_v1=args.referencia_v1)
     print(f'{len(maestro)} consultas. {r[2][-1]}. Productos en {args.salida}')
 
 

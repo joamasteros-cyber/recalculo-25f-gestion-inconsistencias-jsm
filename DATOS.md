@@ -56,3 +56,8 @@ La carpeta `informacion-construcion-formularios` contiene el dictamen metodológ
 ## Archivos grandes
 
 Antes de incorporar entradas o salidas de una versión consolidada a GitHub, comprobar los límites técnicos y el efecto sobre el tamaño del repositorio. Conservar en Google Drive los archivos que excedan esos límites o produzcan un crecimiento desproporcionado. Registrar en el manifiesto de GitHub su ID, versión, ubicación y hash, e indicar en el cierre si esas dependencias impiden reproducir la versión únicamente con los archivos de GitHub. [Protocolo de consolidación](AGENTS.md#consolidación-de-versiones)
+
+
+## Productos del diagnóstico
+
+V1 conserva los binarios y huellas de su corte. V2 se publica en una subcarpeta propia y conserva los maestros auditados, las transiciones por DXQ, el puente y las huellas en el paquete técnico. [Manifiesto V1](manifiestos/hito1-2026-11-30.json) · [Hito 1 V2](https://drive.google.com/drive/folders/1DMa5RCSKzXsWdTDMeavSjo4KdJWzZseu)

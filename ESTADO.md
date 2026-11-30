@@ -33,6 +33,10 @@ El manifiesto registra el commit del motor, las huellas y las ubicaciones de los
 
 La evaluación técnica de respaldos y la aplicación y verificación del recálculo siguen pendientes para H2 y H3.
 
+## Hito 1 V2 · Correcciones de auditoría
+
+V2 aplica las reglas ALI y MEC aprobadas para diagnóstico, conserva los identificadores auditados y prepara el maestro de gestión, los enlaces de contexto y la sensibilidad. Las condiciones de cierre quedan reservadas a la verificación futura de la base y del maestro de trabajo. [Reglas](REGLAS.md) · [Productos V2 en Drive](https://drive.google.com/drive/folders/1DMa5RCSKzXsWdTDMeavSjo4KdJWzZseu)
+
 ## Hoja de ruta preliminar
 
 0. Inicializar el repositorio, la rama de trabajo, el inventario y la documentación.

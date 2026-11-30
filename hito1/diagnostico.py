@@ -3,6 +3,7 @@
 from collections import defaultdict
 from datetime import datetime
 from hashlib import sha256
+import json
 from math import isfinite
 from pathlib import PurePosixPath
 import re
@@ -116,7 +117,7 @@ def ausencia(v):
                           r'fuera de servicio|no abastecia)', s))
 
 
-def diagnosticar_fila(tipo, eje, v, cambio, selectores, alertas):
+def diagnosticar_fila(tipo, eje, v, cambio, selectores, alertas, stz_interno=False):
     """Verdad de recepción y suficiencia a nivel de fila, sin imputación."""
     just = 29 if tipo == 'G3' else (24 if tipo == 'RE' else 26) if eje == '4' else 23 if tipo == 'RE' else 25
     faltas = []
@@ -198,7 +199,10 @@ def diagnosticar_fila(tipo, eje, v, cambio, selectores, alertas):
                 valido = False
                 alertas.add('Comuna ficticia en afectación')
             if not valido:
-                faltas.append(campo)
+                if i == 10 and clase_cliente == 'LD' and stz_interno:
+                    alertas.add('STZ LD: verificación interna; instrucción original NO APLICA')
+                else:
+                    faltas.append(campo)
         desconexion, normalizacion = fecha(v(6)), fecha(v(8))
         if desconexion and normalizacion and normalizacion < desconexion:
             alertas.add('Horas de afectación incompatibles')
@@ -227,20 +231,32 @@ def hueco(original, recibido):
     return identidad(original) != identidad(recibido)
 
 
-def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, documentos, anotaciones, comunas_base=None):
+def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, documentos, anotaciones,
+                comunas_base=None, grupos_a3=()):
+    from .reglas_v2 import alimentadores, dato_formula, firma_accion, mecanismos
+
+    grupo_de = {g['id_consulta']: g['id_grupo_ambiguo'] for g in grupos_a3}
+    grupos = defaultdict(set)
+    for dxq, grupo in grupo_de.items():
+        grupos[grupo].add(dxq)
     comunas_base = comunas_base or {}
     libros_origen = {ruta: l for l in libros if l['grupo'] == EMISION for ruta in l['archivos']}
     libros_recibidos = {l['SHA-256']: l for l in libros if l['grupo'] == RECEPCION}
     maestro = {}
     for dxq, q in consultas.items():
         dxi = q['id_inconsistencia_confirmada']
+        subtipo = unidades[dxi]['subtipo'] if dxi else 'A3 ambiguo'
+        alcance = q['alcance_consultado']
+        if subtipo == 'G3':
+            ficha = json.loads(q['clave_consulta_al_corte'])
+            alcance = f'{ficha[-2]} · {alcance}'
         maestro[dxq] = {
             'DXQ': dxq, 'DXI': dxi, 'Distribuidora': q['empresa'], 'Eje': EJES[q['eje']],
-            'Número eje': q['eje'], 'Subtipo': unidades[dxi]['subtipo'] if dxi else 'A3 ambiguo',
-            'Consulta': q['alcance_consultado'], 'Oficio': q['oficio'], 'Archivo emitido': q['archivo'],
+            'Número eje': q['eje'], 'Subtipo': subtipo,
+            'Consulta': alcance, 'Oficio': q['oficio'], 'Archivo emitido': q['archivo'],
             'Respuesta': PENDIENTE, 'Pendiente documental': False, 'Alertas': set(),
             'Tipos esperados': set(), 'Tipos informados': set(), 'Localizadores': set(),
-            'Modo de consolidación': 'Pendiente',
+            'Modo de consolidación': 'Pendiente', 'Grupo A3': grupo_de.get(dxq, ''), 'Reglas': set(),
         }
         if dxq in ambiguas:
             maestro[dxq]['Alertas'].add('Correspondencia A3 ambigua')
@@ -320,6 +336,11 @@ def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, docume
                 origenes[tuple(identidad(valor(origen, i)) for i in llaves)].append(r)
             for diagnostico in estructura['alertas']:
                 excepciones.append((ruta, estructura['hoja recibida'], '', diagnostico))
+            recibida['columnas_fecha'] = {columnas[i] for i in ((15, 16, 17, 21) if tipo == 'A3' else (6, 8))
+                                         if i in columnas}
+            instruccion_stz = ' '.join(normalizar(valor(f, 10)) for n, f in emitida['filas']
+                                       if n < emitida['encabezado'][0])
+            stz_interno = 'no aplica' in instruccion_stz and (tipo == 'LD' or 'ld' in instruccion_stz)
             for n, fila in datos_de_hoja(recibida):
                 d = lambda i: valor(fila, columnas[i]) if i in columnas else None
                 buscada = tuple(identidad(d(i)) for i in llaves)
@@ -344,27 +365,35 @@ def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, docume
                     if opciones and all(not hueco(opciones[0], k) for k in opciones):
                         return opciones[0]
                     return None
+                evaluados = {i: dato_formula(recibida, n, columnas[i], d(i), lambda j: valor(fila, j))
+                             for i in (5, 6, 7, 8, 11, 20, 21) if i in columnas and tipo != 'G1'}
                 def v(i):
-                    return d(i) if i in columnas else None
+                    return evaluados[i][0] if i in evaluados else d(i)
                 def cambio(i):
-                    return i in columnas and hueco(original_celda(i), v(i))
+                    return i in columnas and hueco(original_celda(i), d(i))
                 alertas = set()
                 if tipo == 'A3' and (len(posibles) > 1 or dxq in ambiguas):
                     alertas.add('Correspondencia A3 ambigua')
                 if tipo == 'A3' and edicion_q:
                     alertas.add('Disponibilidad original modificada')
-                if tipo == 'A3' and normalizar(distribuidora) == 'chilquinta' and not 'quintay' in normalizar(v(7)):
-                    alertas.add('Episodios múltiples documentados')
                 for i in catalogo:
                     dato = v(i)
                     if presente(dato) and cambio(i) and normalizar(dato) not in catalogo[i]:
                         alertas.add('Selector fuera del catálogo original')
                 if not candidatos:
                     alertas.add('Renglón recibido sin alcance conciliado')
-                if tipo in ('RE', 'LD') and eje == '1' and not candidatos:
+                if tipo in ('RE', 'LD') and eje == '1' and not candidatos and len(buscada) == 3:
                     contexto = {r['id_consulta'] for k, rs in origenes.items()
                                 if k[0] == buscada[0] and k[2] == buscada[2] for r in rs}
-                    if contexto:
+                    if not contexto:
+                        contexto = {r['id_consulta'] for k, rr in origenes.items()
+                                    if k[:2] == buscada[:2] for r in rr}
+                        if contexto:
+                            alertas.add('ID coordinado no coincide con la emisión')
+                            for id_contexto in contexto:
+                                maestro[id_contexto]['Alertas'].add('ID coordinado discordante en fila candidata')
+                                maestro[id_contexto]['Localizadores'].add(f"{ruta} › {estructura['hoja recibida']}!{n} (candidato)")
+                    else:
                         alertas.add('Paño distinto o adicional en barra consultada')
                         for id_contexto in contexto:
                             maestro[id_contexto]['Alertas'].add('Paño distinto o adicional en barra consultada')
@@ -377,7 +406,40 @@ def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, docume
                         alertas.add('Contrastar diferencia comunal con base')
                 if eje == '5':
                     alertas.add('Contradicción de instrucción A5 sobre STZ y Cpph')
-                estado, accion, faltas, real, minutos = diagnosticar_fila(tipo, eje, v, cambio, catalogo, alertas)
+                propuesta = {}
+                regla = ''
+                if tipo == 'A3':
+                    propuesta = mecanismos(v, original_celda, cambio, catalogo, alertas,
+                                           f"{ruta} › {estructura['hoja recibida']}!{n}")
+                    if len(candidatos) == 1 or len(posibles_origen) > 1:
+                        seriales = emitida.get('numéricos OOXML', {})
+                        for letra in ('P', 'Q', 'R'):
+                            valores = {seriales.get(f"{letra}{c['fila']}") for c in candidatos}
+                            if len(valores) == 1:
+                                propuesta[f'Serial {letra}'] = valores.pop()
+                    estado, accion, faltas, real, minutos, regla = (
+                        propuesta['clase'], propuesta['acción'], propuesta['faltas'], False,
+                        propuesta['Anticipación minutos'], propuesta['regla'])
+                elif eje == '1':
+                    estado, accion, faltas, real, minutos, regla = alimentadores(
+                        tipo, v, cambio, catalogo, alertas, stz_interno)
+                    if fecha(d(5)) is not None and fecha(d(7)) is not None and fecha(d(6)) is None:
+                        alertas.add('Desplazamiento dentro de la fila; mínimos no adjudicados')
+                        estado, accion, faltas, real, regla = MANUAL, 'Conciliar columnas y alcance sin reubicar datos', [], False, 'ALI-07'
+                else:
+                    estado, accion, faltas, real, minutos = diagnosticar_fila(
+                        tipo, eje, v, cambio, catalogo, alertas, stz_interno=stz_interno)
+                # Si solo se desconoce la evaluación de una fórmula, conservarla como pendiente de revisión.
+                campos_formula = {5: 'Pérdida de consumo', 6: 'Hora de desconexión',
+                                  8: 'Hora de normalización', 20: 'Cpph'}
+                incertidumbres = {campos_formula[i] for i in campos_formula if i in evaluados
+                                 and evaluados[i][1] == 'Fórmula pendiente'}
+                if tipo != 'A3' and incertidumbres and estado != PENDIENTE:
+                    alertas.add('Fórmula sin resultado verificable')
+                    faltas = [f for f in faltas if f not in incertidumbres]
+                    if not faltas:
+                        estado = MANUAL
+                        accion = 'Recuperar resultado de fórmula antes de decidir suficiencia'
                 clave = sha256(f"{huella}:{estructura['hoja recibida']}:{n}".encode()).hexdigest()[:24]
                 cliente = tipo if tipo in ('RE', 'LD') else normalizar(v(11 if tipo == 'A3' else 17)).upper()
                 registro = {
@@ -389,7 +451,13 @@ def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, docume
                     'Modo de consolidación': 'Automática' if dxq else 'Manual' if estado != PENDIENTE else 'Pendiente',
                     'Afectación real': real, 'Brechas': faltas, 'Alertas': sorted(alertas),
                     'Causal literal': v(22) if tipo == 'A3' else '',
-                    'Anticipación minutos': minutos, 'SHA-256': huella,
+                    'Anticipación minutos': minutos, 'SHA-256': huella, 'Regla': regla,
+                    'Propuesta A3': propuesta, 'Formulario': tipo, 'Eje código': eje,
+                    'Datos alineados': [(h, original_celda(i), d(i), evaluados.get(i, (None, ''))[0],
+                                        evaluados.get(i, (None, ''))[1])
+                                        for i, h in enumerate(emitida['encabezado'][2]) if h],
+                    'Requiere ingeniería': estado == MANUAL or real or bool(alertas & {
+                        'Disponibilidad original modificada', 'Renglón recibido sin alcance conciliado'}),
                 }
                 registros.append(registro)
                 datos_originales = emitida['encabezado'][2]
@@ -415,6 +483,8 @@ def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, docume
                         campos.append((clave, k, None, valor(fila, i), 'Columna adicional', '', i in actual_catalogo))
                 if dxq:
                     q = maestro[dxq]
+                    if estado != PENDIENTE and regla:
+                        q['Reglas'].add(regla)
                     if estado == INSUF:
                         q['Alertas'].update(f'Falta o invalidez: {campo}' for campo in faltas)
                     elif estado == MANUAL:
@@ -435,19 +505,36 @@ def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, docume
             excepciones.append((ruta, nombre, '', 'Hoja adicional o evidencia auxiliar'))
 
     for (_, posiciones), recibidas in respuestas_agrupadas.items():
-        # La cobertura común se acredita por cardinalidad y respuesta literal idéntica.
-        # Ningún registro recibido se asigna a una consulta individual por su posición.
-        cobertura = len(recibidas) == len(posiciones) and len({f for _, f in recibidas}) == 1
+        grupo = grupo_de.get(posiciones[0])
+        cobertura = (grupo and set(posiciones) == grupos[grupo]
+                     and len(recibidas) == len(posiciones))
+        propuestas = [r['Propuesta A3'] for r, _ in recibidas]
+        equivalencia = (cobertura and all(p['clase'] == AUTO for p in propuestas)
+                       and len({firma_accion(p) for p in propuestas}) == 1)
+        for r, _ in recibidas:
+            r['Grupo A3'] = grupo or ''
+            r['Regla de grupo'] = 'MEC-14' if equivalencia else 'MEC-10'
         for dxq in posiciones:
             q = maestro[dxq]
             if cobertura:
-                q['Respuesta'] = INSUF if any(r['Clase'] == INSUF for r, _ in recibidas) else MANUAL
-                q['Modo de consolidación'] = 'Manual'
-                q['Alertas'].add('Pronunciamiento común A3 sin asignación individual')
+                q['Respuesta'] = AUTO if equivalencia else MANUAL
+                q['Reglas'].add('MEC-14' if equivalencia else 'MEC-10')
+                q['Modo de consolidación'] = 'Automática' if equivalencia else 'Manual'
+                q['Alertas'].add('Acción A3 equivalente de grupo' if equivalencia
+                                 else 'Acciones A3 de grupo en conciliación')
                 q['Tipos informados'].update(r['Tipo cliente'] for r, _ in recibidas)
-                q['Alertas'].update(f'Falta o invalidez: {campo}' for r, _ in recibidas for campo in r['Brechas'])
+                for r, _ in recibidas:
+                    q['Alertas'].update(r['Alertas'])
+                if equivalencia:
+                    q['Propuesta de grupo'] = propuestas[0]
+                elif all(p['clase'] == INSUF for p in propuestas):
+                    faltas_comunes = set.intersection(*(set(p['faltas']) for p in propuestas))
+                    if faltas_comunes:
+                        q['Respuesta'] = INSUF
+                        q['Alertas'].update(f'Falta o invalidez: {f}' for f in faltas_comunes)
             else:
                 q['Pendiente documental'] = True
+                q['Reglas'].add('MEC-10')
                 q['Alertas'].add('Pronunciamiento A3 de alcance grupal pendiente de adjudicar')
             for r, _ in recibidas:
                 q['Localizadores'].add(f"{r['Archivo']} › {r['Hoja']}!{r['Fila']} (candidato)")
@@ -467,6 +554,10 @@ def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, docume
             q['Alertas'].add(r['alerta'])
             q['Localizadores'].add(f'{archivo}, p. {pagina}')
             if r.get('clase'):
+                if q['Número eje'] == '1':
+                    q['Reglas'].add('ALI-08')
+                if q['Número eje'] == '3' and 'recuperación parcial' in r['alerta']:
+                    q['Reglas'].add('MEC-07')
                 q['Respuesta'] = max((q['Respuesta'], r['clase']), key=ORDEN.get)
                 q['Modo de consolidación'] = 'Manual'
                 q['Tipos informados'].update(r.get('ramas', []))
@@ -482,7 +573,9 @@ def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, docume
                 'Fila': pagina, 'Enlace': 'Anotación documental', 'Clase': r['clase'], 'Modo de consolidación': 'Manual',
                 'Acción': r['acción'], 'Afectación real': True, 'Brechas': registro['brechas'],
                 'Alertas': [r['alerta']], 'SHA-256': coincidencias[0]['SHA-256'],
+                'Regla': 'ALI-08' if q['Número eje'] == '1' else '', 'Requiere ingeniería': True,
             })
+            q['Alertas'].update(f'Falta o invalidez: {campo}' for campo in registro['brechas'])
             campos.extend((clave, k, '', v, 'Tabla de PDF', '', '') for k, v in registro['valores'].items())
 
     # Antecedente de empresa sin alcance de consulta verificado: no se declara ausencia.
@@ -504,10 +597,19 @@ def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, docume
         if q['Respuesta'] == PENDIENTE and normalizar(q['Distribuidora']) in empresas_con_documentos:
             q['Pendiente documental'] = True
             q['Alertas'].add('Antecedentes de la empresa sin pronunciamiento vinculado')
-        if (q['Respuesta'] != PENDIENTE and q['Número eje'] in ('1', '4')
+        if (q['Respuesta'] != PENDIENTE and q['Número eje'] == '4'
                 and q['Tipos esperados'] - q['Tipos informados']):
             q['Respuesta'] = INSUF
             q['Alertas'].add('Rama RE o LD sin pronunciamiento acreditado')
-        for key in ('Alertas', 'Tipos esperados', 'Tipos informados', 'Localizadores'):
+        if q['Número eje'] == '1':
+            if q['Respuesta'] == PENDIENTE:
+                q['Reglas'].add('ALI-09')
+            elif 'LD' not in q['Tipos informados']:
+                q['Reglas'].add('ALI-05')
+            if q['Alertas'] & {'Paño distinto o adicional en barra consultada', 'ID coordinado discordante en fila candidata'}:
+                q['Reglas'].add('ALI-07')
+        if q['Número eje'] == '3' and not q['Reglas']:
+            q['Reglas'].add('MEC-16')
+        for key in ('Alertas', 'Tipos esperados', 'Tipos informados', 'Localizadores', 'Reglas'):
             q[key] = sorted(q[key])
     return list(maestro.values()), registros, campos, excepciones

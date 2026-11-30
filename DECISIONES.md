@@ -32,6 +32,13 @@
 - **Consecuencia** — Los manifiestos fijan las versiones e identificadores usados y permiten verificar las transferencias por hash. Una versión con dependencias externas debe declararlas para que quien la reproduzca pueda localizar los mismos archivos.
 - **Referencias** — [Fuentes e inventario](DATOS.md) y [consolidación de versiones](AGENTS.md#consolidación-de-versiones).
 
+### D-09 · Ajustes aprobados de diagnóstico Hito 1 V2
+
+- **Estado** — Vigente para el diagnóstico y las propuestas H1 V2, según encargo del 30 de noviembre de 2026.
+- **Fundamento** — La auditoría de V1 separa respuestas estructuradas, completitud, volumen de trabajo manual y verificación de cierre. La ausencia opcional de LD en A1 no acredita una brecha. En A3, 15 minutos dimensiona la sensibilidad y las propuestas se condicionan a identidad, disponibilidad, episodio y equivalencia, sin un máximo de igualación aprobado.
+- **Decisión** — Preservar DXI, DXQ y DXR, documentar el rol de cada enlace y separar el maestro de gestión de la base y la reportería. La verificación de incorporación de nuevos consumos y desaparición de la inconsistencia de su paño precede al cierre.
+- **Referencias** — [Reglas V2](REGLAS.md) y [contrato de auditoría](docs/auditoria_hito1.md).
+
 ## Propuestas y decisiones pendientes
 
 | ID | Tema | Estado |

@@ -8,7 +8,9 @@ import pandas as pd
 import streamlit as st
 
 from hito1.diagnostico import AUTO, INSUF, MANUAL, PENDIENTE
-from hito1.ejecutar import ejecutar
+from hito1.ejecutar import PAQUETE_TECNICO, ejecutar
+from hito1.operativos import MAESTRO
+from hito1.sensibilidad import SENSIBILIDAD
 from hito1.reportes import BASE, CONSOLIDADO, DEFINICIONES, INFORME, REPORTE, matriz, porcentaje
 
 
@@ -24,11 +26,13 @@ def main():
         fuente = st.text_input('Carpeta de antecedentes', value=os.getenv('HITO1_DATOS', ''))
         destino = st.text_input('Carpeta de resultados', value=os.getenv('HITO1_SALIDA', ''))
         anotaciones = st.text_input('Archivo adicional de anotaciones (opcional)')
+        referencia = st.text_input('Consolidado V1 para comparar (opcional)')
         if st.button('Ejecutar Hito 1', type='primary', disabled=not (fuente and destino)):
             try:
                 with st.spinner('Procesando antecedentes'):
                     ejecutar(Path(fuente), Path(destino), Path(destino) / 'evidencia',
-                             anotaciones=Path(anotaciones) if anotaciones else None)
+                             anotaciones=Path(anotaciones) if anotaciones else None,
+                             referencia_v1=Path(referencia) if referencia else None)
             except (OSError, ValueError) as error:
                 st.error(str(error))
             else:
@@ -93,10 +97,10 @@ def main():
                      and eje in (None, x['Eje']) for campo in x['Brechas']]
         st.dataframe(pd.DataFrame(filas), hide_index=True, width='stretch')
     with st.expander('Descargar productos'):
-        for nombre in (CONSOLIDADO, BASE, REPORTE, INFORME):
+        for nombre in (CONSOLIDADO, BASE, MAESTRO, REPORTE, SENSIBILIDAD, INFORME, PAQUETE_TECNICO):
             ruta = Path(destino) / nombre
             if ruta.is_file():
-                mime = 'text/markdown' if nombre.endswith('.md') else 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'
+                mime = {'md':'text/markdown', 'zip':'application/zip'}.get(ruta.suffix[1:], 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')
                 st.download_button(nombre, ruta.read_bytes(), file_name=nombre, mime=mime)
 
 
