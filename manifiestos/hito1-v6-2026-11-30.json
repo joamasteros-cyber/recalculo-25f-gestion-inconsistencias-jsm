@@ -1,0 +1,527 @@
+{
+  "version": "Hito 1 V6",
+  "estado": "Publicado para auditoría independiente. Hito 1 pendiente de aprobación.",
+  "fecha": "2026-11-30T19:50:07-03:00",
+  "evento": {
+    "identificador": 2451,
+    "documento": "EAF 089-2025"
+  },
+  "repositorio": "davidrivasdos/recalculo-25f-gestion-inconsistencias",
+  "rama": "desarrollo",
+  "implementación": "8c35cb7e2485d2497cf87434d5e0fdc624de2f0e",
+  "referencia_v5": {
+    "implementación": "b25e5f47f67e13f00f6f3d301471c90f4b4abffa",
+    "manifiesto": "manifiestos/hito1-v5-2026-11-30.json",
+    "manifiesto_sha256": "ea96fc834ed8fc6944de3fb7222916b77b74f891d5148983228efdc4e9727192",
+    "entregables": "https://drive.google.com/drive/folders/1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0"
+  },
+  "reglas e identificadores": [
+    {
+      "nombre": "hito1/identificadores_v4.csv",
+      "sha256": "eba9fb0233aa5cf7789635f72c7c870ea4b41a5b36ac2c68522e3f5ae9cd5f32"
+    },
+    {
+      "nombre": "docs/reglas_negocio/reglas_v5.md",
+      "sha256": "623558ba96e9f42d3a24e6cfa6523f9bf4bf394bbb4df250c3ff1ced50161c4e"
+    },
+    {
+      "nombre": "docs/reglas_negocio/reglas_v6.md",
+      "sha256": "e69b7995e4ad7cff98f16544549e9eaeb893b0307755a863b787e6fb43d3db7b"
+    }
+  ],
+  "entradas de referencia": [
+    {
+      "id": "1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8",
+      "title": "Planilla de Recálculo.xlsx",
+      "bytes": "26258782",
+      "modified_time": "2026-11-30T21:32:39.633Z",
+      "parent_ids": [
+        "1JfmSeTldh76BHVoLwO5O86HY2yg94Hbt"
+      ],
+      "ruta": "datos/01_base_calculo/01_base_interna/Planilla de Recálculo.xlsx",
+      "sha256": "f5e217c08a2b45579732fb08b63efa2505afca4a3b3dd15ea2918872a3d245d3",
+      "uso": "Motor inmutable y fuente de entrada"
+    },
+    {
+      "id": "11r5R2zeDRaLcR9ZXSJ6lyRvmblPzdCVo",
+      "title": "01 Unidades inconsistentes.zip",
+      "bytes": "818075",
+      "modified_time": "2026-11-30T15:13:55.409Z",
+      "parent_ids": [
+        "1E5SClPY_iv2lP5d4B6kh3G8SpeES0UwU"
+      ],
+      "ruta": "datos/04_antecedentes_complementarios/auditoria-universo-formularios/01 Unidades inconsistentes.zip",
+      "sha256": "013e5e82fc5c956718812ea869690e6dfe7b2cc0c4cdebe733581daedfd911c5",
+      "uso": "Maestros auditados DXI/DXQ/DXR"
+    },
+    {
+      "ruta": "datos/01_base_calculo/Anexo 1_Planilla de Recálculo_SEC.xlsx",
+      "id": "1AdYUiPNPF6pTj1oQkPgJLwzurbWSq2Mx",
+      "bytes": 4935143,
+      "sha256": "9fe8cf19806799a12bcd683f3f3b86c0026ac6a7ede8441b343b28750c057bb7",
+      "uso": "Salida publicada congelada"
+    },
+    {
+      "ruta": "datos/03_respuestas_recibidas/Cartas/Enel/Anexo_EAF089-2025.V4.xlsx",
+      "id": "1OczXOybp_U_n0b7FVjSjmEInf1aJSOHc",
+      "uso": "Excluido de lectura y procesamiento"
+    }
+  ],
+  "inventario adicional": "El paquete contiene inventario.csv y las huellas de los antecedentes efectivamente procesados en la reproducción V5.",
+  "destino": "https://drive.google.com/drive/folders/1EuvqCNXwof2g17WfjLAjdTJswxoR8qTk",
+  "verificación publicación": "Descarga raw independiente desde Drive después de cargar y comparación SHA-256 en Python.",
+  "productos": [
+    {
+      "nombre": "01 Consolidado de respuestas.xlsx",
+      "id": "1uuk1bdxaixz4Q0dVcm1CMojMihZUbbo6",
+      "url": "https://drive.google.com/file/d/1uuk1bdxaixz4Q0dVcm1CMojMihZUbbo6/view",
+      "bytes": 416327,
+      "sha256": "7b253f666f088962a59adc2239fbf5d74896063e9a3d57da783976cb43c44a06",
+      "sha256_drive": "7b253f666f088962a59adc2239fbf5d74896063e9a3d57da783976cb43c44a06"
+    },
+    {
+      "nombre": "02 Base de cálculo identificada.xlsx",
+      "id": "1r0gJtYgQMBczsdfGv6059ZEW0Os5vnnP",
+      "url": "https://drive.google.com/file/d/1r0gJtYgQMBczsdfGv6059ZEW0Os5vnnP/view",
+      "bytes": 4279790,
+      "sha256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b",
+      "sha256_drive": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b"
+    },
+    {
+      "nombre": "02A BD Consolidado de trabajo.xlsx",
+      "id": "1lPfNy2AekRyAX1A2Mk09yb20Myynvjgr",
+      "url": "https://drive.google.com/file/d/1lPfNy2AekRyAX1A2Mk09yb20Myynvjgr/view",
+      "bytes": 4585925,
+      "sha256": "0213e6c1aa2aedd6428c160bd824f725580c7f7f842962b11b121698eb589a55",
+      "sha256_drive": "0213e6c1aa2aedd6428c160bd824f725580c7f7f842962b11b121698eb589a55"
+    },
+    {
+      "nombre": "03 Libro maestro de gestión.xlsx",
+      "id": "1YPH1YsF1BLIOGgk65LSFnU2ItYtGEwYL",
+      "url": "https://drive.google.com/file/d/1YPH1YsF1BLIOGgk65LSFnU2ItYtGEwYL/view",
+      "bytes": 159082,
+      "sha256": "6754a12cb6e5aa99dff0dd2fbf641d773a74210be77c0f760ad0168c52dd35e1",
+      "sha256_drive": "6754a12cb6e5aa99dff0dd2fbf641d773a74210be77c0f760ad0168c52dd35e1"
+    },
+    {
+      "nombre": "04 Reporte de estado de respuesta.xlsx",
+      "id": "16mX3sJ6GOjnEcwTHEWr1fBg4j24y2Ox6",
+      "url": "https://drive.google.com/file/d/16mX3sJ6GOjnEcwTHEWr1fBg4j24y2Ox6/view",
+      "bytes": 48588,
+      "sha256": "5a270eef55fb8463f6429bd9f1b61e58272f67806bad93aab45ae2d565c1743a",
+      "sha256_drive": "5a270eef55fb8463f6429bd9f1b61e58272f67806bad93aab45ae2d565c1743a"
+    },
+    {
+      "nombre": "05 Análisis de sensibilidad mecanismos.xlsx",
+      "id": "1QINzLaDA1hVDEydeA8OmOOulWyFG-OkF",
+      "url": "https://drive.google.com/file/d/1QINzLaDA1hVDEydeA8OmOOulWyFG-OkF/view",
+      "bytes": 221225,
+      "sha256": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6",
+      "sha256_drive": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6"
+    },
+    {
+      "nombre": "Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "id": "1zzAw05AxbZl640mE4F26bT49_Vv57nvf",
+      "url": "https://drive.google.com/file/d/1zzAw05AxbZl640mE4F26bT49_Vv57nvf/view",
+      "bytes": 102468,
+      "sha256": "fdc84cb5042ec1bf46be07d98d45c770d1e4a1c6dee79134d54fbb23af485a16",
+      "sha256_drive": "fdc84cb5042ec1bf46be07d98d45c770d1e4a1c6dee79134d54fbb23af485a16"
+    },
+    {
+      "nombre": "Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "id": "1hhjyLA5r8gha4XMA_90Q2u6JGtoRrm3J",
+      "url": "https://drive.google.com/file/d/1hhjyLA5r8gha4XMA_90Q2u6JGtoRrm3J/view",
+      "bytes": 8423,
+      "sha256": "506534da3ea9036dcc5f49cc42451608b61efecefaf9bee1ee2bb874e3fb90aa",
+      "sha256_drive": "506534da3ea9036dcc5f49cc42451608b61efecefaf9bee1ee2bb874e3fb90aa"
+    },
+    {
+      "nombre": "Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "id": "1WCPr_mv420bXi6fxDefgSRF0HqxZQO5l",
+      "url": "https://drive.google.com/file/d/1WCPr_mv420bXi6fxDefgSRF0HqxZQO5l/view",
+      "bytes": 18562,
+      "sha256": "5b0109faab674a744551c4a64677afb51716ea09401dbd3eea09d08468dcdaf8",
+      "sha256_drive": "5b0109faab674a744551c4a64677afb51716ea09401dbd3eea09d08468dcdaf8"
+    },
+    {
+      "nombre": "Pruebas de integración/Motor ensayo sin cambios V6.xlsx",
+      "id": "1KYx82F1oCF-BxmZ4kKpeipSVTVADvRKW",
+      "url": "https://drive.google.com/file/d/1KYx82F1oCF-BxmZ4kKpeipSVTVADvRKW/view",
+      "bytes": 26258782,
+      "sha256": "f5e217c08a2b45579732fb08b63efa2505afca4a3b3dd15ea2918872a3d245d3",
+      "sha256_drive": "f5e217c08a2b45579732fb08b63efa2505afca4a3b3dd15ea2918872a3d245d3"
+    },
+    {
+      "nombre": "06 Paquete técnico Hito 1 V6.zip",
+      "id": "1VLE4uMraGJYVej7xaDcjXn1HdIUB6igm",
+      "url": "https://drive.google.com/file/d/1VLE4uMraGJYVej7xaDcjXn1HdIUB6igm/view",
+      "bytes": 6124432,
+      "sha256": "3534172bf11c44d112163494c59ecc07b120ed143e3fe2c5b28ffc253c0ad664",
+      "sha256_drive": "3534172bf11c44d112163494c59ecc07b120ed143e3fe2c5b28ffc253c0ad664"
+    },
+    {
+      "nombre": "07 Informe de equivalencia y prueba de exportación.md",
+      "id": "1QrzF9ZViY7ooZoUqG6iNgPYeq3yj0BEC",
+      "url": "https://drive.google.com/file/d/1QrzF9ZViY7ooZoUqG6iNgPYeq3yj0BEC/view",
+      "bytes": 8103,
+      "sha256": "27eb848c1171420785a1ccdf199e46524e8f2981aecedafa48c088aa0d292397",
+      "sha256_drive": "27eb848c1171420785a1ccdf199e46524e8f2981aecedafa48c088aa0d292397"
+    },
+    {
+      "nombre": "Informe de resultados Hito 1 V6.md",
+      "id": "1juwhfec8rMKkWCD-NgxDZAwlqQnw_KsV",
+      "url": "https://drive.google.com/file/d/1juwhfec8rMKkWCD-NgxDZAwlqQnw_KsV/view",
+      "bytes": 12859,
+      "sha256": "48ec6f81031da81c8222c20dc349fe47a8f3dea1407ad364255aa93dc1315c9d",
+      "sha256_drive": "48ec6f81031da81c8222c20dc349fe47a8f3dea1407ad364255aa93dc1315c9d"
+    }
+  ],
+  "evidencias publicadas dentro del ZIP": [
+    {
+      "nombre": "V6/Procedencia.txt",
+      "sha256": "f0af65688000add6646391fa484cd2a777e827835d3717b9d80447213cd986cd"
+    },
+    {
+      "nombre": "V6/contrato.json",
+      "sha256": "f19b29bc8267a4c92681f2f7b3381072459378dc9e562641f2c34730897ec19f"
+    },
+    {
+      "nombre": "V6/control-aceptacion.json",
+      "sha256": "7311a66afa1014da96e17cc972289d0363bc2eed1664119031334251b7b472e4"
+    },
+    {
+      "nombre": "V6/dependencias.json",
+      "sha256": "0aa9e4a18f6d0de73639361c4da773fe6aff10b5ba5effff678276e84f097bf8"
+    },
+    {
+      "nombre": "V6/diagnostico/gestion_V6.json",
+      "sha256": "795d42b9529950458e40d09329fdd566895d6b4471285fe06cc88465b2d34c5f"
+    },
+    {
+      "nombre": "V6/diagnostico/mecanismos_casos_auditoría_V6.json",
+      "sha256": "d4ac8c7105efd067155b5a97144ab4a0f739a77bd513b26b355fb5a4d7d39c93"
+    },
+    {
+      "nombre": "V6/diagnostico/mecanismos_propuestas_BD_V6.json",
+      "sha256": "604f8600c6e4d64170c7e79e4fa1fb48780a31d5712839eea83389ccf573166a"
+    },
+    {
+      "nombre": "V6/diagnostico/navegacion_maestro_V6.json",
+      "sha256": "08e6bdbe19f4001b9ae5380bf3fe400b5f252c2d88b8c5eb57a41b3a35a3b870"
+    },
+    {
+      "nombre": "V6/diagnostico/pendientes_recepción_V6.json",
+      "sha256": "994f98e6248e4bbf9e226dbc10fa98ee1a9edb1d87277b055429019311111c1a"
+    },
+    {
+      "nombre": "V6/diagnostico/recepción_tratamiento_DXQ_V6.json",
+      "sha256": "19cfd6b5ce2f63865177510beef847654618563b3e37e7eeb859f5bee4f6fe89"
+    },
+    {
+      "nombre": "V6/diagnostico/regresiones_casos_V6.json",
+      "sha256": "5247420ecc2129742ba31f8d7ba7894a0d6f982471f8ee15957408779cb59aed"
+    },
+    {
+      "nombre": "V6/diagnostico/reservas_G2_V6.json",
+      "sha256": "3cae9f2087c6a6d10ce4d51915b6b3abdcecf27f59a00e47aa508310d669780d"
+    },
+    {
+      "nombre": "V6/diagnostico/reservas_G3_V6.json",
+      "sha256": "2029dbb8b394ce8eed986bc5dfcd419b78422b06f082c4e7238d95e1105b922a"
+    },
+    {
+      "nombre": "V6/diagnostico/suficiencia_V6.json",
+      "sha256": "a81a54273fa1d745d378b2724eb1ee6a197c1edc2868626fd9d3cdcb582e71f2"
+    },
+    {
+      "nombre": "V6/diagnostico/tablas_ejecutivas_V6.json",
+      "sha256": "0632e492512218480c843b966124f9dbb34950a7b1d513181499a6311ee0ca3b"
+    },
+    {
+      "nombre": "V6/diagnostico/transiciones_V5_V6.json",
+      "sha256": "49913637df1dc885c77260644b01df0140ffeec17312c6c88573ad8c631ad102"
+    },
+    {
+      "nombre": "V6/diccionario-campos.json",
+      "sha256": "84e6fe41f1bb6c95ba3e4d22c70259a4d301ef591b738bdf835504f79b43c338"
+    },
+    {
+      "nombre": "V6/equivalencia.json",
+      "sha256": "6852a0c6be68aed161d11ec70b96d4814c3ed4b2fe35c0134af3fc2c4f719905"
+    },
+    {
+      "nombre": "V6/grafo-dependencias.json",
+      "sha256": "d6044c3a43884eb366bffbbb36fea0cf17e05707da01aa638de61f6b95cf65f2"
+    },
+    {
+      "nombre": "V6/integracion/00-sin-cambios.json",
+      "sha256": "894c2ad4dd968a80ff1f46029b4a2d65c887913229e8c339e668084551a9f373"
+    },
+    {
+      "nombre": "V6/integracion/01-reordenado-y-filtrado.json",
+      "sha256": "d3b087ee1b9fe379f37fe8d31a3c83b51436fcfe44992ce70032dc229b80c193"
+    },
+    {
+      "nombre": "V6/integracion/02-id-duplicado.json",
+      "sha256": "2be38b1a188eae4d32980b834c50bce3de83560121d696d19fa3ead39956118a"
+    },
+    {
+      "nombre": "V6/integracion/03-id-ausente.json",
+      "sha256": "d55a85d30bf4c88d36a1de664327a07baebff3bb6237034531fe2dc7152c764e"
+    },
+    {
+      "nombre": "V6/integracion/04-fila-eliminada.json",
+      "sha256": "4117a3ad75e414bad0ea434d17a3cc396b20f687c8837714f17b77c455b07bd8"
+    },
+    {
+      "nombre": "V6/integracion/05-formula-protegida.json",
+      "sha256": "1640c841c2e55b2d2168f51abdc80d21e908a0280b0056fe41f26cbc2356fea1"
+    },
+    {
+      "nombre": "V6/integracion/06-sin-aprobación.json",
+      "sha256": "d17721e8ba2ec3f2f3ebccaea57a45d89c43a0675056b909d3b93d90afc2301a"
+    },
+    {
+      "nombre": "V6/integracion/07-versión-incompatible.json",
+      "sha256": "dc08433dc5f7ee190a41eea786c082e488bcc544eda354e7115a394c0774cd5c"
+    },
+    {
+      "nombre": "V6/integracion/08-cláusula-y-tiempo-en-un-C25.json",
+      "sha256": "a7cfc2a7ad2b9f8a6c4963fd53e888d12129685500921f71092d5e3b573719e7"
+    },
+    {
+      "nombre": "V6/integracion/09-cláusula-protegida.json",
+      "sha256": "da8ade3572c8b573c826e5562e6be28019c71eb6a61cb34c483f30755a269559"
+    },
+    {
+      "nombre": "V6/integracion/10-altas-RE-y-LD.json",
+      "sha256": "9715089cf35caac1f7770695ceed10046ec5d967e89756a6d2c7f7e6b4d481d2"
+    },
+    {
+      "nombre": "V6/integracion/11-suministrador-faltante.json",
+      "sha256": "501861c746b27f6aeace0585a5bc01f5d81105e07e68518351022299a7553045"
+    },
+    {
+      "nombre": "V6/integracion/12-suministrador-autorizado.json",
+      "sha256": "06a5bebb435fe39546a9fd71c57ae14eefbfb7669c246503cf773a52e174965a"
+    },
+    {
+      "nombre": "V6/integracion/verificaciones.json",
+      "sha256": "a2036cd99aeea365fb41867db4544689c8be7be58218d3563759747b3ab24a60"
+    },
+    {
+      "nombre": "V6/inventario-fuentes-v6.json",
+      "sha256": "efee8fb9c7bee122965e5b92358d7893456f0784cb30dddc5a589b9a2123aa7e"
+    },
+    {
+      "nombre": "V6/medicion-paquetes.json",
+      "sha256": "7dcd7d500a8e27788bbfe5d921a4f16e532c7245454c01271023ad46626bc961"
+    },
+    {
+      "nombre": "V6/preservacion-v5.json",
+      "sha256": "c7a67f051e118014c8f4ec9c08015bb56101df7194222f758591b902ea7fa106"
+    },
+    {
+      "nombre": "V6/verificacion-navegacion.json",
+      "sha256": "825504c42df18f9590217abcb8207b114ceb6f392c3aae0df112620e38c9cccc"
+    },
+    {
+      "nombre": "V6/verificacion-navegacion.png",
+      "sha256": "7b3fe584825de55f89351fd12ffd5c76ea2be51ba8d9146010af8c96ceaeb62c"
+    }
+  ],
+  "resultados": {
+    "filas 25-F": 7656,
+    "filas de otros eventos conservadas": 9,
+    "suministradores distintos": 4215,
+    "EnS almacenada MWh": "79912.05",
+    "campos comparados A:BU": 73,
+    "DXQ consultadas": 2378,
+    "DXQ con respuesta acreditada": 2369,
+    "DXQ pendientes de recepción": 9,
+    "DXQ potencial automático": 1952,
+    "DXQ potencial con alcance acreditado": 1938,
+    "DXQ potencial reservados": 14,
+    "DXQ manual": 414,
+    "DXQ insuficiente": 3,
+    "DXI universo": 2145,
+    "correcciones reales": 0,
+    "cierres verificados": 0
+  },
+  "reducción": {
+    "motor fórmulas": 884532,
+    "ligera fórmulas": 141530,
+    "motor bytes": 26258782,
+    "ligera bytes": 4585925
+  },
+  "pruebas": {
+    "regresión sobre V5 reproducida": 31,
+    "integración": 13,
+    "verificación de fórmulas, filtros y cachés": {
+      "originales cotejadas": 7656,
+      "celdas/estilos cotejados por coordenada de origen": 359832,
+      "cobertura IDs": {
+        "AV": 3741,
+        "AX": 1045,
+        "AW": 1001
+      },
+      "filas de evento visibles": 7656,
+      "motor hojas": 23,
+      "ligera hojas": 9,
+      "motor partes": 254,
+      "ligera partes": 42,
+      "motor bytes": 26258782,
+      "ligera bytes": 4585925,
+      "motor segundos apertura metadatos Python": "1.1372555939997255",
+      "ligera segundos apertura íntegra Python": "6.12002700100129",
+      "segundos controles": "17.30251751800097"
+    },
+    "recálculo efectivo": "No verificado por ausencia de Excel compatible",
+    "controles": [
+      {
+        "control": "C01",
+        "criterio": "Fuentes inmutables",
+        "estado": "Conforme",
+        "resultado": "Huellas SHA-256 del motor y la referencia SEC cotejadas."
+      },
+      {
+        "control": "C02",
+        "criterio": "Equivalencia almacenada",
+        "estado": "Conforme",
+        "resultado": "7.656 filas, 73 columnas compartidas, 4.215 claves de suministrador. EnS y agrupaciones coinciden."
+      },
+      {
+        "control": "C03",
+        "criterio": "Recálculo nativo de referencia",
+        "estado": "Pendiente por limitación",
+        "resultado": "Recálculo efectivo no verificado. Procedimiento Windows/Excel preparado."
+      },
+      {
+        "control": "C04",
+        "criterio": "Correspondencia",
+        "estado": "Conforme",
+        "resultado": "7.656 correspondencias por posición acreditada, campos directos y multiplicidad."
+      },
+      {
+        "control": "C05",
+        "criterio": "Identificadores",
+        "estado": "Conforme",
+        "resultado": "C25 literales y únicos en 02A, IDs congelados con sus granularidades."
+      },
+      {
+        "control": "C06",
+        "criterio": "Cobertura",
+        "estado": "Conforme",
+        "resultado": "7.656 filas del 25-F en 02A y nueve de otros eventos preservadas en el motor."
+      },
+      {
+        "control": "C07",
+        "criterio": "Libro ligero",
+        "estado": "Conforme",
+        "resultado": "A:AU original, seis columnas técnicas, 7.656 filas visibles al abrir, sin hoja calculada Consolidado."
+      },
+      {
+        "control": "C08",
+        "criterio": "Fórmulas y dependencias",
+        "estado": "Conforme",
+        "resultado": "122.498 fórmulas originales de la hoja principal, dependencias internas y dos notas. Cotejo OOXML, alcance nativo cubierto por C09/C10."
+      },
+      {
+        "control": "C09",
+        "criterio": "Formatos y altas en Excel",
+        "estado": "Pendiente por limitación",
+        "resultado": "Tablas, filtros, estilos y validaciones cotejados. Falta comprobar la propagación al editar en Excel."
+      },
+      {
+        "control": "C10",
+        "criterio": "Autonomía y desempeño en Excel",
+        "estado": "Pendiente por limitación",
+        "resultado": "Inventario, integridad y lectura local medidos. Apertura, recálculo y guardado nativos pendientes."
+      },
+      {
+        "control": "C11",
+        "criterio": "Preflight",
+        "estado": "Conforme",
+        "resultado": "Ensayos sobre ausencia/duplicación de C25, fila eliminada, fórmula protegida, edición sin aprobación y versión incompatible."
+      },
+      {
+        "control": "C12",
+        "criterio": "Ida y vuelta",
+        "estado": "Pendiente por limitación",
+        "resultado": "Copia sin cambios con SHA-256 idéntico. Falta comparar las salidas tras CalculateFullRebuild."
+      },
+      {
+        "control": "C13",
+        "criterio": "Cambio de orden y filtro",
+        "estado": "Conforme",
+        "resultado": "Permutación física y una fila filtrada en OOXML producen la misma copia. Prueba nativa incluida en C09."
+      },
+      {
+        "control": "C14",
+        "criterio": "Altas RE/LD",
+        "estado": "Pendiente por limitación",
+        "resultado": "C25-7670/7671 incorporados en las dos tablas de prueba con sus fórmulas; queda validar la salida recalculada."
+      },
+      {
+        "control": "C15",
+        "criterio": "Suministradores",
+        "estado": "Pendiente por limitación",
+        "resultado": "Falta de relación bloqueada y alta autorizada incorporada a las dos tablas; queda validar la salida recalculada."
+      },
+      {
+        "control": "C16",
+        "criterio": "Exportación limpia",
+        "estado": "Conforme",
+        "resultado": "Sin IDs en el motor. Se conservan otros eventos y tablas ajenas; las altas se anexan a las tablas autorizadas."
+      },
+      {
+        "control": "C17",
+        "criterio": "Regresión V5",
+        "estado": "Conforme",
+        "resultado": "Reglas, universos y seis reportes reproducidos. Se documentan los cambios acreditados."
+      },
+      {
+        "control": "C18",
+        "criterio": "Recepción y tratamiento",
+        "estado": "Conforme",
+        "resultado": "Nueve DXQ siguen pendientes. El maestro consigna la acción operativa."
+      },
+      {
+        "control": "C19",
+        "criterio": "Insuficiencia",
+        "estado": "Conforme",
+        "resultado": "Cuatro consultas revisadas. AL-009-01 pasa a Manual, tres conservan insuficiencia."
+      },
+      {
+        "control": "C20",
+        "criterio": "Comunas",
+        "estado": "Conforme",
+        "resultado": "Se reexaminaron cuatro G2 y trece G3 en la entrada interna; reservas registradas."
+      },
+      {
+        "control": "C21",
+        "criterio": "Bloques y cláusulas",
+        "estado": "Conforme",
+        "resultado": "Destinos y cláusulas separados. El ensayo protege el segundo C25 y bloquea eliminar una cláusula protegida."
+      },
+      {
+        "control": "C22",
+        "criterio": "Seguridad de datos",
+        "estado": "Conforme",
+        "resultado": "Cero correcciones reales y cero cierres; originales y ensayos segregados."
+      },
+      {
+        "control": "C23",
+        "criterio": "Integridad de publicación",
+        "estado": "Conforme",
+        "resultado": "Cotejo posterior de las descargas y todas las huellas en el manifiesto de ejecución."
+      },
+      {
+        "control": "C24",
+        "criterio": "Inspección operativa",
+        "estado": "Pendiente por limitación",
+        "resultado": "Navegación por ID común y C25 verificada por celdas. Falta comprobar apertura y edición en Excel compatible."
+      }
+    ]
+  }
+}
