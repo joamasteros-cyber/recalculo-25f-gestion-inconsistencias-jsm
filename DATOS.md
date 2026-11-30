@@ -35,7 +35,7 @@ Las 46 carpetas dentro de `datos/` y los 159 archivos coinciden por ruta relativ
 
 [`Anexo 1_Planilla de Recálculo_SEC.xlsx`](datos/01_base_calculo/Anexo%201_Planilla%20de%20Rec%C3%A1lculo_SEC.xlsx) es la versión disponible para consultar los resultados y las inconsistencias identificadas. El libro tiene cinco hojas visibles, `Interrupciones`, `Consolidado`, `Suministradores`, `Resumen` y `Estándares`. La inspección del archivo confirmó la presencia de fórmulas en las tres primeras hojas. Su alcance y sus dependencias quedan pendientes de revisión.
 
-Está pendiente de incorporación la **versión completa de cálculo** con las hojas auxiliares, datos y fórmulas requeridos para reproducir íntegramente el recálculo. Esa versión se requiere para implementar y verificar la actualización del libro que constituirá el producto final. [Definición del producto](README.md#producto-final-principal)
+El inventario detectó una planilla interna adicional en `01_base_calculo/01_base_interna/`. Su cobertura para reproducir íntegramente el recálculo queda por verificar. [Planilla interna inventariada](https://drive.google.com/file/d/1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8/view) Esa versión se requiere para implementar y verificar la actualización del libro que constituirá el producto final. [Definición del producto](README.md#producto-final-principal)
 
 ## Formularios enviados y respuestas recibidas
 
@@ -66,3 +66,6 @@ Los siete productos V3 se publicaron en una carpeta independiente de resultados 
 
 
 El corte V4 verificó 166 archivos en Drive y excluyó de la lectura el anexo integral de Enel. La publicación incluye siete productos con verificación de descarga y SHA-256. [Resultados V4 en Drive](https://drive.google.com/drive/folders/1LKS9868nLa3ma1b1j8G0lmU0npaQd-ls) · [Informe](https://drive.google.com/file/d/1mKtMzEx8VxsVzCZ8TknhuR8yB6oyyme_/view) · [Manifiesto](manifiestos/hito1-v4-2026-11-30.json)
+
+
+V5 se ejecutó sobre la base de referencia congelada. Las diferencias de cobertura habitual, el listado G1 y los sobrantes históricos G2 están en una subcarpeta de antecedentes. El manifiesto distingue el corte efectivo y la incidencia de integridad del consolidado V4. [Carpeta V5](https://drive.google.com/drive/folders/1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0) · [Informe](https://drive.google.com/file/d/1F4plYACK2frz340cu-QNGEDrrZsmW8sr/view) · [Manifiesto V5](manifiestos/hito1-v5-2026-11-30.json)

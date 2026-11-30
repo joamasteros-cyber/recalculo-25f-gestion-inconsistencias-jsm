@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Actualizado el 30 de noviembre de 2026. Los productos del Hito 1 V4 están publicados para revisión.
+Actualizado el 30 de noviembre de 2026. Los productos del Hito 1 V5 están publicados para auditoría independiente.
 
 ## Objetivo vigente y criterio de éxito
 
@@ -12,11 +12,11 @@ Cada versión podrá regenerarse al recibir nuevas respuestas, aprobar nuevas re
 
 | Componente | Estado actual | Pendientes principales |
 | --- | --- | --- |
-| A. Recepción y consolidación | Inventario, diagnóstico y libros operativos V4 verificados. | Explorar formularios y respuestas. Validar universos, ejes, relaciones, completitud y vigencia de las entregas. |
+| A. Recepción y consolidación | Inventario, diagnóstico y libros operativos V5 verificados. | Explorar formularios y respuestas. Validar universos, ejes, relaciones, completitud y vigencia de las entregas. |
 | B. Evaluación, tratamiento y cierre | Principios generales registrados. Reglas por eje, tratamientos y recálculo pendientes. | Acordar reglas y planillas de evaluación, incorporar la versión completa del libro y definir cómo aplicar y verificar el recálculo y los cierres. |
 | C. Reportería | Seis reportes ejecutivos en Excel y Streamlit. | Definir indicadores y denominadores. Cubrir la recepción, la calidad, el avance del tratamiento automático y manual, la incorporación efectiva y el cierre verificado. |
 
-La versión disponible contiene resultados e inconsistencias de referencia. La versión completa con hojas auxiliares, datos y fórmulas requeridos para reproducir el cálculo sigue pendiente de incorporación. Hasta disponer de ella, la implementación de la actualización de la base de cálculo queda aplazada y el producto final permanece pendiente. [Inventario y limitaciones](DATOS.md)
+La versión disponible contiene resultados e inconsistencias de referencia. La planilla interna adicional figura en Drive y queda pendiente verificar si reúne las hojas auxiliares, los datos y las fórmulas necesarios para reproducir el cálculo. Hasta disponer de ella, la implementación de la actualización de la base de cálculo queda aplazada y el producto final permanece pendiente. [Inventario y limitaciones](DATOS.md)
 
 ## Integración con Google Drive
 
@@ -52,6 +52,12 @@ El consolidado reúne ocho modalidades y una hoja de excepciones. El registro de
 El cotejo de antecedentes detectó tamaños diferentes en el maestro y el reporte V3 disponibles en Drive respecto de su manifiesto de publicación. La comparación V3–V4 usó el diagnóstico del paquete técnico V3 de referencia.
 
 Los siete casos de Comunas con ficha divergente tienen bloqueo de ejecución. Se mantienen 18 casos de Mecanismos en reserva y 98 omisiones de SE o LD sin fila propia. [Diseño y controles](docs/libros_operativos_v4.md)
+
+## Hito 1 V5 · Publicado para auditoría
+
+El diagnóstico acredita 2.369 respuestas de 2.378 consultas. Hay 1.952 candidatos automáticos, 413 manuales, cuatro insuficientes y nueve pendientes de respuesta. El maestro conserva 2.145 inconsistencias y cero cierres verificados. Catorce propuestas automáticas presentan reservas de ejecución. [Carpeta V5](https://drive.google.com/drive/folders/1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0) · [Informe](https://drive.google.com/file/d/1F4plYACK2frz340cu-QNGEDrrZsmW8sr/view) · [Manifiesto V5](manifiestos/hito1-v5-2026-11-30.json)
+
+Los registros de cálculo, comentarios históricos y fórmulas se conservan. El paquete incluye preflight selectivo, trazabilidad de Comunas y evidencia de la incidencia observada en el consolidado V4. La publicación en `desarrollo` se destina a revisión. La futura entrega corporativa y el Pull Request se prepararán tras aprobación explícita. [Reglas y controles V5](docs/reglas_negocio/reglas_v5.md)
 
 ## Hoja de ruta preliminar
 
