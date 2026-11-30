@@ -77,6 +77,33 @@ REGLAS = {
 }
 
 
+REGLAS.update({
+    'COM-G1-LISTADO': ('Listado habitual suficiente', 'La ficha y la lista son acreditadas. Se archiva la diferencia de conjuntos.',
+                      'Automático potencial', 'Retirar únicamente la observación de falta de listado.',
+                      'Mantener consumos y observaciones de otras comunas y ejes.'),
+    'COM-G1-RESERVA': ('Identidad o listado por conciliar', 'Homónimo, ficha no acreditada, listas discrepantes o vocablo incierto.',
+                      'Manual', 'Conciliar la identidad o recuperar el listado inequívoco.', ABIERTA),
+    'COM-G1-FALTA': ('Listado habitual faltante', 'Existe pronunciamiento, con listado indispensable aún pendiente.',
+                    'Insuficiente', 'Recuperar el listado declarado.', ABIERTA),
+    'COM-G3-CAUSAL': ('Causal específica de ausencia', 'Justificación pertinente y comuna consultada acreditada.',
+                     'Automático potencial', 'Incorporar respaldo de la comuna con alcance confirmado.',
+                     'Conservar las demás causales y verificar todos los alcances de la inconsistencia.'),
+    'MEC-INDEP': ('Acción independiente de disponibilidad cuestionada', 'Se mantiene la acción bajo ambas horas acreditadas.',
+                  'Automático potencial', 'Aplicar el respaldo o la normalización al bloque autorizado.', MEC_CIERRE),
+    'MEC-EXPL': ('Normalización explícita acreditada', 'Hora, fecha, comuna o episodio cumplen las restricciones temporales.',
+                 'Automático potencial', 'Proponer la normalización expresamente informada.', MEC_CIERRE),
+    'MEC-SEG': ('Igualdad a un segundo', 'Coinciden disponibilidad y normalización a un segundo sin respaldo pendiente.',
+                'Automático potencial', 'Verificar sin modificar la hora original.', MEC_CIERRE),
+    'MEC-BLOQUE': ('Bloque en conflicto', 'Subsiste contradicción material o alcance de cláusulas no acreditado.',
+                   'Manual', 'Conciliar el bloque antes de ejecutar.', ABIERTA),
+    'SUF-CONCILIAR': ('Condición o antecedente recuperable', 'Afectación, ficha o dato interno pendiente de conciliar.',
+                      'Manual', 'Resolver la reserva y aprovechar los alcances completos.', ABIERTA),
+    'SE-EXCLUSION': ('Ausencia acreditada por ramas', 'Se acreditan las ramas RE y LD y la carta es ratificatoria.',
+                     'Automático potencial', 'Preparar evidencia documental de exclusión.',
+                     'Conservar las fuentes que prueban la exclusión de la instalación, sin agregar consumos.'),
+})
+
+
 def parametros(regla):
     if regla in ('MEC-05', 'MEC-14'):
         return f'Sensibilidad {REFERENCIA} min; política sin máximo. Cruce serial: {TOLERANCIA_SERIAL} días.'

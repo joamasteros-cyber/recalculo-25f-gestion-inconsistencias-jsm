@@ -33,7 +33,10 @@ ACCIONES = {
     'MEC-08':'Conciliar episodios','MEC-09':'Conciliar atribución','MEC-10':'Adjudicar el grupo',
     'MEC-11':'Conciliar hora declarada','MEC-12':'Contrastar ratificación',
     'MEC-13':'Revisar propuesta','MEC-14':'Tratar grupo equivalente','MEC-15':'Obtener respaldo',
-    'MEC-16':'Solicitar pronunciamiento'}
+    'MEC-16':'Solicitar pronunciamiento','MEC-EXPL':'Aplicar normalización declarada para el consumo consultado',
+    'MEC-INDEP':'Aplicar la acción independiente del cuestionamiento de disponibilidad',
+    'MEC-SEG':'Verificar coincidencia de horas a un segundo',
+    'MEC-BLOQUE':'Conciliar bloque y antecedentes de normalización'}
 
 
 def lenguaje_negocio(texto):
@@ -103,7 +106,8 @@ def preparar_gestion(unidades, consultas, maestro, registros, padres, ids, rengl
         posicion={'1':1,'2':4 if o['tipo']=='G3' else 9,'3':8,'4':0,'5':24}[eje]
         campo=valor(fila,posicion)
         detalles=[r for i in qs for r in campos[i]]
-        clase=tratamiento(candidatos,detalles)
+        acciones = [x for x in detalles if eje!='3' and x.get('Acción independiente V5',True)]
+        clase=tratamiento(candidatos,acciones)
         reglas=list(dict.fromkeys(k for q in candidatos for k in reglas_de(q)))
         if eje=='1':
             alcance='; '.join(sorted({str(json.loads(consultas[q]['clave_consulta_al_corte'])[-1]) for q in qs}))
@@ -141,6 +145,29 @@ def preparar_gestion(unidades, consultas, maestro, registros, padres, ids, rengl
             else:
                 consulta += ' Conciliar registros de cálculo.'
             clase = MANUAL
+        pendientes = sorted({q['Reserva de ejecución V5'] for q in candidatos
+                             if q.get('Reserva de ejecución V5') and q['Respuesta']==AUTO})
+        if pendientes:
+            bloqueo = ' · '.join(pendientes)
+            if clase=='Automático':
+                clase = MANUAL
+                if eje=='3':
+                    alcance = 'Conciliar el alcance de cálculo y preservar los demás bloques'
+                elif eje=='2' and 'Conciliar registros de cálculo' not in consulta:
+                    consulta += ' Conciliar registros de cálculo.'
+        if eje=='3' and reglas[0]=='MEC-INDEP':
+            p = next((rr.get('Propuesta A3',{}) for rr in detalles if rr.get('Regla')=='MEC-INDEP'),{})
+            if p:
+                alcance = ('Incorporar respaldo solo del bloque consultado' if p['inferencia']=='respaldo'
+                           else 'Aplicar normalización válida con ambas disponibilidades')
+        if eje=='2' and 'COM-G1-RESERVA' in reglas:
+            consulta += ' Conciliar identidad o listado recibido.'
+        if eje=='2' and 'COM-ATR' in reglas:
+            consulta += ' Conciliar titularidad del alimentador.'
+        if eje in ('4','5') and 'SUF-CONCILIAR' in reglas:
+            consulta += ' Conciliar identidad y evitar duplicar consumos.'
+        if eje=='4' and 'SE-EXCLUSION' in reglas:
+            consulta += ' Acreditar ausencia de afectación con los respaldos recibidos.'
         if eje=='1' and str(unidades[d]['empresa']).casefold()=='eepa' and clase=='Sin respuesta':
             clase = MANUAL
             bloqueo = 'Conciliar la planilla recibida con los paños consultados. Alcance por consulta sin acreditar.'

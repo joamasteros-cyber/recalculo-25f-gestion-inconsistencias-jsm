@@ -55,3 +55,7 @@ La V3 separa formulario, identificación de cálculo y gestión. Las equivalenci
 ### D-11 · Consolidación transversal e identidad definitiva V4
 
 Una hoja por modalidad y una bandeja de antecedentes fuera de formato. El registro V4 documenta la reasignación excepcional de correlativos por empresa e instalación y la equivalencia con V3. El anexo integral de Enel queda fuera del Hito 1. El avance oficial se registra a partir de la salida independiente de auditoría. [Diseño V4](docs/libros_operativos_v4.md)
+
+### D-12 · Publicación de V5 para auditoría
+
+V5 separa diagnóstico, reserva de ejecución y verificación de cierre. Conserva el diseño y el registro V4. La aprobación explícita es requisito de la preparación de la entrega corporativa y del Pull Request. [Reglas y cierre](docs/reglas_negocio/reglas_v5.md)

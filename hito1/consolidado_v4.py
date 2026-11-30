@@ -59,7 +59,7 @@ class Fila:
     columnas: tuple
 
 
-def preparar(libros, cotejos, maestro, renglones, registros, ids, padres, notas):
+def preparar(libros, cotejos, maestro, renglones, registros, ids, padres, notas, enlaces=None):
     rutas = {p: l for l in libros for p in l['archivos']}
     emitidos = {(PurePosixPath(p).parts[1].rsplit(' - ',1)[-1], PurePosixPath(p).name): p
                 for p in rutas if p.startswith('02_')}
@@ -188,7 +188,7 @@ def preparar(libros, cotejos, maestro, renglones, registros, ids, padres, notas)
         if not a['consultas']:
             continue
         q = a['consultas'][0]
-        doc = next((p for p in rutas if p.endswith(a['archivo'])), '03_respuestas_recibidas/Cartas/'+a['archivo'])
+        doc = next((p for p in (enlaces or rutas) if p.endswith(a['archivo'])), '03_respuestas_recibidas/Cartas/'+a['archivo'])
         apartar(doc,'PDF',maestro[q]['Distribuidora'],maestro[q]['Eje'],a['consultas'],
                 a['acción'] + ('. Faltan Cpph y STZ' if a['archivo'].startswith('Codiner/') else ''),a['pagina'])
 
@@ -372,7 +372,7 @@ def copiar_fila(estilos, tabla_estilos, fuente, modelo, columnas, fila_destino):
 
 
 def escribir_consolidado(destino, datos, libros, cotejos, maestro, renglones, registros, ids, padres, notas, enlaces):
-    planes, casos_fuera, rastreo = preparar(libros,cotejos,maestro,renglones,registros,ids,padres,notas)
+    planes, casos_fuera, rastreo = preparar(libros,cotejos,maestro,renglones,registros,ids,padres,notas,enlaces)
     fuentes, _ = inventariar(datos, {EXCLUIDO})
     rutas = {f.localizador:f for f in fuentes}
     cargar = lru_cache(None)(lambda p:Libro(rutas[p]))

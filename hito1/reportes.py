@@ -11,7 +11,7 @@ from .diagnostico import AUTO, EXTRA, INSUF, MANUAL, PENDIENTE
 CONSOLIDADO = '01 Consolidado de respuestas.xlsx'
 BASE = '02 Base de cálculo identificada.xlsx'
 REPORTE = '04 Reporte de estado de respuesta.xlsx'
-INFORME = 'Informe de resultados Hito 1 V4.md'
+INFORME = 'Informe de resultados Hito 1 V5.md'
 NO_APLICA = 'NO APLICA'
 DEFINICIONES = (
     ('Respuesta por distribuidora', ('Distribuidora', 'Consultadas', 'Respondidas', 'Pendientes', '% respuesta')),
@@ -131,7 +131,7 @@ def excel_reportes(destino, maestro, registros):
             if ix < 4:
                 hoja.write_url(1,0,f"external:{CONSOLIDADO}#'Alimentadores RE'!A5",fmt['link'],'Abrir formularios')
             else:
-                hoja.write_url(1,0,'external:06 Paquete técnico Hito 1 V4.zip',fmt['link'],'Detalle en paquete técnico')
+                hoja.write_url(1,0,'external:06 Paquete técnico Hito 1 V5.zip',fmt['link'],'Detalle en paquete técnico')
             if ix >= 4:
                 ancho_dato = 63 if ix == 4 else 43
                 campo = len(encabezados) - 2
@@ -140,9 +140,9 @@ def excel_reportes(destino, maestro, registros):
                 ajuste = libro.add_format({'text_wrap': True, 'valign': 'vcenter'})
                 hoja.autofilter(3, 0, 3 + len(filas), len(encabezados) - 1)
                 if ix == 4:
-                    hoja.write(2, 0, 'Casos únicos por alerta. En Información extraordinaria se cuentan registros.')
+                    hoja.write(2, 0, 'Consultas únicas por alerta.')
                 else:
-                    hoja.write(2, 0, 'Registros por campo. Un registro puede tener varias brechas.')
+                    hoja.write(2, 0, 'Registros vinculados por campo faltante. Un registro puede tener varias brechas.')
                 for r, fila in enumerate(filas, 4):
                     hoja.write_row(r, 0, fila)
                     hoja.write(r, campo, fila[campo], ajuste)

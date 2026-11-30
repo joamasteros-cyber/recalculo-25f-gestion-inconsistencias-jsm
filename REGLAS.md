@@ -39,3 +39,7 @@ V3 conserva las reglas de diagnóstico de V2 y agrega su proyección a una fila 
 ## Ajustes V4
 
 Un cuestionamiento explícito de titularidad con listado ausente requiere conciliación manual antes de solicitar cobertura habitual. EEPA requiere conciliación manual, con recepción por consulta pendiente de acreditar. Los vínculos de cálculo en reserva impiden ejecutar correcciones aunque la respuesta tenga potencial automático. El anexo integral de Enel está excluido de la lectura y los indicadores. [Alcance y condiciones](docs/libros_operativos_v4.md)
+
+## V5 · Alcance, suficiencia y autorización
+
+La falta de listado habitual se evalúa por identidad y suficiencia de G1. Las nuevas diferencias comunales y el inventario G2 se documentan aparte. Mecanismos coteja la propuesta con las disponibilidades y el bloque acreditado. Cada modificación futura requiere preflight selectivo. La suficiencia se determina por la acción real de cada rama. [Reglas y pruebas V5](docs/reglas_negocio/reglas_v5.md)

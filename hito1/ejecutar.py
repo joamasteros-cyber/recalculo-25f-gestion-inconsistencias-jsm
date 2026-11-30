@@ -1,4 +1,4 @@
-"""Ejecuta el Hito 1 V4 y genera sus productos y evidencias."""
+"""Ejecuta el Hito 1 V5 y genera sus productos y evidencias."""
 
 import argparse
 from collections import defaultdict
@@ -23,16 +23,18 @@ from .maestros import cargar
 from .identificadores import cargar_ids_v4
 from .gestion_v3 import MAESTRO, preparar_gestion, escribir_gestion
 from .conciliacion_v4 import EXCLUIDO
-from .informe_v4 import abrir_referencia, escribir as escribir_informe_v4, verificar
+from .informe_v4 import abrir_referencia, verificar
+from .informe_v5 import escribir as escribir_informe_v5
+from .diagnostico_v5 import acreditar, diagnosticar, escribir_comunas, localizar_v4, transiciones_v4
 from .consolidado_v4 import escribir_consolidado
 from .preauditoria import PAQUETE, auditar, escribir_json
 from .reportes import BASE, CONSOLIDADO, REPORTE, excel_reportes, matriz
 from .sensibilidad import SENSIBILIDAD, analizar, escribir_sensibilidad
 
 
-PAQUETE_TECNICO = '06 Paquete técnico Hito 1 V4.zip'
+PAQUETE_TECNICO = '06 Paquete técnico Hito 1 V5.zip'
 EXCEL = (CONSOLIDADO, BASE, MAESTRO, REPORTE, SENSIBILIDAD)
-VERSION = "Hito 1 V4 · 30-11-2026"
+VERSION = "Hito 1 V5 · 30-11-2026"
 
 
 def huella(ruta):
@@ -95,7 +97,7 @@ def comparar_v2(referencia, reporte, sensibilidad):
 
 
 def ejecutar(datos, destino, evidencia, ocr='eng', anotaciones=None, codigo=None, enlaces=None, referencia_v1=None,
-             referencia_v2=None, referencia_v3=None, enlaces_fuentes=None):
+             referencia_v2=None, referencia_v3=None, enlaces_fuentes=None, referencia_v4=None, incidencia_v4=None):
     if not datos.is_dir() or destino.resolve().is_relative_to(datos.resolve()) or evidencia.resolve().is_relative_to(datos.resolve()):
         raise ValueError('La salida debe estar fuera de los antecedentes y los datos deben existir')
     if (destino / MAESTRO).exists():
@@ -128,9 +130,7 @@ def ejecutar(datos, destino, evidencia, ocr='eng', anotaciones=None, codigo=None
             comunas[b['id_consulta']].add(normalizar(b['Comuna base']))
     maestro, registros, campos, excepciones = consolidar(
         consultas, renglones, unidades, ambiguas, libros, cotejos, documentos, catalogo, comunas, tablas['07'])
-    materializar_grupos(maestro, puente, mapa)
     concordancia = cotejar_extraordinarios(base, registros, libros)
-    integridad = editar_copia_v3(base, destino / BASE, mapa, ids)
     for b in puente:
         b['ID común'] = ids.get(b['id_inconsistencia'], '')
         b['ID consulta'] = ids.get(b['id_consulta'], '')
@@ -139,8 +139,20 @@ def ejecutar(datos, destino, evidencia, ocr='eng', anotaciones=None, codigo=None
     por_dxq = {q['DXQ']:q for q in maestro}
     casos, comprobaciones, filas_excel, rastreo, fuera_formato, formulas = escribir_consolidado(
         destino/CONSOLIDADO,datos,libros,cotejos,por_dxq,renglones,registros,ids,padres,catalogo,enlaces_fuentes or {})
+    previas, comunales, bloques, suficiencia, por_consulta = diagnosticar(
+        maestro,registros,unidades,consultas,puente,base,ids,padres,catalogo)
+    materializar_grupos(maestro,puente,mapa)
+    acreditacion = acreditar(maestro,puente,consultas,padres,ids)
+    integridad = editar_copia_v3(base,destino/BASE,mapa,ids)
+    ref_v4, huellas_v4 = localizar_v4(referencia_v4)
+    if ref_v4:
+        for nombre,rows in [('filas_consolidado.csv',filas_excel),('equivalencias.csv',equivalencias)]:
+            assert sha256(csv_datos(rows).encode('utf-8-sig')).hexdigest()==huellas_v4[nombre]['sha256'], nombre
+    nuevos = escribir_comunas(destino,comunales)
     gestion = preparar_gestion(unidades,consultas,maestro,registros,padres,ids,renglones,libros,puente,casos)
     navegacion = escribir_gestion(destino/MAESTRO,gestion)
+    transiciones5, cambios_dxi, mixtos = transiciones_v4(
+        maestro,gestion,previas,ref_v4,ids,padres,por_consulta,renglones)
     reportados = [rr for rr in registros if rr.get('DXQ') or rr.get('Candidatos DXQ')]
     excel_reportes(destino/REPORTE, maestro, reportados)
     r = matriz(maestro, reportados)
@@ -168,6 +180,10 @@ def ejecutar(datos, destino, evidencia, ocr='eng', anotaciones=None, codigo=None
         'rastreo_filas_recibidas.csv':rastreo, 'filas_consolidado.csv':filas_excel, 'fuera_de_formato.json':fuera_formato,
         'formulas_traslado.json':formulas, 'exclusiones.json':{'archivos':resumen['excluidos']},
         'comparacion_V2.json':{'resumen':comparar_v2(referencia_v2,r,s1)},
+        'transiciones_V4_V5_DXQ.csv':transiciones5,'transiciones_V4_V5_DXI.csv':cambios_dxi,
+        'suficiencia.json':suficiencia,'mixtos.json':mixtos,'ejecucion_potencial.csv':acreditacion,
+        'comunas_G1_G2_G3.json':comunales,'mecanismos_bloques.json':bloques,
+        'incidencia_V4_consolidado.json':incidencia_v4 or [],
         'actuaciones_documentales.json': catalogo, 'documentos.json': documentos,
         'excepciones.json': [*resumen['excepciones'], *excepciones], 'transiciones_v1_v2.csv': t,
         'sensibilidad_A3.csv': casos_a3, 'REUC.csv': empresas, 'cotejo_extraordinarios.json': concordancia,
@@ -178,8 +194,11 @@ def ejecutar(datos, destino, evidencia, ocr='eng', anotaciones=None, codigo=None
     contexto = {'gestion':gestion,'puente':puente,'reportes':r,'s1':s1,'ejemplos':ejemplos,
                 'base':huella(base),'paquete':huella(paquete),'commit':codigo,'fecha':fecha,
                 'integridad':integridad,'controles':comprobaciones,'rastreo':rastreo,'excepciones':fuera_formato,
-                'equivalencias':equivalencias,'comparacion':comparacion}
-    escribir_informe_v4(destino,contexto,(*EXCEL,PAQUETE_TECNICO),enlaces or {})
+                'equivalencias':equivalencias,'comparacion':comparacion,'acreditación':acreditacion,
+                'transiciones':transiciones5,'transiciones DXI':cambios_dxi,'comunas':comunales,
+                'bloques':bloques,'suficiencia':suficiencia,'mixtos':mixtos,'incidencia V4':incidencia_v4 or [],
+                'navegación':navegacion,'casos':casos}
+    escribir_informe_v5(destino,contexto,(*EXCEL,PAQUETE_TECNICO,*nuevos),enlaces or {})
     return maestro, registros, r
 
 
@@ -194,13 +213,17 @@ def cli():
     p.add_argument('--referencia-v2', type=Path)
     p.add_argument('--referencia-v3', type=Path)
     p.add_argument('--enlaces-fuentes', type=Path)
+    p.add_argument('--referencia-v4', type=Path)
+    p.add_argument('--incidencia-v4', type=Path)
     p.add_argument('--codigo')
     args = p.parse_args()
     maestro, _, r = ejecutar(args.datos, args.salida, args.evidencia or args.salida/'evidencia',
                              args.ocr,args.anotaciones,args.codigo,
                              referencia_v1=args.referencia_v1,referencia_v2=args.referencia_v2,
                              referencia_v3=args.referencia_v3,
-                             enlaces_fuentes=json.loads(args.enlaces_fuentes.read_text()) if args.enlaces_fuentes else None)
+                             enlaces_fuentes=json.loads(args.enlaces_fuentes.read_text()) if args.enlaces_fuentes else None,
+                             referencia_v4=args.referencia_v4,
+                             incidencia_v4=json.loads(args.incidencia_v4.read_text()) if args.incidencia_v4 else None)
     print(f'{len(maestro)} consultas. {r[2][-1]}. Productos en {args.salida}')
 
 
