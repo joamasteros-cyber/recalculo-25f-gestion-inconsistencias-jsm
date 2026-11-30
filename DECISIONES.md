@@ -59,3 +59,7 @@ Una hoja por modalidad y una bandeja de antecedentes fuera de formato. El regist
 ### D-12 · Publicación de V5 para auditoría
 
 V5 separa diagnóstico, reserva de ejecución y verificación de cierre. Conserva el diseño y el registro V4. La aprobación explícita es requisito de la preparación de la entrega corporativa y del Pull Request. [Reglas y cierre](docs/reglas_negocio/reglas_v5.md)
+
+### D-13 · Base ligera y exportación V6
+
+La edición del Hito 2 se realizará en una copia de BD Consolidado, separada de la referencia SEC. Las modificaciones se transferirán a una copia versionada del motor, con trazabilidad y verificación posterior al recálculo. La entrega V6 ingresa en auditoría. [Procedimiento](docs/base_ligera_v6.md)

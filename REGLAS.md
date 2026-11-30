@@ -43,3 +43,7 @@ Un cuestionamiento explícito de titularidad con listado ausente requiere concil
 ## V5 · Alcance, suficiencia y autorización
 
 La falta de listado habitual se evalúa por identidad y suficiencia de G1. Las nuevas diferencias comunales y el inventario G2 se documentan aparte. Mecanismos coteja la propuesta con las disponibilidades y el bloque acreditado. Cada modificación futura requiere preflight selectivo. La suficiencia se determina por la acción real de cada rama. [Reglas y pruebas V5](docs/reglas_negocio/reglas_v5.md)
+
+## V6 · Entrada del motor y recepción
+
+Las acciones preparadas para el Hito 2 se dirigen a BD Consolidado con preflight por C25. La recepción se conserva por DXQ en los reportes. El maestro registra la acción manual por DXI cuando la tarea es conciliar antecedentes o verificar recepción. La normalización y los respaldos se evalúan por campo, registro y cláusula acreditada. [Reglas V6](docs/reglas_negocio/reglas_v6.md)

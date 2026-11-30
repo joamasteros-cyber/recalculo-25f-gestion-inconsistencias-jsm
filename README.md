@@ -40,7 +40,7 @@ La trazabilidad deberá vincular la inconsistencia y el comentario originales co
 
 ## Hito 1 · Respuestas de distribuidoras
 
-La aplicación local inventaría los antecedentes, incorpora los maestros auditados, compara la emisión con la recepción y genera cinco Excel operativos V5, tres antecedentes de Comunas, un informe y un paquete técnico. En una copia de la base agrega los identificadores con enlace verificado. El diagnóstico distingue la recepción, la consolidación informática y el potencial de resolución técnica. La continuidad de los análisis y el recálculo se abordan en los hitos posteriores.
+La aplicación local inventaría los antecedentes, incorpora los maestros auditados, compara la emisión con la recepción y genera el diagnóstico V5, del que V6 conserva los formularios y añade la base ligera de entrada, trazabilidad y exportación. En una copia de la base agrega los identificadores con enlace verificado. El diagnóstico distingue la recepción, la consolidación informática y el potencial de resolución técnica. La continuidad de los análisis y el recálculo se abordan en los hitos posteriores.
 
 ```bash
 python -m pip install -r requirements-hito1.txt
@@ -55,4 +55,4 @@ Usar una copia local autorizada del árbol operativo y un directorio nuevo por e
 
 ## Alcance actual
 
-El diagnóstico H1 V5 y sus libros operativos están disponibles para revisión. La aplicación y la auditoría del cierre técnico corresponden a H2 y H3. La implementación de la actualización de la base queda pendiente hasta que se incorpore la versión completa del libro, con las hojas auxiliares, los datos y las fórmulas necesarios para reproducir el recálculo. [Estado del proyecto](ESTADO.md)
+Hito 1 V6 incorpora `02A BD Consolidado de trabajo.xlsx` como base de entrada editable. La planilla interna completa es el motor congelado y el libro 02 conserva la referencia SEC. El exportador valida las modificaciones por C25 en una nueva copia del motor. Las propuestas de diagnóstico y la revisión técnica de los casos se mantienen separadas de su ejecución y cierre. El recálculo efectivo se verificará en Excel compatible. [Uso y pruebas de la base ligera](docs/base_ligera_v6.md) · [Estado](ESTADO.md)

@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Actualizado el 30 de noviembre de 2026. Los productos del Hito 1 V5 están publicados para auditoría independiente.
+Actualizado el 30 de noviembre de 2026. Los productos del Hito 1 V6 se destinan a auditoría independiente.
 
 ## Objetivo vigente y criterio de éxito
 
@@ -58,6 +58,12 @@ Los siete casos de Comunas con ficha divergente tienen bloqueo de ejecución. Se
 El diagnóstico acredita 2.369 respuestas de 2.378 consultas. Hay 1.952 candidatos automáticos, 413 manuales, cuatro insuficientes y nueve pendientes de respuesta. El maestro conserva 2.145 inconsistencias y cero cierres verificados. Catorce propuestas automáticas presentan reservas de ejecución. [Carpeta V5](https://drive.google.com/drive/folders/1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0) · [Informe](https://drive.google.com/file/d/1F4plYACK2frz340cu-QNGEDrrZsmW8sr/view) · [Manifiesto V5](manifiestos/hito1-v5-2026-11-30.json)
 
 Los registros de cálculo, comentarios históricos y fórmulas se conservan. El paquete incluye preflight selectivo, trazabilidad de Comunas y evidencia de la incidencia observada en el consolidado V4. La publicación en `desarrollo` se destina a revisión. La futura entrega corporativa y el Pull Request se prepararán tras aprobación explícita. [Reglas y controles V5](docs/reglas_negocio/reglas_v5.md)
+
+## Hito 1 V6 · Base operativa y exportación
+
+El cotejo de valores almacenados acredita los 7.656 registros y 79.912,05 MWh en las salidas del motor y SEC. La base ligera conserva las fórmulas de BD Consolidado y los C25. Se verificó la ida y vuelta estructural. Quedan pendientes el recálculo efectivo en Excel, la propagación de resultados de pruebas controladas tras recálculo y la aprobación del Hito 1.
+
+Se mantienen 2.369 respuestas acreditadas, nueve pendientes, 1.952 consultas con potencial automático, 414 manuales y tres insuficientes. La revisión de Pirque explica el cambio de suficiencia. El maestro registra 2.145 casos y cero cierres. [Entregables V6](https://drive.google.com/drive/folders/1EuvqCNXwof2g17WfjLAjdTJswxoR8qTk) · [Controles y operación](docs/base_ligera_v6.md) · [Manifiesto V6](manifiestos/hito1-v6-2026-11-30.json)
 
 ## Hoja de ruta preliminar
 

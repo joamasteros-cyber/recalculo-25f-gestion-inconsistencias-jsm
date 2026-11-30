@@ -37,6 +37,8 @@ Las 46 carpetas dentro de `datos/` y los 159 archivos coinciden por ruta relativ
 
 El inventario detectó una planilla interna adicional en `01_base_calculo/01_base_interna/`. Su cobertura para reproducir íntegramente el recálculo queda por verificar. [Planilla interna inventariada](https://drive.google.com/file/d/1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8/view) Esa versión se requiere para implementar y verificar la actualización del libro que constituirá el producto final. [Definición del producto](README.md#producto-final-principal)
 
+La fuente interna de V6 es `datos/01_base_calculo/01_base_interna/Planilla de Recálculo.xlsx`, de 26.258.782 bytes, ID `1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8` y SHA-256 `f5e217c08a2b45579732fb08b63efa2505afca4a3b3dd15ea2918872a3d245d3`. El corte SEC conserva SHA-256 `9fe8cf19806799a12bcd683f3f3b86c0026ac6a7ede8441b343b28750c057bb7`. Los insumos internos alimentan la base ligera y el exportador; SEC sirve de cotejo de salida. [Planilla interna en Drive](https://drive.google.com/file/d/1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8/view)
+
 ## Formularios enviados y respuestas recibidas
 
 Los formularios enviados se organizan por distribuidora y, cuando corresponde, por referencia de correspondencia. Las respuestas se agrupan en `Cartas/` (61 archivos) y `Correos/` (11 archivos), con subcarpetas por distribuidora. Estos totales describen archivos. El cumplimiento, la completitud y la validez se determinarán a partir de los formularios, consultas y registros que correspondan.
@@ -69,3 +71,5 @@ El corte V4 verificó 166 archivos en Drive y excluyó de la lectura el anexo in
 
 
 V5 se ejecutó sobre la base de referencia congelada. Las diferencias de cobertura habitual, el listado G1 y los sobrantes históricos G2 están en una subcarpeta de antecedentes. El manifiesto distingue el corte efectivo y la incidencia de integridad del consolidado V4. [Carpeta V5](https://drive.google.com/drive/folders/1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0) · [Informe](https://drive.google.com/file/d/1F4plYACK2frz340cu-QNGEDrrZsmW8sr/view) · [Manifiesto V5](manifiestos/hito1-v5-2026-11-30.json)
+
+La entrega V6 incluye la base ligera, la referencia SEC con identificadores, los libros y antecedentes de diagnóstico, un paquete técnico y dos informes. [Carpeta V6](https://drive.google.com/drive/folders/1EuvqCNXwof2g17WfjLAjdTJswxoR8qTk) · [Manifiesto V6](manifiestos/hito1-v6-2026-11-30.json)
