@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Actualizado el 30 de noviembre de 2026. El diagnóstico del Hito 1 está en revisión de productos.
+Actualizado el 30 de noviembre de 2026. Los productos del diagnóstico Hito 1 V2 están publicados para revisión.
 
 ## Objetivo vigente y criterio de éxito
 
@@ -12,9 +12,9 @@ Cada versión podrá regenerarse al recibir nuevas respuestas, aprobar nuevas re
 
 | Componente | Estado actual | Pendientes principales |
 | --- | --- | --- |
-| A. Recepción y consolidación | Inventario de archivos verificado. Desarrollo funcional pendiente. | Explorar formularios y respuestas. Validar universos, ejes, relaciones, completitud y vigencia de las entregas. |
+| A. Recepción y consolidación | Inventario y diagnóstico V2 ejecutados y verificados. | Explorar formularios y respuestas. Validar universos, ejes, relaciones, completitud y vigencia de las entregas. |
 | B. Evaluación, tratamiento y cierre | Principios generales registrados. Reglas por eje, tratamientos y recálculo pendientes. | Acordar reglas y planillas de evaluación, incorporar la versión completa del libro y definir cómo aplicar y verificar el recálculo y los cierres. |
-| C. Reportería | Alcance inicial documentado. Dashboard pendiente. | Definir indicadores y denominadores. Cubrir la recepción, la calidad, el avance del tratamiento automático y manual, la incorporación efectiva y el cierre verificado. |
+| C. Reportería | Seis reportes ejecutivos en Excel y Streamlit. | Definir indicadores y denominadores. Cubrir la recepción, la calidad, el avance del tratamiento automático y manual, la incorporación efectiva y el cierre verificado. |
 
 La versión disponible contiene resultados e inconsistencias de referencia. La versión completa con hojas auxiliares, datos y fórmulas requeridos para reproducir el cálculo sigue pendiente de incorporación. Hasta disponer de ella, la implementación de la actualización de la base de cálculo queda aplazada y el producto final permanece pendiente. [Inventario y limitaciones](DATOS.md)
 
@@ -36,6 +36,8 @@ La evaluación técnica de respaldos y la aplicación y verificación del recál
 ## Hito 1 V2 · Correcciones de auditoría
 
 V2 aplica las reglas ALI y MEC aprobadas para diagnóstico, conserva los identificadores auditados y prepara el maestro de gestión, los enlaces de contexto y la sensibilidad. Las condiciones de cierre quedan reservadas a la verificación futura de la base y del maestro de trabajo. [Reglas](REGLAS.md) · [Productos V2 en Drive](https://drive.google.com/drive/folders/1DMa5RCSKzXsWdTDMeavSjo4KdJWzZseu)
+
+El manifiesto V2 vincula las reglas, el commit ejecutado y los siete productos verificados. [Manifiesto V2](manifiestos/hito1-v2-2026-11-30.json) · [Informe](https://drive.google.com/file/d/1khVysP1sSLPqu05osMlaJo_GDCOPhrCs/view)
 
 ## Hoja de ruta preliminar
 

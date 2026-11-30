@@ -55,4 +55,4 @@ Usar una copia local autorizada del árbol operativo y un directorio nuevo por e
 
 ## Alcance actual
 
-El proyecto está en inicialización documental y operativa. Las reglas específicas por eje y las funcionalidades están por desarrollar. La implementación de la actualización de la base queda pendiente hasta que se incorpore la versión completa del libro, con las hojas auxiliares, los datos y las fórmulas necesarios para reproducir el recálculo. [Estado del proyecto](ESTADO.md)
+El diagnóstico H1 V2 y sus reglas operativas están disponibles para revisión. La aplicación y la auditoría del cierre técnico corresponden a H2 y H3. La implementación de la actualización de la base queda pendiente hasta que se incorpore la versión completa del libro, con las hojas auxiliares, los datos y las fórmulas necesarios para reproducir el recálculo. [Estado del proyecto](ESTADO.md)
