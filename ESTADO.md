@@ -29,6 +29,8 @@ La versión disponible contiene resultados e inconsistencias de referencia. La v
 
 El motor usa la emisión congelada del paquete auditado y el corte operativo de archivos recibidos en Drive. Los resultados de trabajo identifican pendientes de evidencia, suficiencia y curso de revisión por consulta. Los criterios de diagnóstico y los seis indicadores se documentan en el informe de ejecución. [Resultados de desarrollo en Drive](https://drive.google.com/drive/folders/103ImIYiBVGhmxXtwAS2HUzCPfizWyUZY)
 
+El manifiesto registra el commit del motor, las huellas y las ubicaciones de los cuatro productos verificados. [Manifiesto de ejecución](manifiestos/hito1-2026-11-30.json)
+
 La evaluación técnica de respaldos y la aplicación y verificación del recálculo siguen pendientes para H2 y H3.
 
 ## Hoja de ruta preliminar

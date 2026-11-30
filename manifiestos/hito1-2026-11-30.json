@@ -1,0 +1,70 @@
+{
+  "ejecución": "H1-25F-20261130-123203",
+  "fecha": "2026-11-30T12:32:03-03:00",
+  "evento": "EAF 089-2025 / 2451",
+  "motor": {
+    "rama": "desarrollo",
+    "commit": "f38f0e28f42ff4d29e8e56a4aa4745786fbf7f5a",
+    "criterios": "Encargo definitivo Hito 1 25-F V2, 30-11-2026",
+    "sha256_encargo": "3f36b0fb73695010e3c8b275d5047dc30485f41d1c4179cf0313340d93fa6c96"
+  },
+  "entradas": {
+    "raíz_operativa": "https://drive.google.com/drive/folders/1K3yargJqIjvLPnuXCSzXlVshoV13ht__",
+    "corte": {
+      "archivos_directos": 166,
+      "formularios_emitidos": 44,
+      "recepción_xlsx": 45,
+      "recepción_pdf": 23,
+      "recepción_zip": 4
+    },
+    "base": {
+      "ruta": "01_base_calculo/Anexo 1_Planilla de Recálculo_SEC.xlsx",
+      "id_drive": "1AdYUiPNPF6pTj1oQkPgJLwzurbWSq2Mx",
+      "sha256": "9fe8cf19806799a12bcd683f3f3b86c0026ac6a7ede8441b343b28750c057bb7"
+    },
+    "paquete_auditoría": {
+      "ruta": "04_antecedentes_complementarios/auditoria-universo-formularios/01 Unidades inconsistentes.zip",
+      "id_drive": "11r5R2zeDRaLcR9ZXSJ6lyRvmblPzdCVo",
+      "sha256": "013e5e82fc5c956718812ea869690e6dfe7b2cc0c4cdebe733581daedfd911c5"
+    },
+    "detalle": "Hoja Inventario de binarios en 01 Consolidado de respuestas.xlsx"
+  },
+  "salidas": [
+    {
+      "archivo": "01 Consolidado de respuestas.xlsx",
+      "id_drive": "1hwtQdGltIFVKoBa9hABdEwoJlt2mJNSd",
+      "ubicación": "https://drive.google.com/file/d/1hwtQdGltIFVKoBa9hABdEwoJlt2mJNSd/view",
+      "sha256": "e19d34a1c8b9b1e1bb53bbbd72cb48625a3c6afe8f6b1891962dea1304e5ecc8",
+      "bytes": 5422499
+    },
+    {
+      "archivo": "02 Base de cálculo identificada.xlsx",
+      "id_drive": "1Fv-DTXARh0EJlYs2Q2zDN9v0AxJnM7g1",
+      "ubicación": "https://drive.google.com/file/d/1Fv-DTXARh0EJlYs2Q2zDN9v0AxJnM7g1/view",
+      "sha256": "179491ceaa28876df535cc56838df1ee6b497880095bc0a11e4500299296fea8",
+      "bytes": 4337355
+    },
+    {
+      "archivo": "03 Reporte de estado de respuesta.xlsx",
+      "id_drive": "1drQd3fW-3nRVfAvv9nNGBlXA0B7w8044",
+      "ubicación": "https://drive.google.com/file/d/1drQd3fW-3nRVfAvv9nNGBlXA0B7w8044/view",
+      "sha256": "fb05cc0e487f36f6b910cc52ef6fa4101c6cde88c76d2461eaac74eb6367fde8",
+      "bytes": 48961
+    },
+    {
+      "archivo": "Informe de resultados Hito 1.md",
+      "id_drive": "1f2sgU5GgXuU9Nle7_STJfDI88mwHzc1w",
+      "ubicación": "https://drive.google.com/file/d/1f2sgU5GgXuU9Nle7_STJfDI88mwHzc1w/view",
+      "sha256": "4d4afbf420eb1753463bf126d5dadc3139208bc0a2b7fd3b3cf0f486c649687b",
+      "bytes": 27117
+    }
+  ],
+  "verificaciones": [
+    "44 SHA-256 de emisión, maestros 2227 DXI / 2378 DXQ / 3007 DXR y validación referencial",
+    "R1–R4 contra maestro y R5–R6 contra detalle del consolidado",
+    "Preservación de valores, fórmulas, cachés y estructura en la copia XLSX",
+    "Seis tests unitarios, mismos resultados en dos ejecuciones y prueba UI en Chromium",
+    "Descarga de los cuatro productos publicados y comparación de SHA-256"
+  ],
+  "estado_de_aprobación": "Diagnóstico ejecutado, pendiente de revisión independiente y aprobación técnica"
+}
