@@ -39,6 +39,10 @@ V2 aplica las reglas ALI y MEC aprobadas para diagnóstico, conserva los identif
 
 El manifiesto V2 vincula las reglas, el commit ejecutado y los siete productos verificados. [Manifiesto V2](manifiestos/hito1-v2-2026-11-30.json) · [Informe](https://drive.google.com/file/d/1khVysP1sSLPqu05osMlaJo_GDCOPhrCs/view)
 
+## Hito 1 V3 · Usabilidad y gestión
+
+La V3 introduce identificadores operativos cortos y un maestro por inconsistencia. Los reportes y la sensibilidad se cotejan con V2. La aplicación de correcciones y la auditoría de cierre corresponden a los próximos hitos. [Diseño](docs/libros_operativos_v3.md)
+
 ## Hoja de ruta preliminar
 
 0. Inicializar el repositorio, la rama de trabajo, el inventario y la documentación.

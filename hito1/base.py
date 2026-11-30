@@ -34,7 +34,7 @@ def xls_cotejo(original, actual):
     return normalizar(original) == normalizar(actual)
 
 
-def verificar_puente(base, relaciones, consultas, unidades, renglones, libros, datos):
+def verificar_puente(base, relaciones, consultas, unidades, renglones, libros, datos, revisar_alias=False):
     libro = load_workbook(base, read_only=True, data_only=True)
     try:
         filas = {n: r for n, r in enumerate(libro['Consolidado'].values, 1)
@@ -128,6 +128,13 @@ def verificar_puente(base, relaciones, consultas, unidades, renglones, libros, d
                     and normalizar(fila[17]) == normalizar(alimentador))
                 motivo = ('G3: ficha completa acreditada; alcance de contexto' if confirmada
                           else 'G3: variante de ficha en reserva; contexto sin cotejo completo')
+                if (revisar_alias and not confirmada and ref == 'C25-0751' and normalizar(alimentador) == 'nancul'
+                        and normalizar(fila[17]) == 'ancul'
+                        and all(identidad(v) == esperado for v, esperado in zip(
+                            (fila[20], fila[12], fila[18], fila[15]), (dx, se, barra, pano)))
+                        and r['evidencia_y_limite'].startswith('Traza G3_Comunas_Faltantes!257;')):
+                    confirmada = True
+                    motivo = 'G3: NANCUL/ANCUL; C25 y cuatro identificadores coinciden con la traza histórica'
         if confirmada:
             columnas[n][tipo].add(dxi)
         resultado.append({**r, 'fila verificada': n if fila else '', 'materializado': confirmada,
@@ -225,3 +232,92 @@ def editar_copia(original, destino, mapa):
     return {'parte': parte, 'celdas agregadas': len(entradas), 'filas con IDs': len(mapa),
             'componentes intactos': len(z.namelist()) - 1,
             'columnas': {e: get_column_letter(c) for e, c in desplazamiento.items()}}
+
+
+def editar_copia_v3(original, destino, mapa, ids):
+    """Usa BV–BX solo si el contenido original acredita que son residuos."""
+    from collections import Counter
+
+    etiquetas = {'2': 'ID Comunas', '1': 'ID Alimentadores', '3': 'ID Mecanismos'}
+    columnas = dict(zip(etiquetas, ('BV', 'BW', 'BX')))
+    numeros = [74, 75, 76]
+    with ZipFile(original) as z:
+        parte = parte_consolidado(z)
+        original_xml = xml.fromstring(z.read(parte))
+        hoja = copy(original_xml)
+        filas = {int(r.get('r')): r for r in hoja.find(SS + 'sheetData')}
+        residuales = Counter()
+        for fila in filas.values():
+            for c in fila.findall(SS + 'c'):
+                col, _ = coordinate_from_string(c.get('r'))
+                if col in columnas.values():
+                    if len(c) or c.get('t') not in (None, 'n'):
+                        raise ValueError('BV–BX contienen datos; no se reutilizarán')
+                    residuales[col] += 1
+        referencia = re.compile(r'(?<![A-Z0-9_])\$?B[VWX](?:\$?\d+|:\$?B[VWX])', re.I)
+        tags = {'f', 'definedName', 'calculatedColumnFormula', 'totalsRowFormula', 'formula', 'formula1', 'formula2'}
+        for nombre in z.namelist():
+            if not nombre.startswith('xl/') or not nombre.endswith('.xml'):
+                continue
+            src = original_xml if nombre == parte else xml.fromstring(z.read(nombre))
+            for nodo in src.iter():
+                if not isinstance(nodo.tag, str):
+                    continue
+                n = xml.QName(nodo).localname
+                # Celdas y dimensión no son dependencias. Se examinan fórmulas, rangos y anclajes.
+                if n in tags and nodo.text:
+                    texto = re.sub(r'\[[^\[\]]*\]', '', nodo.text)
+                    if referencia.search(texto) or re.search(r'Consolidado\[\s*#(?:All|Data|Headers)\s*\]', nodo.text, re.I):
+                        raise ValueError(f'Dependencia de BV–BX o de la tabla completa en {nombre}')
+                if n in {'mergeCell','conditionalFormatting','dataValidation','hyperlink'}:
+                    if any(referencia.search(nodo.get(a, '')) for a in ('ref','sqref')):
+                        raise ValueError(f'Rango pertinente a BV–BX en {nombre}')
+        rel_path = posixpath.join(posixpath.dirname(parte), '_rels', posixpath.basename(parte) + '.rels')
+        relaciones = xml.fromstring(z.read(rel_path))
+        tabla_rel, = [r for r in relaciones if r.get('Type', '').endswith('/table')]
+        tabla_path = posixpath.normpath(posixpath.join(posixpath.dirname(parte), tabla_rel.get('Target')))
+        tabla = xml.fromstring(z.read(tabla_path))
+        a, b, c, d = range_boundaries(tabla.get('ref'))
+        if (a,b,c) != (1,4,73) or any(n > d or n <= b for n in mapa):
+            raise ValueError('La tabla de cálculo no coincide con el alcance autorizado')
+        nodos_columnas = tabla.find(SS + 'tableColumns')
+        ultimo_id = max(int(x.get('id')) for x in nodos_columnas)
+        for i, nombre in enumerate(etiquetas.values(), 1):
+            xml.SubElement(nodos_columnas, SS + 'tableColumn', id=str(ultimo_id+i), name=nombre)
+        nodos_columnas.set('count', str(len(nodos_columnas)))
+        rango = f'A4:BX{d}'
+        tabla.set('ref', rango)
+        tabla.find(SS + 'autoFilter').set('ref', rango)
+        cols = hoja.find(SS + 'cols')
+        for n in numeros:
+            [ancho] = [x for x in cols if int(x.get('min')) <= n <= int(x.get('max'))]
+            if (int(ancho.get('min')), int(ancho.get('max'))) != (n,n):
+                raise ValueError('Los anchos originales BV–BX no se pueden aislar')
+            ancho.set('width','24')
+            ancho.set('customWidth','1')
+            ancho.attrib.pop('hidden', None)
+        estilo = next(c.get('s') for c in filas[4] if c.get('r') == 'BU4')
+        for n, valores in [(4, etiquetas), *mapa.items()]:
+            fila = filas[n]
+            for eje, valores_eje in valores.items():
+                ref = columnas[eje]+str(n)
+                existente = next((c for c in fila if c.get('r') == ref), None)
+                if existente is None:
+                    existente = xml.SubElement(fila, SS + 'c', r=ref)
+                existente.set('t', 'inlineStr')
+                if n == 4 and estilo is not None:
+                    existente.set('s', estilo)
+                texto = valores_eje if n == 4 else ' | '.join(sorted(ids[i] for i in valores_eje))
+                xml.SubElement(xml.SubElement(existente, SS+'is'), SS+'t').text = texto
+        with ZipFile(destino, 'w') as final:
+            for entrada in z.infolist():
+                contenido = (xml.tostring(hoja) if entrada.filename == parte else
+                             xml.tostring(tabla) if entrada.filename == tabla_path else z.read(entrada.filename))
+                final.writestr(copy(entrada), contenido)
+        with ZipFile(destino) as final:
+            assert final.testzip() is None
+            assert all(final.read(n) == z.read(n) for n in z.namelist() if n not in (parte,tabla_path))
+            assert [xml.tostring(c) for c in original_xml.iter(SS+'c') if coordinate_from_string(c.get('r'))[0] not in columnas.values()] == [
+                xml.tostring(c) for c in hoja.iter(SS+'c') if coordinate_from_string(c.get('r'))[0] not in columnas.values()]
+    return {'columnas': columnas, 'parte': parte, 'tabla': tabla_path, 'filtro': rango,
+            'residuos sin contenido': dict(residuales), 'componentes intactos': len(z.namelist())-2}

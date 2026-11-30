@@ -39,6 +39,10 @@
 - **Decisión** — Preservar DXI, DXQ y DXR, documentar el rol de cada enlace y separar el maestro de gestión de la base y la reportería. La verificación de incorporación de nuevos consumos y desaparición de la inconsistencia de su paño precede al cierre.
 - **Referencias** — [Reglas V2](REGLAS.md) y [contrato de auditoría](docs/auditoria_hito1.md).
 
+### D-10 · Libros operativos Hito 1 V3
+
+La V3 separa formulario, identificación de cálculo y gestión. Las equivalencias al maestro auditado son persistentes. Se conserva la evaluación V2 por consulta, mientras que el avance futuro usa una fila por inconsistencia y requiere auditoría verificada. [Libros V3](docs/libros_operativos_v3.md)
+
 ## Propuestas y decisiones pendientes
 
 | ID | Tema | Estado |

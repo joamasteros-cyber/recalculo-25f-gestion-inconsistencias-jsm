@@ -1,0 +1,17 @@
+# Libros operativos del Hito 1 V3
+
+El diagnóstico por consulta y la sensibilidad mantienen las reglas V2. El maestro de ingeniería usa el padre histórico de cada inconsistencia. El registro versionado fija AL-xxx, CO-xxx, ME-xxxx, SE-xxx y LD-xxx por DXI. El DXQ de un padre usa un sufijo persistente. Las consultas de grupos ambiguos conservan códigos ME-Q y los padres candidatos. La ejecución valida el registro y lo lee en modo de solo lectura. Cualquier ampliación aprobada debe anexar códigos sin reciclar ni renumerar. G2 permanece en el registro histórico, fuera de la gestión. [Equivalencias](../hito1/identificadores_v3.csv)
+
+## Consolidado y base
+
+El consolidado reúne hojas OOXML de emisión por distribuidora. Mantiene posiciones, cabeceras, instrucciones, combinaciones, anchos, estilos y validaciones, incluidas las listas extendidas de Excel. Se reubican las referencias internas a catálogos y nombres de tablas para evitar colisiones. Las filas recibidas compatibles conservan coordenadas de fila, tipos, campos vacíos, fórmulas y cachés. Cada campo se ubica bajo su encabezado original. Cuando un desplazamiento compromete una fórmula o un campo carece de correspondencia inequívoca, se conserva el retorno literal en un anexo separado. Las cartas se distinguen por archivo y página. Los dos IDs se agregan después de los campos originales y los diagnósticos permanecen en el paquete técnico.
+
+La base agrega ID Comunas en BV, ID Alimentadores en BW e ID Mecanismos en BX. Las 45 celdas previamente existentes en ese bloque solo tenían estilo; los datos y fórmulas efectivos terminaban en BU. Se amplió la tabla y su filtro para incorporar tres columnas, sin cambiar las expresiones de las columnas originales. El control de integridad compara los demás componentes byte por byte y las celdas ajenas a la intervención. El puente distingue origen, contexto y candidatos. El alias NANCUL/ANCUL se cotejó con C25-0751, la traza histórica y los cuatro identificadores coincidentes. Los candidatos con componentes eléctricos incompatibles o grupos de acciones no equivalentes quedan en reserva.
+
+## Maestro y futura auditoría
+
+El maestro usa una fila por DXI operativo. Los títulos de identificación de caso cambian por eje, seguidos de Tratamiento y Estado. Las seis columnas consecutivas de control son Resultado automático, Resultado manual, Responsable, Revisor, Revisión cruzada y Auditoría. El resumen cuenta exclusivamente Auditoría = Verificado. La entrega inicial deja los cuatro primeros campos vacíos y los dos últimos en Pendiente.
+
+La insuficiencia acreditada prevalece. Un caso sin pronunciamiento conserva Sin respuesta. El tratamiento Mixto conserva las acciones automáticas y manuales de los alcances acreditados, incluida una parte aprovechable con otra pendiente. El paquete mantiene el desglose por consulta y las condiciones de cierre. La verificación futura debe contrastar los cambios efectivos en la base y en el maestro. En Alimentadores exige cotejar todas las consultas del DXI, verificar la incorporación efectiva de consumos cuando proceda, revisar los mínimos y duplicidades y comprobar que desapareció la inconsistencia del paño correspondiente. [Contrato de cierre](auditoria_hito1.md)
+
+Guardar las copias de gestión humana separadas y regenerar en un destino nuevo. Descargar los tres Excel juntos para usar vínculos relativos. Se prueba la trazabilidad por código, el formato y los valores del retorno, la ausencia de reasignación y la igualdad de reglas, reportes y sensibilidad con V2.

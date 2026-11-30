@@ -11,7 +11,7 @@ from .diagnostico import AUTO, EXTRA, INSUF, MANUAL, PENDIENTE
 CONSOLIDADO = '01 Consolidado de respuestas.xlsx'
 BASE = '02 Base de cálculo identificada.xlsx'
 REPORTE = '04 Reporte de estado de respuesta.xlsx'
-INFORME = 'Informe de resultados Hito 1 V2.md'
+INFORME = 'Informe de resultados Hito 1 V3.md'
 NO_APLICA = 'NO APLICA'
 DEFINICIONES = (
     ('Respuesta por distribuidora', ('Distribuidora', 'Consultadas', 'Respondidas', 'Pendientes', '% respuesta')),
@@ -128,9 +128,10 @@ def excel_reportes(destino, maestro, registros):
             hoja.set_column(0, 0, 27)
             hoja.set_column(1, len(encabezados) - 1, 19 if ix < 4 else 28)
             hoja.freeze_panes(4, 1)
-            ficha = 'Consultas' if ix < 4 else 'Alertas' if ix == 4 else 'Brechas'
-            archivo = CONSOLIDADO if ix < 4 else '03 Libro maestro de gestión.xlsx'
-            hoja.write_url(1, 0, f'external:{archivo}#{ficha}!A1', fmt['link'], 'Abrir detalle por caso')
+            if ix < 4:
+                hoja.write_url(1,0,f"external:{CONSOLIDADO}#'Índice'!A1",fmt['link'],'Abrir formularios')
+            else:
+                hoja.write_url(1,0,'external:06 Paquete técnico Hito 1 V3.zip',fmt['link'],'Detalle en paquete técnico')
             if ix >= 4:
                 ancho_dato = 63 if ix == 4 else 43
                 campo = len(encabezados) - 2

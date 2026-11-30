@@ -61,3 +61,5 @@ Antes de incorporar entradas o salidas de una versión consolidada a GitHub, com
 ## Productos del diagnóstico
 
 V1 conserva los binarios y huellas de su corte. V2 se publica en una subcarpeta propia y conserva los maestros auditados, las transiciones por DXQ, el puente y las huellas en el paquete técnico. [Manifiesto V1](manifiestos/hito1-2026-11-30.json) · [Hito 1 V2](https://drive.google.com/drive/folders/1DMa5RCSKzXsWdTDMeavSjo4KdJWzZseu)
+
+V3 conserva los antecedentes operativos en una carpeta independiente. El paquete reúne el registro de equivalencias, el cotejo con las hojas de emisión y los puentes del maestro y del cálculo. [Diseño de V3](docs/libros_operativos_v3.md)

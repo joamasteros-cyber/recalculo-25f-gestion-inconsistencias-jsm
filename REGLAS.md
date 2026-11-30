@@ -33,3 +33,5 @@ Los criterios del encargo del 30 de noviembre de 2026 rigen la clasificación y 
 - [Condiciones de auditoría futura](docs/auditoria_hito1.md)
 
 [Diagnóstico y huellas de Hito 1 V1](manifiestos/hito1-2026-11-30.json)
+
+V3 conserva las reglas de diagnóstico de V2 y agrega su proyección a una fila por inconsistencia para gestión. [Diseño y proyección](docs/libros_operativos_v3.md)
