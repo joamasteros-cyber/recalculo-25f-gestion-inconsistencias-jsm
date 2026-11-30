@@ -1,0 +1,210 @@
+{
+  "version": "Hito 1 V4",
+  "fecha": "2026-11-30T16:26:54-03:00",
+  "estado": "Publicado para revisión",
+  "evento": "EAF 089-2025 / 2451",
+  "motor": {
+    "rama": "desarrollo",
+    "commit": "c10403bf166fa81eacb25e5197e439d87b3c50ab",
+    "encargo_sha256": "9054e3acce34b8ead3f64135b6317f8575f8bd270219d40a7953e29318083fcb",
+    "equivalencias": "hito1/identificadores_v4.csv",
+    "metodología": "docs/libros_operativos_v4.md"
+  },
+  "entradas": {
+    "fuente_operativa": "https://drive.google.com/drive/folders/1K3yargJqIjvLPnuXCSzXlVshoV13ht__",
+    "base": {
+      "drive_id": "1AdYUiPNPF6pTj1oQkPgJLwzurbWSq2Mx",
+      "sha256": "9fe8cf19806799a12bcd683f3f3b86c0026ac6a7ede8441b343b28750c057bb7"
+    },
+    "auditoría": {
+      "drive_id": "11r5R2zeDRaLcR9ZXSJ6lyRvmblPzdCVo",
+      "sha256": "013e5e82fc5c956718812ea869690e6dfe7b2cc0c4cdebe733581daedfd911c5"
+    },
+    "referencia_v1": {
+      "manifiesto": "hito1-2026-11-30.json",
+      "drive_id": "1hwtQdGltIFVKoBa9hABdEwoJlt2mJNSd",
+      "sha256": "e19d34a1c8b9b1e1bb53bbbd72cb48625a3c6afe8f6b1891962dea1304e5ecc8"
+    },
+    "referencia_v2": {
+      "manifiesto": "hito1-v2-2026-11-30.json",
+      "productos_drive": "https://drive.google.com/drive/folders/1DMa5RCSKzXsWdTDMeavSjo4KdJWzZseu"
+    },
+    "archivos_directos_inventariados_drive": 166,
+    "archivos_directos_procesables": 165,
+    "miembros_revisados_contenedores_incluidos": 187,
+    "formularios_emitidos_cotejados_sha256": 44,
+    "referencia_v3": {
+      "manifiesto": "hito1-v3-2026-11-30.json",
+      "productos_drive": "https://drive.google.com/drive/folders/1VcObCKBi0rEPhftPlhF7RehrTDYf47Xk"
+    },
+    "exclusión": {
+      "archivo": "03_respuestas_recibidas/Cartas/Enel/Anexo_EAF089-2025.V4.xlsx",
+      "drive_id": "1OczXOybp_U_n0b7FVjSjmEInf1aJSOHc",
+      "bytes_metadatos": 348545,
+      "tratamiento": "Inventario de Drive. Excluido de lectura, diagnóstico, consolidado y reportes"
+    }
+  },
+  "destino": "https://drive.google.com/drive/folders/1LKS9868nLa3ma1b1j8G0lmU0npaQd-ls",
+  "productos": [
+    {
+      "archivo": "01 Consolidado de respuestas.xlsx",
+      "drive_id": "1bzqZprB63g-fJHVceLGRTmxwwkJKnhGu",
+      "ubicación": "https://drive.google.com/file/d/1bzqZprB63g-fJHVceLGRTmxwwkJKnhGu/view",
+      "bytes": 416286,
+      "sha256": "8c6a24223d5f8be0514d93a8c600a51bca086026c5f257772fffa22d29df16b6"
+    },
+    {
+      "archivo": "02 Base de cálculo identificada.xlsx",
+      "drive_id": "1O9_LYOzb6z_2n4mlqARsIVbOQ59HmUVO",
+      "ubicación": "https://drive.google.com/file/d/1O9_LYOzb6z_2n4mlqARsIVbOQ59HmUVO/view",
+      "bytes": 4279790,
+      "sha256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b"
+    },
+    {
+      "archivo": "03 Libro maestro de gestión.xlsx",
+      "drive_id": "1KfeVpFAxila5IfZlke73Sdn9hIQfAo1A",
+      "ubicación": "https://drive.google.com/file/d/1KfeVpFAxila5IfZlke73Sdn9hIQfAo1A/view",
+      "bytes": 156658,
+      "sha256": "de18c47d7ecf26abab2adaec5fbfce7c8830110ab64e041035556228530a2b18"
+    },
+    {
+      "archivo": "04 Reporte de estado de respuesta.xlsx",
+      "drive_id": "10k12UnE1z3E7wIaKpdVb7caNPGqR43u0",
+      "ubicación": "https://drive.google.com/file/d/10k12UnE1z3E7wIaKpdVb7caNPGqR43u0/view",
+      "bytes": 48371,
+      "sha256": "ebf32e2b923813adec1f782a3dc3be8f51dd9d932c0b199a237f5e2c6439b1a3"
+    },
+    {
+      "archivo": "05 Análisis de sensibilidad mecanismos.xlsx",
+      "drive_id": "19I5btOiX_TD6cXurcyhAsl0rJNYVRyVa",
+      "ubicación": "https://drive.google.com/file/d/19I5btOiX_TD6cXurcyhAsl0rJNYVRyVa/view",
+      "bytes": 220528,
+      "sha256": "f8988198ea83aa63193cf5a040d62e578f604884be3abb7ed2d1c86277cbc2bd"
+    },
+    {
+      "archivo": "06 Paquete técnico Hito 1 V4.zip",
+      "drive_id": "1XZZCsI9rbi0chr6YA-9cl6eFSU9qGL3p",
+      "ubicación": "https://drive.google.com/file/d/1XZZCsI9rbi0chr6YA-9cl6eFSU9qGL3p/view",
+      "bytes": 4588270,
+      "sha256": "35225d416eaf318f69c8e00906f8fd13a205a4192d54caec9e994f226b564d3e"
+    },
+    {
+      "archivo": "Informe de resultados Hito 1 V4.md",
+      "drive_id": "1mKtMzEx8VxsVzCZ8TknhuR8yB6oyyme_",
+      "ubicación": "https://drive.google.com/file/d/1mKtMzEx8VxsVzCZ8TknhuR8yB6oyyme_/view",
+      "bytes": 11793,
+      "sha256": "2c2fef28d5a772fe41e8e4babf43e6daeffcbf7b1adbdd253da64cf2e710af85"
+    }
+  ],
+  "resultados": {
+    "inconsistencias": 2145,
+    "cierres_verificados": 0,
+    "consultas": 2378,
+    "respondidas": 2369,
+    "clasificación": {
+      "Manual": 459,
+      "Insuficiente": 7,
+      "Automático potencial": 1903,
+      "Sin respuesta": 9
+    },
+    "filas_recibidas_por_modalidad": {
+      "Alimentadores RE": 296,
+      "Alimentadores LD": 290,
+      "Comunas sin registro previo": 574,
+      "Comunas con registro previo": 478,
+      "Mecanismos de recuperación": 1135,
+      "SE no informadas RE": 5,
+      "SE no informadas LD": 5,
+      "LD no informados": 93
+    },
+    "cobertura_cálculo": {
+      "1": {
+        "casos": 55,
+        "identificados": 55
+      },
+      "2": {
+        "casos": 857,
+        "identificados": 850
+      },
+      "3": {
+        "casos": 1135,
+        "identificados": 1117
+      },
+      "4": {
+        "casos": 5,
+        "identificados": 0
+      },
+      "5": {
+        "casos": 93,
+        "identificados": 0
+      }
+    },
+    "cambios_clase_V3": [
+      {
+        "V3": "Sin respuesta",
+        "V4": "Manual",
+        "consultas": 2
+      },
+      {
+        "V3": "Insuficiente",
+        "V4": "Manual",
+        "consultas": 3
+      }
+    ],
+    "escenarios_5_15_30_60_sin_límite": [
+      575,
+      625,
+      752,
+      765,
+      861
+    ],
+    "EnS": "NO CALCULADO",
+    "ejemplos_navegación": [
+      "AL-003",
+      "CO-101",
+      "ME-0180",
+      "ME-0653",
+      "AL-014"
+    ]
+  },
+  "verificaciones": {
+    "celdas_literales": 67418,
+    "celdas_estilos_cabecera": 387,
+    "anchos": 199,
+    "segmentos_validacion": 17,
+    "celdas_base": 570216,
+    "hojas_auxiliares": 4,
+    "filas_v3_sin_id": 127,
+    "conciliacion_v3": {
+      "Inconsistencia identificada": 5,
+      "Conciliación pendiente": 68,
+      "Espacio vacío": 1,
+      "Información adicional": 53
+    },
+    "sensibilidad_v3_igual": true,
+    "pruebas_unitarias": 20,
+    "streamlit_reportes_abiertos": 6,
+    "archivos_publicados_cotejados_sha256": 7,
+    "productos_previos_localizados": true,
+    "diferencias_de_tamaño_V3": [
+      {
+        "versión": "V3",
+        "archivo": "03 Libro maestro de gestión.xlsx",
+        "drive_id": "1oJM8MRhN6zciPvYPPI4udknUlPzprNAh",
+        "bytes_manifiesto": 151589,
+        "bytes_drive": 171669,
+        "última_modificación_drive": "2026-11-30T19:24:11.751Z"
+      },
+      {
+        "versión": "V3",
+        "archivo": "04 Reporte de estado de respuesta.xlsx",
+        "drive_id": "1h_aWVOuDRJaZnmJ6NQX87sifA-7fBpJM",
+        "bytes_manifiesto": 48857,
+        "bytes_drive": 69167,
+        "última_modificación_drive": "2026-11-30T19:11:57.716Z"
+      }
+    ],
+    "comparación_V3": "Diagnóstico del ZIP V3 registrado en el manifiesto, no los libros editados en Drive",
+    "visual": "Extractos de los cinco Excel renderizados y revisados en Chromium. Dos capturas en el ZIP."
+  }
+}

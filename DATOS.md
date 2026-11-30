@@ -63,3 +63,6 @@ Antes de incorporar entradas o salidas de una versión consolidada a GitHub, com
 V1 conserva los binarios y huellas de su corte. V2 se publica en una subcarpeta propia y conserva los maestros auditados, las transiciones por DXQ, el puente y las huellas en el paquete técnico. [Manifiesto V1](manifiestos/hito1-2026-11-30.json) · [Hito 1 V2](https://drive.google.com/drive/folders/1DMa5RCSKzXsWdTDMeavSjo4KdJWzZseu)
 
 Los siete productos V3 se publicaron en una carpeta independiente de resultados de desarrollo. El paquete reúne el registro de equivalencias, el cotejo con las hojas de emisión y los puentes del maestro y del cálculo. [Diseño de V3](docs/libros_operativos_v3.md) · [Productos V3 en Drive](https://drive.google.com/drive/folders/1VcObCKBi0rEPhftPlhF7RehrTDYf47Xk) · [Informe V3](https://drive.google.com/file/d/1V7hMEmS2d3BNn3-xi5jjumODQY9PYzdU/view) · [Manifiesto V3](manifiestos/hito1-v3-2026-11-30.json)
+
+
+El corte V4 verificó 166 archivos en Drive y excluyó de la lectura el anexo integral de Enel. La publicación incluye siete productos con verificación de descarga y SHA-256. [Resultados V4 en Drive](https://drive.google.com/drive/folders/1LKS9868nLa3ma1b1j8G0lmU0npaQd-ls) · [Informe](https://drive.google.com/file/d/1mKtMzEx8VxsVzCZ8TknhuR8yB6oyyme_/view) · [Manifiesto](manifiestos/hito1-v4-2026-11-30.json)
