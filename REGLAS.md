@@ -35,3 +35,7 @@ Los criterios del encargo del 30 de noviembre de 2026 rigen la clasificación y 
 [Diagnóstico y huellas de Hito 1 V1](manifiestos/hito1-2026-11-30.json)
 
 V3 conserva las reglas de diagnóstico de V2 y agrega su proyección a una fila por inconsistencia para gestión. [Diseño y proyección](docs/libros_operativos_v3.md)
+
+## Ajustes V4
+
+Un cuestionamiento explícito de titularidad con listado ausente requiere conciliación manual antes de solicitar cobertura habitual. EEPA requiere conciliación manual, con recepción por consulta pendiente de acreditar. Los vínculos de cálculo en reserva impiden ejecutar correcciones aunque la respuesta tenga potencial automático. El anexo integral de Enel está excluido de la lectura y los indicadores. [Alcance y condiciones](docs/libros_operativos_v4.md)

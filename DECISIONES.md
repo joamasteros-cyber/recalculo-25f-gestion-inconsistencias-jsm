@@ -51,3 +51,7 @@ La V3 separa formulario, identificación de cálculo y gestión. Las equivalenci
 | D-05 | Elegir el mecanismo de incorporación, recálculo y verificación | Pendiente de revisar dependencias y restricciones del libro completo. |
 | D-06 | Definir los formatos y validaciones de las planillas de trabajo manual | Pendiente de acordar las unidades de evaluación y los requisitos por eje. |
 | D-07 | Definir la tecnología, alojamiento, actualización e indicadores del dashboard | Pendiente de validar las unidades, denominadores y fuentes de seguimiento. |
+
+### D-11 · Consolidación transversal e identidad definitiva V4
+
+Una hoja por modalidad y una bandeja de antecedentes fuera de formato. El registro V4 documenta la reasignación excepcional de correlativos por empresa e instalación y la equivalencia con V3. El anexo integral de Enel queda fuera del Hito 1. El avance oficial se registra a partir de la salida independiente de auditoría. [Diseño V4](docs/libros_operativos_v4.md)

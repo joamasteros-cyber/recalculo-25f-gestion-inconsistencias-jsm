@@ -24,9 +24,9 @@ def escribir_json(ruta, objeto):
     ruta.write_text(json.dumps(objeto, ensure_ascii=False, indent=2, default=str) + '\n', encoding='utf-8')
 
 
-def auditar(datos, salida, ocr='eng'):
+def auditar(datos, salida, ocr='eng', excluir=()):
     salida.mkdir(parents=True, exist_ok=True)
-    fuentes, excepciones = inventariar(datos)
+    fuentes, excepciones = inventariar(datos, excluir)
     binarios = agrupar_por_hash(fuentes)
     destinatarios = set()
     emitidos = defaultdict(list)
@@ -116,6 +116,7 @@ def auditar(datos, salida, ocr='eng'):
 
     paquete = [f.localizador for f in fuentes if Path(f.localizador).name == PAQUETE]
     resumen = {
+        'excluidos': [r for r in sorted(excluir) if (datos / r).is_file()],
         'archivos': len(fuentes), 'binarios únicos': len(binarios),
         'por grupo': {g: dict(Counter(f.extension for f in fuentes if f.grupo == g and '!/' not in f.localizador))
                       for g in sorted({f.grupo for f in fuentes})},

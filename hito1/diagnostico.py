@@ -129,6 +129,10 @@ def diagnosticar_fila(tipo, eje, v, cambio, selectores, alertas, stz_interno=Fal
         if not responde:
             return PENDIENTE, '', faltas, real, minutos
         if not sustantivo(lista):
+            comentario = normalizar(v(11))
+            if cambio(11) and re.search(r'\b(?:no corresponde a un alimentador de|el alimentador no pertenece a)\b', comentario):
+                alertas.add('Atribución del alimentador cuestionada')
+                return MANUAL, 'Conciliar atribución del alimentador', faltas, real, minutos
             faltas.append('Listado de comunas')
             return INSUF, 'Solicitar listado habitual', faltas, real, minutos
         partes = [normalizar(i) for i in str(lista).split(';')]
@@ -233,6 +237,7 @@ def hueco(original, recibido):
 
 def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, documentos, anotaciones,
                 comunas_base=None, grupos_a3=()):
+    from .conciliacion_v4 import candidatos_editados
     from .reglas_v2 import alimentadores, dato_formula, firma_accion, mecanismos
 
     grupo_de = {g['id_consulta']: g['id_grupo_ambiguo'] for g in grupos_a3}
@@ -351,6 +356,10 @@ def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, docume
                     if len(nuevos) == 1:
                         candidatos = nuevos
                         edicion_q = True
+                evidencia_identidad = ''
+                if not candidatos and eje in ('1', '2'):
+                    candidatos, evidencia_identidad = candidatos_editados(
+                        tipo, eje, ruta, d, emitidos, indice, identidad, fecha)
                 posibles = sorted({r['id_consulta'] for r in candidatos})
                 dxq = posibles[0] if len(posibles) == 1 else ''
                 dxr = candidatos[0]['id_renglon_emitido'] if len(candidatos) == 1 else ''
@@ -372,6 +381,8 @@ def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, docume
                 def cambio(i):
                     return i in columnas and hueco(original_celda(i), d(i))
                 alertas = set()
+                if evidencia_identidad:
+                    alertas.add('Identificación editada con alcance acreditado')
                 if tipo == 'A3' and (len(posibles) > 1 or dxq in ambiguas):
                     alertas.add('Correspondencia A3 ambigua')
                 if tipo == 'A3' and edicion_q:
@@ -429,11 +440,18 @@ def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, docume
                 else:
                     estado, accion, faltas, real, minutos = diagnosticar_fila(
                         tipo, eje, v, cambio, catalogo, alertas, stz_interno=stz_interno)
+                if tipo == 'G1' and 'Atribución del alimentador cuestionada' in alertas:
+                    regla = 'COM-ATR'
                 # Si solo se desconoce la evaluación de una fórmula, conservarla como pendiente de revisión.
                 campos_formula = {5: 'Pérdida de consumo', 6: 'Hora de desconexión',
                                   8: 'Hora de normalización', 20: 'Cpph'}
                 incertidumbres = {campos_formula[i] for i in campos_formula if i in evaluados
                                  and evaluados[i][1] == 'Fórmula pendiente'}
+                if evidencia_identidad and eje == '1':
+                    regla = 'ALI-07'
+                if evidencia_identidad and estado == AUTO:
+                    estado = MANUAL
+                    accion = 'Conciliar la identificación editada antes del cierre'
                 if tipo != 'A3' and incertidumbres and estado != PENDIENTE:
                     alertas.add('Fórmula sin resultado verificable')
                     faltas = [f for f in faltas if f not in incertidumbres]
@@ -459,6 +477,9 @@ def consolidar(consultas, renglones, unidades, ambiguas, libros, cotejos, docume
                     'Requiere ingeniería': estado == MANUAL or real or bool(alertas & {
                         'Disponibilidad original modificada', 'Renglón recibido sin alcance conciliado'}),
                 }
+                if evidencia_identidad:
+                    registro['Evidencia de identificación V4'] = evidencia_identidad
+                    registro['Posiciones emitidas'] = [x['localizador'] for x in candidatos]
                 registros.append(registro)
                 datos_originales = emitida['encabezado'][2]
                 for i, k in enumerate(datos_originales):

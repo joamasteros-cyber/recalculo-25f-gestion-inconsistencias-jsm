@@ -49,12 +49,14 @@ def miembros_zip(datos, max_miembro=32 * 1024**2, max_total=128 * 1024**2):
     return adjuntos, errores
 
 
-def inventariar(raiz):
+def inventariar(raiz, excluir=()):
     fuentes, excepciones = [], []
     for ruta in sorted(raiz.rglob('*')):
         if not ruta.is_file() or ruta.is_symlink() or ruta.name.startswith(('~$', '.')):
             continue
         relativa = ruta.relative_to(raiz)
+        if relativa.as_posix() in excluir:
+            continue
         grupo = relativa.parts[0]
         try:
             datos = ruta.read_bytes()

@@ -1,4 +1,4 @@
-"""Ejecuta el Hito 1 V2 y genera sus productos y evidencias."""
+"""Ejecuta el Hito 1 V4 y genera sus productos y evidencias."""
 
 import argparse
 from collections import defaultdict
@@ -20,18 +20,19 @@ from .diagnostico import consolidar, normalizar
 from .empresas import cotejar_reuc
 from .extraordinarios import cotejar_extraordinarios
 from .maestros import cargar
-from .identificadores import cargar_ids
+from .identificadores import cargar_ids_v4
 from .gestion_v3 import MAESTRO, preparar_gestion, escribir_gestion
-from .informe_v3 import escribir as escribir_informe_v3, validar
-from .plantillas import escribir_plantillas
+from .conciliacion_v4 import EXCLUIDO
+from .informe_v4 import abrir_referencia, escribir as escribir_informe_v4, verificar
+from .consolidado_v4 import escribir_consolidado
 from .preauditoria import PAQUETE, auditar, escribir_json
 from .reportes import BASE, CONSOLIDADO, REPORTE, excel_reportes, matriz
 from .sensibilidad import SENSIBILIDAD, analizar, escribir_sensibilidad
 
 
-PAQUETE_TECNICO = '06 Paquete técnico Hito 1 V3.zip'
+PAQUETE_TECNICO = '06 Paquete técnico Hito 1 V4.zip'
 EXCEL = (CONSOLIDADO, BASE, MAESTRO, REPORTE, SENSIBILIDAD)
-VERSION = "Hito 1 V3 · 30-11-2026"
+VERSION = "Hito 1 V4 · 30-11-2026"
 
 
 def huella(ruta):
@@ -93,13 +94,14 @@ def comparar_v2(referencia, reporte, sensibilidad):
     return f'Coincidencia con V2 en los reportes {sin_diferencias}. Sensibilidad idéntica: {igual(s1,sensibilidad)}. Consultar la conciliación técnica.'
 
 
-def ejecutar(datos, destino, evidencia, ocr='eng', anotaciones=None, codigo=None, enlaces=None, referencia_v1=None, referencia_v2=None):
+def ejecutar(datos, destino, evidencia, ocr='eng', anotaciones=None, codigo=None, enlaces=None, referencia_v1=None,
+             referencia_v2=None, referencia_v3=None, enlaces_fuentes=None):
     if not datos.is_dir() or destino.resolve().is_relative_to(datos.resolve()) or evidencia.resolve().is_relative_to(datos.resolve()):
         raise ValueError('La salida debe estar fuera de los antecedentes y los datos deben existir')
     if (destino / MAESTRO).exists():
         raise ValueError('El destino contiene un maestro. Usar una carpeta nueva para conservar la gestión humana.')
     destino.mkdir(parents=True, exist_ok=True)
-    resumen = auditar(datos, evidencia, ocr)
+    resumen = auditar(datos, evidencia, ocr, {EXCLUIDO})
     paquetes = list(datos.rglob(PAQUETE))
     if len(paquetes) != 1:
         raise ValueError(f'Se requiere un solo {PAQUETE}; preauditoría en {evidencia}')
@@ -108,11 +110,13 @@ def ejecutar(datos, destino, evidencia, ocr='eng', anotaciones=None, codigo=None
     def leer(nombre):
         return json.loads((evidencia / nombre).read_text(encoding='utf-8'))
     libros, cotejos, documentos = map(leer, ('libros.json', 'cotejo.xlsx.json', 'documentos.json'))
-    ids, padres, equivalencias = cargar_ids(unidades, consultas, tablas['03'])
+    ids, padres, equivalencias = cargar_ids_v4(unidades, consultas, tablas['03'])
     base, = sorted((datos / '01_base_calculo').glob('Anexo 1_Planilla de Recálculo_SEC.xlsx'))
     catalogo = json.loads(Path(__file__).with_name('anotaciones.json').read_text(encoding='utf-8'))
     if anotaciones:
         catalogo.extend(json.loads(anotaciones.read_text(encoding='utf-8')))
+    catalogo = [{**a, 'acción':'Conservar la carta y cotejar solo los formularios específicos de Enel'}
+                if a['archivo']=='Enel/DE10197-26.pdf' else a for a in catalogo]
     huellas = {(Path(a).parts[1].rsplit(' - ', 1)[-1], Path(a).name): l['SHA-256']
                for l in libros if l['grupo'].startswith('02_') for a in l['archivos']}
     if sum(huellas.get((r['oficio'], r['archivo_emitido'])) == r['sha256_emitido'] for r in tablas['08']) != 44:
@@ -132,19 +136,23 @@ def ejecutar(datos, destino, evidencia, ocr='eng', anotaciones=None, codigo=None
         b['ID consulta'] = ids.get(b['id_consulta'], '')
     reuc = next(iter(sorted(datos.glob('04_antecedentes_complementarios/Reporte_SEC_*.xlsx'))), None)
     empresas = cotejar_reuc(reuc, consultas, libros)
-    casos, comprobaciones = escribir_plantillas(destino / CONSOLIDADO, datos, libros, cotejos,
-                                                {q['DXQ']:q for q in maestro}, renglones, registros, ids,padres,catalogo)
+    por_dxq = {q['DXQ']:q for q in maestro}
+    casos, comprobaciones, filas_excel, rastreo, fuera_formato, formulas = escribir_consolidado(
+        destino/CONSOLIDADO,datos,libros,cotejos,por_dxq,renglones,registros,ids,padres,catalogo,enlaces_fuentes or {})
     gestion = preparar_gestion(unidades,consultas,maestro,registros,padres,ids,renglones,libros,puente,casos)
-    navegacion = escribir_gestion(destino / MAESTRO,gestion)
-    excel_reportes(destino / REPORTE, maestro, registros)
-    r = matriz(maestro, registros)
+    navegacion = escribir_gestion(destino/MAESTRO,gestion)
+    reportados = [rr for rr in registros if rr.get('DXQ') or rr.get('Candidatos DXQ')]
+    excel_reportes(destino/REPORTE, maestro, reportados)
+    r = matriz(maestro, reportados)
     s1, s2, casos_a3, respaldos = analizar(maestro, registros, puente)
-    escribir_sensibilidad(destino / SENSIBILIDAD, s1, s2, casos_a3, respaldos)
+    casos_a3 = [{'ID común':sorted(ids[d] for d in padres[a['DXQ']]),
+                 'ID consulta':ids[a['DXQ']], **a} for a in casos_a3]
+    escribir_sensibilidad(destino/SENSIBILIDAD, s1, s2, casos_a3, respaldos)
     t, _ = transiciones(maestro, leer_v1(referencia_v1))
-    ejemplos = validar(destino,gestion,casos,comprobaciones,ids,padres,puente,integridad,r)
-    comparacion = comparar_v2(referencia_v2,r,s1)
-    escribir_json(evidencia / 'diagnostico.json', {'maestro': maestro, 'registros': registros,
-                  'destinatarios': resumen['destinatarios']})
+    ejemplos = verificar(destino,gestion,casos,comprobaciones,ids,padres,puente,integridad,r,fuera_formato,rastreo,s1)
+    comparacion = abrir_referencia(referencia_v3, maestro)
+    escribir_json(evidencia/'diagnostico.json', {'maestro':maestro,'registros':reportados,
+                  'destinatarios':resumen['destinatarios']})
     if not codigo:
         codigo = subprocess.run(['git','rev-parse','HEAD'], capture_output=True, text=True).stdout.strip() or 'sin commit'
     fecha = datetime.now(ZoneInfo('America/Santiago')).isoformat(timespec='seconds')
@@ -156,7 +164,10 @@ def ejecutar(datos, destino, evidencia, ocr='eng', anotaciones=None, codigo=None
         'registros.json': registros, 'campos_originales_y_recibidos.json': campos, 'puente_calculo.csv': puente,
         'navegacion.json': {'maestro por ID':navegacion,'formularios por DXQ':casos,'ejemplos':ejemplos},
         'equivalencias.csv':equivalencias,'gestion_por_inconsistencia.json':gestion,
-        'cotejo_plantillas.csv':comprobaciones,'comparacion_V2.json':{'resumen':comparacion},
+        'cotejo_plantillas.csv':comprobaciones, 'comparacion_V3.csv':comparacion or [],
+        'rastreo_filas_recibidas.csv':rastreo, 'filas_consolidado.csv':filas_excel, 'fuera_de_formato.json':fuera_formato,
+        'formulas_traslado.json':formulas, 'exclusiones.json':{'archivos':resumen['excluidos']},
+        'comparacion_V2.json':{'resumen':comparar_v2(referencia_v2,r,s1)},
         'actuaciones_documentales.json': catalogo, 'documentos.json': documentos,
         'excepciones.json': [*resumen['excepciones'], *excepciones], 'transiciones_v1_v2.csv': t,
         'sensibilidad_A3.csv': casos_a3, 'REUC.csv': empresas, 'cotejo_extraordinarios.json': concordancia,
@@ -164,11 +175,11 @@ def ejecutar(datos, destino, evidencia, ocr='eng', anotaciones=None, codigo=None
         **{f'maestros_origen/{id_}.csv': tabla_ for id_, tabla_ in tablas.items()},
     }
     empaquetar(destino/PAQUETE_TECNICO, metadata, adjuntos)
-    contexto = {'gestion':gestion,'puentes':puente,'ids':ids,'reportes':r,'s1':s1,'navegacion':ejemplos,
+    contexto = {'gestion':gestion,'puente':puente,'reportes':r,'s1':s1,'ejemplos':ejemplos,
                 'base':huella(base),'paquete':huella(paquete),'commit':codigo,'fecha':fecha,
-                'inventario':resumen['archivos'],'integridad':integridad,'controles':comprobaciones,
-                'comparacion':comparacion,'enlaces':enlaces or {}}
-    escribir_informe_v3(destino,contexto,EXCEL,PAQUETE_TECNICO)
+                'integridad':integridad,'controles':comprobaciones,'rastreo':rastreo,'excepciones':fuera_formato,
+                'equivalencias':equivalencias,'comparacion':comparacion}
+    escribir_informe_v4(destino,contexto,(*EXCEL,PAQUETE_TECNICO),enlaces or {})
     return maestro, registros, r
 
 
@@ -181,10 +192,15 @@ def cli():
     p.add_argument('--anotaciones', type=Path)
     p.add_argument('--referencia-v1', type=Path)
     p.add_argument('--referencia-v2', type=Path)
+    p.add_argument('--referencia-v3', type=Path)
+    p.add_argument('--enlaces-fuentes', type=Path)
     p.add_argument('--codigo')
     args = p.parse_args()
     maestro, _, r = ejecutar(args.datos, args.salida, args.evidencia or args.salida/'evidencia',
-                             args.ocr, args.anotaciones, args.codigo, referencia_v1=args.referencia_v1, referencia_v2=args.referencia_v2)
+                             args.ocr,args.anotaciones,args.codigo,
+                             referencia_v1=args.referencia_v1,referencia_v2=args.referencia_v2,
+                             referencia_v3=args.referencia_v3,
+                             enlaces_fuentes=json.loads(args.enlaces_fuentes.read_text()) if args.enlaces_fuentes else None)
     print(f'{len(maestro)} consultas. {r[2][-1]}. Productos en {args.salida}')
 
 

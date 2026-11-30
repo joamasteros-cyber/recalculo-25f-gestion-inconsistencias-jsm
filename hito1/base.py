@@ -76,6 +76,7 @@ def verificar_puente(base, relaciones, consultas, unidades, renglones, libros, d
         paños = []
         motivo = 'Rol contextual, candidato o sin fila propia'
         comentarios = ('', '', '', '')
+        llaves_g3 = {}
         if fila:
             comentarios = tuple(fila[66:70])
         if not fila and ref:
@@ -123,9 +124,13 @@ def verificar_puente(base, relaciones, consultas, unidades, renglones, libros, d
                           else 'G1: diferencias de ficha; permanece como contexto')
             elif subtipo == 'G3':
                 dx, se, barra, pano, alimentador, comuna = json.loads(consultas[dxq]['clave_consulta_al_corte'])
-                confirmada = (all(identidad(v) == esperado for v, esperado in zip(
-                    (fila[20], fila[12], fila[18], fila[15]), (dx, se, barra, pano)))
-                    and normalizar(fila[17]) == normalizar(alimentador))
+                esperada = (dx, se, barra, pano, alimentador)
+                observada = tuple(identidad(fila[i]) for i in (20, 12, 18, 15, 17))
+                campos = ('Dx', 'S/E', 'Barra', 'Paño', 'Alimentador')
+                diferencias = [k for k,a,b in zip(campos, esperada, observada) if normalizar(a) != normalizar(b)]
+                llaves_g3 = {'ficha G3 emitida': esperada, 'ficha G3 cálculo': observada,
+                             'diferencias ficha G3': diferencias}
+                confirmada = not diferencias
                 motivo = ('G3: ficha completa acreditada; alcance de contexto' if confirmada
                           else 'G3: variante de ficha en reserva; contexto sin cotejo completo')
                 if (revisar_alias and not confirmada and ref == 'C25-0751' and normalizar(alimentador) == 'nancul'
@@ -137,7 +142,7 @@ def verificar_puente(base, relaciones, consultas, unidades, renglones, libros, d
                     motivo = 'G3: NANCUL/ANCUL; C25 y cuatro identificadores coinciden con la traza histórica'
         if confirmada:
             columnas[n][tipo].add(dxi)
-        resultado.append({**r, 'fila verificada': n if fila else '', 'materializado': confirmada,
+        resultado.append({**r, **llaves_g3, 'fila verificada': n if fila else '', 'materializado': confirmada,
                           'verificación': motivo, 'candidato cotejado': candidato_cotejado, 'Paños explícitos BR': paños, 'Comuna base': fila[54] if fila else '', 'BO': comentarios[0], 'BP': comentarios[1],
                           'BQ': comentarios[2], 'BR': comentarios[3],
                           'AI': fila[34] if fila else '', 'AJ': fila[35] if fila else '', 'AK': fila[36] if fila else ''})
