@@ -381,12 +381,23 @@ def extraer_ligera(motor, salida, ids):
             quitar(h,*comunes)
             if nombre!=BD:
                 quitar(h,'legacyDrawing')
+            elif h.find(S+'sheetPr') is not None:
+                h.find(S+'sheetPr').attrib.pop('filterMode',None)
             if nombre!=BD:
                 quitar(h,'dataValidations','conditionalFormatting')
             if h.find(S+'sheetViews') is not None:
                 for v in h.find(S+'sheetViews'):
                     if nombre==BD:
                         v.set('tabSelected','1')
+                        v.attrib.pop('topLeftCell',None)
+                        for selection in v.findall(S+'selection'):
+                            selection.set('activeCell','A5')
+                            selection.set('sqref','A5')
+                        pane=v.find(S+'pane')
+                        if pane is not None and pane.get('state')=='frozen':
+                            fila=int(Decimal(pane.get('ySplit','0')))+1
+                            col_=int(Decimal(pane.get('xSplit','0')))+1
+                            pane.set('topLeftCell',f'{letra(col_)}{fila}')
                     else:
                         v.attrib.pop('tabSelected',None)
             rangos=[]
@@ -429,6 +440,8 @@ def extraer_ligera(motor, salida, ids):
                         continue
                     if n>=14:
                         mover_fila(r,n-9)
+                        # El criterio del archivo fuente oculta casi todo el evento de trabajo.
+                        r.attrib.pop('hidden',None)
                     if n>=4:
                         for i,k in enumerate(('CO','AL','ME','SE','LD','C25'),48):
                             v=(IDS[i-48] if n==4 else (
@@ -489,6 +502,10 @@ def extraer_ligera(motor, salida, ids):
                 h.find(S+'dimension').set('ref',f'A1:{letra(cmax)}{nmax}')
             sheets[p]=h
             specs[nombre]={'fórmulas por columna':dict(cont),'errores almacenados':dict(errores),'tablas':list(ts)}
+            if nombre==BD:
+                specs[nombre]['filas de evento visibles al abrir']=sum(
+                    5<=int(r.get('r'))<=7660 and r.get('hidden')!='1' for r in h.find(S+'sheetData')
+                )
             tablas[hr]=bytes_xml(relaciones_h)
         parts=partes_ligera(m,sheets,tablas)
         # Conserva los runs y el texto original, y remapea solo las cadenas realmente usadas.
@@ -508,7 +525,8 @@ def extraer_ligera(motor, salida, ids):
         parts.update(tablas)
         with ZipFile(salida,'w',ZIP_DEFLATED,compresslevel=6) as z:
             for n,x in sorted(parts.items()):
-                z.writestr(n,x)
+                with z.open(n,'w') as destino_zip:
+                    destino_zip.write(x)
         return specs
 
 

@@ -64,6 +64,9 @@ def revisar_extraccion(motor,ref):
         assert len({e.get('id') for e in tc})==len(tc)==53
         assert tuple(e.get('name') for e in tc)[-6:]==IDS
         h=l.parse(l.hojas[BD])
+        visibles=sum(5<=int(r.get('r'))<=7660 and r.get('hidden')!='1' for r in h.find(S+'sheetData'))
+        assert visibles==7656
+        assert not t.find(S+'autoFilter').findall(S+'filterColumn')
         assert h.find(S+'dataValidations') is not None
         assert h.find(S+'legacyDrawing') is not None
         assert [e.get('ref') for e in l.parse('xl/comments2.xml').iter(S+'comment')]==['F6568','P6568']
@@ -90,7 +93,7 @@ def revisar_extraccion(motor,ref):
         wl.close()
         rapido=perf_counter()-inicio
         return {'originales cotejadas':7656,'celdas/estilos cotejados por coordenada de origen':celdas_formato,
-            'cobertura IDs':dict(columnas),'motor hojas':len(m.hojas),'ligera hojas':len(l.hojas),
+            'cobertura IDs':dict(columnas),'filas de evento visibles':visibles,'motor hojas':len(m.hojas),'ligera hojas':len(l.hojas),
             'motor partes':len(m.partes),'ligera partes':len(l.partes),'motor bytes':motor.stat().st_size,
             'ligera bytes':ref.stat().st_size,'motor segundos apertura metadatos Python':lento,
             'ligera segundos apertura íntegra Python':rapido,'segundos controles':perf_counter()-cronometro}

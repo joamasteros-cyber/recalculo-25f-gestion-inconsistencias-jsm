@@ -36,7 +36,7 @@ def controles(eq,pr):
         ('C04','Correspondencia',OK,f'{numero(filas)} correspondencias por posición acreditada, campos directos y multiplicidad.'),
         ('C05','Identificadores',OK,'C25 literales y únicos en 02A, IDs congelados con sus granularidades.'),
         ('C06','Cobertura',OK,'7.656 filas del 25-F en 02A y nueve de otros eventos preservadas en el motor.'),
-        ('C07','Libro ligero',OK,'A:AU original, seis columnas técnicas, sin hoja calculada Consolidado.'),
+        ('C07','Libro ligero',OK,'A:AU original, seis columnas técnicas, 7.656 filas visibles al abrir, sin hoja calculada Consolidado.'),
         ('C08','Fórmulas y dependencias',OK,'122.498 fórmulas originales de la hoja principal, dependencias internas y dos notas. Cotejo OOXML, alcance nativo cubierto por C09/C10.'),
         ('C09','Formatos y altas en Excel',PEND,'Tablas, filtros, estilos y validaciones cotejados. Falta comprobar la propagación al editar en Excel.'),
         ('C10','Autonomía y desempeño en Excel',PEND,'Inventario, integridad y lectura local medidos. Apertura, recálculo y guardado nativos pendientes.'),
@@ -79,7 +79,7 @@ def empaquetar(origen,final,ev,ensayos,code):
             out.writestr(n,a.read(n))
         conservar=('contrato.json','dependencias.json','grafo-dependencias.json','diccionario-campos.json',
                    'equivalencia.json','control-aceptacion.json','verificacion-navegacion.json','verificacion-navegacion.png',
-                   'preservacion-v5.json','inventario-fuentes-v6.json')
+                   'preservacion-v5.json','inventario-fuentes-v6.json','medicion-paquetes.json')
         for n in conservar:
             if (ev/n).exists():
                 out.write(ev/n,'V6/'+n)
@@ -95,6 +95,7 @@ def empaquetar(origen,final,ev,ensayos,code):
 def informe_equivalencia(eq,pr,ev,ctrl,prueba):
     r=pr['extracción']
     reduccion=(1-r['ligera bytes']/r['motor bytes'])*100
+    med=abrir_json(ev/'medicion-paquetes.json')
     p=[f"""# Hito 1 V6 · Equivalencia y exportación
 
 ## Valores almacenados y correspondencia
@@ -108,7 +109,7 @@ En Interrupciones coinciden 2.493 filas. En Suministradores coinciden 4.135 fila
 
 ## Libro autónomo
 
-El archivo pasa de **{numero(r['motor bytes'])} a {numero(r['ligera bytes'])} bytes**, una reducción de {reduccion:.1f}%. El motor tiene {r['motor hojas']} hojas y {r['motor partes']} partes OOXML. La copia ligera contiene {r['ligera hojas']} hojas y {r['ligera partes']} partes. El cotejo verificó {numero(r['celdas/estilos cotejados por coordenada de origen'])} posiciones del esquema original. Dos notas encadenadas acompañan a la fila C25-6577. Las fórmulas A y AR se trasladaron por la eliminación de las nueve filas históricas; AK conserva su relación matricial. AR mantuvo su resultado en las 7.656 posiciones en el control independiente de conteos. El análisis de relaciones detectó cero destinos OOXML o referencias de fórmulas rotas.
+El archivo pasa de **{numero(r['motor bytes'])} a {numero(r['ligera bytes'])} bytes**, una reducción de {reduccion:.1f}%. El motor tiene {r['motor hojas']} hojas y {r['motor partes']} partes OOXML. La copia ligera contiene {r['ligera hojas']} hojas y {r['ligera partes']} partes. El conteo de elementos de fórmula baja de {numero(med['motor']['fórmulas'])} a {numero(med['ligera']['fórmulas'])}. El cotejo verificó {numero(r['celdas/estilos cotejados por coordenada de origen'])} posiciones del esquema original. Se limpia el criterio de filtro guardado en el motor para presentar las 7.656 filas al abrir. Se conserva el autofiltro de la tabla. Dos notas encadenadas acompañan a la fila C25-6577. Las fórmulas A y AR se trasladaron por la eliminación de las nueve filas históricas; AK conserva su relación matricial. AR mantuvo su resultado en las 7.656 posiciones en el control independiente de conteos. El análisis de relaciones detectó cero destinos OOXML o referencias de fórmulas rotas.
 
 En BD Consolidado quedan 16 fórmulas por fila más J1 y AJ1. BD Interrupciones conserva P; Interrupciones materializa documento, episodio y fuerza mayor; BDIT conserva Empresas, Subestaciones, Barras y Paños; Puntos materializa su catálogo. Los diccionarios LD/LT conservan las coordenadas de consulta. En BD Suministradores permanecen A/K/L/N, con M/O reservados al motor. Los campos F:I del catálogo Diccionarios conservan los valores para resolver K/L. El grafo técnico y el inventario de fórmulas documentan estas rutas.
 
@@ -172,7 +173,7 @@ El ID común permite localizar la misma inconsistencia en los tres libros. El DX
 
 ## Controles de aceptación
 
-Se ejecutaron 31 pruebas de regresión del repositorio con los datos reales, además de los ensayos de integración que figuran en el ZIP técnico. La inspección por celdas y la vista estática quedan documentadas. La versión publicada está lista para revisión independiente. La aceptación del recálculo y la validación operativa en Excel requieren pruebas nativas.
+Se ejecutaron 31 pruebas de regresión del repositorio con los datos reales, además de los ensayos de integración que figuran en el ZIP técnico. La inspección por celdas y la vista estática quedan documentadas. Un caso originalmente omitido puede presentar asociación en los formularios y el maestro, con su destino todavía sin fila propia. La versión publicada está lista para revisión independiente. La aceptación del recálculo y la validación operativa en Excel requieren pruebas nativas.
 
 {tabla(('Control','Criterio','Resultado','Evidencia'),ctrl)}
 
