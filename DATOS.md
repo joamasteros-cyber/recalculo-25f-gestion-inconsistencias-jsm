@@ -47,6 +47,10 @@ Las nuevas respuestas se incorporarán al directorio operativo de respuestas en 
 
 ## Antecedentes complementarios
 
+El inventario de emisión del Hito 1 se importa desde `datos/04_antecedentes_complementarios/auditoria-universo-formularios/01 Unidades inconsistentes.zip`. Su guía y sus controles definen los 2.227 DXI, 2.378 DXQ y 3.007 DXR. El paquete conserva las relaciones con el cálculo, los candidatos y las reservas. [Paquete de auditoría](https://drive.google.com/file/d/11r5R2zeDRaLcR9ZXSJ6lyRvmblPzdCVo/view)
+
+La carpeta `informacion-construcion-formularios` contiene el dictamen metodológico y los respaldos de exploración. El puente previo sirve para cotejar evidencia histórica. Los identificadores se importan exclusivamente desde el paquete auditado. [Respaldos de construcción](https://drive.google.com/drive/folders/1MB6SQ5i6c1q4w704jwbT5HRIrbitIXaR)
+
 [`Reporte_SEC_20261127_144117.xlsx`](datos/04_antecedentes_complementarios/Reporte_SEC_20261127_144117.xlsx) contiene una hoja visible llamada `Datos REUC`. Se aportó como posible apoyo para homologar nombres de fantasía y denominaciones de empresas. Su cobertura y sus relaciones con las demás fuentes deben validarse durante la exploración.
 
 ## Archivos grandes

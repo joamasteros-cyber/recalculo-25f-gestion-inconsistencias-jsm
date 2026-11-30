@@ -1,0 +1,369 @@
+[
+  {
+    "archivo": "Codiner/DE10125-26.pdf",
+    "pagina": 2,
+    "consulta": "Paño 7746, barra Licanco",
+    "consultas": [
+      "DXQ-8abda8c4-12b7-58fb-b151-44dc2a402f05"
+    ],
+    "cita": "Tabla 1. Detalles interrupción de suministro 25-02-2026 sub-alimentador Frontel-Licanco de CODINER S.A.",
+    "alerta": "Tabla de subalimentador; año de título y celdas divergen",
+    "clase": "Insuficiente",
+    "ramas": [
+      "RE"
+    ],
+    "acción": "Conciliar titularidad, año, pérdida y energía declaradas; obtener STZ y Cpph",
+    "responsable": "Revisión documental H1",
+    "registro": {
+      "tipo": "RE",
+      "brechas": [
+        "Cpph",
+        "Segmento de transmisión zonal"
+      ],
+      "valores": {
+        "Alimentador": "FRONTEL - LICANCO",
+        "Pérdida declarada MW": "0,000319",
+        "Desconexión": "25-02-2025 15:16",
+        "Tr horas": "6,95",
+        "Normalización": "25-02-2025 22:13",
+        "Comuna": "TEMUCO",
+        "Energía 3-12 declarada MWh": "0,08",
+        "Clientes": "406"
+      }
+    },
+    "sha256": "7bc967e12dea8c80117e1dba9daa6e9dbfae0d46f92b7df04993f6eec0521b1a"
+  },
+  {
+    "archivo": "Mataquito/ADM N°06726.pdf",
+    "pagina": 1,
+    "consultas": [
+      "DXQ-5002a9dd-58e6-581b-98f8-8327e80f425f",
+      "DXQ-7d3731d6-3e29-59b5-a596-b6f6c86e0556"
+    ],
+    "cita": "Se rectifica la hora de normalización a las 03:15 aprox. del 26 de febrero de 2025",
+    "dato": "17:11 del 25 corresponde a recuperación parcial de Carrizal Bajo; grupo de 175 kW. La carta declara que reemplaza entregas anteriores.",
+    "alerta": "Rectificación con recuperación parcial",
+    "clase": "Manual",
+    "ramas": [
+      "RE"
+    ],
+    "acción": "Cotejar hojas de CASTILLA E1 con Huasco y Copiapó y separar el alcance parcial",
+    "responsable": "Revisión documental H1",
+    "sha256": "00609d7a519c1e2d6be343f3691f682c597679245ba0c3af8f058dcd20b3aec5"
+  },
+  {
+    "archivo": "EEPA/DE10174-26.pdf",
+    "pagina": 1,
+    "consultas": [
+      "DXQ-f8a53588-ae2e-5157-95b1-82a1aac514cd",
+      "DXQ-34d84716-ade7-5479-a987-9c86a7ce1706"
+    ],
+    "cita": "Se adjunta un archivo en formato .zip que contiene los antecedentes complementarios",
+    "dato": "La carta no discrimina paños. Los paños 30398 y 30400 se consultaron en barra 3465.",
+    "alerta": "Entrega EEPA pendiente de conciliar por paño",
+    "acción": "Conciliar los paños consultados con el Excel recibido; la remisión no acredita alcance individual",
+    "responsable": "Revisión documental H1",
+    "sha256": "1fc780c0b2976d8312c64075560ab73738a01da973fd590cea7b8d7027c7a3d0"
+  },
+  {
+    "archivo": "Luzlinares/DE10201-26.pdf",
+    "pagina": 1,
+    "consultas": [
+      "DXQ-bc8316e8-8710-5b11-8c57-fba577a3b9dd"
+    ],
+    "cita": "Nuestro Subalimentador San Javier - Nirivilo aguas abajo del Alimentador primario Santa Olga",
+    "dato": "Barra 622; paño 17222; la carta diferencia consumos propios de la titularidad del primario sin discriminar ramas.",
+    "alerta": "Atribución de subalimentador aguas abajo",
+    "clase": "Manual",
+    "acción": "Conciliar consumos propios con el anexo y el paño primario",
+    "responsable": "Revisión documental H1",
+    "sha256": "b3f6c694efe8b87c35b21c6d53fe1c63841f540f29a94ca87a223fa9a54370e8"
+  },
+  {
+    "archivo": "Luzlinares/DE10201-26.pdf",
+    "pagina": 1,
+    "consultas": [
+      "DXQ-f480440c-cdb9-5739-993f-25bd21793d62"
+    ],
+    "cita": "No se registraron consumos regulados ni clientes libres afectados imputables a dicha barra y paño",
+    "dato": "Barra 1090; paño 30819; se alegan transferencias.",
+    "alerta": "Transferencias documentadas fuera de selector",
+    "clase": "Manual",
+    "ramas": [
+      "RE",
+      "LD"
+    ],
+    "acción": "Validar atribución de la transferencia y evitar doble contabilización",
+    "responsable": "Revisión documental H1",
+    "sha256": "b3f6c694efe8b87c35b21c6d53fe1c63841f540f29a94ca87a223fa9a54370e8"
+  },
+  {
+    "archivo": "Enel/DE10197-26.pdf",
+    "pagina": 2,
+    "consultas": [],
+    "cita": "De los 69 paños indicados ... Los 22 paños restantes ya habían sido informados",
+    "dato": "La carta refiere a V3 y acompaña V4. Los 22 de la carta no constituyen 22 DXQ acreditados.",
+    "alerta": "Cifra de paños de carta pendiente de conciliación individual",
+    "acción": "Contrastar V3, V4, respuesta A1 y universo oficial",
+    "responsable": "Revisión documental H1",
+    "sha256": "a2dbdb30dab4cd0ab22c7184f7a2007b80b42812d31687fb1fc69fadaa762337"
+  },
+  {
+    "archivo": "EEC/DE10194-26.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "Contiene la información de sus clientes, cuyos suministros son abastecidos desde instalaciones de Enel Distribución",
+    "alerta": "EEC Colina fuera del denominador",
+    "acción": "Conciliar el expediente extraordinario antes de incorporar",
+    "responsable": "Revisión documental H1",
+    "sha256": "b464c2e50f55b7c6f139c4c1169c6dc9407219efdb36fd5b5a6c4d1c6d19787d"
+  },
+  {
+    "archivo": "CEC/DE10123-26.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "Se adjuntan las planillas",
+    "dato": "Remisión de tres Excel; sin pronunciamiento individual en la carta.",
+    "alerta": "Carta de remisión",
+    "acción": "Cotejar Excel por alcance",
+    "responsable": "Revisión documental H1",
+    "revisión": "Visual verificada",
+    "sha256": "d129eece1331d03f66dca74b05e13392ef777557f2ac1f907faebc80a1ad4644"
+  },
+  {
+    "archivo": "Chilquinta/DE10193-26.pdf",
+    "pagina": 6,
+    "consultas": [],
+    "cita": "Acepta",
+    "dato": "Página de certificado de firma.",
+    "alerta": "Firma, sin respuesta técnica adicional",
+    "acción": "Conservar como respaldo",
+    "responsable": "Revisión documental H1",
+    "revisión": "Visual verificada",
+    "sha256": "068d3028138c362e00b5e123799036fb2af0a25f0444d1f305c1951876bd3a4e"
+  },
+  {
+    "archivo": "Chilquinta/DE10193-26.pdf",
+    "pagina": 4,
+    "consultas": [],
+    "cita": "Los registros observados corresponden a la recuperación efectiva de los consumos del primer evento",
+    "dato": "La carta distingue eventos; Quintay se trata aparte por desfase de segundos.",
+    "alerta": "Episodios múltiples documentados",
+    "acción": "Conciliar subestación, pausa y horarios de cada episodio con Consultas",
+    "responsable": "Revisión documental H1",
+    "sha256": "068d3028138c362e00b5e123799036fb2af0a25f0444d1f305c1951876bd3a4e"
+  },
+  {
+    "archivo": "Chilquinta/DE10193-26.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "Se complementan en el formato establecido los consumos afectados",
+    "dato": "Maitenes y Villa Dulce se indican como complementados; Santo Domingo se declara sin abastecimiento al momento del evento.",
+    "alerta": "Diferencia de cobertura y afectación",
+    "acción": "Cotejar comuna y alcance con los datos del anexo",
+    "responsable": "Revisión documental H1",
+    "sha256": "068d3028138c362e00b5e123799036fb2af0a25f0444d1f305c1951876bd3a4e"
+  },
+  {
+    "archivo": "INFORME SE PAILLACO.pdf",
+    "pagina": 3,
+    "consultas": [],
+    "cita": "Fecha / Hora Estimada Retorno",
+    "dato": "25-02-2025 23:35. El cuerpo nombra Los Lagos a pesar del nombre del archivo.",
+    "alerta": "Nombre de archivo y subestación discrepantes",
+    "acción": "Identificar instalación en el documento y conciliar con Los Lagos",
+    "responsable": "Revisión documental H1",
+    "revisión": "Visual verificada",
+    "sha256": "abc9bd7a895ac2a5fbbaca806d7faea987265156087a8de2d993e6f092b522a6"
+  },
+  {
+    "archivo": "INFORME SE LOS LAGOS.pdf",
+    "pagina": 3,
+    "consultas": [],
+    "cita": "25-02-2025 23:37",
+    "dato": "El cuerpo nombra Paillaco; la hora no coincide con la mención de 23:35 del texto de la página 1.",
+    "alerta": "Nombre de archivo y hora discrepantes",
+    "acción": "Revisar página 1 y expediente de Paillaco",
+    "responsable": "Revisión documental H1",
+    "revisión": "Visual verificada",
+    "sha256": "b19552327e3c5c3443246891c9156b3d6075b6b253897d2d9cea11c8770dfd33"
+  },
+  {
+    "archivo": "Paillaco Ltda 25-02-2025.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "Martes 20 de agosto 2024",
+    "dato": "Figura una fecha de comunicación de 2024 junto a tablas de las dos instalaciones.",
+    "alerta": "Fecha documental requiere conciliación",
+    "acción": "Separar antecedentes operativos y consultas emitidas",
+    "responsable": "Revisión documental H1",
+    "sha256": "6af2c315ec40a929df9200994ba69e3d081f089a27a82e729e9d6a68f8230501"
+  },
+  {
+    "archivo": "Cooprel/DE10182-26.pdf",
+    "pagina": 1,
+    "consultas": [
+      "DXQ-c77d4e9c-56ca-50a7-b00b-b5017b357926",
+      "DXQ-34276f8e-de3f-5f7f-ab91-17dad7159e0c",
+      "DXQ-5ba0140e-9c86-5ff8-a5e3-709f173c8c96",
+      "DXQ-85251ea3-60ac-58e1-9943-36092f9846e5",
+      "DXQ-ef2d540b-cc7c-55a8-893e-3363c5f42ab2"
+    ],
+    "cita": "Para los cinco registros, COOPREL informa como mecanismo de recuperación",
+    "dato": "Recuperación con disponibilidad para Contra Coronel y Los Tambores.",
+    "alerta": "Respaldo común sobre cinco registros",
+    "acción": "Cotejar disponibilidad por registro, sin adjudicar técnicamente",
+    "responsable": "Revisión documental H1",
+    "sha256": "9ce2116161f5be9a6ae5fec6b45f7772eb3556592b6b34a8d262db38ca5e3fa2"
+  },
+  {
+    "archivo": "Coopersol/DE10053-26.pdf",
+    "pagina": 1,
+    "consultas": [
+      "DXQ-d4a4463b-42e5-5ce6-8e1e-6d6cb7067bd2",
+      "DXQ-a77b87cd-c330-5025-a200-c0df787176b8"
+    ],
+    "cita": "Ambos alimentadores se extienden por la comuna de Putre",
+    "dato": "Paños 21280 y 21281; declaración de 15:19 a 15:49 local y 18:19 a 18:49 UTC.",
+    "alerta": "Respaldo horario y comunal con múltiples procedencias",
+    "acción": "Separar cobertura habitual de afectación y zona horaria",
+    "responsable": "Revisión documental H1",
+    "sha256": "b2655884abc7ad7e7b6cc580de1da59f55536f85cc2ed18f4662fda64f98935b"
+  },
+  {
+    "archivo": "Luzparral/DE10202-26.pdf",
+    "pagina": 1,
+    "consultas": [
+      "DXQ-a08e56d9-9d7c-5f28-ab7d-48526aa9f763",
+      "DXQ-db599918-ef0d-5173-9d20-da78318cded2"
+    ],
+    "cita": "Afectación efectiva en tres comunas",
+    "dato": "La carta distingue San Carlos (30697) y Ñiquén (30698) y trata cobertura histórica y alcance del evento.",
+    "alerta": "Ratificación de afectación en carta",
+    "acción": "Cotejar cobertura habitual con la afectación ratificada",
+    "responsable": "Revisión documental H1",
+    "clase": "Manual",
+    "sha256": "a2f16867baa6da514f6bec2a7f2e1b0abb2966a4dcc83635ee1ca608d4fa8227"
+  },
+  {
+    "archivo": "Mataquito/2026.11.20 Recibido Mataquito.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "",
+    "dato": "Envío previo de información. La carta de 23 de noviembre declara reemplazo.",
+    "alerta": "Carta de remisión o procedencia complementaria",
+    "acción": "Conservar sin multiplicar pronunciamientos",
+    "responsable": "Revisión documental H1",
+    "sha256": "466947f854b62c83f7fc20862313c670ce2129720a9c65180780b4b7ae1f43d9"
+  },
+  {
+    "archivo": "CGE/DE10205-26.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "",
+    "dato": "Remite anexos como respuesta a las consultas.",
+    "alerta": "Carta de remisión o procedencia complementaria",
+    "acción": "Conservar sin multiplicar pronunciamientos",
+    "responsable": "Revisión documental H1",
+    "sha256": "6fa15f7ebdfc9de4a1e97cab8984f262caaad38376571241b1dc824d649c980f"
+  },
+  {
+    "archivo": "Copelec/DE10184-26.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "",
+    "dato": "Identifica dos anexos, Alimentadores y Comunas.",
+    "alerta": "Carta de remisión o procedencia complementaria",
+    "acción": "Conservar sin multiplicar pronunciamientos",
+    "responsable": "Revisión documental H1",
+    "sha256": "7fa450b1ff9589b4b841ec4eaefb0d52a34f241b47f48e0eedb89f07b832eacf"
+  },
+  {
+    "archivo": "Luzosorno/DE10210-26.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "",
+    "dato": "Dice adjuntar la totalidad de archivos solicitados.",
+    "alerta": "Carta de remisión o procedencia complementaria",
+    "acción": "Conservar sin multiplicar pronunciamientos",
+    "responsable": "Revisión documental H1",
+    "sha256": "a301f5c3dfa3b5a1da8d40c5aeb11bb287981a0e1ea609cc265ed4cf147516c1"
+  },
+  {
+    "archivo": "Coelcha/DE10192-26.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "",
+    "dato": "Indica un ZIP con anexos.",
+    "alerta": "Carta de remisión o procedencia complementaria",
+    "acción": "Conservar sin multiplicar pronunciamientos",
+    "responsable": "Revisión documental H1",
+    "sha256": "a9db8f3b75d2a450206ded2dbb855494a51ae2e563c00821940e5d90217c17f6"
+  },
+  {
+    "archivo": "Frontel/DE10206-26.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "",
+    "dato": "Dice adjuntar la totalidad de archivos solicitados.",
+    "alerta": "Carta de remisión o procedencia complementaria",
+    "acción": "Conservar sin multiplicar pronunciamientos",
+    "responsable": "Revisión documental H1",
+    "sha256": "b7345bd6c24515b7b68c385bc9c8d8b16119f3d2bc365ff84b99d3b8d0ede989"
+  },
+  {
+    "archivo": "Saesa/DE10208-26.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "",
+    "dato": "Dice adjuntar la totalidad de archivos solicitados.",
+    "alerta": "Carta de remisión o procedencia complementaria",
+    "acción": "Conservar sin multiplicar pronunciamientos",
+    "responsable": "Revisión documental H1",
+    "sha256": "e960c479e7d9750d653381c20e2b979459d875d9a0be001d03f3c0ec4613dea3"
+  },
+  {
+    "archivo": "Emelca/DE10224-26.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "",
+    "dato": "Declara el envío de una planilla Excel.",
+    "alerta": "Carta de remisión o procedencia complementaria",
+    "acción": "Conservar sin multiplicar pronunciamientos",
+    "responsable": "Revisión documental H1",
+    "sha256": "f5d6ed192cb73975557664176627e4e5a6bb027d78524e6a69e5d69a66239e6b"
+  },
+  {
+    "archivo": "Coopersol/2026.11.20 Recibido Coopersol.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "",
+    "dato": "Canal complementario. Repite la declaración de Putre y el horario local/UTC del oficio.",
+    "alerta": "Carta de remisión o procedencia complementaria",
+    "acción": "Conservar sin multiplicar pronunciamientos",
+    "responsable": "Revisión documental H1",
+    "sha256": "f738620141d569e6ced9201f5f624f4865ef3cf70a004a0886fa91d7fa5849aa"
+  },
+  {
+    "archivo": "Luzparral/DE10199-26.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "",
+    "dato": "Remite el mismo anexo y ratificación por paños que la otra carta; huella distinta.",
+    "alerta": "Carta de remisión o procedencia complementaria",
+    "acción": "Conservar sin multiplicar pronunciamientos",
+    "responsable": "Revisión documental H1",
+    "sha256": "be04512170e38f4d7e38263b9fbdea0cfa08e276e10e7c1617a5a4b2bffb296d"
+  },
+  {
+    "archivo": "Luzlinares/DE10200-26.pdf",
+    "pagina": 1,
+    "consultas": [],
+    "cita": "",
+    "dato": "El contenido de la página reproduce las precisiones de DE10201-26; se conserva la procedencia distinta.",
+    "alerta": "Carta de remisión o procedencia complementaria",
+    "acción": "Conservar sin multiplicar pronunciamientos",
+    "responsable": "Revisión documental H1",
+    "sha256": "dcad1dbfa323f73b10d3c915cf34d899dd28c9e6a6ff08e035d3b2ae8d447986"
+  }
+]

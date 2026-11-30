@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Actualizado el 27 de noviembre de 2026. El proyecto se encuentra en la fase de inicialización documental y operativa.
+Actualizado el 30 de noviembre de 2026. El diagnóstico del Hito 1 está en revisión de productos.
 
 ## Objetivo vigente y criterio de éxito
 
@@ -24,6 +24,12 @@ La versión disponible contiene resultados e inconsistencias de referencia. La v
 - La prueba previa con datos sintéticos verificó la descarga íntegra de un Excel a Python y la publicación de un Excel de resultados en una carpeta de prueba.
 - Inventario verificado frente a `desarrollo` en GitHub. Coinciden las rutas de 46 carpetas y las rutas y tamaños de 159 archivos. La comparación cubrió metadatos. [Inventario comparado](DATOS.md#inventario-comparado)
 - Las iteraciones ordinarias utilizan los antecedentes de Drive y publican allí los entregables afectados. Al consolidar una versión, las transferencias de entradas y salidas y las verificaciones por hash se registran en el manifiesto correspondiente. [Protocolo](AGENTS.md#consolidación-de-versiones)
+
+## Hito 1 · Diagnóstico de respuestas
+
+El motor usa la emisión congelada del paquete auditado y el corte operativo de archivos recibidos en Drive. Los resultados de trabajo identifican pendientes de evidencia, suficiencia y curso de revisión por consulta. Los criterios de diagnóstico y los seis indicadores se documentan en el informe de ejecución. [Resultados de desarrollo en Drive](https://drive.google.com/drive/folders/103ImIYiBVGhmxXtwAS2HUzCPfizWyUZY)
+
+La evaluación técnica de respaldos y la aplicación y verificación del recálculo siguen pendientes para H2 y H3.
 
 ## Hoja de ruta preliminar
 

@@ -33,10 +33,23 @@ La trazabilidad deberá vincular la inconsistencia y el comentario originales co
 
 ## Repositorio y forma de trabajo
 
-- Google Drive será la fuente operativa vigente para la exploración y el procesamiento de antecedentes y el almacenamiento de entregables. `datos/` conserva el inventario inicial en GitHub mientras se confirma la carpeta definitiva y se autoriza el almacenamiento de información corporativa. [Fuentes e inventario](DATOS.md)
-- GitHub versiona el código, las pruebas, la documentación, las reglas, las decisiones y los manifiestos. La exploración, el diseño y la aprobación de reglas se realizan de forma iterativa con el usuario. Codex publica los cambios incrementales de código y documentación en `desarrollo` y actualiza en Drive los entregables afectados cuando esté habilitada la carpeta.
+- Google Drive es la fuente operativa de antecedentes y entregables. `datos/` conserva el inventario inicial versionado en GitHub. [Fuentes e inventario](DATOS.md)
+- GitHub versiona el código, las pruebas, la documentación, las reglas, las decisiones y los manifiestos. La exploración, el diseño y la aprobación de reglas se realizan de forma iterativa con el usuario. Codex publica los cambios incrementales de código y documentación en `desarrollo` y actualiza los entregables afectados en la carpeta operativa de Drive.
 - Cuando el usuario solicita cerrar una versión, un manifiesto vincula el código y las reglas con los antecedentes y entregables verificados. Un único pull request desde `desarrollo` lleva la versión a revisión hacia `main`. [Protocolo](AGENTS.md#consolidación-de-versiones)
 - Los principios, las decisiones y el avance se registran en [REGLAS.md](REGLAS.md), [DECISIONES.md](DECISIONES.md) y [ESTADO.md](ESTADO.md).
+
+## Hito 1 · Respuestas de distribuidoras
+
+La aplicación local inventaría los antecedentes, incorpora los maestros auditados, compara la emisión con la recepción y genera tres Excel y un informe. En una copia de la base agrega los identificadores con enlace verificado. El diagnóstico distingue la recepción, la consolidación informática y el potencial de resolución técnica. La continuidad de los análisis y el recálculo se abordan en los hitos posteriores.
+
+```bash
+python -m pip install -r requirements-hito1.txt
+python -m hito1.ejecutar --datos /ruta/datos --salida /ruta/salida
+python -m streamlit run hito1/interfaz.py
+python -m unittest discover -s tests -v
+```
+
+Usar una copia local autorizada del árbol operativo y seleccionar un destino independiente. Mantener el ZIP de auditoría y los nombres de las cuatro carpetas de fuentes. La interfaz incluye filtros por Distribuidora y Eje, el detalle de resultados y descarga. Para sumar pronunciamientos documentales comprobados sin cambiar código, pasar `--anotaciones ruta.json` o indicar ese archivo en la interfaz. Usar la estructura de `hito1/anotaciones.json` con página, cita, alcance, decisión, responsable y SHA-256. Tesseract es opcional para páginas escaneadas. Se puede elegir un idioma instalado con `--ocr` o deshabilitarlo con `--ocr ""`.
 
 ## Alcance actual
 
