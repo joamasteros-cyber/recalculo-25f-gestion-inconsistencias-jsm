@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Actualizado el 30 de noviembre de 2026. Los productos del diagnóstico Hito 1 V2 están publicados para revisión.
+Actualizado el 30 de noviembre de 2026. Los productos del Hito 1 V3 están publicados para revisión.
 
 ## Objetivo vigente y criterio de éxito
 
@@ -12,7 +12,7 @@ Cada versión podrá regenerarse al recibir nuevas respuestas, aprobar nuevas re
 
 | Componente | Estado actual | Pendientes principales |
 | --- | --- | --- |
-| A. Recepción y consolidación | Inventario y diagnóstico V2 ejecutados y verificados. | Explorar formularios y respuestas. Validar universos, ejes, relaciones, completitud y vigencia de las entregas. |
+| A. Recepción y consolidación | Inventario, diagnóstico y libros operativos V3 verificados. | Explorar formularios y respuestas. Validar universos, ejes, relaciones, completitud y vigencia de las entregas. |
 | B. Evaluación, tratamiento y cierre | Principios generales registrados. Reglas por eje, tratamientos y recálculo pendientes. | Acordar reglas y planillas de evaluación, incorporar la versión completa del libro y definir cómo aplicar y verificar el recálculo y los cierres. |
 | C. Reportería | Seis reportes ejecutivos en Excel y Streamlit. | Definir indicadores y denominadores. Cubrir la recepción, la calidad, el avance del tratamiento automático y manual, la incorporación efectiva y el cierre verificado. |
 
@@ -42,6 +42,8 @@ El manifiesto V2 vincula las reglas, el commit ejecutado y los siete productos v
 ## Hito 1 V3 · Usabilidad y gestión
 
 La V3 introduce identificadores operativos cortos y un maestro por inconsistencia. Los reportes y la sensibilidad se cotejan con V2. La aplicación de correcciones y la auditoría de cierre corresponden a los próximos hitos. [Diseño](docs/libros_operativos_v3.md)
+
+El maestro reúne 2.145 inconsistencias con cero cierres verificados. Se confirmó la integridad de los siete productos descargados de Drive. [Productos V3 en Drive](https://drive.google.com/drive/folders/1VcObCKBi0rEPhftPlhF7RehrTDYf47Xk) · [Informe V3](https://drive.google.com/file/d/1V7hMEmS2d3BNn3-xi5jjumODQY9PYzdU/view) · [Manifiesto V3](manifiestos/hito1-v3-2026-11-30.json)
 
 ## Hoja de ruta preliminar
 
