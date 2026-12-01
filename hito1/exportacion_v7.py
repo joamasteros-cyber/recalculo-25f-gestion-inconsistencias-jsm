@@ -21,7 +21,7 @@ PLAN='H1-25F-PLAN-2'
 
 
 def contrato_v7(motor,ref,canon,esquema=VERSION):
-    if esquema not in (VERSION,'H1-25F-V8'):
+    if esquema not in (VERSION,'H1-25F-V8','H1-25F-V8.1'):
         raise ValueError('Esquema canónico no reconocido')
     return {'esquema':esquema,'motor_sha256':archivo_sha(motor),'ligera_sha256':archivo_sha(ref),
             'canon_sha256':archivo_sha(canon),'filas':{c25(n):n for n in range(14,7670)},'primera_alta':7670}
@@ -71,7 +71,7 @@ def resultado_bloqueado(motivo, esquema=VERSION):
 
 def preflight(motor,ref,candidata,canon_path,contrato,plan):
     esquema=contrato.get('esquema')
-    if esquema not in (VERSION,'H1-25F-V8') or contrato!=contrato_v7(motor,ref,canon_path,esquema):
+    if esquema not in (VERSION,'H1-25F-V8','H1-25F-V8.1') or contrato!=contrato_v7(motor,ref,canon_path,esquema):
         return resultado_bloqueado('Versión, huella o mapa de referencia incompatibles', esquema or VERSION)
     canon=abrir_json(canon_path)
     validar(canon,esquema)

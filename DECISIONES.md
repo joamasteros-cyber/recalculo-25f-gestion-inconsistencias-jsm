@@ -1,5 +1,10 @@
 # Registro de decisiones
 
+## Hito 1 V8.1 · Condición para revisión
+
+El encargo V8.1 conserva los resultados acreditados del corte real y resuelve los seis hallazgos de auditoría. Una reserva de contenido y una reserva exclusiva de destino tienen tratamientos distintos. Se preparan propuestas trazables y separadas de la aplicación de correcciones. La aprobación del cierre queda a cargo del usuario. [Reglas V8.1](docs/reglas_negocio/reglas_v8_1.md) · [Manifiesto V8.1](manifiestos/hito1-v8-1.json)
+
+
 ## Hito 1 V8 · Diagnóstico antes de la aplicación
 
 El encargo del 1 de diciembre de 2026 actualiza el alcance de V7. Hito 1 cierra la interpretación, la clasificación, las correspondencias acreditadas y las tareas sustentadas de diagnóstico. Una reserva de ingeniería puede permanecer para revisión. La aplicación real, la campaña de exportación, el recálculo y la verificación del cierre pasan a Hito 2. La candidatura queda sujeta a auditoría independiente y aprobación expresa. [Reglas V8](docs/reglas_negocio/reglas_v8.md) · [Manifiesto V8](manifiestos/hito1-v8.json)

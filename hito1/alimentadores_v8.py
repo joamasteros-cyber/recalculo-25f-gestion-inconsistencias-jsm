@@ -3,6 +3,7 @@ from collections import defaultdict
 from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 import re
 
+from .alcance_al_v81 import contradicciones, destinos_parciales
 from .comunas_v5 import norm_comuna
 from .diagnostico import normalizar
 from .mecanismos_v5 import al_segundo
@@ -107,9 +108,12 @@ def clausula_por_pano(texto,p):
     return None
 
 
-def alimentadores(t,palos):
+def alimentadores(t,palos,proyeccion=None):
     base,barra=localizar_base(t)
     qplan=[]
+    candidatos_parciales=[]
+    reservas_narrativas=[]
+    evento=min((d for r in t.bd.values() if (d:=al_segundo(r.get('U')))), default=None)
     ramos=[]
     ratifica=[]
     cipreses=[]
@@ -160,6 +164,11 @@ def alimentadores(t,palos):
             and not real_ld and not q['Alertas']
             and all(clausula_por_pano(t.bd[c].get('AP'),llave[1]) for c in c_re)
         ):
+            divergencias=contradicciones(ajustadas,llave[1],False,evento)
+            if divergencias:
+                motivo=' '.join(dict.fromkeys(x['motivo'] for x in divergencias))
+                reservas_narrativas.append(t.reservar_contenido(q,'AL-V8.1-02',motivo,loc,divergencias))
+                continue
             motivo='Ratificar consumos existentes en todos los alcances aplicables. Preparar retiro de la observación específica del paño, sin alta.'
             qplan.append(t.registrar(q,'AL-V8-01',motivo,loc,c_re,AUTO,BORRADOR,
                 {'paño':str(llave[1]),'episodios':sorted({str(t.bd[c]['C']) for c in c_re}),
@@ -187,12 +196,18 @@ def alimentadores(t,palos):
             discordante=[r for r in filas_marcadas if identidad(r)[0]==llave[0] and identidad(r)[2]==llave[2]
                         and identidad(r)[1]!=llave[1] and destino_nombre(literal(r,3))==objetivo]
             if not discordante:
-                motivo=f"Acreditar inexistencia en RE y LD del paño {llave[1]}. Preparar cierre parcial y conservar los alcances independientes pendientes."
-                qplan.append(t.registrar(q,'AL-V8-02',motivo,loc,clase=AUTO,preparación=BORRADOR,
-                    alcance={'paño':str(llave[1]),'barra':str(llave[0]),'efecto':'Cierre metodológico parcial','altas':0,
-                             'alerta V7':AMBITO}))
-                q['Alertas']=[a for a in q['Alertas'] if a!=AMBITO]
-                t.tarea(q,motivo)
+                # Cotejar todas las filas con esta identidad, incluidas las filas auxiliares
+                # cuyo selector ya fue contrastado. Las de otro paño conservan su alcance.
+                relacionadas=list({localizador(r):r for r in [*ajustadas,*por_pano[llave]]}.values())
+                for r in relacionadas:
+                    t.fuentes.confirmar(r)
+                divergencias=contradicciones(relacionadas,llave[1],True,evento)
+                if divergencias:
+                    motivo=' '.join(dict.fromkeys(x['motivo'] for x in divergencias))
+                    reservas_narrativas.append(t.reservar_contenido(q,'AL-V8.1-03',motivo,
+                        [x['fuente'] for x in divergencias],divergencias))
+                    continue
+                candidatos_parciales.append((q,str(llave[1]),loc))
                 continue
         if all(ramas.values()) and not candidat and all(not amplitud(r) and re.fullmatch(
             r'no existe alimentador [a-z0-9]+',normalizar(literal(r,4))) for r in ajustadas):
@@ -228,6 +243,27 @@ def alimentadores(t,palos):
             tareas.append(t.registrar(q,'AL-V8-05',motivo,[localizador(r) for r in temp],alcance=[
                 {'fila':r['Fila'],'normalización':valor(r,8),'disponibilidad':valor(r,26)} for r in temp]))
             t.tarea(q,motivo)
+    parciales, pendientes=destinos_parciales(t,candidatos_parciales,proyeccion or {})
+    por_dxq={x['DXQ']:p for p in parciales.values() for x in p['componentes por consulta']}
+    for q,pano,loc in candidatos_parciales:
+        p=por_dxq.get(q['DXQ'])
+        if p:
+            motivo=f"Preparar retiro del paño {pano} de la observación compartida en {p['C25']}/AP. Conservar los restantes."
+            qplan.append(t.registrar(q,'AL-V8.1-01',motivo,loc,[p['C25']],AUTO,BORRADOR,
+                {'paño':pano,'campo':'AP','plan compartido':p['C25']+'/AP','altas':0}))
+        else:
+            motivo=pendientes[q['DXQ']]
+            qplan.append(t.registrar(q,'AL-V8.1-01',motivo,loc,clase=AUTO,preparación='Bloqueada',
+                alcance={'paño':pano,'campo':'AP'}))
+        q['Alertas']=[a for a in q['Alertas'] if a!=AMBITO]
+        if not p:
+            t.tarea(q,motivo)
+    for p in parciales.values():
+        retirar=', '.join(p['componentes retirables'])
+        proteger=', '.join(p['componentes protegidos'])
+        motivo=f"Preparar en {p['C25']}/AP el retiro de {retirar}. Conservar {proteger}."
+        for componente in p['componentes por consulta']:
+            t.tarea(t.q[componente['DXQ']],motivo)
     agregados=[]
     for dx,qs in q_caso.items():
         b=t.casos[dx]
@@ -236,6 +272,8 @@ def alimentadores(t,palos):
         if any(x['DXQ'] in {q['DXQ'] for q in qs} for x in qplan):
             clases={q['Respuesta'] for q in qs}
             nuevo='Automático' if clases=={AUTO} else 'Mixto'
+        elif any(q['DXQ'] in t.reservas_contenido for q in qs):
+            nuevo='Mixto' if any(q['Respuesta']==AUTO for q in qs) else MANUAL
         if len(qs)==1 and anterior=='Mixto' and qs[0]['Respuesta']==MANUAL:
             rr=t.r[qs[0]['DXQ']]
             # Ausencia LD justificada y un RE de otro paño, sin acción automática en el DXQ.
@@ -278,7 +316,8 @@ def alimentadores(t,palos):
                     t.registrar(q,'AL-V8-02',motivo,[item['fuente']],alcance=item)
                     t.tarea(q,motivo)
     return {'propuestas AL':qplan,'ramas RE':ramos,'ratificaciones y diferencias':ratifica,'Cipreses':cipreses,
-            'manuales con tarea ampliada':tareas,'cambios DXI':agregados,'discordancias identidad':errores_identidad}
+            'manuales con tarea ampliada':tareas,'cambios DXI':agregados,'discordancias identidad':errores_identidad,
+            'propuestas parciales compartidas':list(parciales.values()),'reservas narrativas':reservas_narrativas}
 
 
 def recepcion_contexto(r,loc):

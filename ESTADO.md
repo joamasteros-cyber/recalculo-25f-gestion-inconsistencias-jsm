@@ -1,5 +1,10 @@
 # Estado del proyecto
 
+## Hito 1 V8.1 · Lista para revisión de cierre
+
+El corte conserva 2.378 DXQ y 2.369 respuestas acreditadas. Hay 1.957 automáticos potenciales, 409 manuales, tres insuficientes y nueve pendientes de acreditar respuesta o alcance. La preparación conserva 1.939 acreditadas y 18 reservas. Tres consultas de Macul ya incluidas en la preparación ahora cuentan con su plan común por C25. Se mantiene la revisión de ingeniería de Cipreses y las demás reservas documentadas. Hubo cero correcciones y cero cierres aplicados. El recálculo, la EnS de escenarios corregidos y la exportación aplicada corresponden a Hito 2. [Resultados V8.1](https://drive.google.com/drive/folders/1DyykYzqjJv1fIT8IpOx6dnd61aUbb6z-) · [Manifiesto V8.1](manifiestos/hito1-v8-1.json)
+
+
 ## Hito 1 V8 · Preparación para cierre
 
 Corte del 1 de diciembre de 2026, pendiente de auditoría independiente y aprobación del usuario. Hay 2.378 DXQ, 2.369 respuestas acreditadas, nueve pendientes de alcance, 1.957 automáticos potenciales, 409 manuales y tres insuficientes. Entre los automáticos, 1.939 están preparados en diagnóstico y 18 conservan reserva. El maestro tiene 2.145 DXI y cero cierres aplicados. Se cotejaron 67.556 campos en 2.899 filas de 32 Excel de Alimentadores, Comunas y Mecanismos. SE y LD se conservaron como controles de continuidad.

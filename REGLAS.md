@@ -1,5 +1,10 @@
 # Principios y reglas de negocio
 
+## Correcciones de cierre V8.1
+
+H1-V8-01 a H1-V8-06 precisan el plan parcial por paño, la conciliación de contradicciones narrativas, la preparación bloqueada por reservas semánticas y la interpretación y presentación de la disponibilidad de barra. [Reglas V8.1](docs/reglas_negocio/reglas_v8_1.md)
+
+
 ## Hito 1 V8
 
 CO-V8-01 a 04 refinan la lectura basal y el tratamiento de G2. ME-V8-01 a 07 interpretan las declaraciones de disponibilidad, la cobertura de bloque, las contradicciones documentales y las observaciones descriptivas. AL-V8-01 a 05 verifican ratificaciones, independencia por paño y alcance de ausencias. Los parámetros, contraejemplos y criterios de preparación están versionados. [Reglas V8](docs/reglas_negocio/reglas_v8.md)

@@ -97,10 +97,12 @@ class Fuentes:
 
 
 class Trabajo:
-    def __init__(self,canon,bd,fuentes):
+    def __init__(self,canon,bd,fuentes,version="V8.1"):
         self.canon=canon
         self.bd=bd
         self.fuentes=fuentes
+        self.version=version
+        self.reservas_contenido={}
         self.q={x['DXQ']:x for x in canon['consultas']}
         self.casos={x['DXI']:x for x in canon['casos']}
         self.r=defaultdict(list)
@@ -124,7 +126,7 @@ class Trabajo:
         if preparación:
             self.preparacion[q['DXQ']]={'DXQ':q['DXQ'],'ID consulta':q['ID consulta'],'Eje':q['Eje'],
                  'Dx':q['Distribuidora'],'IDs común':' | '.join(self.casos[x]['ID común'] for x in q['padres']),
-                 'estado':preparación,'modo':'Propuesta V8, sin aplicación','motivo':tarea,'C25':' | '.join(sorted(c25))}
+                 'estado':preparación,'modo':f'Propuesta {self.version}, sin aplicación','motivo':tarea,'C25':' | '.join(sorted(c25))}
         q['Reglas']=sorted(set(q.get('Reglas',[]))|{regla})
         e={'DXQ':q['DXQ'],'ID consulta':q['ID consulta'],'DXI':q['padres'],
            'ID común':[self.casos[x]['ID común'] for x in q['padres']],'Eje':q['Eje'],
@@ -133,6 +135,14 @@ class Trabajo:
            'C25 candidatos o contexto':sorted(candidatos),'alcance':alcance}
         self.transiciones.append(e)
         return e
+
+    def reservar_contenido(self,q,regla,motivo,fuentes,alcance):
+        transicion=self.registrar(q,regla,motivo,fuentes,clase='Manual',alcance=alcance)
+        self.preparacion.pop(q['DXQ'],None)
+        transicion['preparación V8']='Bloqueada'
+        self.reservas_contenido[q['DXQ']]={**transicion,'estado':'Bloqueada'}
+        self.tarea(q,motivo)
+        return transicion
 
     def tarea(self,q,texto):
         for c in q['padres']:

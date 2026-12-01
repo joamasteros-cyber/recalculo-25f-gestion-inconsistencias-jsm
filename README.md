@@ -1,5 +1,10 @@
 # Gestión y cierre de inconsistencias del recálculo 25-F
 
+## Hito 1 V8.1 · Revisión de cierre
+
+La V8.1 completa el plan parcial de Macul, contrasta la compatibilidad narrativa en Alimentadores, propaga las reservas de Comunas y ajusta la disponibilidad alegada y sus descriptores en Mecanismos. Conserva las clasificaciones, identificadores y seis reportes del corte real V8. [Reglas V8.1](docs/reglas_negocio/reglas_v8_1.md) · [Resultados V8.1](https://drive.google.com/drive/folders/1DyykYzqjJv1fIT8IpOx6dnd61aUbb6z-) · [Manifiesto V8.1](manifiestos/hito1-v8-1.json)
+
+
 ## Hito 1 V8 · Candidata a auditoría
 
 V8 integra la auditoría de negocio de Alimentadores, Comunas y Mecanismos. Los seis reportes y el maestro se derivan del diagnóstico canónico. La base ligera conserva sus fórmulas, sus C25 y sus cuerpos de datos. Se documentan propuestas y reservas para revisión y la aplicación corresponde a Hito 2. [Reglas y reproducción](docs/reglas_negocio/reglas_v8.md) · [Entregables V8](https://drive.google.com/drive/folders/1FUdeU_KfEnTsE_g64Q7k45ET68rzKsTV) · [Manifiesto V8](manifiestos/hito1-v8.json)

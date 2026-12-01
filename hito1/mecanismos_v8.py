@@ -28,17 +28,46 @@ def cotejar_propuesta(t,p):
     return False
 
 
-def alegada(literal, inicio, vigente):
-    if not isinstance(literal,str) or not inicio or not vigente or inicio.date()!=vigente.date():
+def interpretar_disponibilidad(literal, inicio, vigente):
+    if not isinstance(literal,str):
         return None
-    # La expresión se ancla a la disponibilidad de barra y a una única hora mencionada.
-    patron=r'disponibiidad de la barra a las ('+HORA+r') horas?'
+    patron=r'disponibi(?:lidad|idad) de la barra a las ('+HORA+r')\s*horas?'
     m=re.search(patron,literal,re.I)
-    if not m or len(set(re.findall(HORA,literal)))!=1:
+    if not m:
         return None
+    # La polaridad pertenece a la afirmación de disponibilidad, no a frases anteriores.
+    tramo=re.split(r'[.!?;]\s+|\n',literal[:m.start()])[-1].strip()
+    negativa=re.search(r'\b(?:no\s+(?:se\s+)?(?:confirma|ratifica|acredita|fue|es|corresponde)|descarta|rechaza|niega)\b',tramo,re.I)
+    positiva=re.search(r'\b(?:confirma|ratifica|acredita)\b',tramo,re.I)
+    fechas=re.findall(r'(?<!\d)(?:\d{1,2}[-/]\d{1,2}[-/]\d{4}|\d{4}-\d\d-\d\d)(?!\d)',literal)
+    dato={'literal':literal,'hora citada':m[1],'fechas explícitas':fechas,'alegada':None}
+    if negativa:
+        return {**dato,'motivo':'Afirmación de disponibilidad negada o descartada.'}
+    if not positiva or len(set(re.findall(HORA,literal)))!=1 or not inicio or not vigente:
+        return {**dato,'motivo':'Afirmación, hora o episodio de disponibilidad sin alcance único.'}
+    fecha_sin_año=re.findall(r'\b(?:del|del día)\s+(\d{1,2}[-/]\d{1,2})(?![\d/-])',literal,re.I)
+    if fecha_sin_año:
+        return {**dato,'fechas explícitas':fechas+fecha_sin_año,
+                'motivo':'Fecha explícita de disponibilidad sin año acreditado.'}
+    fechas_parseadas={al_segundo(f+' 00:00:00') for f in fechas}
+    if len(fechas_parseadas)>1 or None in fechas_parseadas:
+        return {**dato,'motivo':'Fecha explícita de disponibilidad ambigua o inválida.'}
     hh,mm,*ss=map(int,m[1].split(':'))
-    fecha=vigente.replace(hour=hh,minute=mm,second=ss[0] if ss else 0)
-    return fecha if inicio<=fecha and fecha!=vigente else None
+    if fechas_parseadas:
+        instante=next(iter(fechas_parseadas)).replace(hour=hh,minute=mm,second=ss[0] if ss else 0)
+        dato['instante declarado']=instante.isoformat(sep=' ')
+    else:
+        instante=vigente.replace(hour=hh,minute=mm,second=ss[0] if ss else 0)
+    if instante.date()!=vigente.date() or inicio.date()!=vigente.date() and not fechas_parseadas or instante<inicio:
+        return {**dato,'motivo':'Fecha u hora declarada sin correspondencia con el episodio acreditado.'}
+    if instante==vigente:
+        return {**dato,'motivo':'El instante declarado coincide con la disponibilidad vigente.'}
+    return {**dato,'alegada':instante,'motivo':None}
+
+
+def alegada(literal, inicio, vigente):
+    dato=interpretar_disponibilidad(literal,inicio,vigente)
+    return dato['alegada'] if dato else None
 
 
 def acreditar_cohorte(bd,rep,planes):
@@ -141,6 +170,8 @@ def mecanismos(t):
     ps=t.canon['planes por consulta']
     contestadas=defaultdict(list)
     descriptores=[]
+    descriptores_disponibilidad=[]
+    reservas_disponibilidad=[]
     descriptivas=[]
     manuales=[]
     discordancias=fuentes_chilquinta(t.fuentes)
@@ -155,7 +186,8 @@ def mecanismos(t):
         if p['clasificación']==MANUAL and cs:
             c=cs[0]
             v=t.bd[c]
-            fecha=alegada(comentario,al_segundo(v.get('U')),al_segundo(v.get('V')))
+            interpretacion=interpretar_disponibilidad(comentario,al_segundo(v.get('U')),al_segundo(v.get('V')))
+            fecha=interpretacion['alegada'] if interpretacion else None
             homogénea=len({tupla(t.bd[k],('B','C','G','H','U','V')) for k in cs})==1
             if fecha and homogénea and cotejar_propuesta(t,p):
                 actual=al_segundo(v['V']).isoformat(sep=' ')
@@ -166,8 +198,28 @@ def mecanismos(t):
                 contestadas[tuple(dato[k] for k in ('barra','episodio','inicio','CEN','alegada'))].append(dato)
                 propon.update({'Disponibilidad cuestionada':True,'Disponibilidad informada':dato['alegada'],'Disponibilidad V8':dato})
                 tarea=f"Conciliar disponibilidad y episodio de barra {dato['barra']}: CEN {actual[11:16]}, Dx {dato['alegada'][11:16]}."
+                anterior={k:propon[k] for k in ('acción','regla')}
+                propon.setdefault('firma de agrupación V7',anterior['acción'])
+                propon['Descriptor histórico V8']=anterior
+                propon['acción']=tarea
+                propon['regla']='ME-V8-01'
+                p['reglas']=['ME-V8-01' if k=='MEC-11' else k for k in p['reglas']]
+                q['Reglas']=[k for k in q['Reglas'] if k!='MEC-11']
+                for dx in q['padres']:
+                    caso=t.casos[dx]
+                    if caso['Alcance']=='Conciliar hora declarada':
+                        caso['Alcance']=''
+                    caso['Reglas']=['ME-V8-01' if k=='MEC-11' else k for k in caso['Reglas']]
                 t.tarea(q,tarea)
-                t.registrar(q,'ME-V8-01',tarea,[dato['fuente']],cs if len(cs)==1 else (),alcance=dato,candidatos=cs if len(cs)>1 else ())
+                e=t.registrar(q,'ME-V8-01',tarea,[dato['fuente']],cs if len(cs)==1 else (),alcance=dato,
+                              candidatos=cs if len(cs)>1 else ())
+                descriptores_disponibilidad.append({'DXQ':q['DXQ'],'ID consulta':q['ID consulta'],
+                    'V8':anterior,'V8.1':{'acción':tarea,'regla':propon['regla']},'traza':e})
+            elif interpretacion and not fecha and cotejar_propuesta(t,p):
+                motivo=interpretacion['motivo']
+                reservas_disponibilidad.append(t.registrar(q,'ME-V8.1-05',motivo,[propon['Localizador']],
+                    alcance=interpretacion,candidatos=cs))
+                t.tarea(q,motivo)
             if propon.get('Localizador','').startswith(CH_BOOK+' ›') and normalizar(v.get('E')) in por_ali:
                 ramas=por_ali[normalizar(v['E'])]
                 # Cruce por nombre y fechas del episodio, tanto en la carta como en el Excel.
@@ -251,4 +303,6 @@ def mecanismos(t):
             reservas.append({'DXQ':x['DXQ'],'ID consulta':x['ID consulta'],'reserva':x['motivo'],'C25':x['C25']})
     return {'expedientes de disponibilidad':list(contestadas.values()),'Chilquinta':manuales,
             'discordancias de fuentes':discordancias,'descriptores':descriptores,'tres minutos':descriptivas,
-            'reservas liberadas':resueltas,'reservas restantes':reservas}
+            'reservas liberadas':resueltas,'reservas restantes':reservas,
+            'descriptores de disponibilidad':descriptores_disponibilidad,
+            'reservas de disponibilidad':reservas_disponibilidad}

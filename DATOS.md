@@ -1,5 +1,10 @@
 # Fuentes e inventario de antecedentes
 
+## Verificación de fuentes Hito 1 V8.1
+
+El encargo y su auditoría están en `datos/05_adjuntos_encargos/08.1_v8.1`. Se verificaron 51 huellas del paquete exterior y 48 del índice de auditoría. El canon, la ligera y los demás libros V8 se cotejaron con el manifiesto de su entrega. Las contrapruebas se reproducen en copias lógicas y quedan en la evidencia del paquete técnico. [Carpeta del encargo](https://drive.google.com/drive/folders/1Ssz5hNEekJfdNhb7ME01JB92cVKZndt2) · [Manifiesto V8.1](manifiestos/hito1-v8-1.json)
+
+
 ## Fuentes verificadas para Hito 1 V8
 
 El encargo y su ZIP de evidencias están en `datos/05_adjuntos_encargos/08_v8`. Se abrieron los dos originales y las 55 entradas incluidas en el manifiesto de integridad del ZIP coincidieron con su SHA-256. El Markdown interno coincide con el archivo independiente. Se recuperaron de Drive el motor original, la referencia SEC, la ligera y el paquete técnico V7, además de las once fuentes directas del encargo. El cotejo V8 examinó 32 Excel de respuestas y dos cartas, conservados en sus rutas operativas. El Anexo integral Enel V4 sigue excluido. [Carpeta de insumos](https://drive.google.com/drive/folders/1uZL1N1yCSmx_2Fb90ouxN0YQCyp2pu9k) · [Manifiesto de huellas V8](manifiestos/hito1-v8.json)

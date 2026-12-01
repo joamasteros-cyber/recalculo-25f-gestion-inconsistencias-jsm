@@ -69,6 +69,9 @@ def comunas(t, catalogo):
     relaciones=[]
     plan=[]
     mejoras={}
+    reservas=[]
+    sin_listado=set()
+    padres_por_conciliar=set()
     for tr in d['trazas G1']:
         q=t.q[tr['DXQ']]
         cambios=[]
@@ -77,16 +80,32 @@ def comunas(t, catalogo):
             if a:
                 rr=[r for r in t.r[tr['DXQ']] if localizador(r)==f['fuente']]
                 if len(rr)!=1:
-                    cambios.append((f,{'reserva':'Fuente no vinculada inequívocamente'}))
+                    cambios.append((f,{**a,'reserva de destino':'Fuente no vinculada inequívocamente'}))
                 else:
                     t.fuentes.confirmar(rr[0])
                     cambios.append((f,a))
         if not cambios:
             continue
-        if len(cambios)!=1 or cambios[0][1].get('reserva') or len(tr['fuentes'])!=1:
-            motivo='Conciliar el alcance conjunto de listado y comentario basal.'
-            t.registrar(q,'CO-V8-01',motivo,[x[0]['fuente'] for x in cambios])
-            t.tarea(q,motivo)
+        problemas=[a['reserva'] for _,a in cambios if a.get('reserva')]
+        destinos=[a['reserva de destino'] for _,a in cambios if a.get('reserva de destino')]
+        if len(cambios)!=1 or len(tr['fuentes'])!=1:
+            problemas.append('Conciliar los pronunciamientos basales de múltiples fuentes.')
+        if problemas or destinos:
+            motivo=' '.join(m.rstrip('.')+'.' for m in dict.fromkeys(problemas+destinos))
+            evidencia={'fuentes':tr['fuentes'],'H precursor':tr['H'],'C evento':tr['C'],
+                       'motivos de contenido':problemas,'motivos de destino':destinos}
+            localizadores=[f['fuente'] for f in tr['fuentes']]
+            if problemas:
+                e=t.reservar_contenido(q,'CO-V8.1-04',motivo,localizadores,evidencia)
+                sin_listado.add(q['DXQ'])
+                padres_por_conciliar.update(q['padres'])
+                tr.update({'H anterior a la reserva':tr['H'],'H':[],'intersección':[],'respuesta':q['Respuesta']})
+            else:
+                prep='Bloqueada' if q['Respuesta']=='Automático potencial' else None
+                e=t.registrar(q,'CO-V8.1-04',motivo,localizadores,preparación=prep,alcance=evidencia)
+                t.tarea(q,motivo)
+            tr['Reserva semántica']=evidencia
+            reservas.append(e)
             continue
         f,a=cambios[0]
         H0=list(tr['H'])
@@ -119,9 +138,22 @@ def comunas(t, catalogo):
         t.registrar(q,'CO-V8-01',motivos,[f['fuente'],metadatos['fuente temporal']],candidatos=c25,alcance=a['tipo'])
         if q['Respuesta']=='Automático potencial':
             plan.append({'DXQ':q['DXQ'],'alcance':'Pronunciamiento G1 suficiente','propuesta':'NO APLICA metodológico en cláusula G1','C25 contexto':c25})
+    if sin_listado:
+        for registro in t.canon.get('respuestas para reportes', ()):
+            if registro.get('DXQ') in sin_listado:
+                registro['Clase']='Manual'
+        for dx in padres_por_conciliar:
+            caso=t.casos[dx]
+            independientes=[q for q in caso['DXQ'] if t.q[q]['Respuesta']=='Automático potencial']
+            tratamiento='Mixto' if independientes else 'Manual'
+            caso['Tratamiento']=caso['Potencial previo a enlace']=tratamiento
+            motivos=[t.reservas_contenido[q]['motivo y tarea'] for q in caso['DXQ'] if q in sin_listado]
+            caso['Reserva de ejecución']=' '.join(dict.fromkeys([caso.get('Reserva de ejecución',''),*motivos])).strip()
     plantilla={}
     otras=[]
     for row in d['G1']:
+        if row['DXQ'] in sin_listado:
+            continue
         if row['DXQ'] in mejoras:
             plantilla.setdefault(row['DXQ'],row)
         else:
@@ -157,4 +189,4 @@ def comunas(t, catalogo):
                 r['Estado metodológico']='Sobrante histórico. Conservar discordancia de comuna del registro.'
                 r['Propuesta']='Retirar sólo la cláusula exacta de sobrante. Conservar consumos y observaciones restantes.'
     return {'censo G1':censo,'relaciones basales':relaciones,'planes metodológicos G1':plan,'correcciones G2':g2,
-            'resumen G1':dict(Counter(x['tipo'] for x in censo))}
+            'resumen G1':dict(Counter(x['tipo'] for x in censo)), 'reservas semánticas':reservas}
