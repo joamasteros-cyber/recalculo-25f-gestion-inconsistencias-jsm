@@ -1,6 +1,13 @@
 # Estado del proyecto
 
-Actualizado el 30 de noviembre de 2026. Los productos del Hito 1 V6 se destinan a auditoría independiente.
+## Hito 1 V8 · Preparación para cierre
+
+Corte del 1 de diciembre de 2026, pendiente de auditoría independiente y aprobación del usuario. Hay 2.378 DXQ, 2.369 respuestas acreditadas, nueve pendientes de alcance, 1.957 automáticos potenciales, 409 manuales y tres insuficientes. Entre los automáticos, 1.939 están preparados en diagnóstico y 18 conservan reserva. El maestro tiene 2.145 DXI y cero cierres aplicados. Se cotejaron 67.556 campos en 2.899 filas de 32 Excel de Alimentadores, Comunas y Mecanismos. SE y LD se conservaron como controles de continuidad.
+
+La EnS de escenarios corregidos queda **NO CALCULADO**. La exportación aplicada, el recálculo nativo y la verificación de cierre corresponden a Hito 2. [Reglas V8](docs/reglas_negocio/reglas_v8.md) · [Entregables V8](https://drive.google.com/drive/folders/1FUdeU_KfEnTsE_g64Q7k45ET68rzKsTV) · [Manifiesto V8](manifiestos/hito1-v8.json)
+
+
+Corte vigente al 1 de diciembre de 2026.
 
 ## Objetivo vigente y criterio de éxito
 

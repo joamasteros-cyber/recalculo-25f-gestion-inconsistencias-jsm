@@ -220,4 +220,4 @@ def mecanismos(v, original, cambio, catalogo, alertas, localizador):
 def firma_accion(m):
     # Los respaldos de mecanismo requieren el mismo origen y sustento, no similitud de texto.
     literal = (normalizar(m['X literal']), normalizar(m['Comentario literal'])) if m['inferencia'] == 'respaldo' else ()
-    return m['inferencia'], m['propuesta'], m['acción'], literal
+    return m['inferencia'], m['propuesta'], m.get('firma de agrupación V7', m['acción']), literal

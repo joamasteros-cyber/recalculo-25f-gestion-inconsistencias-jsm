@@ -1,5 +1,10 @@
 # Principios y reglas de negocio
 
+## Hito 1 V8
+
+CO-V8-01 a 04 refinan la lectura basal y el tratamiento de G2. ME-V8-01 a 07 interpretan las declaraciones de disponibilidad, la cobertura de bloque, las contradicciones documentales y las observaciones descriptivas. AL-V8-01 a 05 verifican ratificaciones, independencia por paño y alcance de ausencias. Los parámetros, contraejemplos y criterios de preparación están versionados. [Reglas V8](docs/reglas_negocio/reglas_v8.md)
+
+
 ## Principios consensuados
 
 | ID | Principio |

@@ -1,5 +1,10 @@
 # Registro de decisiones
 
+## Hito 1 V8 · Diagnóstico antes de la aplicación
+
+El encargo del 1 de diciembre de 2026 actualiza el alcance de V7. Hito 1 cierra la interpretación, la clasificación, las correspondencias acreditadas y las tareas sustentadas de diagnóstico. Una reserva de ingeniería puede permanecer para revisión. La aplicación real, la campaña de exportación, el recálculo y la verificación del cierre pasan a Hito 2. La candidatura queda sujeta a auditoría independiente y aprobación expresa. [Reglas V8](docs/reglas_negocio/reglas_v8.md) · [Manifiesto V8](manifiestos/hito1-v8.json)
+
+
 ## Decisiones vigentes
 
 ### D-01 · Producto final y criterio de éxito

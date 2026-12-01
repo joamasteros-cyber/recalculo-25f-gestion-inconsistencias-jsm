@@ -168,8 +168,8 @@ def replicas_acreditadas(bd,brutas):
                                'alcance':{'réplica C25':sorted(grupo),'C25':c,'solo texto':c not in involucradas}})
     return [a for a in brutas if a['campo']!='AM' or a['C25'] not in reemplazar]+nuevas,evidencias
 
-def validar(c):
-    if c.get('versión')!=VERSION:
+def validar(c, version=VERSION):
+    if c.get('versión')!=version:
         raise ValueError('Diagnóstico de versión incompatible')
     casos,qs,rs=c['casos'],c['consultas'],c['respuestas para reportes']
     d={x['DXI']:x for x in casos}

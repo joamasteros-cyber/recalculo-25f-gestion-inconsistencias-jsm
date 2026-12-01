@@ -1,5 +1,10 @@
 # Gestión y cierre de inconsistencias del recálculo 25-F
 
+## Hito 1 V8 · Candidata a auditoría
+
+V8 integra la auditoría de negocio de Alimentadores, Comunas y Mecanismos. Los seis reportes y el maestro se derivan del diagnóstico canónico. La base ligera conserva sus fórmulas, sus C25 y sus cuerpos de datos. Se documentan propuestas y reservas para revisión y la aplicación corresponde a Hito 2. [Reglas y reproducción](docs/reglas_negocio/reglas_v8.md) · [Entregables V8](https://drive.google.com/drive/folders/1FUdeU_KfEnTsE_g64Q7k45ET68rzKsTV) · [Manifiesto V8](manifiestos/hito1-v8.json)
+
+
 Durante el recálculo de compensaciones asociado al evento 25-F se identificaron inconsistencias en la base de cálculo. Las solicitudes extraordinarias a las empresas distribuidoras buscan obtener la información faltante, las correcciones y los respaldos técnicos necesarios para resolverlas.
 
 El proyecto gestionará la recepción de antecedentes, su evaluación, la aplicación de los tratamientos aceptados y la verificación del cierre de las inconsistencias originales.

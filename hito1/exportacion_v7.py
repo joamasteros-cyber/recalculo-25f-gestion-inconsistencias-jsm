@@ -20,8 +20,10 @@ from .validacion_v7 import ID_ORIGINAL, RECTIFICABLES, Reglas, componer_comentar
 PLAN='H1-25F-PLAN-2'
 
 
-def contrato_v7(motor,ref,canon):
-    return {'esquema':VERSION,'motor_sha256':archivo_sha(motor),'ligera_sha256':archivo_sha(ref),
+def contrato_v7(motor,ref,canon,esquema=VERSION):
+    if esquema not in (VERSION,'H1-25F-V8'):
+        raise ValueError('Esquema canónico no reconocido')
+    return {'esquema':esquema,'motor_sha256':archivo_sha(motor),'ligera_sha256':archivo_sha(ref),
             'canon_sha256':archivo_sha(canon),'filas':{c25(n):n for n in range(14,7670)},'primera_alta':7670}
 
 
@@ -63,19 +65,20 @@ def componer(plan,reglas,cambio_previo=None):
     return salida
 
 
-def resultado_bloqueado(motivo):
-    return Resultado({'esquema':VERSION,'bloqueos':[{'causa':motivo}],'dictamen':'NO CONFORME'})
+def resultado_bloqueado(motivo, esquema=VERSION):
+    return Resultado({'esquema':esquema,'bloqueos':[{'causa':motivo}],'dictamen':'NO CONFORME'})
 
 
 def preflight(motor,ref,candidata,canon_path,contrato,plan):
-    if contrato!=contrato_v7(motor,ref,canon_path):
-        return resultado_bloqueado('Versión V7, huella o mapa de referencia incompatibles')
+    esquema=contrato.get('esquema')
+    if esquema not in (VERSION,'H1-25F-V8') or contrato!=contrato_v7(motor,ref,canon_path,esquema):
+        return resultado_bloqueado('Versión, huella o mapa de referencia incompatibles', esquema or VERSION)
     canon=abrir_json(canon_path)
-    validar(canon)
+    validar(canon,esquema)
     cambios=any(plan.get(x) for x in ('ediciones','altas','rectificaciones_identidad','suministradores'))
     if cambios and (plan.get('esquema')!=PLAN or any(plan.get(k)!=contrato[k] for k in ('ligera_sha256','canon_sha256')) or
                     not all(str(plan.get(k,'')).strip() for k in ('aprobado por','decisión','fecha de decisión'))):
-        return resultado_bloqueado('Falta decisión de revisión o referencia exacta V7')
+        return resultado_bloqueado('Falta decisión de revisión o referencia exacta', esquema)
     if set(plan)-{'esquema','ligera_sha256','canon_sha256','aprobado por','decisión','fecha de decisión',
                  'ediciones','altas','rectificaciones_identidad','suministradores'}:
         return resultado_bloqueado('Campo de plan no reconocido')
@@ -108,7 +111,7 @@ def preflight(motor,ref,candidata,canon_path,contrato,plan):
     pr['esquema']=SCHEMA
     internos={**contrato,'esquema':SCHEMA}
     result=preflight_v6(motor,ref,candidata,internos,pr,reglas)
-    result.prueba.update({'esquema':VERSION,'canon_sha256':contrato['canon_sha256'],
+    result.prueba.update({'esquema':esquema,'canon_sha256':contrato['canon_sha256'],
         'dictamen':'CONFORME ESTRUCTURAL' if result.aprobado else 'NO CONFORME',
         'plan compuesto':pr['ediciones'],'rectificaciones':list(rect.values()),
         'decisión de revisión':{k:plan[k] for k in ('aprobado por','decisión','fecha de decisión') if k in plan}})
@@ -217,8 +220,10 @@ def main():
     a=p.parse_args()
     if a.acción=='contrato':
         canon=abrir_json(a.canon)
-        validar(canon)
-        guardar_json(a.informe,contrato_v7(a.motor,a.referencia,a.canon))
+        esquema=canon.get('versión')
+        contrato=contrato_v7(a.motor,a.referencia,a.canon,esquema)
+        validar(canon,esquema)
+        guardar_json(a.informe,contrato)
         return
     if a.acción=='borrador':
         if a.salida.exists():
