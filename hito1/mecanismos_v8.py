@@ -34,8 +34,8 @@ RETRACTACION=re.compile(
     r'\b(?:se\s+(?:descarta|rectifica|retracta|desmiente|anula)|(?:fue|era)\s+(?:un\s+error|err[oó]ne[oa]))\b',re.I
 )
 ALCANCE_RETRACTACION=re.compile(
-    r'\b(?:esa|esta|dicha|tal|la)\s+(?:hora|confirmaci[oó]n|disponibi(?:lidad|idad))\b'
-    r'|\b(?:posteriormente|pero|rectificaci[oó]n)\b',re.I
+    r'\b(?:esa|esta|dicha|tal|la)\s+(?:hora(?!\s+de\s+(?:normaliz|recuper|desconex)\w*)|'
+    r'confirmaci[oó]n|disponibi(?:lidad|idad))\b',re.I
 )
 
 
@@ -65,7 +65,7 @@ def interpretar_disponibilidad(literal, inicio, vigente, integral=False):
     cola=literal[m.end():]
     retractada=integral and RETRACTACION.search(cola) and ALCANCE_RETRACTACION.search(cola)
     negacion_interna=integral and re.search(
-        r'\bno\s+(?:hubo|hab[ií]a|exist[ií]a|se\s+registr[oó]|se\s+inform[oó])'
+        r'\bno\s+(?:hubo|hab[ií]a|exist(?:[ií]a|i[oó])|se\s+registr[oó]|se\s+inform[oó])'
         r'(?:\s+(?:ninguna|una|la|plena|suficiente))*\s*$',tramo,re.I
     )
     positiva=re.search(r'\b(?:confirma|ratifica|acredita)\b',tramo,re.I)
@@ -83,7 +83,7 @@ def interpretar_disponibilidad(literal, inicio, vigente, integral=False):
                 'motivo':'Fecha explícita de disponibilidad sin año acreditado.'}
     fechas_parseadas={al_segundo(f+' 00:00:00') for f in fechas}
     if integral:
-        fechadas, valores=fechas_en_palabras(cola.split(';',1)[0])
+        fechadas, valores=fechas_en_palabras(tramo+' '+cola.split(';',1)[0])
         if fechadas:
             dato['fechas explícitas']=fechas+fechadas
             fechas_parseadas.update(valores)

@@ -29,14 +29,14 @@ def _sin_tildes(literal):
 
 CLAUSULA = re.compile(
     r';\s*|[,–—]\s*(?=(?:pero|aunque|sin embargo|mientras|en cambio|distint[ao] de)\b)'
-    r'|\s+(?=(?:pero|aunque|sin embargo|mientras que|en cambio)\b)', re.I
+    r'|\s+(?=(?:pero|aunque|sin embargo|mientras que|en cambio)\b)'
+    r'|\s+(?:y|e)\s+(?=(?:s[ií]|adem[aá]s|tambi[eé]n)\b)', re.I
 )
 OTRO_EVENTO = re.compile(r'\b(?:otro|distinto) (?:episodio|evento|cliente|consumo)\b')
 ESTE_EVENTO = re.compile(r'\b(?:este|actual|consultado) (?:episodio|evento)\b|\b(?:episodio|evento) (?:actual|consultado)\b')
 
 
 def _declaraciones(r, integral):
-
     for etiqueta, precarga, literal, *_ in r['Datos alineados']:
         if not isinstance(literal, str) or literal == precarga:
             continue
@@ -45,16 +45,20 @@ def _declaraciones(r, integral):
         for frase in re.split(r'(?<=[.!?])\s+|\n', literal):
             if normalizar(frase) not in ('', 'no aplica', 'sin observaciones'):
                 if not integral:
-                    yield etiqueta, literal, frase, False
+                    yield etiqueta, literal, frase, False, set(), set()
                     continue
                 ajeno = False
+                paños = set()
+                fechas = set()
                 for tramo in CLAUSULA.split(frase):
+                    paños = {a or b for a,b in re.findall(PANO,tramo,re.I)} or paños
+                    fechas = set(re.findall(FECHA,tramo)) or fechas
                     norma = _sin_tildes(tramo)
                     if ESTE_EVENTO.search(norma):
                         ajeno = False
                     elif OTRO_EVENTO.search(norma):
                         ajeno = True
-                    yield etiqueta, literal, tramo.strip(), ajeno
+                    yield etiqueta, literal, tramo.strip(), ajeno, paños, fechas
 
 
 def contradicciones(filas, pano, ausencia, instante_evento, integral=False):
@@ -66,15 +70,15 @@ def contradicciones(filas, pano, ausencia, instante_evento, integral=False):
         disponible = al_segundo(valor(r, 24 if es_re else 26))
         evento = al_segundo(valor(r, 6)) or instante_evento
         dias = {d.date() for d in (evento,estructurada) if d}
-        for campo, literal, frase, fuera in _declaraciones(r,integral):
+        for campo, literal, frase, fuera, paños, fechas_contexto in _declaraciones(r,integral):
             texto = _sin_tildes(frase)
-            ids = {a or b for a,b in re.findall(PANO, frase, re.I)}
+            ids = {a or b for a,b in re.findall(PANO, frase, re.I)} or paños
             tipo = set()
             if re.search(r'\b(?:re|clientes? regulados?)\b', texto):
                 tipo.add('RE')
             if re.search(r'\b(?:ld|clientes? libres?)\b', texto):
                 tipo.add('LD')
-            fechas = {d.date() for f in re.findall(FECHA, frase) if (d := al_segundo(f + ' 00:00:00'))}
+            fechas = {d.date() for f in (re.findall(FECHA, frase) or fechas_contexto) if (d := al_segundo(f + ' 00:00:00'))}
             if (ids and str(pano) not in ids or tipo and r['Tipo cliente'] not in tipo
                 or dias and fechas and not (dias&fechas)
                 or fuera or not integral and OTRO_EVENTO.search(texto)):
@@ -111,7 +115,7 @@ def contradicciones(filas, pano, ausencia, instante_evento, integral=False):
                     motivo += ' La normalización declarada se anticipa a la disponibilidad de barra.'
             if integral:
                 dato['referencias narrativas']=[{'afirmación':f,'horas':re.findall(HORA,f),
-                    'otro alcance mencionado':ajeno} for _,original,f,ajeno in _declaraciones(r,True)
+                    'otro alcance mencionado':ajeno} for _,original,f,ajeno,_,_ in _declaraciones(r,True)
                     if original==literal and re.search(HORA,f)]
             conflictos.append({**dato,'motivo':motivo,'normalización estructurada':hora_texto(estructurada),
                 'horas narrativas':[hora_texto(d) for d in declaradas], 'disponibilidad':hora_texto(disponible)})

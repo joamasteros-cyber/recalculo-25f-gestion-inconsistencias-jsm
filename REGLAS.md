@@ -1,5 +1,10 @@
 # Principios y reglas de negocio
 
+## Hito 1 V8.2.1
+
+Evaluar negaciones, afirmaciones independientes, fechas y referentes según su alcance. Los siete casos AL definidos separan las preparaciones válidas del trabajo Manual o pendiente mediante subíndices auxiliares. La memoria y el protocolo regulan el mantenimiento del conocimiento. [Reglas V8.2.1](docs/reglas_negocio/reglas_v8_2_1.md) · [Protocolo](docs/PROTOCOLO_CONTINUIDAD_25F.md)
+
+
 ## Hito 1 V8.2
 
 Las afirmaciones se evalúan por alcance de paño, rama, episodio y proposición. Comunas integra las oraciones materiales y la homologación de cada segmento. La preparación G1 de DESA/Litoral se acredita con el puente y la cláusula vigente. La lectura ME conserva negaciones, retractaciones y fechas explícitas. [Reglas V8.2](docs/reglas_negocio/reglas_v8_2.md) · [Fundamento y casos](docs/CONTINUIDAD_NEGOCIO_25F.md)

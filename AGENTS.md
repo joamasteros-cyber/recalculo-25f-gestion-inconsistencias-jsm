@@ -22,6 +22,29 @@ Cuando el usuario solicite cerrar una versión:
 3. Registrar en un manifiesto la correspondencia entre código, reglas, antecedentes y entregables. Preparar un único pull request desde `desarrollo` hacia `main`. La fusión y cualquier modificación de `main` requieren autorización explícita.
 4. Tras la aprobación confirmada, conservar la versión aprobada de los entregables en `resultados/aprobados/`, preservando los históricos. Declarar la consolidación completa solo después de resolver las operaciones pendientes y las discrepancias entre plataformas. [Entregables aprobados](https://drive.google.com/drive/folders/1xfGZ2nab1O8Lj8uOjrXjbFkcvprY6Y-p)
 
+## Continuidad obligatoria del proyecto
+
+- `docs/CONTINUIDAD_NEGOCIO_25F.md` es la memoria principal de negocio y el punto de entrada obligatorio para retomar el proyecto.
+- Al iniciar o reanudar una sesión, lee este archivo de instrucciones, la continuidad y `docs/PROTOCOLO_CONTINUIDAD_25F.md` antes de decidir o implementar.
+- Comprueba la rama, los commits publicados y los cambios locales frente al último punto de reanudación; consulta las fuentes vigentes del alcance.
+- Retoma desde la última acción verificada y persistida, distinguiendo lo terminado, lo pendiente y el siguiente paso autorizado.
+- Actualiza la continuidad cuando cambien materialmente decisiones, reglas, fuentes, implementación, verificaciones, productos, publicación o bloqueos.
+- Registra las decisiones cuando se adoptan y los resultados cuando se verifican; no esperes al final del chat para guardar todo el avance.
+- Mantén al comienzo un resumen vigente con etapa, corte, referencias comprobadas, último resultado, pendientes y siguiente acción concreta.
+- Distingue propuesto, aprobado, implementado, verificado, publicado, aplicado y cierre verificado; un estado no acredita los demás.
+- Conserva el fundamento y alcance de las decisiones, las casuísticas relevantes y los criterios que fueron reemplazados, enlazando su sucesor.
+- Vincula cada decisión y resultado con instrucciones, fuentes, reglas, archivos, evidencias o registros persistentes; no inventes aprobaciones.
+- Preserva DXI, DXQ, DXR, C25 y sus relaciones; identifica los subíndices de gestión como auxiliares, conserva la definición de cada unidad y denominador, y documenta los cambios autorizados de universo.
+- Registra los SHA de código y los IDs/hashes de productos realmente comprobados, sin exigir que un documento contenga el hash de su propio commit.
+- Añade una entrada breve de bitácora por cambio material: fecha, cambio, fundamento, evidencia, estados y consecuencia para el siguiente paso.
+- Conserva la memoria de negocio existente; una actualización no puede reemplazarla por un resumen que elimine acuerdos, ejemplos o motivos relevantes.
+- Antes de terminar una unidad de trabajo o realizar una entrega, deja un punto de reanudación con lo hecho, lo pendiente, los bloqueos y la siguiente acción.
+- Antes de una consolidación, comprueba la coherencia entre continuidad, estado, reglas, decisiones, manifiesto y productos del corte.
+- Antes de guardar, relee las versiones actuales y preserva los aportes concurrentes mediante cambios localizados y revisión del diff.
+- Comprueba que la actualización quedó guardada y, cuando corresponda al encargo, publicada; informa su referencia real.
+- Si no puedes persistirla, indica qué quedó sin guardar y entrega el texto recuperable; no declares que la memoria está actualizada.
+- Una sesión sin cambios materiales no requiere un commit vacío. Este protocolo no autoriza aplicaciones al motor ni fusiones futuras a `main`.
+
 ## Trazabilidad y eficiencia
 
 - Para cada procesamiento relevante, versionar en GitHub un manifiesto estructurado y conciso con el ID y la fecha de ejecución, el commit de código y la versión de las reglas, las versiones de los antecedentes, los archivos generados, sus ubicaciones y enlaces, sus hashes, las verificaciones realizadas y el estado de aprobación. Registrar también los ID de Drive cuando correspondan. Usar el manifiesto como referencia y enlazarlo desde otros documentos cuando se necesite.
@@ -41,4 +64,5 @@ Mantener esta documentación sincronizada con los cambios del proyecto, incluso 
 - Actualizar [README.md](README.md) si cambia el alcance, el funcionamiento o el uso.
 - Actualizar [ESTADO.md](ESTADO.md) con avances, resultados, dependencias y pendientes.
 - Registrar las reglas aprobadas en [REGLAS.md](REGLAS.md) y las decisiones relevantes y sus estados en [DECISIONES.md](DECISIONES.md).
+- Mantener la [memoria de continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md) siguiendo el [protocolo obligatorio](docs/PROTOCOLO_CONTINUIDAD_25F.md).
 - Actualizar [DATOS.md](DATOS.md) al incorporar fuentes o verificar relaciones, y este protocolo cuando cambie la forma de trabajo.

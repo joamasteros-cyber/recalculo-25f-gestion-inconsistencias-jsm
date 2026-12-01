@@ -186,7 +186,7 @@ def preparar_gestion(unidades, consultas, maestro, registros, padres, ids, rengl
     return gestion
 
 
-def escribir_gestion(destino, gestion):
+def escribir_gestion(destino, gestion, ambitos=(), ediciones=None):
     nav = {}
     with xlsxwriter.Workbook(destino, {'strings_to_formulas':False}) as libro:
         fmt = estilos(libro)
@@ -201,6 +201,10 @@ def escribir_gestion(destino, gestion):
         resumen.set_column(0,0,28)
         resumen.set_column(1,4,14)
         resumen.freeze_panes(1,0)
+        if ambitos:
+            from .gestion_v821 import HOJA_AMBITOS, PADRES, escribir_ambitos
+            primeros=escribir_ambitos(libro,ambitos,fmt,texto)
+        valores,comentarios=ediciones or ({},{})
         for i,(eje,nombre) in enumerate(EJES.items(),1):
             filas = [r for r in gestion if r['Eje código']==eje]
             h = libro.add_worksheet(nombre)
@@ -216,7 +220,12 @@ def escribir_gestion(destino, gestion):
                 h.set_column(c,c,anchos[columna])
             h.set_column(inicio,inicio+len(CONTROL)-1,22,None,{'level':1})
             h.freeze_panes(1,2)
-            h.autofilter(0,0,len(filas),inicio+len(CONTROL)-1)
+            ultimo=inicio+len(CONTROL)-1
+            if ambitos and eje=='1':
+                h.write_row(0,ultimo+1,('Ámbito automático','Ámbito manual o pendiente'),cab)
+                h.set_column(ultimo+1,ultimo+2,27)
+                ultimo+=2
+            h.autofilter(0,0,len(filas),ultimo)
             for f,r in enumerate(filas,1):
                 consulta = r['Consulta realizada']
                 campos = {'1': (r['Alcance'],consulta),'3':(consulta,r['Alcance'])}.get(eje,(consulta,))
@@ -234,7 +243,20 @@ def escribir_gestion(destino, gestion):
                     h.write_blank(f,col,None,editable)
                 h.write(f,inicio+4,'Pendiente',editable)
                 h.write(f,inicio+5,'Pendiente',generado)
-                nav[r['ID común']] = (nombre,f+1)
+                id_=r['ID común']
+                if ambitos and eje=='1' and id_ in PADRES:
+                    for j,sufijo in enumerate(('-A','-M')):
+                        etiqueta=id_+sufijo
+                        h.write_url(f,ultimo-1+j,f"internal:'{HOJA_AMBITOS}'!A{primeros[etiqueta]}",fmt['link'],etiqueta)
+                for col,cabecera in enumerate((*principales,*CONTROL)):
+                    clave=(id_,cabecera)
+                    if clave in valores:
+                        formato=estado if cabecera=='Estado' else generado if col in (inicio,inicio+5) else editable
+                        h.write(f,col,valores[clave],formato)
+                    if clave in comentarios:
+                        dato=comentarios[clave]
+                        h.write_comment(f,col,dato['texto'],{'author':dato['autor'] or 'Revisión'})
+                nav[id_] = (nombre,f+1)
             if filas:
                 h.data_validation(1,inicio-1,len(filas),inicio-1,
                                   {'validate':'list','source':['Pendiente','Falta información','Trabajado','Revisado']})

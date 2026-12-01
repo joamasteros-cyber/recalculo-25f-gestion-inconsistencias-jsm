@@ -57,6 +57,14 @@ def interpretar_comentario_completo(listado, comentario, catalogo):
     lecturas=[(x,interpretar_basal(listado," ".join(x.split()),catalogo)) for o in oraciones if (x:=o.strip())]
     activas=[(x,v) for x,v in lecturas if v]
     if not activas:
+        declaradas,_=homologar(listado,catalogo,guion=True)
+        for frase,_ in lecturas:
+            texto=normalizar(frase)
+            habitual=re.search(r'\b(?:habitual(?:mente)?|normalmente|basal)\b',texto)
+            negacion=re.search(r'\bno\s+(?:se\s+)?(?:abastec\w*|aliment\w*|suministr\w*|pertenec\w*|inclu\w*|cub\w*)\b',texto)
+            if habitual and negacion and any(re.search(r'\b'+re.escape(n)+r'\b',texto) for n in declaradas):
+                return {'reserva':'El comentario niega el abastecimiento o la inclusión habitual de una comuna del listado',
+                        'oración material':frase}
         if any(re.search(r'\b(?:topologia basal|cobertura habitual|listado habitual)\b',normalizar(x))
                and re.search(r'\b(?:pertenec\w*|afect\w*|abastec\w*|exclu\w*|inclu\w*)\b',normalizar(x))
                for x,_ in lecturas):

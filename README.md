@@ -1,5 +1,12 @@
 # Gestión y cierre de inconsistencias del recálculo 25-F
 
+## Para continuar el proyecto
+
+Leer primero [AGENTS.md](AGENTS.md) y el [punto de reanudación de la memoria de negocio](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación). El [protocolo de continuidad](docs/PROTOCOLO_CONTINUIDAD_25F.md) define su mantenimiento.
+
+El corte de cierre del diagnóstico es V8.2.1. Su reproducción usa el diagnóstico histórico comprobado y el maestro cotejado. El PR #2 registra la consolidación autorizada. [Reglas y comandos vigentes](docs/reglas_negocio/reglas_v8_2_1.md) · [Manifiesto](manifiestos/hito1-v8-2-1.json) · [PR #2](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/pull/2)
+
+
 ## Hito 1 V8.2 · Revisión de cierre
 
 La V8.2 resuelve los siete hallazgos de la auditoría V8.1 e incorpora tres respuestas de Comunas de DESA y Litoral. La memoria permite retomar las decisiones, fuentes, casos, reservas y pasos pendientes desde el repositorio. [Continuidad de negocio](docs/CONTINUIDAD_NEGOCIO_25F.md) · [Reglas y reproducción](docs/reglas_negocio/reglas_v8_2.md) · [Entrega V8.2](https://drive.google.com/drive/folders/19n82EL9-z4gldVSQmYWdGlvvjJMrud9T) · [Manifiesto](manifiestos/hito1-v8-2.json)
@@ -52,9 +59,9 @@ La trazabilidad deberá vincular la inconsistencia y el comentario originales co
 - Cuando el usuario solicita cerrar una versión, un manifiesto vincula el código y las reglas con los antecedentes y entregables verificados. Un único pull request desde `desarrollo` lleva la versión a revisión hacia `main`. [Protocolo](AGENTS.md#consolidación-de-versiones)
 - Los principios, las decisiones y el avance se registran en [REGLAS.md](REGLAS.md), [DECISIONES.md](DECISIONES.md) y [ESTADO.md](ESTADO.md).
 
-## Hito 1 · Respuestas de distribuidoras
+## Reproducción histórica V5 y su interfaz
 
-La aplicación local inventaría los antecedentes, incorpora los maestros auditados, compara la emisión con la recepción y genera el diagnóstico V5, del que V6 conserva los formularios y añade la base ligera de entrada, trazabilidad y exportación. En una copia de la base agrega los identificadores con enlace verificado. El diagnóstico distingue la recepción, la consolidación informática y el potencial de resolución técnica. La continuidad de los análisis y el recálculo se abordan en los hitos posteriores.
+La interfaz Streamlit descrita aquí muestra el flujo histórico V5. La aplicación local inventaría los antecedentes, incorpora los maestros auditados, compara la emisión con la recepción y genera el diagnóstico V5, del que V6 conserva los formularios y añade la base ligera de entrada, trazabilidad y exportación. En una copia de la base agrega los identificadores con enlace verificado. El diagnóstico distingue la recepción, la consolidación informática y el potencial de resolución técnica. La continuidad de los análisis y el recálculo se abordan en los hitos posteriores.
 
 ```bash
 python -m pip install -r requirements-hito1.txt
@@ -67,7 +74,7 @@ Usar una copia local autorizada del árbol operativo y un directorio nuevo por e
 
 [Reglas y auditoría V5](docs/reglas_negocio/reglas_v5.md) · [Diseño operativo](docs/libros_operativos_v4.md) · [Reglas H1](REGLAS.md) · [Auditoría y navegación](docs/auditoria_hito1.md)
 
-## Alcance actual
+## Referencia histórica V6
 
 Hito 1 V6 incorpora `02A BD Consolidado de trabajo.xlsx` como base de entrada editable. La planilla interna completa es el motor congelado y el libro 02 conserva la referencia SEC. El exportador valida las modificaciones por C25 en una nueva copia del motor. Las propuestas de diagnóstico y la revisión técnica de los casos se mantienen separadas de su ejecución y cierre. El recálculo efectivo se verificará en Excel compatible. [Uso y pruebas de la base ligera](docs/base_ligera_v6.md) · [Estado](ESTADO.md)
 

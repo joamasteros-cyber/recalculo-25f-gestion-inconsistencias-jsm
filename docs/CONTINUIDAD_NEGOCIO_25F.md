@@ -1,6 +1,37 @@
 # Continuidad de negocio del recálculo 25-F
 
-## Estado y reanudación
+## Estado vigente y punto de reanudación
+
+**EAF 089-2025, interrupción 2451. Corte V8.2.1 del 1 de diciembre de 2026.** El Hito 1 cierra el diagnóstico y la preparación de tratamientos. El PR #2 registra el resultado efectivo de la consolidación. El producto final del proyecto sigue siendo la planilla completa de recálculo 25-F, con las correcciones aceptadas incorporadas y sus efectos verificados. La validación de ingeniería de Mecanismos y el Hito 2 permanecen pendientes. El cierre registra cero aplicaciones y cero cierres operativos, con EnS corregida **NO CALCULADO**.
+
+| Dimensión | Resultado del corte vigente |
+|---|---|
+| Identidad | 2.145 DXI, 2.378 DXQ, 7.656 C25, 12.883 relaciones y 45 grupos, 36 con equivalencia acreditada. |
+| Recepción | 2.372 respuestas acreditadas y seis pendientes de acreditar respuesta o alcance. |
+| Diagnóstico | 1.960 Automático potencial, 409 Manual y tres Insuficiente. |
+| Preparación | 1.942 acreditadas y 18 reservas de automáticos, 13 de Comunas y cinco de Mecanismos. Cuatro alcances G2 adicionales permanecen diferenciados. |
+| Alcances AL | 55 DXI únicos. Los siete padres especificados tienen 14 subíndices auxiliares, con 22 DXQ: 12 preparaciones automáticas, nueve Manual y un pendiente, C3 de AL-040. |
+| Enlaces | Restaurados los 2.145 enlaces de casos originales, incluidos 90 con pertenencia a grupo. Se verificaron 14 accesos internos y 22 enlaces auxiliares por DXQ. |
+
+### Cómo retomar
+
+1. Leer el [protocolo](PROTOCOLO_CONTINUIDAD_25F.md) y [AGENTS.md](../AGENTS.md), y contrastar el estado real del PR #2 con el [manifiesto V8.2.1](../manifiestos/hito1-v8-2-1.json), el [estado vigente](../ESTADO.md) y las [fuentes](../DATOS.md).
+2. Recuperar el canon, el contrato, la matriz de aceptación y los binarios fijados. Comparar SHA-256 con el manifiesto. Para recorrer los enlaces externos, extraer el maestro y el consolidado juntos, con sus nombres originales. [Reglas y reproducción](reglas_negocio/reglas_v8_2_1.md) · [Copia de desarrollo](https://drive.google.com/drive/folders/1JkjmZWsfq4cg_sq4H1S1dbKcRVGnNyJl) · [Copia del corte aprobado](https://drive.google.com/drive/folders/1HkHurZFFdjWFGhnUm50wVF6GG1Ex0ZC2) · [PR #2](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/pull/2)
+3. Para una futura validación de ingeniería, retomar el catálogo ME de 12 fichas, 27 ejemplos positivos y siete contrastes. Registrar decisión por regla, alcance y evidencia. El encargo V8.2.1 autoriza la consolidación de este diagnóstico. La aplicación sobre una copia del motor, el recálculo y la verificación de cierre requieren una autorización posterior. En particular, comprobar el soporte AP y el esquema para un plan efectivo de Alimentadores. [Catálogo original y evidencia](https://drive.google.com/file/d/1nLrKcRxTqXsx4J7nM8XG4FA7_VaWWF6_/view)
+
+### Bitácora de cierre V8.2.1
+
+El encargo compara su auditoría con el desarrollo `9627e249356960bae1c15f2d2008ece1af866ed1`. Se reprodujeron cinco defectos con copias sintéticas. La capa AL conserva la afirmación independiente de subalimentación con «y sí». CO propaga la reserva cuando se niega el abastecimiento habitual de una comuna aunque no se use «retirar». ME distingue una fecha explícita posterior a la hora, reconoce «no existió» y vincula una rectificación con su objeto. Los controles de alcance, episodio, adición válida, negación y rectificación conservan su resultado. El canon anterior se reprodujo campo a campo desde los antecedentes reales, incluidas las tres consultas DESA/Litoral. El delta real por consulta es cero.
+
+La auditoría anterior registró 52 pruebas conformes y seis omitidas. El cierre recuperó las referencias históricas, incluido V5, y ejecutó 62 pruebas conformes, cero fallidas y cero omitidas. El preflight de lectura verificó la candidata idéntica, el plan vacío y los 7.656 registros intactos, y rechazó el contrato mezclado con otro corte. La campaña de aplicación y recálculo corresponde al Hito 2. [Manifiesto y pruebas](../manifiestos/hito1-v8-2-1.json)
+
+El maestro V8.2 descargado de Drive contenía 2.145 destinos `about:blank`. El cotejo de 18.617 celdas y nueve comentarios históricos identificó cero ediciones humanas nuevas. Quedó archivada la copia descargada como evidencia y se regeneró la navegación sin atribuir la incidencia a una persona o servicio. La decisión de siete padres con ámbitos por subíndice reemplaza el borrador que los convertía íntegramente en Manual. Los IDs persistentes, estados y preparaciones de cada consulta permanecen en el canon.
+
+**Accionables AL pendientes.** Extraer y respaldar el comentario de la distribuidora con el literal, localizador, alcance, comentario vigente y propuesta. Preparar un reporte de información integrable que distinga la evidencia de aplicación y avise si algún antecedente ya se consideró. Cotejar identidad, alcance y evidencia antes de integrar. El diagnóstico actual conserva los comentarios y localizadores y prepara el plan C5–C7 de Macul. [Entradas, salidas y controles](../DECISIONES.md#accionables-al-para-la-automatización-posterior)
+
+**Comunas en un frente posterior.** En 1.G1, los movimientos se limitan a la misma distribuidora. En 3.G1 y homonimias LD se propone revisar una ubicación en una barra con clientes regulados de la misma subestación, sin abrir brechas. Mantener Manual si la ganancia es pequeña y dejar G3-B/C en Manual con antecedentes visibles. G2 conserva el cierre metodológico y el retiro de la cláusula acreditada. El encargo actual transcribe el alcance, y el registro de decisiones conserva su procedencia. [Decisiones y propuestas](../DECISIONES.md#evolución-de-comunas-fuera-del-cierre) · [Encargo de cierre](https://drive.google.com/file/d/1fbkihiYsgWCCZd2kJf2ngqf_mAGXgTfT/view)
+
+## Estado histórico y reanudación del corte V8.2
 
 **EAF 089-2025, interrupción 2451. Corte del 1 de diciembre de 2026.** El producto final es la planilla completa de recálculo en Excel, con tratamientos aprobados aplicados y su resultado verificado. La V8.2 entrega diagnóstico y preparaciones para revisión de cierre del Hito 1. La auditoría independiente V8.1 está terminada. Las verificaciones de V8.2 corresponden al implementador. La revisión y aprobación de cierre, la validación del catálogo por ingeniería y la ejecución del Hito 2 tienen estados separados.
 
@@ -551,11 +582,9 @@ No convertir «muy acotado» en omitir un comentario que puede cambiar la interp
 
 Esta sección conserva la ruta del proyecto. El encargo combinado dio lugar a V8.2, a sus productos regenerados y a esta memoria. La preparación del PR no equivale a autorización de merge. La validación del ingeniero, aplicación al motor y recálculo se conservan como hitos posteriores, sin presumir su realización.
 
-### E.8.1. Paso inmediato: revisión de cierre de V8.2
+### E.8.1. Punto de reanudación posterior al cierre
 
-La auditoría independiente V8.1 ya se realizó. Revisar en el [PR #2](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/pull/2) el HEAD propuesto, la matriz de aceptación, el delta de las tres consultas y las huellas del manifiesto. Contrastar C5–C7 con C1–C4, la precisión DESA y la separación de TERRAMAR y TUNQUÉN. La revisión posterior de V8.2 y la aprobación de cierre corresponden a etapas distintas de la ejecución y la validación del catálogo ME.
-
-El dictamen procede de pruebas locales y verificación de publicación. Consultar los controles remotos del PR para conocer su estado observado. La promoción a main y el traslado a resultados aprobados requieren una decisión expresa.
+La auditoría independiente V8.1 y la consolidación V8.2.1 tienen expedientes separados. Para retomar, verificar el registro del PR #2 y el manifiesto de V8.2.1 y recorrer los ámbitos AL y las reservas vigentes. Las tres respuestas acreditadas en V8.2 conservan la precisión DESA y la separación de TERRAMAR y TUNQUÉN. El siguiente frente, cuando se autorice, es la validación de ingeniería del catálogo ME o un encargo acotado de aplicación de Hito 2, con la evidencia y los límites del punto de reanudación vigente. [Corte vigente](#estado-vigente-y-punto-de-reanudación) · [PR #2](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/pull/2)
 
 ### E.8.2. Validación de negocio de Mecanismos
 

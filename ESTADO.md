@@ -1,6 +1,22 @@
 # Estado del proyecto
 
-## Hito 1 V8.2 · Cierre para revisión
+## Estado vigente · Hito 1 V8.2.1
+
+El diagnóstico y la preparación del Hito 1 concluyen en V8.2.1. La consolidación del código se acredita por el estado y el SHA efectivos del PR #2. La ingeniería del catálogo ME y la aplicación operativa corresponden a decisiones y trabajos posteriores. EnS corregida **NO CALCULADO**.
+
+| Unidad | Corte V8.2.1 |
+|---|---:|
+| DXI / DXQ / C25 | 2.145 / 2.378 / 7.656 |
+| Respuestas acreditadas / pendientes | 2.372 / 6 |
+| Automático potencial / Manual / Insuficiente | 1.960 / 409 / 3 |
+| Preparaciones acreditadas / bloqueadas | 1.942 / 18 |
+| Subíndices AL auxiliares / consultas que presentan | 14 / 22 |
+| Aplicaciones y cierres operativos | 0 |
+
+Los límites pendientes son las reservas legítimas, la validación ME y el procedimiento de aplicación, exportación, recálculo y auditoría del efecto en Hito 2. [Punto de reanudación](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación) · [Manifiesto](manifiestos/hito1-v8-2-1.json) · [PR #2](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/pull/2)
+
+
+## Hito 1 V8.2 · Corte histórico anterior al cierre
 
 De 2.378 DXQ se acreditaron 2.372 y quedan seis pendientes. Hay 1.960 automáticos potenciales, 409 Manual y tres Insuficiente. Se acreditaron 1.942 preparaciones y permanecen 18 reservadas. La auditoría independiente V8.1 está concluida. La verificación del implementador V8.2 y la publicación constan en el manifiesto. La revisión de cierre, aprobación y validación de ingeniería del catálogo ME están pendientes. Cero correcciones y cierres operativos. La aplicación, exportación y EnS corregida corresponden al Hito 2. [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md) · [Verificaciones](manifiestos/hito1-v8-2.json) · [PR #2](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/pull/2)
 
@@ -24,7 +40,7 @@ El producto principal será la **planilla completa de recálculo del evento 25-F
 
 Cada versión podrá regenerarse al recibir nuevas respuestas, aprobar nuevas reglas o incorporar conclusiones de los ingenieros. El avance principal se medirá por el cierre efectivo y verificable de las inconsistencias originales en la base. Los consolidados, las planillas de trabajo manual, las matrices de tratamiento, los scripts, los registros de trazabilidad y el dashboard apoyarán ese objetivo. [Definición del producto](README.md#producto-final-principal)
 
-## Avance y dependencias
+## Avance y dependencias del corte histórico inicial
 
 | Componente | Estado actual | Pendientes principales |
 | --- | --- | --- |
@@ -32,7 +48,7 @@ Cada versión podrá regenerarse al recibir nuevas respuestas, aprobar nuevas re
 | B. Evaluación, tratamiento y cierre | Principios generales registrados. Reglas por eje, tratamientos y recálculo pendientes. | Acordar reglas y planillas de evaluación, incorporar la versión completa del libro y definir cómo aplicar y verificar el recálculo y los cierres. |
 | C. Reportería | Seis reportes ejecutivos en Excel y Streamlit. | Definir indicadores y denominadores. Cubrir la recepción, la calidad, el avance del tratamiento automático y manual, la incorporación efectiva y el cierre verificado. |
 
-La versión disponible contiene resultados e inconsistencias de referencia. La planilla interna adicional figura en Drive y queda pendiente verificar si reúne las hojas auxiliares, los datos y las fórmulas necesarios para reproducir el cálculo. Hasta disponer de ella, la implementación de la actualización de la base de cálculo queda aplazada y el producto final permanece pendiente. [Inventario y limitaciones](DATOS.md)
+En este corte histórico aún se estudiaba si la planilla interna reunía los soportes necesarios. V6 y las versiones siguientes verificaron el motor y la base ligera. Hasta disponer de ella, la implementación de la actualización de la base de cálculo queda aplazada y el producto final permanece pendiente. [Inventario y limitaciones](DATOS.md)
 
 ## Integración con Google Drive
 
@@ -47,7 +63,7 @@ El motor usa la emisión congelada del paquete auditado y el corte operativo de 
 
 El manifiesto registra el commit del motor, las huellas y las ubicaciones de los cuatro productos verificados. [Manifiesto de ejecución](manifiestos/hito1-2026-11-30.json)
 
-La evaluación técnica de respaldos y la aplicación y verificación del recálculo siguen pendientes para H2 y H3.
+La evaluación técnica de respaldos y la aplicación y verificación del recálculo se proyectaban históricamente en H2 y H3. El alcance vigente reúne aplicación y verificación en Hito 2.
 
 ## Hito 1 V2 · Correcciones de auditoría
 
@@ -81,7 +97,7 @@ El cotejo de valores almacenados acredita los 7.656 registros y 79.912,05 MWh en
 
 Se mantienen 2.369 respuestas acreditadas, nueve pendientes, 1.952 consultas con potencial automático, 414 manuales y tres insuficientes. La revisión de Pirque explica el cambio de suficiencia. El maestro registra 2.145 casos y cero cierres. [Entregables V6](https://drive.google.com/drive/folders/1EuvqCNXwof2g17WfjLAjdTJswxoR8qTk) · [Controles y operación](docs/base_ligera_v6.md) · [Manifiesto V6](manifiestos/hito1-v6-2026-11-30.json)
 
-## Hoja de ruta preliminar
+## Hoja de ruta preliminar histórica
 
 0. Inicializar el repositorio, la rama de trabajo, el inventario y la documentación.
 1. Explorar conjuntamente la base y los antecedentes. Validar empresas, ejes, claves, relaciones y unidades de seguimiento.

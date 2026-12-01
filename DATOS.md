@@ -1,5 +1,10 @@
 # Fuentes e inventario de antecedentes
 
+## Entradas y productos de cierre V8.2.1
+
+El repositorio conserva los cuatro originales DESA/Litoral transferidos desde Drive y los productos de cierre nuevos o necesarios para consultar la navegación, evidencia y reportería. El cierre queda parcialmente reproducible con GitHub. Las referencias históricas y el motor que permanecen en Drive se identifican por fuente, versión, ruta, tamaño y SHA-256 en el manifiesto. Los productos completos se conservan en las carpetas de desarrollo y aprobados del corte. [Manifiesto y recuperación](manifiestos/hito1-v8-2-1.json) · [Reglas y reproducción](docs/reglas_negocio/reglas_v8_2_1.md)
+
+
 ## Fuentes V8.2
 
 Se incorporaron los Excel de Comunas y cartas de DESA y Litoral en sus rutas operativas. El manifiesto de entradas preserva IDs de Drive, fechas de carga y modificación, rutas y SHA-256. El ZIP del encargo contiene el libro original de casuísticas ME, entregado para validación según el encargo y pendiente de aprobación. Las salidas se publican en su carpeta de desarrollo. [Entradas verificadas](manifiestos/fuentes-hito1-v8-2.json) · [Encargo](https://drive.google.com/drive/folders/1yRfWUE0SxZCbHug7iW3KR9IVGvEpq8Fb) · [Entregables](https://drive.google.com/drive/folders/19n82EL9-z4gldVSQmYWdGlvvjJMrud9T)
@@ -47,9 +52,9 @@ Las 46 carpetas dentro de `datos/` y los 159 archivos coinciden por ruta relativ
 
 ## Base de cálculo
 
-[`Anexo 1_Planilla de Recálculo_SEC.xlsx`](datos/01_base_calculo/Anexo%201_Planilla%20de%20Rec%C3%A1lculo_SEC.xlsx) es la versión disponible para consultar los resultados y las inconsistencias identificadas. El libro tiene cinco hojas visibles, `Interrupciones`, `Consolidado`, `Suministradores`, `Resumen` y `Estándares`. La inspección del archivo confirmó la presencia de fórmulas en las tres primeras hojas. Su alcance y sus dependencias quedan pendientes de revisión.
+[`Anexo 1_Planilla de Recálculo_SEC.xlsx`](datos/01_base_calculo/Anexo%201_Planilla%20de%20Rec%C3%A1lculo_SEC.xlsx) es la versión disponible para consultar los resultados y las inconsistencias identificadas. El libro tiene cinco hojas visibles, `Interrupciones`, `Consolidado`, `Suministradores`, `Resumen` y `Estándares`. La inspección del archivo confirmó la presencia de fórmulas en las tres primeras hojas. Su papel vigente es el cotejo de salida SEC. El diagnóstico y la ligera utilizan el motor interno como referencia de entrada.
 
-El inventario detectó una planilla interna adicional en `01_base_calculo/01_base_interna/`. Su cobertura para reproducir íntegramente el recálculo queda por verificar. [Planilla interna inventariada](https://drive.google.com/file/d/1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8/view) Esa versión se requiere para implementar y verificar la actualización del libro que constituirá el producto final. [Definición del producto](README.md#producto-final-principal)
+El inventario detectó una planilla interna adicional en `01_base_calculo/01_base_interna/`. Esa cobertura era un pendiente inicial. La referencia de entrada fue acreditada en V6. El recálculo nativo de escenarios corregidos pertenece a Hito 2. [Planilla interna inventariada](https://drive.google.com/file/d/1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8/view) Esa versión se requiere para implementar y verificar la actualización del libro que constituirá el producto final. [Definición del producto](README.md#producto-final-principal)
 
 La fuente interna de V6 es `datos/01_base_calculo/01_base_interna/Planilla de Recálculo.xlsx`, de 26.258.782 bytes, ID `1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8` y SHA-256 `f5e217c08a2b45579732fb08b63efa2505afca4a3b3dd15ea2918872a3d245d3`. El corte SEC conserva SHA-256 `9fe8cf19806799a12bcd683f3f3b86c0026ac6a7ede8441b343b28750c057bb7`. Los insumos internos alimentan la base ligera y el exportador; SEC sirve de cotejo de salida. [Planilla interna en Drive](https://drive.google.com/file/d/1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8/view)
 
@@ -57,7 +62,7 @@ La fuente interna de V6 es `datos/01_base_calculo/01_base_interna/Planilla de Re
 
 Los formularios enviados se organizan por distribuidora y, cuando corresponde, por referencia de correspondencia. Las respuestas se agrupan en `Cartas/` (61 archivos) y `Correos/` (11 archivos), con subcarpetas por distribuidora. Estos totales describen archivos. El cumplimiento, la completitud y la validez se determinarán a partir de los formularios, consultas y registros que correspondan.
 
-La correspondencia entre nombre de fantasía, razón social, empresa que responde y entidad asociada en la base de cálculo queda por validar. También quedan pendientes las claves y la cardinalidad entre formularios, respuestas, inconsistencias y registros de cálculo, así como la vigencia de las nuevas entregas.
+El corte de cierre usa la identidad de distribuidoras, las claves DXI/DXQ/DXR/C25 y sus relaciones acreditadas. Las homologaciones o correspondencias que aún requieren decisión están delimitadas por caso en el canon y en la continuidad.
 
 Las nuevas respuestas se incorporarán al directorio operativo de respuestas en Google Drive. En cada entrega incremental se identificarán los archivos nuevos, modificados o correspondientes a nuevas versiones. El manifiesto de procesamiento registrará las versiones efectivamente utilizadas.
 
