@@ -2,6 +2,12 @@
 
 ## Estado vigente y punto de reanudación
 
+**1 de diciembre de 2026, America/Santiago.** Comienza H2.1 Comunas, autorizado por la especificación V3 para `desarrollo`. El H1 V8.2.1 aprobado corresponde a `main` `84c106d7eb311364ddf44ef4464e80efbfb737eb`, con el mismo árbol inicial en `desarrollo` `15285a4347c1c235bd2595c2cba4637073913a9b`. [Manifiesto de partida](../manifiestos/hito1-v8-2-1.json)
+
+El primer punto de verificación es la conciliación del inventario H1, incluyendo los seis binarios faltantes en Git y la copia vigente divergente del maestro en Drive. El H1 permanece metodológicamente cerrado. Se conserva el maestro aprobado y se preparará la copia común de trabajo con los aportes legítimos cotejados. El objetivo H2.1 es aplicar los comentarios acreditados a 02A, actualizar el maestro transversal y generar los borradores de consulta, con comprobación de integridad antes de publicar. Motor oficial, eventual envío, H2.2, H2.3 y consolidación quedan sujetos a etapas posteriores. [Estado](../ESTADO.md)
+
+## Hito 1 V8.2.1 · Punto de partida aprobado
+
 **EAF 089-2025, interrupción 2451. Corte V8.2.1 del 1 de diciembre de 2026.** El Hito 1 cierra el diagnóstico y la preparación de tratamientos. El PR #2 registra el resultado efectivo de la consolidación. El producto final del proyecto sigue siendo la planilla completa de recálculo 25-F, con las correcciones aceptadas incorporadas y sus efectos verificados. La validación de ingeniería de Mecanismos y el Hito 2 permanecen pendientes. El cierre registra cero aplicaciones y cero cierres operativos, con EnS corregida **NO CALCULADO**.
 
 | Dimensión | Resultado del corte vigente |

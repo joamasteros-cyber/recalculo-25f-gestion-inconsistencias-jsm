@@ -1,6 +1,10 @@
 # Estado del proyecto
 
-## Estado vigente · Hito 1 V8.2.1
+## Estado vigente · Hito 2.1 Comunas en desarrollo
+
+El encargo V3 se inicia sobre el Hito 1 V8.2.1 aprobado en `main` (`84c106d7eb311364ddf44ef4464e80efbfb737eb`), con el mismo árbol en el corte de partida de `desarrollo` (`15285a4347c1c235bd2595c2cba4637073913a9b`). Se comprueba por separado el inventario H1 para incorporar al GitHub privado los seis resultados faltantes de Drive y se concilia la divergencia del maestro publicado. La intervención H2.1 queda en la copia de desarrollo de 02A y el maestro común, con el libro de nuevas consultas como borrador. [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación)
+
+## Hito 1 V8.2.1 · Línea base aprobada
 
 El diagnóstico y la preparación del Hito 1 concluyen en V8.2.1. La consolidación del código se acredita por el estado y el SHA efectivos del PR #2. La ingeniería del catálogo ME y la aplicación operativa corresponden a decisiones y trabajos posteriores. EnS corregida **NO CALCULADO**.
 
