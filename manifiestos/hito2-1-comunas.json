@@ -1,0 +1,1185 @@
+{
+  "esquema": "H2.1-25F-CO-1",
+  "fecha": "2026-12-01",
+  "evento": "EAF 089-2025",
+  "interrupción": 2451,
+  "estado": "Ejecutado y verificado como candidato de desarrollo para auditoría independiente.",
+  "rama": "desarrollo",
+  "implementación": "91a0cbd3ffd14e281e24b46c11afeae81efd5080",
+  "main base inalterada": "84c106d7eb311364ddf44ef4464e80efbfb737eb",
+  "desarrollo inicial": "15285a4347c1c235bd2595c2cba4637073913a9b",
+  "commit regularización H1": "12cb9961da652c9b0de28c33acd3180381c4710f",
+  "manifiesto regularización H1": "manifiestos/publicacion-hito1-v8-2-1.json",
+  "manifiesto base": "manifiestos/hito1-v8-2-1.json",
+  "especificación": {
+    "ruta": "docs/reglas_negocio/comunas_tratamiento_automatico.md",
+    "sha256": "1a5c4ab2a46e4edd6e1d80b7082ead22f0f30744f2b96983d98c955b4a37d986"
+  },
+  "corte de antecedentes": "H1 V8.2.1 con DESA/Litoral incorporados. 1.055 recepciones CO acreditadas.",
+  "corte H1": {
+    "01 Consolidado de respuestas.xlsx": {
+      "sha256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "ID aprobado": "1j3jDuu5z0_4uOYbBGgDPYCJRni5wv3JK",
+      "bytes": 416711
+    },
+    "02 Base de cálculo identificada.xlsx": {
+      "sha256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b",
+      "ID aprobado": "1mFeJcqmhb_LSCIlOY5j1bE9K63lAPxwI",
+      "bytes": 4279790
+    },
+    "02A BD Consolidado de trabajo.xlsx": {
+      "sha256": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26",
+      "ID aprobado": "1tzOolif844xWgkZr-Ve80MivJfJBPIjb",
+      "bytes": 4586631
+    },
+    "03 Libro maestro de gestión.xlsx": {
+      "sha256": "444b2d138057486308f9d53cb2b2e81ba73e2cc6129bdc314c7d1519fbe96c52",
+      "ID aprobado": "1Mj4wiGIPhCjZ2mtZ88FbTbdsVUmGo9lG",
+      "bytes": 165498
+    },
+    "04 Reporte de estado de respuesta.xlsx": {
+      "sha256": "ba69c67e5d0850d55357106f715a7632a813546cf20fa271423b1c46e15a529e",
+      "ID aprobado": "1QLTVOc-WkAr2LDbBEPGQ2sjFoVE3EiX5",
+      "bytes": 48574
+    },
+    "05 Análisis de sensibilidad mecanismos.xlsx": {
+      "sha256": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6",
+      "ID aprobado": "166tBBxvDVBVaE_2dZL6lmGEb8tRjVueG",
+      "bytes": 221225
+    },
+    "06 Paquete técnico Hito 1 V8.2.1.zip": {
+      "sha256": "1d694aaa551ff4ffff51ebe8506006e17f3e54f4c9053a6dfc7d28046ee45f1d",
+      "ID aprobado": "1S45HpfcewtNnue6aTFpiXSJ87XbFmw7n",
+      "bytes": 3874575
+    },
+    "Antecedentes comunas/01 Listado habitual consolidado.xlsx": {
+      "sha256": "c91f97c15918ec2a012d1b0e6bc13b2f1490b458a0a6e68ba63932bb686bfb2a",
+      "ID aprobado": "1X56usTJVnSbgGuYJZ00cuyYlj7tpfX2L",
+      "bytes": 103034
+    },
+    "Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx": {
+      "sha256": "ddb121bb5ceee193576f4602e31d3e44a3cb7143ba310785210a3bf8f7eb4f5e",
+      "ID aprobado": "1wYySNh_-ZH81DdwuaXC9R6vXIp0vcRh1",
+      "bytes": 18003
+    },
+    "Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx": {
+      "sha256": "a16fd26603bb2b5acb25faa548adafb6e5a490b5b535e8043341791e155b8eb8",
+      "ID aprobado": "17sRUgGgz9ORj9Wm4OosorZuqIIBvgKsv",
+      "bytes": 18893
+    },
+    "Informe de resultados Hito 1 V8.2.1.md": {
+      "sha256": "31adfcdff7c5aa8b673f315edf4fa00012ba2f2657aa78466304a4057fa67209",
+      "ID aprobado": "1AqwtDbTSfOhzZyMfinrSqCI4wL8XepdS",
+      "bytes": 5305
+    }
+  },
+  "fuentes H2.1 verificadas": {
+    "03_respuestas_recibidas/Cartas/Enel/DE10197-26.pdf": "a2dbdb30dab4cd0ab22c7184f7a2007b80b42812d31687fb1fc69fadaa762337",
+    "03_respuestas_recibidas/Cartas/Copelec/Copelec_Comunas.xlsx": "0af8a68b0e7ef5f8f233093da43caed3e3ba750b5c4cc8fd0588c7737eb7770d",
+    "03_respuestas_recibidas/Cartas/Coopersol/OFICIO_77_-_2026_-_ANEXO_1_-_Coopersol_Comunas.xlsx": "1787cf6285f4e1dc7f48ec6c5f322c9429b5ec7d8d12fd45eaee4e5449ebea5f",
+    "03_respuestas_recibidas/Cartas/CGE/CGE_Comunas Resp.CGE.xlsx": "499f422945184f9393259fa847f13fec1221de7585aafe62c1b397dc98b40249",
+    "03_respuestas_recibidas/Cartas/Saesa/Saesa_Comunas.xlsx": "517258da2f59a58d722fedefb4167b3ee1d4ffd46972fd3c059a2b9ead387c06",
+    "03_respuestas_recibidas/Cartas/Enel/Enel_Distribucion_Comunas.xlsx": "60d4d2519faf177909462a56c17775495bcc02f5fbd86ee29c431937c9eddeb5",
+    "03_respuestas_recibidas/Cartas/CEC/CEC_Comunas.xlsx": "6e1f09dd380e7b02d289a38acd035d7ec2aae35e5c2163c7bd3e6def14479e67",
+    "03_respuestas_recibidas/Cartas/Frontel/Frontel_Comunas.xlsx": "7effc64872ef5a0e23993fe95766325de7c2544719fe57389d1bf46691cffd25",
+    "03_respuestas_recibidas/Correos/Mataquito/Mataquito_Comunas.xlsx": "948a4219465b16c60c6f02af61b4ee3ce1e59ddc6d702cc1d069079d8e47e054",
+    "03_respuestas_recibidas/Cartas/Emelca/Emelca_Comunas.xlsx": "9cb0710e5b9b05fa96f1dc4e64b75ecf4870be5b52e6c3db77786482b20f5628",
+    "03_respuestas_recibidas/Cartas/Luzparral/Anexo_Luzparral_Comunas.xlsx": "9eb77bf795a3db379b6276de11f1a691f6cdd1c0c11e655b13f896865e258d65",
+    "03_respuestas_recibidas/Cartas/Coelcha/Coelcha_Comunas_ok.xlsx": "b55ce6b2fe2ddfca8f73fb0fb6e3b3d6942184604e2bb29a9f25e8e135a1e7db",
+    "03_respuestas_recibidas/Cartas/Codiner/Codiner_Comunas.xlsx": "c28bbdc245893d68b9b877cadc9c869e74625e562c1deedd7894eafed67ae3eb",
+    "03_respuestas_recibidas/Cartas/Luzosorno/LuzOsorno_Comunas.xlsx": "c5d010518b4aed8a194c6b177ab937c5dab5abf98ed84845b3c48dc3ee650a5b",
+    "03_respuestas_recibidas/Cartas/EEPA/EEPA_Comunas.xlsx": "d7ba210cb048939c417dc572aefdb60d294d319a4d127ca7beec59e420ff2fa4",
+    "03_respuestas_recibidas/Cartas/Chilquinta/Chilquinta_Comunas.xlsx": "e21ea3ccfb0efd13057b33cacc310b5775667d45eddb56641a9006a1a9f4b4a6",
+    "03_respuestas_recibidas/Correos/Socoepa/Socoepa_Comunas.xlsx": "e654ab3206e1293ec4b58d226daffb1b634be64a610aa5f3ea8f5905ad52528a",
+    "03_respuestas_recibidas/Cartas/DESA/DESA_Comunas.xlsx": "acca374ad153196c8ff3453ee62d952e70eee78b3539f49ec1f73c5aa2897b63",
+    "03_respuestas_recibidas/Cartas/Litoral/Litoral_Comunas.xlsx": "8237a8756b951bc1f319878a0642de5f72dfb21ecdda5858a54e9118c9c02638",
+    "02_formularios_enviados/CGE - DE07672-26/CGE_Comunas.xlsx": "23267f07973d59f91a4169617e4583381c10cfe072c299ee492981e99dbd1c39",
+    "02_formularios_enviados/Chilquinta - DE07673-26/Chilquinta_Comunas.xlsx": "72f250799bc33a7e6247f2fb58240ca7c94bb20491c4c69b21b8b9a37f73c395",
+    "02_formularios_enviados/Saesa - DE07689-26/Saesa_Comunas.xlsx": "c0410fb1e501158d4029340725b6e6c2dd8957a9c220fe6bd095d53a7840ddb9",
+    "02_formularios_enviados/CEC - DE07671-26/CEC_Comunas.xlsx": "9d7d303df4db8e932345c9a68a052a469a3a5418d11df1de8fa7e6efd6bb0806"
+  },
+  "contrato de candidata": {
+    "esquema": "H2.1-25F-CO-1",
+    "base H1 sha256": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26",
+    "canon H1 sha256": "589c75ea74b0ce2794d25e563e265b2f8b074d69ba129e1b36a7006a5dcf049d",
+    "plan de ensayo sha256": "c13c292b32439f3b4aa434bd2acecb9ae6fe23b8d9dff79f57590e3edf80f185",
+    "campo editable": "COMENTARIOS DISTRIBUIDORA SOBRE INCONSISTENCIA DE COMUNAS",
+    "metadatos excluidos de exportación": {
+      "BB": "Casuística CO",
+      "BC": "Tratamiento CO",
+      "BD": "Aplicación CO",
+      "BE": "Valor anterior CO"
+    },
+    "aplicación oficial autorizada": false
+  },
+  "resultados": {
+    "esquema": "H2.1-25F-CO-1",
+    "línea base": "H1-25F-V8.2.1",
+    "universos H1": {
+      "DXI": 2145,
+      "DXQ": 2378,
+      "C25": 7656
+    },
+    "consultas CO": 1057,
+    "recepción": {
+      "Acreditada": 1055,
+      "Pendiente": 2
+    },
+    "curso H1": {
+      "Automático potencial": 1049,
+      "Sin respuesta": 2,
+      "Manual": 6
+    },
+    "curso H2.1": {
+      "Automático": 1049,
+      "Manual": 5,
+      "Insuficiente": 2,
+      "Pendiente": 1
+    },
+    "DXQ con tratamiento acreditado en algún C25": 1045,
+    "DXQ con reservas residuales": {
+      "CO-281-02": {
+        "C25-0751": "Candidato fuera de la identidad autorizada"
+      },
+      "CO-016-01": {
+        "C25-0269": "Candidato fuera de la identidad autorizada",
+        "C25-0270": "Candidato fuera de la identidad autorizada"
+      },
+      "CO-219-03": {
+        "C25-0452": "Candidato fuera de la identidad autorizada"
+      },
+      "CO-219-02": {
+        "C25-0452": "Candidato fuera de la identidad autorizada"
+      },
+      "CO-011-02": {
+        "C25-1975": "Candidato fuera de la identidad autorizada",
+        "C25-1976": "Candidato fuera de la identidad autorizada",
+        "C25-1977": "Candidato fuera de la identidad autorizada",
+        "C25-1978": "Candidato fuera de la identidad autorizada"
+      },
+      "CO-010-01": {
+        "C25-7086": "Candidato fuera de la identidad autorizada",
+        "C25-7087": "Candidato fuera de la identidad autorizada",
+        "C25-7088": "Candidato fuera de la identidad autorizada",
+        "C25-7089": "Candidato fuera de la identidad autorizada"
+      },
+      "CO-010-02": {
+        "C25-7086": "Candidato fuera de la identidad autorizada",
+        "C25-7087": "Candidato fuera de la identidad autorizada",
+        "C25-7088": "Candidato fuera de la identidad autorizada",
+        "C25-7089": "Candidato fuera de la identidad autorizada"
+      },
+      "CO-219-01": {
+        "C25-0452": "Candidato fuera de la identidad autorizada"
+      },
+      "CO-011-03": {
+        "C25-1975": "Candidato fuera de la identidad autorizada",
+        "C25-1976": "Candidato fuera de la identidad autorizada",
+        "C25-1977": "Candidato fuera de la identidad autorizada",
+        "C25-1978": "Candidato fuera de la identidad autorizada"
+      },
+      "CO-011-01": {
+        "C25-1975": "Candidato fuera de la identidad autorizada",
+        "C25-1976": "Candidato fuera de la identidad autorizada",
+        "C25-1977": "Candidato fuera de la identidad autorizada",
+        "C25-1978": "Candidato fuera de la identidad autorizada"
+      },
+      "CO-281-01": {
+        "C25-0751": "Candidato fuera de la identidad autorizada"
+      },
+      "CO-083-01": {
+        "C25-0165": "Candidato fuera de la identidad autorizada"
+      },
+      "CO-047-01": {
+        "C25-6320": "Candidato fuera de la identidad autorizada"
+      },
+      "CO-036-01": {
+        "C25-5855": "Identidad de cálculo fuera de la ficha emitida",
+        "conjunto": "C incompleto o identidad discrepante; no concluir afectación faltante"
+      },
+      "CO-378-01": {
+        "C25-4801": "Identidad de cálculo fuera de la ficha emitida",
+        "C25-4802": "Identidad de cálculo fuera de la ficha emitida",
+        "C25-4803": "Identidad de cálculo fuera de la ficha emitida",
+        "C25-4804": "Identidad de cálculo fuera de la ficha emitida",
+        "C25-4805": "Identidad de cálculo fuera de la ficha emitida",
+        "conjunto": "C incompleto o identidad discrepante; no concluir afectación faltante"
+      },
+      "CO-337-01": {
+        "conjunto": "C incompleto o identidad discrepante; no concluir afectación faltante"
+      }
+    },
+    "G3-A liberadas": [
+      "CO-048-01",
+      "CO-079-01",
+      "CO-079-02",
+      "CO-080-01",
+      "CO-155-01",
+      "CO-217-01",
+      "CO-263-01",
+      "CO-263-02",
+      "CO-263-03",
+      "CO-263-04",
+      "CO-263-05",
+      "CO-263-06",
+      "CO-850-01"
+    ],
+    "G3-A C25 únicos": 39,
+    "G2 diferencias": 99,
+    "G2 DXI": 82,
+    "G2 reservas": {},
+    "C25 marcados": 3810,
+    "C25 únicos con escritura": 3407,
+    "C25 únicos ratificados sin escritura": 333,
+    "C25 únicos con verificación sin escritura": 384,
+    "acciones de cláusula": 4298,
+    "nuevas consultas": 29,
+    "consultas históricas conservadas": [
+      "CO-002-01",
+      "CO-282-01"
+    ],
+    "inventario H/C/E": {
+      "Requiere pronunciamiento": 29,
+      "Respaldo acreditado en G1": 39
+    },
+    "fuentes cotejadas": {
+      "archivos": 23,
+      "filas recibidas": 1055,
+      "campos de respuesta": 20687
+    },
+    "primera pasada": {
+      "escrituras nuevas": 3407,
+      "marcas conservadas": 0
+    },
+    "segunda pasada": {
+      "escrituras nuevas": 0,
+      "marcas conservadas": 3407
+    },
+    "maestro": {
+      "enlaces de casos": 2145,
+      "por pertenencia a grupo": 90,
+      "enlaces a subíndices": 14,
+      "enlaces de consultas auxiliares": 22,
+      "about:blank": 0,
+      "clases de consultas auxiliares": {
+        "Automático potencial": 12,
+        "Manual": 9,
+        "Sin respuesta": 1
+      },
+      "resultados CO": 857,
+      "columnas nuevas": 0,
+      "hoja adicional": "Casuísticas CO"
+    },
+    "formulario": {
+      "hojas": [
+        "Comunas habituales",
+        "Consultas de comunas"
+      ],
+      "consultas únicas": 31,
+      "listados G1 acreditados": 572,
+      "filas de listado acreditado": 955,
+      "selectores adaptados": [
+        "COCausales",
+        "COGeneración",
+        "COMecanismos"
+      ]
+    },
+    "mapeo 02/02A": {
+      "02 C25 cotejados": 7656,
+      "campos por C25": 15,
+      "posición homóloga": "BO",
+      "tolerancia comparación de hora [s]": 1,
+      "divergencias de subestación derivada [02A, 02]": {
+        "C25-0024": [
+          "223",
+          "233"
+        ],
+        "C25-0038": [
+          "283",
+          "877"
+        ],
+        "C25-1821": [
+          "565",
+          "2014"
+        ],
+        "C25-4801": [
+          "794",
+          "676"
+        ],
+        "C25-4802": [
+          "794",
+          "676"
+        ],
+        "C25-4803": [
+          "794",
+          "676"
+        ],
+        "C25-4804": [
+          "794",
+          "676"
+        ],
+        "C25-4805": [
+          "794",
+          "676"
+        ],
+        "C25-5855": [
+          "578",
+          "2163"
+        ],
+        "C25-6267": [
+          "1841",
+          "1919"
+        ],
+        "C25-6268": [
+          "1841",
+          "1919"
+        ]
+      }
+    },
+    "aplicaciones motor oficial": 0,
+    "cierres operativos": 0,
+    "EnS corregida": "NO CALCULADO"
+  },
+  "detalle por casuística y Dx": [
+    {
+      "Casuística": "CO-01",
+      "Dx": "CEC",
+      "DXQ tratadas": 6,
+      "C25 modificados": 29,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "CGE",
+      "DXQ tratadas": 8,
+      "C25 modificados": 4,
+      "C25 verificados sin observación": 7,
+      "Consultas adicionales": 0,
+      "DXQ reservadas": 1,
+      "C25 reservados": 1
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "Chilquinta",
+      "DXQ tratadas": 2,
+      "C25 modificados": 1,
+      "C25 verificados sin observación": 1,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "Codiner",
+      "DXQ tratadas": 6,
+      "C25 modificados": 31,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "Coelcha",
+      "DXQ tratadas": 2,
+      "C25 modificados": 8,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "Coopersol",
+      "DXQ tratadas": 2,
+      "C25 modificados": 2,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "Copelec",
+      "DXQ tratadas": 12,
+      "C25 modificados": 54,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "DESA",
+      "DXQ tratadas": 1,
+      "C25 modificados": 1,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "EEPA",
+      "DXQ tratadas": 19,
+      "C25 modificados": 45,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "Emelca",
+      "DXQ tratadas": 1,
+      "C25 modificados": 4,
+      "Consultas adicionales": 0,
+      "DXQ reservadas": 1,
+      "C25 reservados": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "Enel Distribución",
+      "DXQ tratadas": 438,
+      "C25 modificados": 1868,
+      "C25 verificados sin observación": 32,
+      "Consultas adicionales": 0,
+      "DXQ reservadas": 1,
+      "C25 reservados": 5
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "Frontel",
+      "DXQ tratadas": 4,
+      "C25 modificados": 3,
+      "C25 verificados sin observación": 2,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "Litoral",
+      "DXQ tratadas": 2,
+      "C25 modificados": 3,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "LuzOsorno",
+      "DXQ tratadas": 1,
+      "C25 verificados sin observación": 1,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "LuzParral",
+      "DXQ tratadas": 2,
+      "C25 modificados": 12,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "Mataquito",
+      "DXQ tratadas": 1,
+      "C25 modificados": 4,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "Saesa",
+      "DXQ tratadas": 2,
+      "C25 verificados sin observación": 3,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "Socoepa",
+      "DXQ tratadas": 2,
+      "C25 modificados": 10,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-01",
+      "Dx": "Todos",
+      "DXQ tratadas": 511,
+      "C25 modificados": 2079,
+      "C25 verificados sin observación": 46,
+      "Consultas adicionales": 0,
+      "DXQ reservadas": 3,
+      "C25 reservados": 6
+    },
+    {
+      "Casuística": "CO-02",
+      "Dx": "Enel Distribución",
+      "DXQ tratadas": 15,
+      "C25 modificados": 47,
+      "Consultas adicionales": 14
+    },
+    {
+      "Casuística": "CO-02",
+      "Dx": "Todos",
+      "DXQ tratadas": 15,
+      "C25 modificados": 47,
+      "Consultas adicionales": 14
+    },
+    {
+      "Casuística": "CO-03",
+      "Dx": "Enel Distribución",
+      "DXQ tratadas": 29,
+      "C25 modificados": 187,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-03",
+      "Dx": "Todos",
+      "DXQ tratadas": 29,
+      "C25 modificados": 187,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-04",
+      "Dx": "Enel Distribución",
+      "DXQ tratadas": 3,
+      "C25 modificados": 10,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-04",
+      "Dx": "Todos",
+      "DXQ tratadas": 3,
+      "C25 modificados": 10,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-05",
+      "Dx": "CGE",
+      "DXQ tratadas": 2,
+      "C25 verificados sin observación": 4,
+      "C25 modificados": 1,
+      "Consultas adicionales": 3
+    },
+    {
+      "Casuística": "CO-05",
+      "Dx": "Chilquinta",
+      "DXQ tratadas": 1,
+      "C25 modificados": 2,
+      "Consultas adicionales": 1
+    },
+    {
+      "Casuística": "CO-05",
+      "Dx": "Codiner",
+      "DXQ tratadas": 3,
+      "C25 modificados": 15,
+      "Consultas adicionales": 5
+    },
+    {
+      "Casuística": "CO-05",
+      "Dx": "Coelcha",
+      "DXQ tratadas": 1,
+      "C25 modificados": 2,
+      "Consultas adicionales": 1
+    },
+    {
+      "Casuística": "CO-05",
+      "Dx": "Copelec",
+      "DXQ tratadas": 3,
+      "C25 modificados": 14,
+      "Consultas adicionales": 3
+    },
+    {
+      "Casuística": "CO-05",
+      "Dx": "Enel Distribución",
+      "DXQ tratadas": 2,
+      "C25 modificados": 6,
+      "Consultas adicionales": 2
+    },
+    {
+      "Casuística": "CO-05",
+      "Dx": "Todos",
+      "DXQ tratadas": 12,
+      "C25 modificados": 40,
+      "C25 verificados sin observación": 4,
+      "Consultas adicionales": 15
+    },
+    {
+      "Casuística": "CO-06A",
+      "Dx": "CGE",
+      "DXQ tratadas": 104,
+      "C25 con ratificación de alcance": 344,
+      "C25 ratificados sin escritura": 326,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-06A",
+      "Dx": "Frontel",
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-06A",
+      "Dx": "Saesa",
+      "DXQ tratadas": 7,
+      "C25 con ratificación de alcance": 10,
+      "C25 ratificados sin escritura": 7,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-06A",
+      "Dx": "Todos",
+      "DXQ tratadas": 111,
+      "C25 con ratificación de alcance": 354,
+      "C25 ratificados sin escritura": 333,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-06B",
+      "Dx": "CGE",
+      "DXQ tratadas": 18,
+      "C25 modificados": 16
+    },
+    {
+      "Casuística": "CO-06B",
+      "Dx": "Frontel",
+      "DXQ tratadas": 1,
+      "C25 modificados": 6
+    },
+    {
+      "Casuística": "CO-06B",
+      "Dx": "Todos",
+      "DXQ tratadas": 19,
+      "C25 modificados": 22
+    },
+    {
+      "Casuística": "CO-07",
+      "Dx": "CGE",
+      "DXQ tratadas": 95,
+      "C25 modificados": 275,
+      "Consultas adicionales": 0,
+      "DXQ reservadas": 3,
+      "C25 reservados": 1
+    },
+    {
+      "Casuística": "CO-07",
+      "Dx": "Saesa",
+      "DXQ tratadas": 3,
+      "C25 modificados": 5,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-07",
+      "Dx": "Todos",
+      "DXQ tratadas": 98,
+      "C25 modificados": 280,
+      "Consultas adicionales": 0,
+      "DXQ reservadas": 3,
+      "C25 reservados": 1
+    },
+    {
+      "Casuística": "CO-08",
+      "Dx": "CGE",
+      "DXQ tratadas": 236,
+      "C25 modificados": 670,
+      "Consultas adicionales": 0,
+      "DXQ reservadas": 10,
+      "C25 reservados": 13
+    },
+    {
+      "Casuística": "CO-08",
+      "Dx": "Chilquinta",
+      "DXQ tratadas": 1,
+      "C25 modificados": 11,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-08",
+      "Dx": "Frontel",
+      "DXQ tratadas": 3,
+      "C25 modificados": 10,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-08",
+      "Dx": "LuzOsorno",
+      "DXQ tratadas": 4,
+      "C25 modificados": 4,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-08",
+      "Dx": "Saesa",
+      "DXQ tratadas": 3,
+      "C25 modificados": 10,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "CO-08",
+      "Dx": "Todos",
+      "DXQ tratadas": 247,
+      "C25 modificados": 705,
+      "Consultas adicionales": 0,
+      "DXQ reservadas": 10,
+      "C25 reservados": 13
+    },
+    {
+      "Casuística": "CO-09",
+      "Dx": "CGE",
+      "DXI G2": 56,
+      "Diferencias G2": 71,
+      "C25 modificados": 224
+    },
+    {
+      "Casuística": "CO-09",
+      "Dx": "COOPERATIVA REGIONAL ELÉCTRICA LLANQUIHUE LTDA",
+      "DXI G2": 1,
+      "Diferencias G2": 1,
+      "C25 modificados": 1
+    },
+    {
+      "Casuística": "CO-09",
+      "Dx": "Chilquinta",
+      "DXI G2": 5,
+      "Diferencias G2": 5,
+      "C25 modificados": 20
+    },
+    {
+      "Casuística": "CO-09",
+      "Dx": "Frontel",
+      "DXI G2": 4,
+      "Diferencias G2": 5,
+      "C25 modificados": 5
+    },
+    {
+      "Casuística": "CO-09",
+      "Dx": "LuzLinares",
+      "DXI G2": 2,
+      "Diferencias G2": 2,
+      "C25 modificados": 2
+    },
+    {
+      "Casuística": "CO-09",
+      "Dx": "LuzOsorno",
+      "DXI G2": 2,
+      "Diferencias G2": 2,
+      "C25 verificados sin observación": 1,
+      "C25 modificados": 1
+    },
+    {
+      "Casuística": "CO-09",
+      "Dx": "LuzParral",
+      "DXI G2": 2,
+      "Diferencias G2": 2,
+      "C25 modificados": 2
+    },
+    {
+      "Casuística": "CO-09",
+      "Dx": "Saesa",
+      "DXI G2": 10,
+      "Diferencias G2": 11,
+      "C25 modificados": 16
+    },
+    {
+      "Casuística": "CO-09",
+      "Dx": "Todos",
+      "DXI G2": 82,
+      "Diferencias G2": 99,
+      "C25 modificados": 271,
+      "C25 verificados sin observación": 1
+    },
+    {
+      "Casuística": "G1-A",
+      "Dx": "CGE",
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "G1-A",
+      "Dx": "Todos",
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "G1-B",
+      "Dx": "CGE",
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "G1-B",
+      "Dx": "Todos",
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "G1-C",
+      "Dx": "CEC",
+      "Consultas adicionales": 1
+    },
+    {
+      "Casuística": "G1-C",
+      "Dx": "Todos",
+      "Consultas adicionales": 1
+    },
+    {
+      "Casuística": "G3-B",
+      "Dx": "Chilquinta",
+      "Consultas adicionales": 1
+    },
+    {
+      "Casuística": "G3-B",
+      "Dx": "Todos",
+      "Consultas adicionales": 1
+    },
+    {
+      "Casuística": "G3-C",
+      "Dx": "Chilquinta",
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "G3-C",
+      "Dx": "Todos",
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "CEC",
+      "DXQ tratadas": 6,
+      "C25 modificados": 29,
+      "Consultas adicionales": 1
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "CGE",
+      "DXQ tratadas": 463,
+      "C25 modificados": 966,
+      "C25 con ratificación de alcance": 344,
+      "C25 ratificados sin escritura": 326,
+      "DXI G2": 56,
+      "Diferencias G2": 71,
+      "C25 verificados sin observación": 11,
+      "Consultas adicionales": 3,
+      "DXQ reservadas": 14,
+      "C25 reservados": 15
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "COOPERATIVA REGIONAL ELÉCTRICA LLANQUIHUE LTDA",
+      "DXI G2": 1,
+      "Diferencias G2": 1,
+      "C25 modificados": 1
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "Chilquinta",
+      "DXI G2": 5,
+      "Diferencias G2": 5,
+      "C25 modificados": 25,
+      "DXQ tratadas": 4,
+      "C25 verificados sin observación": 1,
+      "Consultas adicionales": 2
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "Codiner",
+      "DXQ tratadas": 9,
+      "C25 modificados": 46,
+      "Consultas adicionales": 5
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "Coelcha",
+      "DXQ tratadas": 3,
+      "C25 modificados": 10,
+      "Consultas adicionales": 1
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "Coopersol",
+      "DXQ tratadas": 2,
+      "C25 modificados": 2,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "Copelec",
+      "DXQ tratadas": 15,
+      "C25 modificados": 68,
+      "Consultas adicionales": 3
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "DESA",
+      "DXQ tratadas": 1,
+      "C25 modificados": 1,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "EEPA",
+      "DXQ tratadas": 19,
+      "C25 modificados": 45,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "Emelca",
+      "DXQ tratadas": 1,
+      "C25 modificados": 4,
+      "Consultas adicionales": 0,
+      "DXQ reservadas": 1,
+      "C25 reservados": 0
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "Enel Distribución",
+      "DXQ tratadas": 487,
+      "C25 modificados": 2118,
+      "C25 verificados sin observación": 32,
+      "Consultas adicionales": 16,
+      "DXQ reservadas": 1,
+      "C25 reservados": 5
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "Frontel",
+      "DXI G2": 4,
+      "Diferencias G2": 5,
+      "C25 modificados": 24,
+      "DXQ tratadas": 8,
+      "C25 verificados sin observación": 2,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "Litoral",
+      "DXQ tratadas": 2,
+      "C25 modificados": 3,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "LuzLinares",
+      "DXI G2": 2,
+      "Diferencias G2": 2,
+      "C25 modificados": 2
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "LuzOsorno",
+      "DXQ tratadas": 5,
+      "C25 modificados": 4,
+      "DXI G2": 2,
+      "Diferencias G2": 2,
+      "C25 verificados sin observación": 2,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "LuzParral",
+      "DXI G2": 2,
+      "Diferencias G2": 2,
+      "C25 modificados": 14,
+      "DXQ tratadas": 2,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "Mataquito",
+      "DXQ tratadas": 1,
+      "C25 modificados": 4,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "Saesa",
+      "DXQ tratadas": 15,
+      "C25 modificados": 31,
+      "C25 verificados sin observación": 3,
+      "DXI G2": 10,
+      "Diferencias G2": 11,
+      "C25 con ratificación de alcance": 10,
+      "C25 ratificados sin escritura": 7,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "Socoepa",
+      "DXQ tratadas": 2,
+      "C25 modificados": 10,
+      "Consultas adicionales": 0
+    },
+    {
+      "Casuística": "Total únicos",
+      "Dx": "Todos",
+      "DXQ tratadas": 1045,
+      "C25 modificados": 3407,
+      "C25 con ratificación de alcance": 354,
+      "C25 ratificados sin escritura": 333,
+      "DXI G2": 82,
+      "Diferencias G2": 99,
+      "C25 verificados sin observación": 51,
+      "Consultas adicionales": 31,
+      "DXQ reservadas": 16,
+      "C25 reservados": 20
+    }
+  ],
+  "matriz de aceptación": [
+    {
+      "apartado": "0, 15 y 18",
+      "control": "Escritura efectiva por C25",
+      "resultado": "Conforme",
+      "evidencia o límite": "3.407 celdas AO y 4.298 acciones de cláusula. Plan y preflight cotejados."
+    },
+    {
+      "apartado": "0.3, 0.6 y 0.9",
+      "control": "Integridad, fórmulas y posición de la extensión",
+      "resultado": "Conforme",
+      "evidencia o límite": "7.656 C25. Cotejo 02/02A. Únicamente AO, BB:BE y los rangos de la hoja y tabla se modifican."
+    },
+    {
+      "apartado": "0.6, 0.9 y 13",
+      "control": "Aplicación binaria, valor anterior y conflicto",
+      "resultado": "Conforme",
+      "evidencia o límite": "3.810 C25 con trazabilidad. Los restantes quedan vacíos. Se probaron alcance múltiple, reserva y conflicto."
+    },
+    {
+      "apartado": "0.4, 0.9 y 13",
+      "control": "Reejecución",
+      "resultado": "Conforme",
+      "evidencia o límite": "Hash idéntico y cero escrituras nuevas. Se preservan marcas, valores e IDs."
+    },
+    {
+      "apartado": "0.3, 0.9 y 15",
+      "control": "Compatibilidad, G2 y límites del exportador",
+      "resultado": "Conforme estructural",
+      "evidencia o límite": "Contrato H2.1 de ensayo. El validador histórico conserva el esquema y el nuevo rechaza referencias y campos ajenos."
+    },
+    {
+      "apartado": "0.2 y 14",
+      "control": "Dos hojas, vigencia, selectores y duplicación",
+      "resultado": "Conforme",
+      "evidencia o límite": "572 listados, 29 borradores y dos seguimientos históricos. Tres selectores adaptados."
+    },
+    {
+      "apartado": "0.7 y 0.8",
+      "control": "Maestro y catálogo",
+      "resultado": "Conforme",
+      "evidencia o límite": "857 resultados CO, cero columnas nuevas, única hoja Casuísticas CO y 2.145 enlaces restaurados."
+    },
+    {
+      "apartado": "6 a 9",
+      "control": "Contenido y excepciones G1/G3",
+      "resultado": "Conforme",
+      "evidencia o límite": "Se distinguen H, E, C y reservas de contenido. Ver pruebas, plan y detalle."
+    },
+    {
+      "apartado": "10 y 12",
+      "control": "Correspondencias especiales",
+      "resultado": "Conforme",
+      "evidencia o límite": "13 DXQ y 39 C25 G3-A. Cuatro diferencias especiales G2. Se excluyen identidades ajenas."
+    },
+    {
+      "apartado": "11 y 16",
+      "control": "Evaluación manual e insuficiencia",
+      "resultado": "Conforme",
+      "evidencia o límite": "Emisión, respuesta, cálculo y preguntas. VILLA DULCE conserva recepción pendiente. MAITENES conserva CPPH 0."
+    },
+    {
+      "apartado": "17 y 18",
+      "control": "Universo y regresiones",
+      "resultado": "Conforme",
+      "evidencia o límite": "79 pruebas, 62 de H1 y 17 de H2.1. Cero fallidas y omitidas. Los 82 DXI G2 y sus 99 diferencias se cuentan aparte."
+    },
+    {
+      "apartado": "0.5, 19 y 20",
+      "control": "Publicación y continuidad",
+      "resultado": "Verificación en manifiestos",
+      "evidencia o límite": "Regularización H1 en commit independiente. Manifiesto H2.1 con cotejo de ambos destinos."
+    }
+  ],
+  "pruebas": {
+    "aprobadas": 79,
+    "fallidas": 0,
+    "omitidas": 0,
+    "H1": 62,
+    "H2.1": 17,
+    "reproducción integral y estabilidad": {
+      "semillas Python": [
+        41,
+        733
+      ],
+      "json idénticos": {
+        "plan-co.json": "c13c292b32439f3b4aa434bd2acecb9ae6fe23b8d9dff79f57590e3edf80f185",
+        "detalle-co.json": "c3b73f2a2e2f05384e42187ee067f1de689c226ae9507c825378e34f732ea4ab",
+        "resumen-co.json": "45fd1d7176f3122cc827584f57c37017194034d7a72759d6c2e4bf1c0dcdd4bc",
+        "resultados-por-casuística.json": "1a341f9b2b88e162c53b7d267a5f3aba3c33fed32bd8befd9c8aeeec4b03f704",
+        "contrato-co.json": "2abb90d6a0242cfbf4a42bb4ad3e0505b4894241e72c12c360f4970390218241",
+        "preflight-co.json": "8e9e358db0931c0c56e4f17ede1d63d023ed34f0c1f0794e9f26b3ed9738f738"
+      },
+      "libros": {
+        "02A BD Consolidado de trabajo.xlsx": {
+          "diferencias entre dos reproducciones": [],
+          "diferencias frente a binario inicial": []
+        },
+        "03 Libro maestro de gestión.xlsx": {
+          "diferencias entre dos reproducciones": [],
+          "diferencias frente a binario inicial": [
+            "xl/worksheets/sheet4.xml"
+          ]
+        },
+        "Libro de nuevas consultas de Comunas.xlsx": {
+          "diferencias entre dos reproducciones": [
+            "docProps/core.xml"
+          ],
+          "diferencias frente a binario inicial": [
+            "docProps/core.xml"
+          ]
+        }
+      }
+    },
+    "log": "pruebas.log en el paquete técnico"
+  },
+  "Drive desarrollo": "https://drive.google.com/drive/folders/1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI",
+  "productos y evidencias": [
+    {
+      "nombre": "02A BD Consolidado de trabajo.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas/02A BD Consolidado de trabajo.xlsx",
+      "sha256": "3ba644da9d963e5fe36aa8e3f572c99447d934d9a286e84b79beb6e3a655710d",
+      "verificación": "Descarga binaria, tamaño y SHA-256 coincidentes",
+      "id": "1OlrBYVAn8dwScVKvYnRhsg_gqdvvGwNj",
+      "url": "https://drive.google.com/file/d/1OlrBYVAn8dwScVKvYnRhsg_gqdvvGwNj/view",
+      "bytes": 4748155,
+      "ID carpeta": "1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI",
+      "modificado Drive": "2026-12-01T22:55:06.051Z"
+    },
+    {
+      "nombre": "03 Libro maestro de gestión.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas/03 Libro maestro de gestión.xlsx",
+      "sha256": "c28d9091dbd5cf597297796aed3a215decf06679f0601d66657e684d75e4c635",
+      "verificación": "Descarga binaria, tamaño y SHA-256 coincidentes",
+      "id": "18b9i0pQQ08mzUitQpnyITjbcJ01So_-_",
+      "url": "https://drive.google.com/file/d/18b9i0pQQ08mzUitQpnyITjbcJ01So_-_/view",
+      "bytes": 192778,
+      "ID carpeta": "1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI",
+      "modificado Drive": "2026-12-01T22:57:03.779Z"
+    },
+    {
+      "nombre": "Libro de nuevas consultas de Comunas.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas/Libro de nuevas consultas de Comunas.xlsx",
+      "sha256": "fac3c9f4c5cdbbe08513852416e43b5434c73a0774c6b4703915ab6cbb895411",
+      "verificación": "Descarga binaria, tamaño y SHA-256 coincidentes",
+      "id": "1y3tscqV-Zo4gQEFGPZlJRtBnZ9j183Qn",
+      "url": "https://drive.google.com/file/d/1y3tscqV-Zo4gQEFGPZlJRtBnZ9j183Qn/view",
+      "bytes": 156266,
+      "ID carpeta": "1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI",
+      "modificado Drive": "2026-12-01T22:55:24.394Z"
+    },
+    {
+      "nombre": "Paquete técnico H2.1 Comunas.zip",
+      "ruta Git": "resultados/hito2-1-comunas/Paquete técnico H2.1 Comunas.zip",
+      "sha256": "232634fb87d84b0948df0585e341b9bea68680eeb212023f56a8a86135380f2e",
+      "verificación": "Descarga binaria, tamaño y SHA-256 coincidentes",
+      "id": "1RaaOxkNxgB5xgu4CiTwS4DmnhvjhKPq-",
+      "url": "https://drive.google.com/file/d/1RaaOxkNxgB5xgu4CiTwS4DmnhvjhKPq-/view",
+      "bytes": 1692309,
+      "ID carpeta": "1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI",
+      "modificado Drive": "2026-12-01T22:58:11.933Z"
+    },
+    {
+      "nombre": "Informe H2.1 Comunas.md",
+      "ruta Git": "resultados/hito2-1-comunas/Informe H2.1 Comunas.md",
+      "sha256": "53f8f4fed06049d7a0e251bf18d58230bdfa83210ef703edd703a10fa68aa864",
+      "verificación": "Descarga binaria, tamaño y SHA-256 coincidentes",
+      "id": "1hl2znnRLS7Ll9qLzFElNBvyo_RI-cl9Q",
+      "url": "https://drive.google.com/file/d/1hl2znnRLS7Ll9qLzFElNBvyo_RI-cl9Q/view",
+      "bytes": 16321,
+      "ID carpeta": "1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI",
+      "modificado Drive": "2026-12-01T22:58:02.634Z"
+    }
+  ],
+  "portabilidad": "Código, fuentes del corte, referencias H1, los tres libros, informe y paquete técnico en GitHub privado. Para regresiones históricas completas consultar los manifiestos H1, incluido el motor externo.",
+  "referencias de navegación": {
+    "consolidado 01 histórico": "https://drive.google.com/file/d/1j3jDuu5z0_4uOYbBGgDPYCJRni5wv3JK/view",
+    "modo": "Abrir los tres libros y el ZIP en la misma carpeta que el consolidado 01 exacto. Los vínculos de 03 se verificaron por ID y ubicación OOXML."
+  },
+  "publicación": "El commit que incorpora este manifiesto registra los bytes comprobados en Drive. La comprobación Git remota requiere comparar sus blobs mediante las rutas fijadas.",
+  "pendientes": [
+    "Auditoría independiente H2.1",
+    "Conciliación de las reservas y decisiones Manual/Insuficiente",
+    "Decisión futura para restaurar el maestro aprobado de Drive",
+    "H2.2, H2.3, aplicación oficial, recálculo y cierres operativos"
+  ]
+}

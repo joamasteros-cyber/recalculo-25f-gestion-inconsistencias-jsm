@@ -6,6 +6,8 @@ La lectura del diccionario confirmó AO como comentario de Comunas y BA como C25
 
 Se cotejan los 7.656 C25 con su origen en 02. En 11 registros difiere la subestación derivada entre 02 y 02A. La identidad y el comentario se compararon en ambos libros y se preservaron sus valores. En las dos fichas CO afectadas se retienen las escrituras sin identidad inequívoca. Los originales de las cartas DESA/Litoral y las consultas existentes se conservan. [Reglas y trazabilidad](docs/reglas_negocio/comunas_tratamiento_automatico.md)
 
+Los productos 02A y 03 de H2.1 constituyen el corte común de desarrollo para la eventual continuidad, sujeto a auditoría independiente. El libro de consultas, el informe y el paquete técnico comparten su corte y huellas. [Productos](https://drive.google.com/drive/folders/1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI) · [Inventario verificado](manifiestos/hito2-1-comunas.json)
+
 ## Regularización de publicación H1 V8.2.1
 
 Se recuperaron seis productos binarios exactos del corte aprobado, con 9.227.576 bytes en total. La copia divergente del maestro se cotejó con la referencia de Git. Diez de once descargas aprobadas coinciden con el hash de cierre y el maestro vigente de Drive mantiene la divergencia documentada. [Registro](manifiestos/publicacion-hito1-v8-2-1.json)

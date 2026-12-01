@@ -2,7 +2,11 @@
 
 ## Estado vigente · Hito 2.1 Comunas en desarrollo
 
-El encargo V3 se inicia sobre el Hito 1 V8.2.1 aprobado en `main` (`84c106d7eb311364ddf44ef4464e80efbfb737eb`), con el mismo árbol en el corte de partida de `desarrollo` (`15285a4347c1c235bd2595c2cba4637073913a9b`). Se acreditaron los seis resultados faltantes y se incorporaron en el corte de regularización. El maestro de Drive aprobado conserva una divergencia de navegación, cotejada con la referencia exacta de Git. [Regularización](manifiestos/publicacion-hito1-v8-2-1.json) La intervención H2.1 queda en la copia de desarrollo de 02A y el maestro común, con el libro de nuevas consultas como borrador. [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación)
+La candidata H2.1 ejecutó **3.407 cambios** de comentarios CO en la copia de 02A y acreditó **333 C25 ratificados sin escritura**. La repetición produce cero nuevas escrituras. El maestro presenta resultados de 857 DXI de Comunas y su catálogo. El libro de dos hojas conserva 572 listados habituales acreditados, prepara 29 borradores y reutiliza dos claves de seguimiento.
+
+En el universo de 1.057 consultas CO se conservan 1.055 recepciones acreditadas y dos pendientes. Los cursos son 1.049 Automático, cinco Manual, dos Insuficiente y uno Pendiente. Se liberaron 13 DXQ G3-A en 39 C25. La evidencia lista 16 consultas con reservas residuales. Pasaron 79 pruebas. Aplicaciones oficiales y cierres operativos = 0. EnS corregida **NO CALCULADO**.
+
+El corte está en revisión de desarrollo. La siguiente acción es la auditoría independiente de H2.1. La regularización H1 consta por separado y el maestro aprobado de Drive conserva una divergencia documentada. [Productos](https://drive.google.com/drive/folders/1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI) · [Manifiesto y matriz](manifiestos/hito2-1-comunas.json) · [Regularización H1](manifiestos/publicacion-hito1-v8-2-1.json) · [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación)
 
 ## Hito 1 V8.2.1 · Línea base aprobada
 
