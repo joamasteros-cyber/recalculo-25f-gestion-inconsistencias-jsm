@@ -1,5 +1,9 @@
 # Fuentes e inventario de antecedentes
 
+## Fuentes V8.2
+
+Se incorporaron los Excel de Comunas y cartas de DESA y Litoral en sus rutas operativas. El manifiesto de entradas preserva IDs de Drive, fechas de carga y modificación, rutas y SHA-256. El ZIP del encargo contiene el libro original de casuísticas ME, entregado para validación según el encargo y pendiente de aprobación. Las salidas se publican en su carpeta de desarrollo. [Entradas verificadas](manifiestos/fuentes-hito1-v8-2.json) · [Encargo](https://drive.google.com/drive/folders/1yRfWUE0SxZCbHug7iW3KR9IVGvEpq8Fb) · [Entregables](https://drive.google.com/drive/folders/19n82EL9-z4gldVSQmYWdGlvvjJMrud9T)
+
 ## Verificación de fuentes Hito 1 V8.1
 
 El encargo y su auditoría están en `datos/05_adjuntos_encargos/08.1_v8.1`. Se verificaron 51 huellas del paquete exterior y 48 del índice de auditoría. El canon, la ligera y los demás libros V8 se cotejaron con el manifiesto de su entrega. Las contrapruebas se reproducen en copias lógicas y quedan en la evidencia del paquete técnico. [Carpeta del encargo](https://drive.google.com/drive/folders/1Ssz5hNEekJfdNhb7ME01JB92cVKZndt2) · [Manifiesto V8.1](manifiestos/hito1-v8-1.json)

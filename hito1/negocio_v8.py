@@ -97,11 +97,12 @@ class Fuentes:
 
 
 class Trabajo:
-    def __init__(self,canon,bd,fuentes,version="V8.1"):
+    def __init__(self,canon,bd,fuentes,version="V8.1", lectura_integral=False):
         self.canon=canon
         self.bd=bd
         self.fuentes=fuentes
         self.version=version
+        self.lectura_integral=lectura_integral
         self.reservas_contenido={}
         self.q={x['DXQ']:x for x in canon['consultas']}
         self.casos={x['DXI']:x for x in canon['casos']}

@@ -1,6 +1,10 @@
 # Gestión y cierre de inconsistencias del recálculo 25-F
 
-## Hito 1 V8.1 · Revisión de cierre
+## Hito 1 V8.2 · Revisión de cierre
+
+La V8.2 resuelve los siete hallazgos de la auditoría V8.1 e incorpora tres respuestas de Comunas de DESA y Litoral. La memoria permite retomar las decisiones, fuentes, casos, reservas y pasos pendientes desde el repositorio. [Continuidad de negocio](docs/CONTINUIDAD_NEGOCIO_25F.md) · [Reglas y reproducción](docs/reglas_negocio/reglas_v8_2.md) · [Entrega V8.2](https://drive.google.com/drive/folders/19n82EL9-z4gldVSQmYWdGlvvjJMrud9T) · [Manifiesto](manifiestos/hito1-v8-2.json)
+
+## Hito 1 V8.1 · Corte histórico auditado
 
 La V8.1 completa el plan parcial de Macul, contrasta la compatibilidad narrativa en Alimentadores, propaga las reservas de Comunas y ajusta la disponibilidad alegada y sus descriptores en Mecanismos. Conserva las clasificaciones, identificadores y seis reportes del corte real V8. [Reglas V8.1](docs/reglas_negocio/reglas_v8_1.md) · [Resultados V8.1](https://drive.google.com/drive/folders/1DyykYzqjJv1fIT8IpOx6dnd61aUbb6z-) · [Manifiesto V8.1](manifiestos/hito1-v8-1.json)
 

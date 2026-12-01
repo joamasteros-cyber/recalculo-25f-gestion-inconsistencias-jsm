@@ -1,5 +1,7 @@
 # Reglas de Alimentadores
 
+La versión vigente incorpora los ajustes de interpretación y recepción descritos en [V8.2](reglas_v8_2.md).
+
 Hito 1 V2 · 30-11-2026
 
 Fuente: encargo de auditoría y correcciones V2, §6 y formularios A1 por destinatario. Granularidad: registro RE/LD y DXQ de paño. DXI padre barra–Dx.

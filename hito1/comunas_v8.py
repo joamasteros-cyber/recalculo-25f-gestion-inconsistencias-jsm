@@ -47,6 +47,53 @@ def interpretar_basal(listado, comentario, catalogo):
     return None
 
 
+def interpretar_comentario_completo(listado, comentario, catalogo):
+    if not isinstance(comentario,str):
+        return None
+    separador=(r'[.!?](?=\s|$)|\n+(?=\s*(?:'
+               r'se\s+(?:adjunta|acompaña|remite|aclara|informa)|'
+               r'al momento|en topolog\w+|adem.s|el alimentador|la comuna)\b)')
+    oraciones=re.split(separador,comentario.strip(),flags=re.I)
+    lecturas=[(x,interpretar_basal(listado," ".join(x.split()),catalogo)) for o in oraciones if (x:=o.strip())]
+    activas=[(x,v) for x,v in lecturas if v]
+    if not activas:
+        if any(re.search(r'\b(?:topologia basal|cobertura habitual|listado habitual)\b',normalizar(x))
+               and re.search(r'\b(?:pertenec\w*|afect\w*|abastec\w*|exclu\w*|inclu\w*)\b',normalizar(x))
+               for x,_ in lecturas):
+            return {'reserva':'Afirmación material sobre el listado habitual sin alcance interpretado'}
+        return None
+    for _,resultado in activas:
+        if resultado.get('reserva'):
+            return resultado
+    # Una nota documental se conserva íntegra, pero carece de efecto sobre H.
+    material=r'\b(?:basal|habitual|normalmente|afect\w*|abastec\w*|comunas?|pertenec\w*)\b'
+    no_resueltas=[x for x,v in lecturas if not v and re.search(material,normalizar(x))]
+    if no_resueltas:
+        return {'reserva':'Conciliar otra afirmación material del mismo comentario',
+                'oraciones sin resolver':no_resueltas}
+    evento=set(activas[0][1]['evento declarado'])
+    adiciones=set()
+    exclusiones=set()
+    listas=set()
+    for _,dato in activas:
+        valores=set(dato['H'])
+        if dato['tipo'].startswith('Adición'):
+            adiciones.update(valores-evento)
+        elif dato['tipo'].startswith('Exclusión'):
+            exclusiones.update(evento-valores)
+        else:
+            listas.add(tuple(dato['H']))
+    habitual=set(next(iter(listas))) if listas else (evento|adiciones)-exclusiones
+    if len(listas)>1 or not adiciones<=habitual or exclusiones&habitual:
+        return {'reserva':'Afirmaciones basales incompatibles dentro del comentario'}
+    if not habitual:
+        return {'reserva':'No se acredita un conjunto basal no vacío'}
+    if len(activas)==1:
+        return activas[0][1]
+    return {'tipo':'Lectura integrada de afirmaciones basales','H':sorted(habitual),
+            'evento declarado':sorted(evento)}
+
+
 def carta_basal(f):
     with fitz.open(f.archivo(ENEL)) as doc:
         prim=doc[0].get_text()
@@ -76,7 +123,8 @@ def comunas(t, catalogo):
         q=t.q[tr['DXQ']]
         cambios=[]
         for f in tr['fuentes']:
-            a=interpretar_basal(f['literal'],f['comentario'],catalogo)
+            interpretar=interpretar_comentario_completo if t.lectura_integral else interpretar_basal
+            a=interpretar(f['literal'],f['comentario'],catalogo)
             if a:
                 rr=[r for r in t.r[tr['DXQ']] if localizador(r)==f['fuente']]
                 if len(rr)!=1:

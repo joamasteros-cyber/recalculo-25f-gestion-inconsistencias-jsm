@@ -1,5 +1,7 @@
 # Reglas de Mecanismos de recuperación
 
+La versión vigente incorpora los ajustes de interpretación y recepción descritos en [V8.2](reglas_v8_2.md).
+
 Hito 1 V2 · 30-11-2026
 
 Fuente: encargo de auditoría y correcciones V2, §7, formularios A3 y paquete 07. Granularidad: registro o grupo auditado completo.

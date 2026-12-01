@@ -164,7 +164,7 @@ def alimentadores(t,palos,proyeccion=None):
             and not real_ld and not q['Alertas']
             and all(clausula_por_pano(t.bd[c].get('AP'),llave[1]) for c in c_re)
         ):
-            divergencias=contradicciones(ajustadas,llave[1],False,evento)
+            divergencias=contradicciones(ajustadas,llave[1],False,evento,t.lectura_integral)
             if divergencias:
                 motivo=' '.join(dict.fromkeys(x['motivo'] for x in divergencias))
                 reservas_narrativas.append(t.reservar_contenido(q,'AL-V8.1-02',motivo,loc,divergencias))
@@ -201,7 +201,7 @@ def alimentadores(t,palos,proyeccion=None):
                 relacionadas=list({localizador(r):r for r in [*ajustadas,*por_pano[llave]]}.values())
                 for r in relacionadas:
                     t.fuentes.confirmar(r)
-                divergencias=contradicciones(relacionadas,llave[1],True,evento)
+                divergencias=contradicciones(relacionadas,llave[1],True,evento,t.lectura_integral)
                 if divergencias:
                     motivo=' '.join(dict.fromkeys(x['motivo'] for x in divergencias))
                     reservas_narrativas.append(t.reservar_contenido(q,'AL-V8.1-03',motivo,

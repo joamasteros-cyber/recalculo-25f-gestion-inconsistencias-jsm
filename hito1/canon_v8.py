@@ -144,7 +144,7 @@ def transiciones_81(antes, despues):
     return salida
 
 
-def preparar(base,datos,motor,sec,manifiesto,destino,evidencia,auditada,manifiesto_auditado):
+def preparar(base,datos,motor,sec,manifiesto,destino,evidencia,auditada,manifiesto_auditado,lectura_integral=False):
     anterior=verificar_auditada(auditada,abrir_json(manifiesto_auditado))
     c=comprobar_referencia(base,abrir_json(manifiesto),motor,sec)
     validar(c,V7)
@@ -157,7 +157,7 @@ def preparar(base,datos,motor,sec,manifiesto,destino,evidencia,auditada,manifies
         raise ValueError('El motor no representa el universo de C25')
     cat={norm_comuna(x.get('BU')) for x in catalogos.values() if x.get('BU')}
     palos={x.get('Q'):destino_nombre(x.get('R')) for x in catalogos.values() if x.get('Q') and x.get('R')}
-    t=Trabajo(c,bd,Fuentes(datos))
+    t=Trabajo(c,bd,Fuentes(datos),lectura_integral=lectura_integral)
     ejes_revisados={'Alimentadores','Comunas','Mecanismos'}
     for r in c['respuesta literal y excepciones']:
         if r['Eje'] in ejes_revisados and r.get('Datos alineados'):

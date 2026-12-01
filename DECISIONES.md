@@ -1,5 +1,9 @@
 # Registro de decisiones
 
+## Hito 1 V8.2 · Alcance de recepción y revisión
+
+Se incorporan tres pronunciamientos sobre DXQ existentes. La precisión física DESA sigue como antecedente separado del ID emitido. Los siete hallazgos distinguen deficiencias sintéticas y novedades documentales. La aprobación de V8.2, la validación del catálogo ME y la ejecución de Hito 2 conservan sus decisiones posteriores. [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md) · [Matriz y fuentes](manifiestos/hito1-v8-2.json)
+
 ## Hito 1 V8.1 · Condición para revisión
 
 El encargo V8.1 conserva los resultados acreditados del corte real y resuelve los seis hallazgos de auditoría. Una reserva de contenido y una reserva exclusiva de destino tienen tratamientos distintos. Se preparan propuestas trazables y separadas de la aplicación de correcciones. La aprobación del cierre queda a cargo del usuario. [Reglas V8.1](docs/reglas_negocio/reglas_v8_1.md) · [Manifiesto V8.1](manifiestos/hito1-v8-1.json)

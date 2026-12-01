@@ -112,7 +112,7 @@ class CierreV81(TestCase):
                 c['comunas'][k] = [r for r in self.v7['comunas'][k] if r['DXQ'] in ids]
         return deepcopy(c)
 
-    def ensayar_al(self, qid, comentario=None, indice=22, alterar_bd=None):
+    def ensayar_al(self, qid, comentario=None, indice=22, alterar_bd=None, integral=False):
         c = self.minimo(qid[:-2])
         q = next(q for q in c['consultas'] if q['ID consulta']==qid)
         filas = [r for r in c['respuesta literal y excepciones'] if r['DXQ']==q['DXQ'] and r.get('Datos alineados')]
@@ -136,7 +136,7 @@ class CierreV81(TestCase):
         bd = dict(self.bd)
         if alterar_bd:
             alterar_bd(bd)
-        t = Trabajo(c,bd,FuenteSintetica(self.fuente,cambios))
+        t = Trabajo(c,bd,FuenteSintetica(self.fuente,cambios),lectura_integral=integral)
         _,_,al = integrar(t,self.comunas,self.palos,self.proyeccion)
         caso = t.casos[q['padres'][0]]
         return {'precursor':previo,'clase':q['Respuesta'],'preparación acreditable':t.preparacion.get(q['DXQ']),

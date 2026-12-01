@@ -28,7 +28,31 @@ def cotejar_propuesta(t,p):
     return False
 
 
-def interpretar_disponibilidad(literal, inicio, vigente):
+MESES='enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
+FECHA_TEXTO=re.compile(r'\b(\d{1,2})\s+de\s+([a-záéíóúñ]+)(?:\s+de(?:l)?\s+(\d{4}))?',re.I)
+RETRACTACION=re.compile(
+    r'\b(?:se\s+(?:descarta|rectifica|retracta|desmiente|anula)|(?:fue|era)\s+(?:un\s+error|err[oó]ne[oa]))\b',re.I
+)
+ALCANCE_RETRACTACION=re.compile(
+    r'\b(?:esa|esta|dicha|tal|la)\s+(?:hora|confirmaci[oó]n|disponibi(?:lidad|idad))\b'
+    r'|\b(?:posteriormente|pero|rectificaci[oó]n)\b',re.I
+)
+
+
+def fechas_en_palabras(cola):
+    fechas = list(FECHA_TEXTO.finditer(cola))
+    resueltas = []
+    for m in fechas:
+        mes=m[2].lower().replace('setiembre','septiembre')
+        try:
+            fecha=datetime(int(m[3]),MESES.index(mes)+1,int(m[1])) if m[3] else None
+        except ValueError:
+            fecha=None
+        resueltas.append(fecha)
+    return [m[0] for m in fechas], resueltas
+
+
+def interpretar_disponibilidad(literal, inicio, vigente, integral=False):
     if not isinstance(literal,str):
         return None
     patron=r'disponibi(?:lidad|idad) de la barra a las ('+HORA+r')\s*horas?'
@@ -38,10 +62,18 @@ def interpretar_disponibilidad(literal, inicio, vigente):
     # La polaridad pertenece a la afirmación de disponibilidad, no a frases anteriores.
     tramo=re.split(r'[.!?;]\s+|\n',literal[:m.start()])[-1].strip()
     negativa=re.search(r'\b(?:no\s+(?:se\s+)?(?:confirma|ratifica|acredita|fue|es|corresponde)|descarta|rechaza|niega)\b',tramo,re.I)
+    cola=literal[m.end():]
+    retractada=integral and RETRACTACION.search(cola) and ALCANCE_RETRACTACION.search(cola)
+    negacion_interna=integral and re.search(
+        r'\bno\s+(?:hubo|hab[ií]a|exist[ií]a|se\s+registr[oó]|se\s+inform[oó])'
+        r'(?:\s+(?:ninguna|una|la|plena|suficiente))*\s*$',tramo,re.I
+    )
     positiva=re.search(r'\b(?:confirma|ratifica|acredita)\b',tramo,re.I)
     fechas=re.findall(r'(?<!\d)(?:\d{1,2}[-/]\d{1,2}[-/]\d{4}|\d{4}-\d\d-\d\d)(?!\d)',literal)
     dato={'literal':literal,'hora citada':m[1],'fechas explícitas':fechas,'alegada':None}
-    if negativa:
+    if negativa or negacion_interna or retractada:
+        if integral:
+            dato['polaridad']='Retractada' if retractada else 'Negada'
         return {**dato,'motivo':'Afirmación de disponibilidad negada o descartada.'}
     if not positiva or len(set(re.findall(HORA,literal)))!=1 or not inicio or not vigente:
         return {**dato,'motivo':'Afirmación, hora o episodio de disponibilidad sin alcance único.'}
@@ -50,6 +82,14 @@ def interpretar_disponibilidad(literal, inicio, vigente):
         return {**dato,'fechas explícitas':fechas+fecha_sin_año,
                 'motivo':'Fecha explícita de disponibilidad sin año acreditado.'}
     fechas_parseadas={al_segundo(f+' 00:00:00') for f in fechas}
+    if integral:
+        fechadas, valores=fechas_en_palabras(cola.split(';',1)[0])
+        if fechadas:
+            dato['fechas explícitas']=fechas+fechadas
+            fechas_parseadas.update(valores)
+        elif re.match(r'\s+(?:del?\b|en fecha\b)\s*(?:día\b\s*)?(?:\d|[a-z])',cola,re.I) and not fechas:
+            dato['fechas explícitas']=[cola.strip()]
+            fechas_parseadas.add(None)
     if len(fechas_parseadas)>1 or None in fechas_parseadas:
         return {**dato,'motivo':'Fecha explícita de disponibilidad ambigua o inválida.'}
     hh,mm,*ss=map(int,m[1].split(':'))
@@ -186,7 +226,7 @@ def mecanismos(t):
         if p['clasificación']==MANUAL and cs:
             c=cs[0]
             v=t.bd[c]
-            interpretacion=interpretar_disponibilidad(comentario,al_segundo(v.get('U')),al_segundo(v.get('V')))
+            interpretacion=interpretar_disponibilidad(comentario,al_segundo(v.get('U')),al_segundo(v.get('V')),t.lectura_integral)
             fecha=interpretacion['alegada'] if interpretacion else None
             homogénea=len({tupla(t.bd[k],('B','C','G','H','U','V')) for k in cs})==1
             if fecha and homogénea and cotejar_propuesta(t,p):
@@ -217,9 +257,28 @@ def mecanismos(t):
                     'V8':anterior,'V8.1':{'acción':tarea,'regla':propon['regla']},'traza':e})
             elif interpretacion and not fecha and cotejar_propuesta(t,p):
                 motivo=interpretacion['motivo']
-                reservas_disponibilidad.append(t.registrar(q,'ME-V8.1-05',motivo,[propon['Localizador']],
+                regla='ME-V8.2-DISP' if t.lectura_integral else 'ME-V8.1-05'
+                reservas_disponibilidad.append(t.registrar(q,regla,motivo,[propon['Localizador']],
                     alcance=interpretacion,candidatos=cs))
-                t.tarea(q,motivo)
+                if t.lectura_integral:
+                    anterior={k:propon[k] for k in ('acción','regla')}
+                    propon.setdefault('firma de agrupación V7',anterior['acción'])
+                    propon['Descriptor histórico V8']=anterior
+                    propon['acción']=motivo + ' Conciliar el pronunciamiento de disponibilidad y su episodio.'
+                    propon['regla']='ME-V8.2-DISP'
+                    propon['Disponibilidad citada V8.2']=interpretacion
+                    propon.pop('Disponibilidad informada',None)
+                    propon.pop('Disponibilidad V8',None)
+                    p['reglas']=[k for k in p['reglas'] if k!='MEC-11']+['ME-V8.2-DISP']
+                    q['Reglas']=[k for k in q['Reglas'] if k!='MEC-11']
+                    for dx in q['padres']:
+                        caso=t.casos[dx]
+                        if caso['Alcance']=='Conciliar hora declarada':
+                            caso['Alcance']=''
+                        caso['Reglas']=['ME-V8.2-DISP' if k=='MEC-11' else k for k in caso['Reglas']]
+                    t.tarea(q,propon['acción'])
+                else:
+                    t.tarea(q,motivo)
             if propon.get('Localizador','').startswith(CH_BOOK+' ›') and normalizar(v.get('E')) in por_ali:
                 ramas=por_ali[normalizar(v['E'])]
                 # Cruce por nombre y fechas del episodio, tanto en la carta como en el Excel.

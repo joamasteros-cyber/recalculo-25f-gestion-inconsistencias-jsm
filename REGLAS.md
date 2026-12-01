@@ -1,5 +1,9 @@
 # Principios y reglas de negocio
 
+## Hito 1 V8.2
+
+Las afirmaciones se evalúan por alcance de paño, rama, episodio y proposición. Comunas integra las oraciones materiales y la homologación de cada segmento. La preparación G1 de DESA/Litoral se acredita con el puente y la cláusula vigente. La lectura ME conserva negaciones, retractaciones y fechas explícitas. [Reglas V8.2](docs/reglas_negocio/reglas_v8_2.md) · [Fundamento y casos](docs/CONTINUIDAD_NEGOCIO_25F.md)
+
 ## Correcciones de cierre V8.1
 
 H1-V8-01 a H1-V8-06 precisan el plan parcial por paño, la conciliación de contradicciones narrativas, la preparación bloqueada por reservas semánticas y la interpretación y presentación de la disponibilidad de barra. [Reglas V8.1](docs/reglas_negocio/reglas_v8_1.md)

@@ -52,7 +52,7 @@ def clave_diff(id_, direccion, comuna):
     return 'GC-'+sha256(f'{id_}|{direccion}|{comuna}'.encode()).hexdigest()[:10].upper()
 
 
-def homologar(literal, catalogo):
+def homologar(literal, catalogo, guion=False):
     if not sustantivo(literal):
         return (), ('Listado ausente',)
     n = norm_comuna(literal)
@@ -64,7 +64,10 @@ def homologar(literal, catalogo):
         if norm_comuna(p) in catalogo:
             return {(norm_comuna(p),)}
         opciones = set()
-        for m in re.finditer(r'[;,/\n]|\s+(?:y|e)\s+',p,re.I):
+        delimitador = r'[;,/\n]|\s+(?:y|e)\s+'
+        if guion:
+            delimitador += r'|\s+[-–—]\s+'
+        for m in re.finditer(delimitador,p,re.I):
             if not p[:m.start()].strip() or not p[m.end():].strip():
                 continue
             for a in separar(p[:m.start()]):
@@ -77,7 +80,7 @@ def homologar(literal, catalogo):
     return grupos.pop(), ()
 
 
-def diagnosticar_comunas(unidades, consultas, por_q, registros, puente, filas, ids):
+def diagnosticar_comunas(unidades, consultas, por_q, registros, puente, filas, ids, guion=False):
     grupos = defaultdict(dict)
     for d,u in unidades.items():
         if u['eje']=='2':
@@ -153,7 +156,7 @@ def diagnosticar_comunas(unidades, consultas, por_q, registros, puente, filas, i
         evidencia = [{'literal':campo(r,'listado comunas'),'comentario':campo(r,'comentario distribuidora'),
                       'fuente':localizar(r)} for r in rs if r['Hoja']!='PDF']
         con_listado = [e for e in evidencia if sustantivo(e['literal'])]
-        traducidas = [homologar(e['literal'],nombres) for e in con_listado]
+        traducidas = [homologar(e['literal'],nombres,guion) for e in con_listado]
         colecciones = {x for x,err in traducidas if not err}
         h = set(next(iter(colecciones))) if len(colecciones)==1 and all(not e for _,e in traducidas) else set()
         reserva = HOMONIMOS.get(ids[d],'')
