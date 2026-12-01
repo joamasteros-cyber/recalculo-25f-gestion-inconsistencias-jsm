@@ -1,0 +1,636 @@
+{
+  "version": "Hito 1 V8",
+  "fecha": "2026-12-01",
+  "evento": "EAF 089-2025",
+  "ID interrupción": 2451,
+  "rama": "desarrollo",
+  "commit de implementación": "29b444c946e324023ea1288537a6272b5c666753",
+  "aprobación": "Candidata a auditoría independiente, pendiente de aprobación expresa del usuario",
+  "referencia V7": {
+    "commit auditado": "80fabd38a5fc83398ec30f63303c322f486ec485",
+    "commit implementación": "334649419e40f806232ccee80e390d8578a91458",
+    "manifiesto": "manifiestos/hito1-v7.json",
+    "carpeta Drive": "1t52_8aZq5xORw4dLQg0OVWStbiYJajqq",
+    "canon_sha256": "2b67d43bec2172809d428ae8c725dc260bfd4c444292a1176113630f660a878b"
+  },
+  "reglas": {
+    "versión": "V8",
+    "archivo": "docs/reglas_negocio/reglas_v8.md",
+    "IDs": [
+      "CO-V8-01",
+      "CO-V8-02",
+      "CO-V8-03",
+      "CO-V8-04",
+      "ME-V8-01",
+      "ME-V8-02",
+      "ME-V8-03",
+      "ME-V8-04",
+      "ME-V8-05",
+      "ME-V8-06",
+      "ME-V8-07",
+      "AL-V8-01",
+      "AL-V8-02",
+      "AL-V8-03",
+      "AL-V8-04",
+      "AL-V8-05"
+    ]
+  },
+  "encargo": {
+    "carpeta Drive": "1uZL1N1yCSmx_2Fb90ouxN0YQCyp2pu9k",
+    "fuentes": [
+      {
+        "nombre": "Encargo_Codex_Hito_1_V8_Reglas_de_negocio_y_cierre.md",
+        "id Drive": "1XkSws-PQ1zzI8R3lzyTWmFNdCQneomKU",
+        "sha256": "6c4595035dbfa45667a9f7a10d94bc557792321e1d0612d17a4086412d32d052"
+      },
+      {
+        "nombre": "Encargo_Codex_Hito_1_V8_con_evidencias.zip",
+        "id Drive": "17MQCfdfcKTRNMrVZJhpcSgnE0j2ntPBH",
+        "sha256": "558aee21577ed561dba30f2c696262af86033130800ac92a7b0174b68f9420da"
+      }
+    ],
+    "verificación ZIP": {
+      "CRC": "OK",
+      "entradas verificadas por SHA-256": 55,
+      "Markdown interno igual al externo": true
+    }
+  },
+  "insumos verificados tras descargar de Drive": [
+    {
+      "k": "motor",
+      "id": "1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8",
+      "titulo": "Planilla de Recálculo.xlsx",
+      "modificado": "2026-11-30T21:32:39.633Z",
+      "size_bytes": 26258782,
+      "sha256": "f5e217c08a2b45579732fb08b63efa2505afca4a3b3dd15ea2918872a3d245d3"
+    },
+    {
+      "k": "sec",
+      "id": "1AdYUiPNPF6pTj1oQkPgJLwzurbWSq2Mx",
+      "titulo": "Anexo 1_Planilla de Recálculo_SEC.xlsx",
+      "modificado": "2026-11-27T14:09:39.000Z",
+      "size_bytes": 4935143,
+      "sha256": "9fe8cf19806799a12bcd683f3f3b86c0026ac6a7ede8441b343b28750c057bb7"
+    },
+    {
+      "k": "paquete",
+      "id": "1MRl5fVF_BB-rqfniCgybnUhZxuNo81wr",
+      "titulo": "06 Paquete técnico Hito 1 V7.zip",
+      "modificado": "2026-12-01T01:20:17.336Z",
+      "size_bytes": 4706251,
+      "sha256": "7a87a09e118577d73dcb2541c7e79269f872a5273fe3aea1d740e457f5f16fa0"
+    },
+    {
+      "k": "ligera",
+      "id": "1kj9Glj5XCz19mJ-5ZMuXyADy_wn8u6Xu",
+      "titulo": "02A BD Consolidado de trabajo.xlsx",
+      "modificado": "2026-12-01T01:07:19.531Z",
+      "size_bytes": 4586631,
+      "sha256": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26"
+    },
+    {
+      "k": "enelco",
+      "id": "1_NE6KM80n7A9ODEcnrkn71kUDGUQUX6q",
+      "titulo": "Enel_Distribucion_Comunas.xlsx",
+      "modificado": "2026-11-25T23:55:22.000Z",
+      "size_bytes": 56157,
+      "sha256": "60d4d2519faf177909462a56c17775495bcc02f5fbd86ee29c431937c9eddeb5"
+    },
+    {
+      "k": "enelpdf",
+      "id": "1neUkiANmAkju3RVG-N5Q1ZlB3lq43axH",
+      "titulo": "DE10197-26.pdf",
+      "modificado": "2026-11-26T15:35:00.000Z",
+      "size_bytes": 755624,
+      "sha256": "a2dbdb30dab4cd0ab22c7184f7a2007b80b42812d31687fb1fc69fadaa762337"
+    },
+    {
+      "k": "cgeco",
+      "id": "1kXNiXinpF4S66tR8bSuK3_S36bUW-w7I",
+      "titulo": "CGE_Comunas Resp.CGE.xlsx",
+      "modificado": "2026-11-26T12:04:22.000Z",
+      "size_bytes": 101840,
+      "sha256": "499f422945184f9393259fa847f13fec1221de7585aafe62c1b397dc98b40249"
+    },
+    {
+      "k": "cgme",
+      "id": "1Iir_sK51lX4LIhZome6p8Cd1qZ0pZ7rt",
+      "titulo": "CGE_Mecanismos_de_Recuperacion Resp.CGE.xlsx",
+      "modificado": "2026-11-26T12:04:36.000Z",
+      "size_bytes": 108523,
+      "sha256": "80360b0cd609d01fc54944830ebeb107eb5f0c9f1cedd85ce25f55da0cb690c8"
+    },
+    {
+      "k": "frme",
+      "id": "1Oxsu-VoEsPxffh-aNvpHs7pHdOsZZfM1",
+      "titulo": "Frontel_Mecanismos_de_Recuperacion_Respuesta.xlsx",
+      "modificado": "2026-11-25T14:56:26.000Z",
+      "size_bytes": 36042,
+      "sha256": "5db50ac83a0265c2a093deda962e4867cabc1e060ceba0f91e2b7979fdb2c44d"
+    },
+    {
+      "k": "same",
+      "id": "1uzJtRthVQqHaSEH-repf1lB9wziWRsdy",
+      "titulo": "Saesa_Mecanismos_de_Recuperacion_Respuesta.xlsx",
+      "modificado": "2026-11-25T14:56:12.000Z",
+      "size_bytes": 35205,
+      "sha256": "d1a229692803caab2a9c9442a143b8fc0a6ed1664c11eded906f10e7bf94e4d4"
+    },
+    {
+      "k": "chme",
+      "id": "1WXYv1SUChboEzuUcL0c2COs0oFdYeJD6",
+      "titulo": "Chilquinta_Mecanismos_de_Recuperacion.xlsx",
+      "modificado": "2026-11-25T22:18:00.000Z",
+      "size_bytes": 2343013,
+      "sha256": "14ca5dfa6dcfafab365d875b6a518967d3bab9b92d7273efe486832a77b05daa"
+    },
+    {
+      "k": "chpdf",
+      "id": "1ZuvrZBVpr5rS9NlrNYHN4_oECOAEqZDX",
+      "titulo": "DE10193-26.pdf",
+      "modificado": "2026-11-26T15:31:00.000Z",
+      "size_bytes": 497886,
+      "sha256": "068d3028138c362e00b5e123799036fb2af0a25f0444d1f305c1951876bd3a4e"
+    },
+    {
+      "k": "enal",
+      "id": "1QAxu_4GE5CLDwhTWe8OUPh-c03RsAG3u",
+      "titulo": "Enel_Distribucion_Alimentadores.xlsx",
+      "modificado": "2026-11-25T23:55:22.000Z",
+      "size_bytes": 93241,
+      "sha256": "c5a8af0cb3875ab9b4a43ca9cff9c66bb9c83a0e8cfa17bf1e2615614755789f"
+    },
+    {
+      "k": "coal",
+      "id": "11U3CTLlcpeNl6ojWI0MJiswTLP2JMPkg",
+      "titulo": "Coelcha_Alimentadores_ok.xlsx",
+      "modificado": "2026-11-24T16:20:18.000Z",
+      "size_bytes": 33122,
+      "sha256": "353d5681abc5d3247e0e9d24842a7d82071ae3453adb0c4a34d1ec1b2f266980"
+    },
+    {
+      "k": "cgal",
+      "id": "1SG0UaSoymUirEe0JI53xronwuQn8mpec",
+      "titulo": "CGE_Alimentadores Resp.CGE.xlsx",
+      "modificado": "2026-11-26T12:04:14.000Z",
+      "size_bytes": 43280,
+      "sha256": "ace4140d7e4a77c567ea2e1532ba27b02ec4f7a00fcff61ac59ff2396ef15285"
+    },
+    {
+      "id": "1XkSws-PQ1zzI8R3lzyTWmFNdCQneomKU",
+      "title": "Encargo_Codex_Hito_1_V8_Reglas_de_negocio_y_cierre.md",
+      "size_bytes": 49441,
+      "sha256": "6c4595035dbfa45667a9f7a10d94bc557792321e1d0612d17a4086412d32d052"
+    },
+    {
+      "id": "17MQCfdfcKTRNMrVZJhpcSgnE0j2ntPBH",
+      "title": "Encargo_Codex_Hito_1_V8_con_evidencias.zip",
+      "size_bytes": 2189353,
+      "sha256": "558aee21577ed561dba30f2c696262af86033130800ac92a7b0174b68f9420da"
+    }
+  ],
+  "fuentes cotejadas por ruta y SHA-256": {
+    "03_respuestas_recibidas/Cartas/Luzosorno/LuzOsorno_Mecanismos_de_Recuperacion_Respuesta.xlsx": "0794f2f380c35df5f4f98e6b6b5f4e164154826802cb189ccc64f852cadb08be",
+    "03_respuestas_recibidas/Cartas/Copelec/Copelec_Comunas.xlsx": "0af8a68b0e7ef5f8f233093da43caed3e3ba750b5c4cc8fd0588c7737eb7770d",
+    "03_respuestas_recibidas/Cartas/Chilquinta/Chilquinta_Mecanismos_de_Recuperacion.xlsx": "14ca5dfa6dcfafab365d875b6a518967d3bab9b92d7273efe486832a77b05daa",
+    "03_respuestas_recibidas/Cartas/Coopersol/OFICIO_77_-_2026_-_ANEXO_1_-_Coopersol_Comunas.xlsx": "1787cf6285f4e1dc7f48ec6c5f322c9429b5ec7d8d12fd45eaee4e5449ebea5f",
+    "03_respuestas_recibidas/Correos/Mataquito/Mataquito_Mecanismos de Recuperación.xlsx": "1e5605b820c031c6c8888d9c69e8df278f12109e9a27b2e25d626e0c59d355dd",
+    "03_respuestas_recibidas/Cartas/Coelcha/Coelcha_Alimentadores_ok.xlsx": "353d5681abc5d3247e0e9d24842a7d82071ae3453adb0c4a34d1ec1b2f266980",
+    "03_respuestas_recibidas/Cartas/Enel/Enel_Distribucion_Mecanismos_de_Recuperacion.xlsx": "3a9b9eccd2c323bcfe8e14985437a9472c42942a46aecc5a123a43406dcb1008",
+    "03_respuestas_recibidas/Cartas/CGE/CGE_Comunas Resp.CGE.xlsx": "499f422945184f9393259fa847f13fec1221de7585aafe62c1b397dc98b40249",
+    "03_respuestas_recibidas/Cartas/Saesa/Saesa_Comunas.xlsx": "517258da2f59a58d722fedefb4167b3ee1d4ffd46972fd3c059a2b9ead387c06",
+    "03_respuestas_recibidas/Cartas/Frontel/Frontel_Mecanismos_de_Recuperacion_Respuesta.xlsx": "5db50ac83a0265c2a093deda962e4867cabc1e060ceba0f91e2b7979fdb2c44d",
+    "03_respuestas_recibidas/Cartas/Enel/Enel_Distribucion_Comunas.xlsx": "60d4d2519faf177909462a56c17775495bcc02f5fbd86ee29c431937c9eddeb5",
+    "03_respuestas_recibidas/Cartas/EEPA/EEPA_Alimentadores_25022025_CEN .xlsx": "63201921640d001a262dd5ae4dfff1cbbedd7952a82567a2116da195bf63076a",
+    "03_respuestas_recibidas/Cartas/CEC/CEC_Comunas.xlsx": "6e1f09dd380e7b02d289a38acd035d7ec2aae35e5c2163c7bd3e6def14479e67",
+    "03_respuestas_recibidas/Cartas/Copelec/Copelec_Alimentadores.xlsx": "714b5bcf45b436a9bcaae8ebbdee1971c53e094b8ec807b5b41dde2dc7293ef3",
+    "03_respuestas_recibidas/Cartas/Codiner/Codiner_Alimentadores.xlsx": "7e8b244e41588138ff83abf42cb08b066cc75c4034da5a88ca6acb94f82c4716",
+    "03_respuestas_recibidas/Cartas/Frontel/Frontel_Comunas.xlsx": "7effc64872ef5a0e23993fe95766325de7c2544719fe57389d1bf46691cffd25",
+    "03_respuestas_recibidas/Cartas/CGE/CGE_Mecanismos_de_Recuperacion Resp.CGE.xlsx": "80360b0cd609d01fc54944830ebeb107eb5f0c9f1cedd85ce25f55da0cb690c8",
+    "03_respuestas_recibidas/Correos/Mataquito/Mataquito_Comunas.xlsx": "948a4219465b16c60c6f02af61b4ee3ce1e59ddc6d702cc1d069079d8e47e054",
+    "03_respuestas_recibidas/Cartas/Emelca/Emelca_Comunas.xlsx": "9cb0710e5b9b05fa96f1dc4e64b75ecf4870be5b52e6c3db77786482b20f5628",
+    "03_respuestas_recibidas/Cartas/Luzparral/Anexo_Luzparral_Comunas.xlsx": "9eb77bf795a3db379b6276de11f1a691f6cdd1c0c11e655b13f896865e258d65",
+    "03_respuestas_recibidas/Cartas/Cooprel/Cooprel_Mecanismos_de_Recuperacion.xlsx": "a4095f5f15183f56436da366496352ca86a7807ea1fcac01c32ec584fe016a9f",
+    "03_respuestas_recibidas/Cartas/CEC/CEC_Alimentadores.xlsx": "a8ab21ae4ce2df03d09856d699efc10ea571c622de8c1b0306ce51e8df4b497e",
+    "03_respuestas_recibidas/Cartas/CGE/CGE_Alimentadores Resp.CGE.xlsx": "ace4140d7e4a77c567ea2e1532ba27b02ec4f7a00fcff61ac59ff2396ef15285",
+    "03_respuestas_recibidas/Cartas/Coelcha/Coelcha_Comunas_ok.xlsx": "b55ce6b2fe2ddfca8f73fb0fb6e3b3d6942184604e2bb29a9f25e8e135a1e7db",
+    "03_respuestas_recibidas/Cartas/Codiner/Codiner_Comunas.xlsx": "c28bbdc245893d68b9b877cadc9c869e74625e562c1deedd7894eafed67ae3eb",
+    "03_respuestas_recibidas/Cartas/Enel/Enel_Distribucion_Alimentadores.xlsx": "c5a8af0cb3875ab9b4a43ca9cff9c66bb9c83a0e8cfa17bf1e2615614755789f",
+    "03_respuestas_recibidas/Cartas/Luzosorno/LuzOsorno_Comunas.xlsx": "c5d010518b4aed8a194c6b177ab937c5dab5abf98ed84845b3c48dc3ee650a5b",
+    "03_respuestas_recibidas/Cartas/Saesa/Saesa_Mecanismos_de_Recuperacion_Respuesta.xlsx": "d1a229692803caab2a9c9442a143b8fc0a6ed1664c11eded906f10e7bf94e4d4",
+    "03_respuestas_recibidas/Cartas/EEPA/EEPA_Comunas.xlsx": "d7ba210cb048939c417dc572aefdb60d294d319a4d127ca7beec59e420ff2fa4",
+    "03_respuestas_recibidas/Cartas/Chilquinta/Chilquinta_Comunas.xlsx": "e21ea3ccfb0efd13057b33cacc310b5775667d45eddb56641a9006a1a9f4b4a6",
+    "03_respuestas_recibidas/Correos/Socoepa/Socoepa_Comunas.xlsx": "e654ab3206e1293ec4b58d226daffb1b634be64a610aa5f3ea8f5905ad52528a",
+    "03_respuestas_recibidas/Cartas/Codiner/Codiner_Mecanismos_de_Recuperacion.xlsx": "fcb60b886968acac1fa2fcadce602398a5c4ec2182cda059d073d999938427e8",
+    "03_respuestas_recibidas/Cartas/Enel/DE10197-26.pdf": "a2dbdb30dab4cd0ab22c7184f7a2007b80b42812d31687fb1fc69fadaa762337",
+    "03_respuestas_recibidas/Cartas/Chilquinta/DE10193-26.pdf": "068d3028138c362e00b5e123799036fb2af0a25f0444d1f305c1951876bd3a4e"
+  },
+  "canon y contrato": {
+    "esquema": "H1-25F-V8",
+    "motor_sha256": "f5e217c08a2b45579732fb08b63efa2505afca4a3b3dd15ea2918872a3d245d3",
+    "ligera_sha256": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26",
+    "canon_sha256": "c8a233b37df8d8644b0b45073b1040988667a6aee200add797f3d80b81fc9e4b",
+    "primera_alta": 7670,
+    "contrato_sha256": "f4e75d772c0c06abbbe799fa5752b118f29ca21c4680c3fce70a12d1d0fca51c"
+  },
+  "cantidades": {
+    "DXI": 2145,
+    "DXQ": 2378,
+    "C25": 7656,
+    "respuestas acreditadas": 2369,
+    "pendientes de recepción o alcance": 9,
+    "resultados por eje V7": [
+      [
+        [
+          "Alimentadores",
+          88,
+          84,
+          4,
+          0.9545454545454546
+        ],
+        [
+          "Comunas",
+          1057,
+          1052,
+          5,
+          0.9952696310312205
+        ],
+        [
+          "LD no informados",
+          93,
+          93,
+          0,
+          1.0
+        ],
+        [
+          "Mecanismos",
+          1135,
+          1135,
+          0,
+          1.0
+        ],
+        [
+          "SE no informadas",
+          5,
+          5,
+          0,
+          1.0
+        ],
+        [
+          "Total",
+          2378,
+          2369,
+          9,
+          0.996215306980656
+        ]
+      ],
+      [
+        [
+          "Alimentadores",
+          84,
+          42,
+          39,
+          3,
+          0.5
+        ],
+        [
+          "Comunas",
+          1052,
+          1046,
+          6,
+          0,
+          0.9942965779467681
+        ],
+        [
+          "LD no informados",
+          93,
+          0,
+          93,
+          0,
+          0.0
+        ],
+        [
+          "Mecanismos",
+          1135,
+          862,
+          273,
+          0,
+          0.7594713656387665
+        ],
+        [
+          "SE no informadas",
+          5,
+          2,
+          3,
+          0,
+          0.4
+        ],
+        [
+          "Total",
+          2369,
+          1952,
+          414,
+          3,
+          0.8239763613338962
+        ]
+      ]
+    ],
+    "resultados por eje V8": [
+      [
+        [
+          "Alimentadores",
+          88,
+          84,
+          4,
+          0.9545454545454546
+        ],
+        [
+          "Comunas",
+          1057,
+          1052,
+          5,
+          0.9952696310312205
+        ],
+        [
+          "LD no informados",
+          93,
+          93,
+          0,
+          1.0
+        ],
+        [
+          "Mecanismos",
+          1135,
+          1135,
+          0,
+          1.0
+        ],
+        [
+          "SE no informadas",
+          5,
+          5,
+          0,
+          1.0
+        ],
+        [
+          "Total",
+          2378,
+          2369,
+          9,
+          0.996215306980656
+        ]
+      ],
+      [
+        [
+          "Alimentadores",
+          84,
+          47,
+          34,
+          3,
+          0.5595238095238095
+        ],
+        [
+          "Comunas",
+          1052,
+          1046,
+          6,
+          0,
+          0.9942965779467681
+        ],
+        [
+          "LD no informados",
+          93,
+          0,
+          93,
+          0,
+          0.0
+        ],
+        [
+          "Mecanismos",
+          1135,
+          862,
+          273,
+          0,
+          0.7594713656387665
+        ],
+        [
+          "SE no informadas",
+          5,
+          2,
+          3,
+          0,
+          0.4
+        ],
+        [
+          "Total",
+          2369,
+          1957,
+          409,
+          3,
+          0.8260869565217391
+        ]
+      ]
+    ],
+    "preparación": {
+      "H1-25F-V7": {
+        "Acreditada en diagnóstico": 1923,
+        "Bloqueada": 29
+      },
+      "H1-25F-V8": {
+        "Acreditada en diagnóstico": 1939,
+        "Bloqueada": 18
+      }
+    },
+    "DXI Alimentadores": {
+      "Manual": 21,
+      "Insuficiente": 2,
+      "Automático": 25,
+      "Mixto": 7
+    },
+    "G1 Enel": {
+      "DXQ": 47,
+      "relaciones": 53,
+      "C25 contexto": 244
+    },
+    "Mecanismos": {
+      "expedientes de disponibilidad": 3,
+      "Chilquinta": 4,
+      "discordancias de fuentes": 4,
+      "descriptores": 18,
+      "tres minutos": 23,
+      "reservas liberadas": 11,
+      "reservas restantes": 5
+    },
+    "Alimentadores": {
+      "propuestas AL": 5,
+      "ramas RE": 18,
+      "ratificaciones y diferencias": 5,
+      "Cipreses": 3,
+      "manuales con tarea ampliada": 6,
+      "cambios DXI": 3,
+      "discordancias identidad": 1
+    }
+  },
+  "verificación": {
+    "pruebas ejecutadas y conformes": 45,
+    "celdas de fuentes cotejadas": 67556,
+    "filas de fuentes cotejadas": 2899,
+    "Excel cotejados": 32,
+    "censo G1": "Igualdad de los conjuntos DXQ, H, C y C25 con censo independiente",
+    "ligera": {
+      "relaciones OOXML sin destino": [],
+      "hojas o tablas sin referencia": [],
+      "referencias inválidas": []
+    },
+    "vínculos V8": {
+      "C25": 7656,
+      "relaciones": {
+        "CO": 3741,
+        "AL": 1001,
+        "ME": 1189,
+        "SE": 0,
+        "LD": 0
+      }
+    },
+    "secciones idénticas V7–V8": {
+      "grupos": 45,
+      "vínculos": 12883,
+      "vínculos históricos G2": 403,
+      "mapa C25": 7656,
+      "respuesta literal y excepciones": 3021
+    },
+    "recálculo y EnS de escenarios nuevos": "NO CALCULADO",
+    "recálculo, exportación aplicada y verificación de cierre": "Pendiente Hito 2",
+    "preflight sólo lectura y plan vacío": "CONFORME ESTRUCTURAL",
+    "contrato V8 con canon V7": "NO CONFORME",
+    "productos recuperados desde Drive con SHA-256 igual": 11
+  },
+  "carpeta resultados V8": {
+    "id": "1FUdeU_KfEnTsE_g64Q7k45ET68rzKsTV",
+    "url": "https://drive.google.com/drive/folders/1FUdeU_KfEnTsE_g64Q7k45ET68rzKsTV",
+    "subcarpeta Antecedentes comunas": "1srYivtlfdh_836tfQAr_jrpiyx7GDO2S"
+  },
+  "correcciones aplicadas": 0,
+  "cierres efectivos": 0,
+  "productos": [
+    {
+      "nombre": "01 Consolidado de respuestas.xlsx",
+      "id": "1G-p8hLr9Zcs5KLasTYL_R7wa3X2tXAqc",
+      "carpeta": "1FUdeU_KfEnTsE_g64Q7k45ET68rzKsTV",
+      "url": "https://drive.google.com/file/d/1G-p8hLr9Zcs5KLasTYL_R7wa3X2tXAqc/view",
+      "sha256": "7b253f666f088962a59adc2239fbf5d74896063e9a3d57da783976cb43c44a06",
+      "bytes": 416327,
+      "lectura binaria Drive": "Coincide",
+      "procedencia": "V7, copia binaria exacta",
+      "referencia V7": {
+        "url": "https://drive.google.com/file/d/12t4qB3MflhZQhO-x3sc2PDQovnrmlgk5/view",
+        "sha256": "7b253f666f088962a59adc2239fbf5d74896063e9a3d57da783976cb43c44a06"
+      }
+    },
+    {
+      "nombre": "02 Base de cálculo identificada.xlsx",
+      "id": "1ci6YyGxrS1EdNl9GxOFVf4uSHQLmmNdG",
+      "carpeta": "1FUdeU_KfEnTsE_g64Q7k45ET68rzKsTV",
+      "url": "https://drive.google.com/file/d/1ci6YyGxrS1EdNl9GxOFVf4uSHQLmmNdG/view",
+      "sha256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b",
+      "bytes": 4279790,
+      "lectura binaria Drive": "Coincide",
+      "procedencia": "V7, copia binaria exacta",
+      "referencia V7": {
+        "url": "https://drive.google.com/file/d/12BpOcI1VWSN8SGu96JAKizPDrUru14OP/view",
+        "sha256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b"
+      }
+    },
+    {
+      "nombre": "02A BD Consolidado de trabajo.xlsx",
+      "id": "1WVOU6N-ZrWnqsrnwN0BSBzSRktpUKETO",
+      "carpeta": "1FUdeU_KfEnTsE_g64Q7k45ET68rzKsTV",
+      "url": "https://drive.google.com/file/d/1WVOU6N-ZrWnqsrnwN0BSBzSRktpUKETO/view",
+      "sha256": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26",
+      "bytes": 4586631,
+      "lectura binaria Drive": "Coincide",
+      "procedencia": "V7, copia binaria exacta",
+      "referencia V7": {
+        "url": "https://drive.google.com/file/d/1kj9Glj5XCz19mJ-5ZMuXyADy_wn8u6Xu/view",
+        "sha256": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26"
+      }
+    },
+    {
+      "nombre": "03 Libro maestro de gestión.xlsx",
+      "id": "1FoVaToFdh8AF0KJVn8f6mFgXez7qNF21",
+      "carpeta": "1FUdeU_KfEnTsE_g64Q7k45ET68rzKsTV",
+      "url": "https://drive.google.com/file/d/1FoVaToFdh8AF0KJVn8f6mFgXez7qNF21/view",
+      "sha256": "f8b39df0c2d3af348b59d2d8c7db147c654f17950e5a79e6c42eb164ffe9187e",
+      "bytes": 160034,
+      "lectura binaria Drive": "Coincide"
+    },
+    {
+      "nombre": "04 Reporte de estado de respuesta.xlsx",
+      "id": "1ZB7K1VbCkhPgA3wDXp28QYM7T42G_Q6t",
+      "carpeta": "1FUdeU_KfEnTsE_g64Q7k45ET68rzKsTV",
+      "url": "https://drive.google.com/file/d/1ZB7K1VbCkhPgA3wDXp28QYM7T42G_Q6t/view",
+      "sha256": "c0ad83c17defa36ec092d36ee02162ede15e8a3fa2b41190f18dfa0d7ee3719b",
+      "bytes": 48592,
+      "lectura binaria Drive": "Coincide"
+    },
+    {
+      "nombre": "05 Análisis de sensibilidad mecanismos.xlsx",
+      "id": "1i6uBAjv__eYDi5sojmTz0NbMP9XCdSkP",
+      "carpeta": "1FUdeU_KfEnTsE_g64Q7k45ET68rzKsTV",
+      "url": "https://drive.google.com/file/d/1i6uBAjv__eYDi5sojmTz0NbMP9XCdSkP/view",
+      "sha256": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6",
+      "bytes": 221225,
+      "lectura binaria Drive": "Coincide",
+      "procedencia": "V7, copia binaria exacta",
+      "referencia V7": {
+        "url": "https://drive.google.com/file/d/1UTA9B0r0XcLlmyx3SHRyI97SgoVquogY/view",
+        "sha256": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6"
+      }
+    },
+    {
+      "nombre": "Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "id": "1ujSgZSyLox4QqUwFcFSK9OPCgMuRDmAz",
+      "carpeta": "1srYivtlfdh_836tfQAr_jrpiyx7GDO2S",
+      "url": "https://drive.google.com/file/d/1ujSgZSyLox4QqUwFcFSK9OPCgMuRDmAz/view",
+      "sha256": "ea6a7aad095650fc55b398a8cee5341cb6cc78d217d672a60a0b03d694e69366",
+      "bytes": 102895,
+      "lectura binaria Drive": "Coincide"
+    },
+    {
+      "nombre": "Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "id": "11B7QRpLaXB5_8GBdb03K9L51H3wWP66v",
+      "carpeta": "1srYivtlfdh_836tfQAr_jrpiyx7GDO2S",
+      "url": "https://drive.google.com/file/d/11B7QRpLaXB5_8GBdb03K9L51H3wWP66v/view",
+      "sha256": "ddb121bb5ceee193576f4602e31d3e44a3cb7143ba310785210a3bf8f7eb4f5e",
+      "bytes": 18003,
+      "lectura binaria Drive": "Coincide"
+    },
+    {
+      "nombre": "Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "id": "1vOFHa-oSfffj9n7q_TEycxmywWwlF5Id",
+      "carpeta": "1srYivtlfdh_836tfQAr_jrpiyx7GDO2S",
+      "url": "https://drive.google.com/file/d/1vOFHa-oSfffj9n7q_TEycxmywWwlF5Id/view",
+      "sha256": "a16fd26603bb2b5acb25faa548adafb6e5a490b5b535e8043341791e155b8eb8",
+      "bytes": 18893,
+      "lectura binaria Drive": "Coincide"
+    },
+    {
+      "nombre": "06 Paquete técnico Hito 1 V8.zip",
+      "id": "12rfHb-v_rqUCkymFxawYcvrGPQOPd7c8",
+      "carpeta": "1FUdeU_KfEnTsE_g64Q7k45ET68rzKsTV",
+      "url": "https://drive.google.com/file/d/12rfHb-v_rqUCkymFxawYcvrGPQOPd7c8/view",
+      "sha256": "133172a3eb21e378a6e68ce530abae91f22d3b64f53ce18dfa67339d4563a932",
+      "bytes": 4210671,
+      "lectura binaria Drive": "Coincide"
+    },
+    {
+      "nombre": "Informe de resultados Hito 1 V8.md",
+      "id": "1UiRq8Qrz5sgwe1ran7ZUNOLzqqB9neIX",
+      "carpeta": "1FUdeU_KfEnTsE_g64Q7k45ET68rzKsTV",
+      "url": "https://drive.google.com/file/d/1UiRq8Qrz5sgwe1ran7ZUNOLzqqB9neIX/view",
+      "sha256": "bab94a4038a003b22dc63eb889e09294a07111b29b371f66bbed4b062cd0e293",
+      "bytes": 11279,
+      "lectura binaria Drive": "Coincide"
+    }
+  ]
+}

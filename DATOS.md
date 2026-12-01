@@ -1,31 +1,96 @@
-# Inventario de antecedentes
+# Fuentes e inventario de antecedentes
 
-Inventario verificado el 27 de noviembre de 2026 en los cuatro directorios de `datos/`. Los archivos ZIP se contabilizaron como archivos individuales.
+## Entradas y productos de cierre V8.2.1
 
-| Directorio | XLSX | PDF | ZIP | Total | Bytes |
+El repositorio conserva los cuatro originales DESA/Litoral transferidos desde Drive y los productos de cierre nuevos o necesarios para consultar la navegación, evidencia y reportería. El cierre queda parcialmente reproducible con GitHub. Las referencias históricas y el motor que permanecen en Drive se identifican por fuente, versión, ruta, tamaño y SHA-256 en el manifiesto. Los productos completos se conservan en las carpetas de desarrollo y aprobados del corte. [Manifiesto y recuperación](manifiestos/hito1-v8-2-1.json) · [Reglas y reproducción](docs/reglas_negocio/reglas_v8_2_1.md)
+
+
+## Fuentes V8.2
+
+Se incorporaron los Excel de Comunas y cartas de DESA y Litoral en sus rutas operativas. El manifiesto de entradas preserva IDs de Drive, fechas de carga y modificación, rutas y SHA-256. El ZIP del encargo contiene el libro original de casuísticas ME, entregado para validación según el encargo y pendiente de aprobación. Las salidas se publican en su carpeta de desarrollo. [Entradas verificadas](manifiestos/fuentes-hito1-v8-2.json) · [Encargo](https://drive.google.com/drive/folders/1yRfWUE0SxZCbHug7iW3KR9IVGvEpq8Fb) · [Entregables](https://drive.google.com/drive/folders/19n82EL9-z4gldVSQmYWdGlvvjJMrud9T)
+
+## Verificación de fuentes Hito 1 V8.1
+
+El encargo y su auditoría están en `datos/05_adjuntos_encargos/08.1_v8.1`. Se verificaron 51 huellas del paquete exterior y 48 del índice de auditoría. El canon, la ligera y los demás libros V8 se cotejaron con el manifiesto de su entrega. Las contrapruebas se reproducen en copias lógicas y quedan en la evidencia del paquete técnico. [Carpeta del encargo](https://drive.google.com/drive/folders/1Ssz5hNEekJfdNhb7ME01JB92cVKZndt2) · [Manifiesto V8.1](manifiestos/hito1-v8-1.json)
+
+
+## Fuentes verificadas para Hito 1 V8
+
+El encargo y su ZIP de evidencias están en `datos/05_adjuntos_encargos/08_v8`. Se abrieron los dos originales y las 55 entradas incluidas en el manifiesto de integridad del ZIP coincidieron con su SHA-256. El Markdown interno coincide con el archivo independiente. Se recuperaron de Drive el motor original, la referencia SEC, la ligera y el paquete técnico V7, además de las once fuentes directas del encargo. El cotejo V8 examinó 32 Excel de respuestas y dos cartas, conservados en sus rutas operativas. El Anexo integral Enel V4 sigue excluido. [Carpeta de insumos](https://drive.google.com/drive/folders/1uZL1N1yCSmx_2Fb90ouxN0YQCyp2pu9k) · [Manifiesto de huellas V8](manifiestos/hito1-v8.json)
+
+
+## Responsabilidad de cada plataforma
+
+| Plataforma | Responsabilidad |
+| --- | --- |
+| Google Drive | Fuente operativa vigente para explorar y procesar datos. Aloja antecedentes originales, formularios enviados, respuestas recibidas, bases de cálculo, planillas de trabajo manual, resultados preliminares, bases de recálculo actualizadas y entregables aprobados. |
+| GitHub | Fuente de referencia para el código, las pruebas, la documentación, las reglas de negocio, las decisiones, el historial de implementaciones y los manifiestos. Conserva los antecedentes y entregables de versiones consolidadas cuando su tamaño y naturaleza lo permiten. |
+
+## Ubicaciones en Google Drive
+
+La carpeta operativa del proyecto reúne los antecedentes y los entregables. [Carpeta operativa](https://drive.google.com/drive/folders/1VuzlF6XmIWzEYa8DKqI62TDbj38xiW2I)
+
+| Ruta | Uso |
+| --- | --- |
+| [`datos/`](https://drive.google.com/drive/folders/1K3yargJqIjvLPnuXCSzXlVshoV13ht__) | Antecedentes vigentes para la exploración y el procesamiento. |
+| [`resultados/desarrollo/`](https://drive.google.com/drive/folders/103ImIYiBVGhmxXtwAS2HUzCPfizWyUZY) | Resultados preliminares y entregables de las iteraciones ordinarias. |
+| [`resultados/aprobados/`](https://drive.google.com/drive/folders/1xfGZ2nab1O8Lj8uOjrXjbFkcvprY6Y-p) | Entregables de versiones aprobadas. Conservar los históricos. |
+
+## Inventario comparado
+
+El 27 de noviembre de 2026 se comparó el árbol de `datos/` en Drive con el commit `a9bb71c` de `desarrollo` en GitHub. Los totales de la tabla corresponden a cada plataforma. Cada ZIP cuenta como un archivo.
+
+| Directorio en Drive | XLSX | PDF | ZIP | Total | Bytes |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [`01_base_calculo/`](datos/01_base_calculo/) | 1 | 0 | 0 | 1 | 4.935.143 |
-| [`02_formularios_enviados/`](datos/02_formularios_enviados/) | 44 | 41 | 0 | 85 | 23.583.868 |
-| [`03_respuestas_recibidas/`](datos/03_respuestas_recibidas/) | 45 | 23 | 4 | 72 | 14.534.211 |
-| [`04_antecedentes_complementarios/`](datos/04_antecedentes_complementarios/) | 1 | 0 | 0 | 1 | 182.928 |
+| [`01_base_calculo/`](https://drive.google.com/drive/folders/1G-GI-MERhv1f8vTIB1bWs9jFPphRL2cR) | 1 | 0 | 0 | 1 | 4.935.143 |
+| [`02_formularios_enviados/`](https://drive.google.com/drive/folders/1bztHEqeWehD6fPpjICjUYU7dxvxypA2o) | 44 | 41 | 0 | 85 | 23.583.868 |
+| [`03_respuestas_recibidas/`](https://drive.google.com/drive/folders/1OXcb3IR_jHEoTEdi1DsWAhoy701jS4wG) | 45 | 23 | 4 | 72 | 14.534.211 |
+| [`04_antecedentes_complementarios/`](https://drive.google.com/drive/folders/13LjuG4nTWO_VNNZf_x1uY-VH5MLUyOBI) | 1 | 0 | 0 | 1 | 182.928 |
 | **Total** | **91** | **64** | **4** | **159** | **43.236.150** |
 
-Las cantidades verificadas coinciden con el inventario preliminar, tanto por formato como por directorio.
+Las 46 carpetas dentro de `datos/` y los 159 archivos coinciden por ruta relativa. El tamaño en bytes coincide para cada archivo. La comprobación se hizo con metadatos de Drive y el árbol de Git, sin abrir los archivos ni comparar hashes. Las verificaciones de integridad por hash se realizan al transferir archivos para consolidar versiones. [Protocolo de consolidación](AGENTS.md#consolidación-de-versiones)
 
 ## Base de cálculo
 
-[`Anexo 1_Planilla de Recálculo_SEC.xlsx`](datos/01_base_calculo/Anexo%201_Planilla%20de%20Rec%C3%A1lculo_SEC.xlsx) es la versión disponible para consultar los resultados y las inconsistencias identificadas. El libro tiene cinco hojas visibles, `Interrupciones`, `Consolidado`, `Suministradores`, `Resumen` y `Estándares`. La inspección del archivo confirmó la presencia de fórmulas en las tres primeras hojas. Su alcance y sus dependencias quedan pendientes de revisión.
+[`Anexo 1_Planilla de Recálculo_SEC.xlsx`](datos/01_base_calculo/Anexo%201_Planilla%20de%20Rec%C3%A1lculo_SEC.xlsx) es la versión disponible para consultar los resultados y las inconsistencias identificadas. El libro tiene cinco hojas visibles, `Interrupciones`, `Consolidado`, `Suministradores`, `Resumen` y `Estándares`. La inspección del archivo confirmó la presencia de fórmulas en las tres primeras hojas. Su papel vigente es el cotejo de salida SEC. El diagnóstico y la ligera utilizan el motor interno como referencia de entrada.
 
-Está pendiente de incorporación la **versión completa de cálculo** con las hojas auxiliares, datos y fórmulas requeridos para reproducir íntegramente el recálculo. Esa versión se requiere para implementar y verificar la actualización del libro que constituirá el producto final. [Definición del producto](README.md#producto-final-principal)
+El inventario detectó una planilla interna adicional en `01_base_calculo/01_base_interna/`. Esa cobertura era un pendiente inicial. La referencia de entrada fue acreditada en V6. El recálculo nativo de escenarios corregidos pertenece a Hito 2. [Planilla interna inventariada](https://drive.google.com/file/d/1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8/view) Esa versión se requiere para implementar y verificar la actualización del libro que constituirá el producto final. [Definición del producto](README.md#producto-final-principal)
+
+La fuente interna de V6 es `datos/01_base_calculo/01_base_interna/Planilla de Recálculo.xlsx`, de 26.258.782 bytes, ID `1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8` y SHA-256 `f5e217c08a2b45579732fb08b63efa2505afca4a3b3dd15ea2918872a3d245d3`. El corte SEC conserva SHA-256 `9fe8cf19806799a12bcd683f3f3b86c0026ac6a7ede8441b343b28750c057bb7`. Los insumos internos alimentan la base ligera y el exportador; SEC sirve de cotejo de salida. [Planilla interna en Drive](https://drive.google.com/file/d/1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8/view)
 
 ## Formularios enviados y respuestas recibidas
 
 Los formularios enviados se organizan por distribuidora y, cuando corresponde, por referencia de correspondencia. Las respuestas se agrupan en `Cartas/` (61 archivos) y `Correos/` (11 archivos), con subcarpetas por distribuidora. Estos totales describen archivos. El cumplimiento, la completitud y la validez se determinarán a partir de los formularios, consultas y registros que correspondan.
 
-La correspondencia entre nombre de fantasía, razón social, empresa que responde y entidad asociada en la base de cálculo queda por validar. También quedan pendientes las claves y la cardinalidad entre formularios, respuestas, inconsistencias y registros de cálculo, así como la vigencia de las nuevas entregas.
+El corte de cierre usa la identidad de distribuidoras, las claves DXI/DXQ/DXR/C25 y sus relaciones acreditadas. Las homologaciones o correspondencias que aún requieren decisión están delimitadas por caso en el canon y en la continuidad.
 
-Las nuevas respuestas se incorporarán al repositorio mediante GitHub Desktop. El diseño deberá contemplar entregas incrementales e identificar archivos nuevos, modificados o correspondientes a nuevas versiones.
+Las nuevas respuestas se incorporarán al directorio operativo de respuestas en Google Drive. En cada entrega incremental se identificarán los archivos nuevos, modificados o correspondientes a nuevas versiones. El manifiesto de procesamiento registrará las versiones efectivamente utilizadas.
 
 ## Antecedentes complementarios
 
+El inventario de emisión del Hito 1 se importa desde `datos/04_antecedentes_complementarios/auditoria-universo-formularios/01 Unidades inconsistentes.zip`. Su guía y sus controles definen los 2.227 DXI, 2.378 DXQ y 3.007 DXR. El paquete conserva las relaciones con el cálculo, los candidatos y las reservas. [Paquete de auditoría](https://drive.google.com/file/d/11r5R2zeDRaLcR9ZXSJ6lyRvmblPzdCVo/view)
+
+La carpeta `informacion-construcion-formularios` contiene el dictamen metodológico y los respaldos de exploración. El puente previo sirve para cotejar evidencia histórica. Los identificadores se importan exclusivamente desde el paquete auditado. [Respaldos de construcción](https://drive.google.com/drive/folders/1MB6SQ5i6c1q4w704jwbT5HRIrbitIXaR)
+
 [`Reporte_SEC_20261127_144117.xlsx`](datos/04_antecedentes_complementarios/Reporte_SEC_20261127_144117.xlsx) contiene una hoja visible llamada `Datos REUC`. Se aportó como posible apoyo para homologar nombres de fantasía y denominaciones de empresas. Su cobertura y sus relaciones con las demás fuentes deben validarse durante la exploración.
+
+## Archivos grandes
+
+Antes de incorporar entradas o salidas de una versión consolidada a GitHub, comprobar los límites técnicos y el efecto sobre el tamaño del repositorio. Conservar en Google Drive los archivos que excedan esos límites o produzcan un crecimiento desproporcionado. Registrar en el manifiesto de GitHub su ID, versión, ubicación y hash, e indicar en el cierre si esas dependencias impiden reproducir la versión únicamente con los archivos de GitHub. [Protocolo de consolidación](AGENTS.md#consolidación-de-versiones)
+
+
+## Productos del diagnóstico
+
+V1 conserva los binarios y huellas de su corte. V2 se publica en una subcarpeta propia y conserva los maestros auditados, las transiciones por DXQ, el puente y las huellas en el paquete técnico. [Manifiesto V1](manifiestos/hito1-2026-11-30.json) · [Hito 1 V2](https://drive.google.com/drive/folders/1DMa5RCSKzXsWdTDMeavSjo4KdJWzZseu)
+
+Los siete productos V3 se publicaron en una carpeta independiente de resultados de desarrollo. El paquete reúne el registro de equivalencias, el cotejo con las hojas de emisión y los puentes del maestro y del cálculo. [Diseño de V3](docs/libros_operativos_v3.md) · [Productos V3 en Drive](https://drive.google.com/drive/folders/1VcObCKBi0rEPhftPlhF7RehrTDYf47Xk) · [Informe V3](https://drive.google.com/file/d/1V7hMEmS2d3BNn3-xi5jjumODQY9PYzdU/view) · [Manifiesto V3](manifiestos/hito1-v3-2026-11-30.json)
+
+
+El corte V4 verificó 166 archivos en Drive y excluyó de la lectura el anexo integral de Enel. La publicación incluye siete productos con verificación de descarga y SHA-256. [Resultados V4 en Drive](https://drive.google.com/drive/folders/1LKS9868nLa3ma1b1j8G0lmU0npaQd-ls) · [Informe](https://drive.google.com/file/d/1mKtMzEx8VxsVzCZ8TknhuR8yB6oyyme_/view) · [Manifiesto](manifiestos/hito1-v4-2026-11-30.json)
+
+
+V5 se ejecutó sobre la base de referencia congelada. Las diferencias de cobertura habitual, el listado G1 y los sobrantes históricos G2 están en una subcarpeta de antecedentes. El manifiesto distingue el corte efectivo y la incidencia de integridad del consolidado V4. [Carpeta V5](https://drive.google.com/drive/folders/1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0) · [Informe](https://drive.google.com/file/d/1F4plYACK2frz340cu-QNGEDrrZsmW8sr/view) · [Manifiesto V5](manifiestos/hito1-v5-2026-11-30.json)
+
+La entrega V6 incluye la base ligera, la referencia SEC con identificadores, los libros y antecedentes de diagnóstico, un paquete técnico y dos informes. [Carpeta V6](https://drive.google.com/drive/folders/1EuvqCNXwof2g17WfjLAjdTJswxoR8qTk) · [Manifiesto V6](manifiestos/hito1-v6-2026-11-30.json)
+
+La V7 congela las 13 publicaciones V6, el motor interno y la salida SEC mediante SHA-256. El paquete V7 conserva el diagnóstico único, el puente, las reservas y los manifiestos de ensayo. [Productos V7](https://drive.google.com/drive/folders/1t52_8aZq5xORw4dLQg0OVWStbiYJajqq) · [Inventario y huellas V7](manifiestos/hito1-v7.json).

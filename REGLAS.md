@@ -1,5 +1,24 @@
 # Principios y reglas de negocio
 
+## Hito 1 V8.2.1
+
+Evaluar negaciones, afirmaciones independientes, fechas y referentes según su alcance. Los siete casos AL definidos separan las preparaciones válidas del trabajo Manual o pendiente mediante subíndices auxiliares. La memoria y el protocolo regulan el mantenimiento del conocimiento. [Reglas V8.2.1](docs/reglas_negocio/reglas_v8_2_1.md) · [Protocolo](docs/PROTOCOLO_CONTINUIDAD_25F.md)
+
+
+## Hito 1 V8.2
+
+Las afirmaciones se evalúan por alcance de paño, rama, episodio y proposición. Comunas integra las oraciones materiales y la homologación de cada segmento. La preparación G1 de DESA/Litoral se acredita con el puente y la cláusula vigente. La lectura ME conserva negaciones, retractaciones y fechas explícitas. [Reglas V8.2](docs/reglas_negocio/reglas_v8_2.md) · [Fundamento y casos](docs/CONTINUIDAD_NEGOCIO_25F.md)
+
+## Correcciones de cierre V8.1
+
+H1-V8-01 a H1-V8-06 precisan el plan parcial por paño, la conciliación de contradicciones narrativas, la preparación bloqueada por reservas semánticas y la interpretación y presentación de la disponibilidad de barra. [Reglas V8.1](docs/reglas_negocio/reglas_v8_1.md)
+
+
+## Hito 1 V8
+
+CO-V8-01 a 04 refinan la lectura basal y el tratamiento de G2. ME-V8-01 a 07 interpretan las declaraciones de disponibilidad, la cobertura de bloque, las contradicciones documentales y las observaciones descriptivas. AL-V8-01 a 05 verifican ratificaciones, independencia por paño y alcance de ausencias. Los parámetros, contraejemplos y criterios de preparación están versionados. [Reglas V8](docs/reglas_negocio/reglas_v8.md)
+
+
 ## Principios consensuados
 
 | ID | Principio |
@@ -21,10 +40,33 @@
 | P-15 | Las reglas específicas se definen y aprueban incrementalmente por eje de consulta. |
 | P-16 | Las hipótesis, propuestas y supuestos requieren validación y aprobación expresa para convertirse en reglas. |
 
-## Reglas específicas
+## Diagnóstico aprobado para Hito 1 V2
 
-Estado inicial sin reglas específicas aprobadas. Quedan por definir conjuntamente los criterios por eje para calidad, suficiencia, aceptación de respaldos, aplicación de tratamientos y verificación de cierres.
+Los criterios del encargo del 30 de noviembre de 2026 rigen la clasificación y las propuestas H1. Las decisiones técnicas de edición, verificación de EnS y aplicación a la base se reservan a hitos posteriores. Los criterios de H1 V1 siguen disponibles en su historial y manifiesto.
 
-## Criterios pendientes de ratificación
+- [Alimentadores ALI-01 a ALI-09](docs/reglas_negocio/alimentadores.md)
+- [Mecanismos MEC-01 a MEC-16](docs/reglas_negocio/mecanismos.md)
+- [Comunas, SE, LD y extraordinarios](docs/reglas_negocio/otros_ejes.md)
+- [Diagnóstico, precedencia y reportería](docs/metodologia_procesabilidad.md)
+- [Parámetros de sensibilidad](docs/sensibilidad_mecanismos.md)
+- [Condiciones de auditoría futura](docs/auditoria_hito1.md)
 
-Las categorías de procesabilidad, las unidades de seguimiento, las claves de relación y los criterios de vigencia o sustitución de entregas se evaluarán con los antecedentes reales. [Estado del proyecto](ESTADO.md)
+[Diagnóstico y huellas de Hito 1 V1](manifiestos/hito1-2026-11-30.json)
+
+V3 conserva las reglas de diagnóstico de V2 y agrega su proyección a una fila por inconsistencia para gestión. [Diseño y proyección](docs/libros_operativos_v3.md)
+
+## Ajustes V4
+
+Un cuestionamiento explícito de titularidad con listado ausente requiere conciliación manual antes de solicitar cobertura habitual. EEPA requiere conciliación manual, con recepción por consulta pendiente de acreditar. Los vínculos de cálculo en reserva impiden ejecutar correcciones aunque la respuesta tenga potencial automático. El anexo integral de Enel está excluido de la lectura y los indicadores. [Alcance y condiciones](docs/libros_operativos_v4.md)
+
+## V5 · Alcance, suficiencia y autorización
+
+La falta de listado habitual se evalúa por identidad y suficiencia de G1. Las nuevas diferencias comunales y el inventario G2 se documentan aparte. Mecanismos coteja la propuesta con las disponibilidades y el bloque acreditado. Cada modificación futura requiere preflight selectivo. La suficiencia se determina por la acción real de cada rama. [Reglas y pruebas V5](docs/reglas_negocio/reglas_v5.md)
+
+## V6 · Entrada del motor y recepción
+
+Las acciones preparadas para el Hito 2 se dirigen a BD Consolidado con preflight por C25. La recepción se conserva por DXQ en los reportes. El maestro registra la acción manual por DXI cuando la tarea es conciliar antecedentes o verificar recepción. La normalización y los respaldos se evalúan por campo, registro y cláusula acreditada. [Reglas V6](docs/reglas_negocio/reglas_v6.md)
+
+## V7 · Preflight integrado y auditoría independiente
+
+La correspondencia de grupo conserva todas las consultas y los destinos acreditados. La edición requiere alcance por C25, regla de negocio y respaldo. El auditor coteja la exportación y el recálculo de forma independiente. [Reglas V7](docs/reglas_negocio/reglas_v7.md).

@@ -1,0 +1,783 @@
+{
+  "versión": "H1-25F-V8.2.1",
+  "fecha": "2026-12-01",
+  "evento": "EAF 089-2025 · 25-F",
+  "ID interrupción": 2451,
+  "dictamen": "Cierre del diagnóstico y preparaciones del Hito 1. La consolidación efectiva y su SHA se acreditan en el PR #2.",
+  "implementación": "25c5448b67cfabdd9d8033dedffa70dbbdf8806e",
+  "commit de publicación y manifiesto": "Commit que incorpora por primera vez este manifiesto. Su SHA se verifica en el historial del PR #2.",
+  "main en el punto auditado": "a7b45789d54c5b0f37071c15bdbc207ede2a2c2a",
+  "desarrollo V8.2 en el punto auditado": "9627e249356960bae1c15f2d2008ece1af866ed1",
+  "ramas": {
+    "fuente": "desarrollo",
+    "destino": "main"
+  },
+  "PR": "https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/pull/2",
+  "encargo": {
+    "id": "1fbkihiYsgWCCZd2kJf2ngqf_mAGXgTfT",
+    "url": "https://drive.google.com/file/d/1fbkihiYsgWCCZd2kJf2ngqf_mAGXgTfT/view",
+    "bytes": 113898,
+    "sha256 ZIP": "e2817971eb26f8c87ab0228e1370c8f833934647a258426086f533e2b095c6cb",
+    "sha256 Markdown": "73be3dd3d09b0fb8477725d652db7087e9fa7a8d58dc408996af4b0c1b24f716",
+    "entradas con huella comprobada": 25
+  },
+  "reglas": "docs/reglas_negocio/reglas_v8_2_1.md",
+  "memoria": "docs/CONTINUIDAD_NEGOCIO_25F.md",
+  "protocolo": "docs/PROTOCOLO_CONTINUIDAD_25F.md",
+  "canon y contrato": {
+    "rutas en paquete": [
+      "canonico/diagnostico-vigente.json",
+      "canonico/contrato.json"
+    ],
+    "canon sha256": "589c75ea74b0ce2794d25e563e265b2f8b074d69ba129e1b36a7006a5dcf049d",
+    "contrato sha256": "e5023248cb788001dbe61b6ee7bb96742035b90990627a849955a3216b59c623",
+    "canon V8.2 reproducido sha256": "c3456e31124f3359d6a5bdfbb02374684ebb720b08aaa31953c9732c88e8fa3f",
+    "contrato V8.2 reproducido sha256": "18e18b20add87a37d906f69b712882093d200ec3714a8895335cad0bfc5a5442",
+    "canon histórico preservado en versión original": "60021ffd779c4f482c3184270d78c5b4e4c0aef2105414f53f04e4b640f7ba7d"
+  },
+  "resultados": {
+    "DXI": 2145,
+    "AL DXI": 55,
+    "DXQ": 2378,
+    "C25": 7656,
+    "relaciones": 12883,
+    "grupos": 45,
+    "grupos acreditados": 36,
+    "acreditadas": 2372,
+    "pendientes": 6,
+    "automático potencial": 1960,
+    "Manual": 409,
+    "Insuficiente": 3,
+    "preparadas": 1942,
+    "reservas": {
+      "CO": 13,
+      "ME": 5
+    },
+    "alcances G2 adicionales": 4,
+    "subíndices AL": 14,
+    "DXQ en subíndices": 22,
+    "delta real por consulta": [],
+    "correcciones operativas": 0,
+    "cierres operativos": 0,
+    "EnS corregida": "NO CALCULADO"
+  },
+  "preservación de DESA y Litoral": [
+    {
+      "ID consulta": "CO-317-01",
+      "DXQ": "DXQ-1842385b-3890-5d00-8412-2cbcc95685bd",
+      "DXR": "DXR-3a763c72-1546-5299-b374-5b07ac08d589",
+      "DXI": "DXI-5ef4f5dc-2e34-5245-a0ea-0fbddfc3c2a5",
+      "fuentes": [
+        "03_respuestas_recibidas/Cartas/DESA/DESA_Comunas.xlsx › Comunas sin Registro Previo!3",
+        "03_respuestas_recibidas/Cartas/DESA/DE10276-26.pdf p. 1",
+        "03_respuestas_recibidas/Cartas/DESA/DE10276-26.pdf p. 2"
+      ],
+      "C25 contexto": [
+        "C25-6808"
+      ],
+      "H": [
+        "arica"
+      ],
+      "C": [
+        "arica"
+      ],
+      "V8.1": {
+        "recepción": "Pendiente",
+        "clase": "Sin respuesta",
+        "preparación": null,
+        "tarea": "Informar el listado habitual de comunas abastecidas. Verificar recepción para Chaca. Pendiente de acreditar respuesta o alcance: CO-317-01. Conciliar con los antecedentes recibidos."
+      },
+      "V8.2": {
+        "recepción": "Acreditada",
+        "clase": "Automático potencial",
+        "preparación": "Acreditada en diagnóstico",
+        "tarea": "Listado habitual acreditado para CHACA. Proponer NO APLICA metodológico sólo para la observación de falta de listado habitual G1. Conserva la precisión topológica del comentario y carta para revisión separada."
+      }
+    },
+    {
+      "ID consulta": "CO-835-01",
+      "DXQ": "DXQ-c602b81f-e62b-5201-ae79-3cc7101ce489",
+      "DXR": "DXR-2ea6066a-2ae4-598b-94d1-deede8ae12db",
+      "DXI": "DXI-9c1871bc-b60f-5d08-80ec-b11e0b957a21",
+      "fuentes": [
+        "03_respuestas_recibidas/Cartas/Litoral/Litoral_Comunas.xlsx › Comunas sin Registro Previo!4",
+        "03_respuestas_recibidas/Cartas/Litoral/DE10261-26.pdf p. 1",
+        "03_respuestas_recibidas/Cartas/Litoral/DE10261-26.pdf p. 2"
+      ],
+      "C25 contexto": [
+        "C25-4577",
+        "C25-4578"
+      ],
+      "H": [
+        "algarrobo",
+        "casablanca"
+      ],
+      "C": [
+        "algarrobo",
+        "casablanca"
+      ],
+      "V8.1": {
+        "recepción": "Pendiente",
+        "clase": "Sin respuesta",
+        "preparación": null,
+        "tarea": "Informar el listado habitual de comunas abastecidas. Verificar recepción para Tunquén. Pendiente de acreditar respuesta o alcance: CO-835-01. Conciliar con los antecedentes recibidos."
+      },
+      "V8.2": {
+        "recepción": "Acreditada",
+        "clase": "Automático potencial",
+        "preparación": "Acreditada en diagnóstico",
+        "tarea": "Listado habitual acreditado para TUNQUEN. Proponer NO APLICA metodológico sólo para la observación de falta de listado habitual G1."
+      }
+    },
+    {
+      "ID consulta": "CO-834-01",
+      "DXQ": "DXQ-d934738b-c3b2-5d9c-afac-94f0e82541b5",
+      "DXR": "DXR-d862a6fa-b866-5de2-8df0-0f0c508dfdd6",
+      "DXI": "DXI-3cb4b65b-3221-515e-8a89-640526abbaeb",
+      "fuentes": [
+        "03_respuestas_recibidas/Cartas/Litoral/Litoral_Comunas.xlsx › Comunas sin Registro Previo!3",
+        "03_respuestas_recibidas/Cartas/Litoral/DE10261-26.pdf p. 1",
+        "03_respuestas_recibidas/Cartas/Litoral/DE10261-26.pdf p. 2"
+      ],
+      "C25 contexto": [
+        "C25-4576"
+      ],
+      "H": [
+        "algarrobo"
+      ],
+      "C": [
+        "algarrobo"
+      ],
+      "V8.1": {
+        "recepción": "Pendiente",
+        "clase": "Sin respuesta",
+        "preparación": null,
+        "tarea": "Informar el listado habitual de comunas abastecidas. Verificar recepción para Terramar. Pendiente de acreditar respuesta o alcance: CO-834-01. Conciliar con los antecedentes recibidos."
+      },
+      "V8.2": {
+        "recepción": "Acreditada",
+        "clase": "Automático potencial",
+        "preparación": "Acreditada en diagnóstico",
+        "tarea": "Listado habitual acreditado para TERRAMAR. Proponer NO APLICA metodológico sólo para la observación de falta de listado habitual G1."
+      }
+    }
+  ],
+  "pruebas": {
+    "aprobadas": 62,
+    "fallidas": 0,
+    "omitidas": 0,
+    "comparaciones opcionales habilitadas": [
+      "Censo Enel 47 G1",
+      "referencia V5"
+    ],
+    "ensayos sintéticos": "Las cinco variantes son evidencia de prueba, fuera del universo real.",
+    "auditoría previa": "52 aprobadas y seis omitidas por referencia V5 ausente entonces.",
+    "reproducción histórica": {
+      "V5": "Diez binarios verificados por SHA-256 según manifiesto V5",
+      "V8.1": "11 binarios verificados",
+      "V8.2": "Diez descargas idénticas, maestro histórico exacto recuperado y divergencia del maestro live documentada"
+    },
+    "archivos en paquete": [
+      "evidencia/pruebas.log",
+      "evidencia/pruebas-cierre-v821.json",
+      "evidencia/semantica/",
+      "evidencia/independiente/"
+    ],
+    "campaña de aplicación y recálculo": "Hito 2, fuera del preflight y de esta suite"
+  },
+  "preflight": {
+    "lectura": "CONFORME ESTRUCTURAL",
+    "originales": 7656,
+    "intactos": 7656,
+    "reordenados": 0,
+    "plan": [],
+    "mezcla V8.2 y V8.2.1": "NO CONFORME",
+    "archivos en paquete": [
+      "evidencia/preflight-lectura.json",
+      "evidencia/preflight-mezcla.json"
+    ],
+    "pendiente de aplicación": "Verificación explícita del soporte AP y del esquema vigente en un plan aplicado de AL."
+  },
+  "matriz de aceptación": [
+    {
+      "número": 1,
+      "control": "Cinco contraejemplos y controles positivos/negativos",
+      "evidencia": "evidencia/semantica/; evidencia/pruebas.log",
+      "ámbito de verificación": "comprobación local conforme",
+      "resultado": "Conforme"
+    },
+    {
+      "número": 2,
+      "control": "62 pruebas aprobadas, cero fallos y cero omitidas; recuperada referencia V5",
+      "evidencia": "evidencia/pruebas.log",
+      "ámbito de verificación": "comprobación local conforme",
+      "resultado": "Conforme"
+    },
+    {
+      "número": 3,
+      "control": "Siete padres, 14 subíndices y 22 DXQ con 12 preparaciones, nueve Manual y un pendiente",
+      "evidencia": "evidencia/subindices.json",
+      "ámbito de verificación": "comprobación local conforme",
+      "resultado": "Conforme"
+    },
+    {
+      "número": 4,
+      "control": "2.145 enlaces de casos, 14 internos y 22 por consulta; cero about:blank; cotejo de entrega en el manifiesto de GitHub",
+      "evidencia": "evidencia/resumen.json; libros/; manifiestos/hito1-v8-2-1.json",
+      "ámbito de verificación": "comprobación local conforme",
+      "resultado": "Conforme"
+    },
+    {
+      "número": 5,
+      "control": "Tres respuestas DESA/Litoral acreditadas en V8.2, preservadas con sus IDs y cuatro fuentes verificados",
+      "evidencia": "evidencia/resumen.json; manifiestos/hito1-v8-2-1.json",
+      "ámbito de verificación": "comprobación local conforme",
+      "resultado": "Conforme"
+    },
+    {
+      "número": 6,
+      "control": "Delta real vacío; reproducción exacta del canon y contrato previos y reconciliación R1–R6",
+      "evidencia": "evidencia/resumen.json; evidencia/pruebas.log",
+      "ámbito de verificación": "comprobación local conforme",
+      "resultado": "Conforme"
+    },
+    {
+      "número": 7,
+      "control": "Preflight conforme, 7.656 intactos, plan vacío; mezcla rechazada; cero aplicaciones y cero cierres",
+      "evidencia": "evidencia/preflight-lectura.json; evidencia/preflight-mezcla.json",
+      "ámbito de verificación": "comprobación local conforme",
+      "resultado": "Conforme"
+    },
+    {
+      "número": 8,
+      "control": "Código, reglas, canon, contrato y memoria del corte con historia conservada",
+      "evidencia": "docs/CONTINUIDAD_NEGOCIO_25F.md; canonico/; manifiestos/hito1-v8-2-1.json",
+      "ámbito de verificación": "comprobación local conforme",
+      "resultado": "Conforme"
+    },
+    {
+      "número": 9,
+      "control": "Transferencias y copia aprobada verificables por readback; dependencias externas declaradas",
+      "evidencia": "manifiestos/hito1-v8-2-1.json",
+      "ámbito de verificación": "registro de publicación o PR",
+      "resultado": "Conforme"
+    },
+    {
+      "número": 10,
+      "control": "Estado del PR, revisión del diff, concurrencia y HEAD verificado en GitHub",
+      "evidencia": "https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/pull/2",
+      "ámbito de verificación": "registro de publicación o PR",
+      "resultado": "Comprobable en el PR por el HEAD de este manifiesto"
+    }
+  ],
+  "incidencia PUB-V82-01": {
+    "celdas no vacías equivalentes": 18617,
+    "comentarios históricos equivalentes": 9,
+    "enlaces about:blank observados": 2145,
+    "valores humanos recuperados": 0,
+    "comentarios humanos recuperados": 0,
+    "id Drive original": "1HeQiTDxgMxKynX0AEw4o3Ep2x0kl73tx",
+    "huella descargada": "f5550916019a2c0aad1b49b7c5c8746e78c6cbaa7245800eaf6f5f697dd71b5a",
+    "bytes descargados": 183048,
+    "huella histórica intacta": "21985c75f33b439355a5ba74a095de09f964a79dc5ca180fb6e60ed640f9cd97",
+    "atribución del cambio": "No acreditada",
+    "fecha modificación Drive": "2026-12-01T17:29:32.859Z",
+    "copias exactas en paquete": [
+      "evidencia/PUB-V82-01/maestro-descargado.xlsx",
+      "evidencia/PUB-V82-01/maestro-referencia-intacta.xlsx"
+    ]
+  },
+  "navegación": {
+    "desarrollo": {
+      "enlaces de casos": 2145,
+      "por pertenencia a grupo": 90,
+      "enlaces a subíndices": 14,
+      "enlaces de consultas auxiliares": 22,
+      "about:blank": 0,
+      "clases de consultas auxiliares": {
+        "Automático potencial": 12,
+        "Manual": 9,
+        "Sin respuesta": 1
+      }
+    },
+    "aprobados": {
+      "enlaces de casos": 2145,
+      "por pertenencia a grupo": 90,
+      "enlaces a subíndices": 14,
+      "enlaces de consultas auxiliares": 22,
+      "about:blank": 0,
+      "clases de consultas auxiliares": {
+        "Automático potencial": 12,
+        "Manual": 9,
+        "Sin respuesta": 1
+      }
+    },
+    "ZIP extraídos": {
+      "enlaces de casos": 2145,
+      "por pertenencia a grupo": 90,
+      "enlaces a subíndices": 14,
+      "enlaces de consultas auxiliares": 22,
+      "about:blank": 0,
+      "clases de consultas auxiliares": {
+        "Automático potencial": 12,
+        "Manual": 9,
+        "Sin respuesta": 1
+      }
+    },
+    "cobertura": "ID por caso, pertenencia a grupo y R1–R6 comprobados sobre corte real"
+  },
+  "fuentes V8.2 y cuatro originales verificados": [
+    {
+      "nombre": "01 Consolidado de respuestas.xlsx",
+      "id": "1Rek-pk8XdX0gJV3wwQDSm3nNSVZAIby6",
+      "sha256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "size_bytes": 416711,
+      "url": "https://drive.google.com/file/d/1Rek-pk8XdX0gJV3wwQDSm3nNSVZAIby6/view",
+      "modificado": "2026-12-01T17:18:54.428Z",
+      "estado": "Descarga V8.2 verificada por hash"
+    },
+    {
+      "nombre": "02 Base de cálculo identificada.xlsx",
+      "id": "1sBqjjoAQhiA2tXQLMiARfCAV3JLdnfrN",
+      "sha256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b",
+      "size_bytes": 4279790,
+      "url": "https://drive.google.com/file/d/1sBqjjoAQhiA2tXQLMiARfCAV3JLdnfrN/view",
+      "modificado": "2026-12-01T17:19:36.926Z",
+      "estado": "Descarga V8.2 verificada por hash"
+    },
+    {
+      "nombre": "02A BD Consolidado de trabajo.xlsx",
+      "id": "1d2ZKbQiFYmSleEsg_3tg-o7f9eqXzCiJ",
+      "sha256": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26",
+      "size_bytes": 4586631,
+      "url": "https://drive.google.com/file/d/1d2ZKbQiFYmSleEsg_3tg-o7f9eqXzCiJ/view",
+      "modificado": "2026-12-01T17:19:04.395Z",
+      "estado": "Descarga V8.2 verificada por hash"
+    },
+    {
+      "nombre": "03 Libro maestro de gestión.xlsx",
+      "id": "1HeQiTDxgMxKynX0AEw4o3Ep2x0kl73tx",
+      "sha256": "21985c75f33b439355a5ba74a095de09f964a79dc5ca180fb6e60ed640f9cd97",
+      "size_bytes": 183048,
+      "url": "https://drive.google.com/file/d/1HeQiTDxgMxKynX0AEw4o3Ep2x0kl73tx/view",
+      "modificado": "2026-12-01T17:29:32.859Z",
+      "estado": "Divergencia de navegación documentada; dos versiones exactas archivadas en ZIP V8.2.1"
+    },
+    {
+      "nombre": "04 Reporte de estado de respuesta.xlsx",
+      "id": "16UwiY8d9xnHq-wFZFn213DOb_qazduXo",
+      "sha256": "51641bf10906e8f37ed299c16be8600f819fa9e2566cfdbd16f81e1bb8281b78",
+      "size_bytes": 48570,
+      "url": "https://drive.google.com/file/d/16UwiY8d9xnHq-wFZFn213DOb_qazduXo/view",
+      "modificado": "2026-12-01T17:19:20.444Z",
+      "estado": "Descarga V8.2 verificada por hash"
+    },
+    {
+      "nombre": "05 Análisis de sensibilidad mecanismos.xlsx",
+      "id": "1SXZBF7ZmY5ChUiGA_O1N_mj8-xoTdUeg",
+      "sha256": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6",
+      "size_bytes": 221225,
+      "url": "https://drive.google.com/file/d/1SXZBF7ZmY5ChUiGA_O1N_mj8-xoTdUeg/view",
+      "modificado": "2026-12-01T17:18:44.597Z",
+      "estado": "Descarga V8.2 verificada por hash"
+    },
+    {
+      "nombre": "Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "id": "1N2CiA0AeR2vNfB8MrC89R_mGDJHB_uXF",
+      "sha256": "c91f97c15918ec2a012d1b0e6bc13b2f1490b458a0a6e68ba63932bb686bfb2a",
+      "size_bytes": 103034,
+      "url": "https://drive.google.com/file/d/1N2CiA0AeR2vNfB8MrC89R_mGDJHB_uXF/view",
+      "modificado": "2026-12-01T17:19:12.434Z",
+      "estado": "Descarga V8.2 verificada por hash"
+    },
+    {
+      "nombre": "Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "id": "1qtTMRlvRznCJpgT4nfPFnisVGxAGEp9B",
+      "sha256": "ddb121bb5ceee193576f4602e31d3e44a3cb7143ba310785210a3bf8f7eb4f5e",
+      "size_bytes": 18003,
+      "url": "https://drive.google.com/file/d/1qtTMRlvRznCJpgT4nfPFnisVGxAGEp9B/view",
+      "modificado": "2026-12-01T17:19:28.483Z",
+      "estado": "Descarga V8.2 verificada por hash"
+    },
+    {
+      "nombre": "Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "id": "1_KJEZXuuE0WjZH4dov6u-nrdjjjwJ5lT",
+      "sha256": "a16fd26603bb2b5acb25faa548adafb6e5a490b5b535e8043341791e155b8eb8",
+      "size_bytes": 18893,
+      "url": "https://drive.google.com/file/d/1_KJEZXuuE0WjZH4dov6u-nrdjjjwJ5lT/view",
+      "modificado": "2026-12-01T17:19:52.985Z",
+      "estado": "Descarga V8.2 verificada por hash"
+    },
+    {
+      "nombre": "06 Paquete técnico Hito 1 V8.2.zip",
+      "id": "13KJjW2VdAlMNciSlXgnWeWjLOte81KGc",
+      "sha256": "60021ffd779c4f482c3184270d78c5b4e4c0aef2105414f53f04e4b640f7ba7d",
+      "size_bytes": 4221334,
+      "url": "https://drive.google.com/file/d/13KJjW2VdAlMNciSlXgnWeWjLOte81KGc/view",
+      "modificado": "2026-12-01T17:21:58.196Z",
+      "estado": "Descarga V8.2 verificada por hash"
+    },
+    {
+      "nombre": "Informe de resultados Hito 1 V8.2.md",
+      "id": "1S_eQuMS_GTR6CvkuXNOa3Camme9Vx-dE",
+      "sha256": "7890dc28d82280f97883a9bd8b9cdb5083c6a07c1ce7ffac2195145f60a73585",
+      "size_bytes": 8350,
+      "url": "https://drive.google.com/file/d/1S_eQuMS_GTR6CvkuXNOa3Camme9Vx-dE/view",
+      "modificado": "2026-12-01T17:23:39.355Z",
+      "estado": "Descarga V8.2 verificada por hash"
+    },
+    {
+      "nombre": "03_respuestas_recibidas/Cartas/DESA/DESA_Comunas.xlsx",
+      "id": "1mg_NFwIp1GgS6P2pEC24P6wl5jJ2LyiL",
+      "sha256": "acca374ad153196c8ff3453ee62d952e70eee78b3539f49ec1f73c5aa2897b63",
+      "size_bytes": 20539,
+      "url": "https://drive.google.com/file/d/1mg_NFwIp1GgS6P2pEC24P6wl5jJ2LyiL/view",
+      "modificado": "2026-11-30T15:18:34.000Z",
+      "ruta Git": "datos/03_respuestas_recibidas/Cartas/DESA/DESA_Comunas.xlsx"
+    },
+    {
+      "nombre": "03_respuestas_recibidas/Cartas/DESA/DE10276-26.pdf",
+      "id": "167s7VLKmQYNbPq3n4gVlwPpmZ1j-7ytn",
+      "sha256": "93543b8fc8b076609530de2a5b2a206947ae7c29cc895c7dc25903d873c1d7ea",
+      "size_bytes": 486931,
+      "url": "https://drive.google.com/file/d/167s7VLKmQYNbPq3n4gVlwPpmZ1j-7ytn/view",
+      "modificado": "2026-11-30T15:12:00.000Z",
+      "ruta Git": "datos/03_respuestas_recibidas/Cartas/DESA/DE10276-26.pdf"
+    },
+    {
+      "nombre": "03_respuestas_recibidas/Cartas/Litoral/Litoral_Comunas.xlsx",
+      "id": "1WiNJN_1fWjDzL6yAQ6ia0A-OiyKkqwjv",
+      "sha256": "8237a8756b951bc1f319878a0642de5f72dfb21ecdda5858a54e9118c9c02638",
+      "size_bytes": 23858,
+      "url": "https://drive.google.com/file/d/1WiNJN_1fWjDzL6yAQ6ia0A-OiyKkqwjv/view",
+      "modificado": "2026-11-30T14:19:27.000Z",
+      "ruta Git": "datos/03_respuestas_recibidas/Cartas/Litoral/Litoral_Comunas.xlsx"
+    },
+    {
+      "nombre": "03_respuestas_recibidas/Cartas/Litoral/DE10261-26.pdf",
+      "id": "1U2gMRTbjLQxYMbali1ZhXs8mERMgbPij",
+      "sha256": "a415871fd14d0e8bd35aeece6fcb2260f59567b62f947cf4418c073ebf1c9b64",
+      "size_bytes": 397722,
+      "url": "https://drive.google.com/file/d/1U2gMRTbjLQxYMbali1ZhXs8mERMgbPij/view",
+      "modificado": "2026-11-30T14:17:00.000Z",
+      "ruta Git": "datos/03_respuestas_recibidas/Cartas/Litoral/DE10261-26.pdf"
+    }
+  ],
+  "dependencias externas": {
+    "portabilidad": "GitHub contiene el diagnóstico, contrato y libros operativos seleccionados. La reproducción integral requiere acceso a Drive y la verificación de las huellas fijadas.",
+    "binarios": [
+      {
+        "clave": "motor",
+        "nombre": "Planilla de Recálculo.xlsx",
+        "id": "1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8",
+        "url": "https://drive.google.com/file/d/1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8/view",
+        "bytes": 26258782,
+        "modificado": "2026-11-30T21:32:39.633Z",
+        "sha256": "f5e217c08a2b45579732fb08b63efa2505afca4a3b3dd15ea2918872a3d245d3"
+      },
+      {
+        "clave": "sec",
+        "nombre": "Anexo 1_Planilla de Recálculo_SEC.xlsx",
+        "id": "1AdYUiPNPF6pTj1oQkPgJLwzurbWSq2Mx",
+        "url": "https://drive.google.com/file/d/1AdYUiPNPF6pTj1oQkPgJLwzurbWSq2Mx/view",
+        "bytes": 4935143,
+        "modificado": "2026-11-27T14:09:39.000Z",
+        "sha256": "9fe8cf19806799a12bcd683f3f3b86c0026ac6a7ede8441b343b28750c057bb7"
+      },
+      {
+        "clave": "v7",
+        "nombre": "06 Paquete técnico Hito 1 V7.zip",
+        "id": "1MRl5fVF_BB-rqfniCgybnUhZxuNo81wr",
+        "url": "https://drive.google.com/file/d/1MRl5fVF_BB-rqfniCgybnUhZxuNo81wr/view",
+        "bytes": 4706251,
+        "modificado": "2026-12-01T01:20:17.336Z",
+        "sha256": "7a87a09e118577d73dcb2541c7e79269f872a5273fe3aea1d740e457f5f16fa0"
+      },
+      {
+        "clave": "v8",
+        "nombre": "06 Paquete técnico Hito 1 V8.zip",
+        "id": "12rfHb-v_rqUCkymFxawYcvrGPQOPd7c8",
+        "url": "https://drive.google.com/file/d/12rfHb-v_rqUCkymFxawYcvrGPQOPd7c8/view",
+        "bytes": 4210671,
+        "modificado": "2026-12-01T13:10:48.321Z",
+        "sha256": "133172a3eb21e378a6e68ce530abae91f22d3b64f53ce18dfa67339d4563a932"
+      },
+      {
+        "clave": "v81",
+        "nombre": "06 Paquete técnico Hito 1 V8.1.zip",
+        "id": "1JM6KaXLx0B35DVlEMaWFNgf96AHYWoYu",
+        "url": "https://drive.google.com/file/d/1JM6KaXLx0B35DVlEMaWFNgf96AHYWoYu/view",
+        "bytes": 4214659,
+        "modificado": "2026-12-01T14:35:24.316Z",
+        "sha256": "686797309e968ab7f6bd875f65ac481b08bccfee5c462e777ac47ff4f0f06dff"
+      },
+      {
+        "clave": "v82",
+        "nombre": "06 Paquete técnico Hito 1 V8.2.zip",
+        "id": "13KJjW2VdAlMNciSlXgnWeWjLOte81KGc",
+        "url": "https://drive.google.com/file/d/13KJjW2VdAlMNciSlXgnWeWjLOte81KGc/view",
+        "bytes": 4221334,
+        "modificado": "2026-12-01T17:21:58.196Z",
+        "sha256": "60021ffd779c4f482c3184270d78c5b4e4c0aef2105414f53f04e4b640f7ba7d"
+      },
+      {
+        "clave": "v81enc",
+        "nombre": "Encargo_Codex_Hito_1_V8_1_Cierre_con_evidencias.zip",
+        "id": "1t_KjYWHKGYBCslmh0-XJaHrk6PuPSZIL",
+        "url": "https://drive.google.com/file/d/1t_KjYWHKGYBCslmh0-XJaHrk6PuPSZIL/view",
+        "bytes": 4424454,
+        "modificado": "2026-12-01T14:04:41.883Z",
+        "sha256": "82b2815d6f1ef2445dddbe10b02d090e9c6ae6e250d756cdec2cef4d5c4ccaa8"
+      },
+      {
+        "clave": "v82enc",
+        "nombre": "Encargo_Codex_Hito_1_V8_2_con_evidencias.zip",
+        "id": "1nLrKcRxTqXsx4J7nM8XG4FA7_VaWWF6_",
+        "url": "https://drive.google.com/file/d/1nLrKcRxTqXsx4J7nM8XG4FA7_VaWWF6_/view",
+        "bytes": 272889,
+        "modificado": "2026-12-01T17:00:59.943Z",
+        "sha256": "f55db054726889b7d0696930ba0cd29c8ab2a8631745d00d01d6aab7daa9e40b"
+      },
+      {
+        "clave": "actual",
+        "nombre": "Entrega_Codex_Merge_y_Continuidad_25F.zip",
+        "id": "1fbkihiYsgWCCZd2kJf2ngqf_mAGXgTfT",
+        "url": "https://drive.google.com/file/d/1fbkihiYsgWCCZd2kJf2ngqf_mAGXgTfT/view",
+        "bytes": 113898,
+        "modificado": "2026-12-01T19:55:40.581Z",
+        "sha256": "e2817971eb26f8c87ab0228e1370c8f833934647a258426086f533e2b095c6cb"
+      }
+    ],
+    "datos históricos": "Los inventarios por ruta y huella quedan fijados en hito1-v8-2.json, hito1-v8-1.json, hito1-v8.json y hito1-v7.json. Usar el commit anterior para una reproducción estrictamente histórica.",
+    "productos V8.2": "Los once registros verificados se fijan en la lista de fuentes; usar el maestro intacto del ZIP V8.2.1.",
+    "fixture V5": "manifiestos/hito1-v5-2026-11-30.json#productos",
+    "revisiones Drive": "El conector expuso fecha, tamaño e ID. La versión de proyecto y el SHA-256 fijan cada binario. El conector no expuso una revisión del proveedor."
+  },
+  "publicación": {
+    "desarrollo": "https://drive.google.com/drive/folders/1JkjmZWsfq4cg_sq4H1S1dbKcRVGnNyJl",
+    "aprobados": "https://drive.google.com/drive/folders/1HkHurZFFdjWFGhnUm50wVF6GG1Ex0ZC2",
+    "archivos verificados por carpeta": 11,
+    "copias binarias conservadas de V8.2 por carpeta": 7,
+    "verificación": "Descarga completa y SHA-256, tamaño y CRC, maestro y consolidado comprobados en ambas carpetas y en los ZIP extraídos."
+  },
+  "productos": [
+    {
+      "nombre": "01 Consolidado de respuestas.xlsx",
+      "bytes": 416711,
+      "sha256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "desarrollo": {
+        "id": "1ubPio8KoUP7s6uux0UEyFlO-6nvMQ8Mb",
+        "url": "https://drive.google.com/file/d/1ubPio8KoUP7s6uux0UEyFlO-6nvMQ8Mb/view",
+        "carpeta": "1JkjmZWsfq4cg_sq4H1S1dbKcRVGnNyJl"
+      },
+      "aprobados": {
+        "id": "1j3jDuu5z0_4uOYbBGgDPYCJRni5wv3JK",
+        "url": "https://drive.google.com/file/d/1j3jDuu5z0_4uOYbBGgDPYCJRni5wv3JK/view",
+        "carpeta": "1HkHurZFFdjWFGhnUm50wVF6GG1Ex0ZC2"
+      },
+      "verificación": "Dos descargas binarias íntegras, tamaño y SHA-256 coincidentes",
+      "procedencia": {
+        "copia binaria de V8.2": "1Rek-pk8XdX0gJV3wwQDSm3nNSVZAIby6",
+        "sha256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c"
+      },
+      "ruta Git": "resultados/hito1-v8-2-1/01 Consolidado de respuestas.xlsx"
+    },
+    {
+      "nombre": "02 Base de cálculo identificada.xlsx",
+      "bytes": 4279790,
+      "sha256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b",
+      "desarrollo": {
+        "id": "1NL01P7Y4bz1WLZvdjtOqHseSxMyXGTRa",
+        "url": "https://drive.google.com/file/d/1NL01P7Y4bz1WLZvdjtOqHseSxMyXGTRa/view",
+        "carpeta": "1JkjmZWsfq4cg_sq4H1S1dbKcRVGnNyJl"
+      },
+      "aprobados": {
+        "id": "1mFeJcqmhb_LSCIlOY5j1bE9K63lAPxwI",
+        "url": "https://drive.google.com/file/d/1mFeJcqmhb_LSCIlOY5j1bE9K63lAPxwI/view",
+        "carpeta": "1HkHurZFFdjWFGhnUm50wVF6GG1Ex0ZC2"
+      },
+      "verificación": "Dos descargas binarias íntegras, tamaño y SHA-256 coincidentes",
+      "procedencia": {
+        "copia binaria de V8.2": "1sBqjjoAQhiA2tXQLMiARfCAV3JLdnfrN",
+        "sha256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b"
+      }
+    },
+    {
+      "nombre": "02A BD Consolidado de trabajo.xlsx",
+      "bytes": 4586631,
+      "sha256": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26",
+      "desarrollo": {
+        "id": "1J367cAclivzskqAdnjbqL_G1bCbbCwph",
+        "url": "https://drive.google.com/file/d/1J367cAclivzskqAdnjbqL_G1bCbbCwph/view",
+        "carpeta": "1JkjmZWsfq4cg_sq4H1S1dbKcRVGnNyJl"
+      },
+      "aprobados": {
+        "id": "1tzOolif844xWgkZr-Ve80MivJfJBPIjb",
+        "url": "https://drive.google.com/file/d/1tzOolif844xWgkZr-Ve80MivJfJBPIjb/view",
+        "carpeta": "1HkHurZFFdjWFGhnUm50wVF6GG1Ex0ZC2"
+      },
+      "verificación": "Dos descargas binarias íntegras, tamaño y SHA-256 coincidentes",
+      "procedencia": {
+        "copia binaria de V8.2": "1d2ZKbQiFYmSleEsg_3tg-o7f9eqXzCiJ",
+        "sha256": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26"
+      }
+    },
+    {
+      "nombre": "03 Libro maestro de gestión.xlsx",
+      "bytes": 165498,
+      "sha256": "444b2d138057486308f9d53cb2b2e81ba73e2cc6129bdc314c7d1519fbe96c52",
+      "desarrollo": {
+        "id": "1Qi4_NR92aPlRTgMZ176tzDX0AROGLago",
+        "url": "https://drive.google.com/file/d/1Qi4_NR92aPlRTgMZ176tzDX0AROGLago/view",
+        "carpeta": "1JkjmZWsfq4cg_sq4H1S1dbKcRVGnNyJl"
+      },
+      "aprobados": {
+        "id": "1Mj4wiGIPhCjZ2mtZ88FbTbdsVUmGo9lG",
+        "url": "https://drive.google.com/file/d/1Mj4wiGIPhCjZ2mtZ88FbTbdsVUmGo9lG/view",
+        "carpeta": "1HkHurZFFdjWFGhnUm50wVF6GG1Ex0ZC2"
+      },
+      "verificación": "Dos descargas binarias íntegras, tamaño y SHA-256 coincidentes",
+      "procedencia": "Regenerado en V8.2.1",
+      "ruta Git": "resultados/hito1-v8-2-1/03 Libro maestro de gestión.xlsx"
+    },
+    {
+      "nombre": "04 Reporte de estado de respuesta.xlsx",
+      "bytes": 48574,
+      "sha256": "ba69c67e5d0850d55357106f715a7632a813546cf20fa271423b1c46e15a529e",
+      "desarrollo": {
+        "id": "1LwWTYCmValCkIu8DxYe6_xlL54qTWqZv",
+        "url": "https://drive.google.com/file/d/1LwWTYCmValCkIu8DxYe6_xlL54qTWqZv/view",
+        "carpeta": "1JkjmZWsfq4cg_sq4H1S1dbKcRVGnNyJl"
+      },
+      "aprobados": {
+        "id": "1QLTVOc-WkAr2LDbBEPGQ2sjFoVE3EiX5",
+        "url": "https://drive.google.com/file/d/1QLTVOc-WkAr2LDbBEPGQ2sjFoVE3EiX5/view",
+        "carpeta": "1HkHurZFFdjWFGhnUm50wVF6GG1Ex0ZC2"
+      },
+      "verificación": "Dos descargas binarias íntegras, tamaño y SHA-256 coincidentes",
+      "procedencia": "Regenerado en V8.2.1",
+      "ruta Git": "resultados/hito1-v8-2-1/04 Reporte de estado de respuesta.xlsx"
+    },
+    {
+      "nombre": "05 Análisis de sensibilidad mecanismos.xlsx",
+      "bytes": 221225,
+      "sha256": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6",
+      "desarrollo": {
+        "id": "109h4_Vf7_v2OTnxOoN8sDZ3N4GZQHtwg",
+        "url": "https://drive.google.com/file/d/109h4_Vf7_v2OTnxOoN8sDZ3N4GZQHtwg/view",
+        "carpeta": "1JkjmZWsfq4cg_sq4H1S1dbKcRVGnNyJl"
+      },
+      "aprobados": {
+        "id": "166tBBxvDVBVaE_2dZL6lmGEb8tRjVueG",
+        "url": "https://drive.google.com/file/d/166tBBxvDVBVaE_2dZL6lmGEb8tRjVueG/view",
+        "carpeta": "1HkHurZFFdjWFGhnUm50wVF6GG1Ex0ZC2"
+      },
+      "verificación": "Dos descargas binarias íntegras, tamaño y SHA-256 coincidentes",
+      "procedencia": {
+        "copia binaria de V8.2": "1SXZBF7ZmY5ChUiGA_O1N_mj8-xoTdUeg",
+        "sha256": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6"
+      }
+    },
+    {
+      "nombre": "06 Paquete técnico Hito 1 V8.2.1.zip",
+      "bytes": 3874575,
+      "sha256": "1d694aaa551ff4ffff51ebe8506006e17f3e54f4c9053a6dfc7d28046ee45f1d",
+      "desarrollo": {
+        "id": "1JAq2XoXqmj9lCKI8fDAduXRcNDMaPaBX",
+        "url": "https://drive.google.com/file/d/1JAq2XoXqmj9lCKI8fDAduXRcNDMaPaBX/view",
+        "carpeta": "1JkjmZWsfq4cg_sq4H1S1dbKcRVGnNyJl"
+      },
+      "aprobados": {
+        "id": "1S45HpfcewtNnue6aTFpiXSJ87XbFmw7n",
+        "url": "https://drive.google.com/file/d/1S45HpfcewtNnue6aTFpiXSJ87XbFmw7n/view",
+        "carpeta": "1HkHurZFFdjWFGhnUm50wVF6GG1Ex0ZC2"
+      },
+      "verificación": "Dos descargas binarias íntegras, tamaño y SHA-256 coincidentes",
+      "procedencia": "Regenerado en V8.2.1",
+      "ruta Git": "resultados/hito1-v8-2-1/06 Paquete técnico Hito 1 V8.2.1.zip"
+    },
+    {
+      "nombre": "Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "bytes": 103034,
+      "sha256": "c91f97c15918ec2a012d1b0e6bc13b2f1490b458a0a6e68ba63932bb686bfb2a",
+      "desarrollo": {
+        "id": "1c_CAH9-56UxrjgkTftYWLzu8XRGDtLiZ",
+        "url": "https://drive.google.com/file/d/1c_CAH9-56UxrjgkTftYWLzu8XRGDtLiZ/view",
+        "carpeta": "1uRjL47RAn-MhkyQPxXDnIg8TC7q3XZsq"
+      },
+      "aprobados": {
+        "id": "1X56usTJVnSbgGuYJZ00cuyYlj7tpfX2L",
+        "url": "https://drive.google.com/file/d/1X56usTJVnSbgGuYJZ00cuyYlj7tpfX2L/view",
+        "carpeta": "1esbds8d2xyLDmZRwHxWw9pZe-LfvVHYV"
+      },
+      "verificación": "Dos descargas binarias íntegras, tamaño y SHA-256 coincidentes",
+      "procedencia": {
+        "copia binaria de V8.2": "1N2CiA0AeR2vNfB8MrC89R_mGDJHB_uXF",
+        "sha256": "c91f97c15918ec2a012d1b0e6bc13b2f1490b458a0a6e68ba63932bb686bfb2a"
+      }
+    },
+    {
+      "nombre": "Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "bytes": 18003,
+      "sha256": "ddb121bb5ceee193576f4602e31d3e44a3cb7143ba310785210a3bf8f7eb4f5e",
+      "desarrollo": {
+        "id": "1APjhf3bgScy4Sy3Kd8SMJ2LbuscCK7Zc",
+        "url": "https://drive.google.com/file/d/1APjhf3bgScy4Sy3Kd8SMJ2LbuscCK7Zc/view",
+        "carpeta": "1uRjL47RAn-MhkyQPxXDnIg8TC7q3XZsq"
+      },
+      "aprobados": {
+        "id": "1wYySNh_-ZH81DdwuaXC9R6vXIp0vcRh1",
+        "url": "https://drive.google.com/file/d/1wYySNh_-ZH81DdwuaXC9R6vXIp0vcRh1/view",
+        "carpeta": "1esbds8d2xyLDmZRwHxWw9pZe-LfvVHYV"
+      },
+      "verificación": "Dos descargas binarias íntegras, tamaño y SHA-256 coincidentes",
+      "procedencia": {
+        "copia binaria de V8.2": "1qtTMRlvRznCJpgT4nfPFnisVGxAGEp9B",
+        "sha256": "ddb121bb5ceee193576f4602e31d3e44a3cb7143ba310785210a3bf8f7eb4f5e"
+      }
+    },
+    {
+      "nombre": "Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "bytes": 18893,
+      "sha256": "a16fd26603bb2b5acb25faa548adafb6e5a490b5b535e8043341791e155b8eb8",
+      "desarrollo": {
+        "id": "1GNnd2pzHLWXQxKyBt76mgHvVv6xYX6Ua",
+        "url": "https://drive.google.com/file/d/1GNnd2pzHLWXQxKyBt76mgHvVv6xYX6Ua/view",
+        "carpeta": "1uRjL47RAn-MhkyQPxXDnIg8TC7q3XZsq"
+      },
+      "aprobados": {
+        "id": "17sRUgGgz9ORj9Wm4OosorZuqIIBvgKsv",
+        "url": "https://drive.google.com/file/d/17sRUgGgz9ORj9Wm4OosorZuqIIBvgKsv/view",
+        "carpeta": "1esbds8d2xyLDmZRwHxWw9pZe-LfvVHYV"
+      },
+      "verificación": "Dos descargas binarias íntegras, tamaño y SHA-256 coincidentes",
+      "procedencia": {
+        "copia binaria de V8.2": "1_KJEZXuuE0WjZH4dov6u-nrdjjjwJ5lT",
+        "sha256": "a16fd26603bb2b5acb25faa548adafb6e5a490b5b535e8043341791e155b8eb8"
+      }
+    },
+    {
+      "nombre": "Informe de resultados Hito 1 V8.2.1.md",
+      "bytes": 5305,
+      "sha256": "31adfcdff7c5aa8b673f315edf4fa00012ba2f2657aa78466304a4057fa67209",
+      "desarrollo": {
+        "id": "1i8SsstOefXpiivhwRgqwWeA9ZKq2qy2O",
+        "url": "https://drive.google.com/file/d/1i8SsstOefXpiivhwRgqwWeA9ZKq2qy2O/view",
+        "carpeta": "1JkjmZWsfq4cg_sq4H1S1dbKcRVGnNyJl"
+      },
+      "aprobados": {
+        "id": "1AqwtDbTSfOhzZyMfinrSqCI4wL8XepdS",
+        "url": "https://drive.google.com/file/d/1AqwtDbTSfOhzZyMfinrSqCI4wL8XepdS/view",
+        "carpeta": "1HkHurZFFdjWFGhnUm50wVF6GG1Ex0ZC2"
+      },
+      "verificación": "Dos descargas binarias íntegras, tamaño y SHA-256 coincidentes",
+      "procedencia": "Regenerado en V8.2.1",
+      "ruta Git": "resultados/hito1-v8-2-1/Informe de resultados Hito 1 V8.2.1.md"
+    }
+  ],
+  "pendientes de ingeniería y Hito 2": [
+    "Validar por ingeniería el catálogo ME (12 fichas, 27 positivos y siete contrastes).",
+    "Cuando exista autorización, retomar los dos accionables AL y el frente posterior de Comunas según DECISIONES.md.",
+    "Para aplicación, verificar soporte AP y esquema, ejecutar sobre copia, recalcular y verificar el cierre efectivo y la EnS."
+  ]
+}

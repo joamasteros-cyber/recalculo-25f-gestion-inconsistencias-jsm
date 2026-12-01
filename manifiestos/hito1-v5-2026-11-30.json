@@ -1,0 +1,314 @@
+{
+  "version": "Hito 1 V5",
+  "estado": "Publicado para auditoría independiente",
+  "fecha": "2026-11-30T18:44:30-03:00",
+  "evento": "EAF 089-2025 / 2451",
+  "motor": {
+    "rama": "desarrollo",
+    "commit": "b25e5f47f67e13f00f6f3d301471c90f4b4abffa",
+    "encargo_sha256": "02dc91d253012483181b7f6f8cd6a8af318bd43020c00f5ccf241e1e99f2293c",
+    "reglas": "docs/reglas_negocio/reglas_v5.md",
+    "ids": "hito1/identificadores_v4.csv",
+    "registro_sha256": "eba9fb0233aa5cf7789635f72c7c870ea4b41a5b36ac2c68522e3f5ae9cd5f32"
+  },
+  "entradas": {
+    "fuente_operativa": "https://drive.google.com/drive/folders/1K3yargJqIjvLPnuXCSzXlVshoV13ht__",
+    "base": {
+      "drive_id": "1AdYUiPNPF6pTj1oQkPgJLwzurbWSq2Mx",
+      "sha256": "9fe8cf19806799a12bcd683f3f3b86c0026ac6a7ede8441b343b28750c057bb7"
+    },
+    "auditoría": {
+      "drive_id": "11r5R2zeDRaLcR9ZXSJ6lyRvmblPzdCVo",
+      "sha256": "013e5e82fc5c956718812ea869690e6dfe7b2cc0c4cdebe733581daedfd911c5"
+    },
+    "referencia_v1": {
+      "manifiesto": "hito1-2026-11-30.json",
+      "drive_id": "1hwtQdGltIFVKoBa9hABdEwoJlt2mJNSd",
+      "sha256": "e19d34a1c8b9b1e1bb53bbbd72cb48625a3c6afe8f6b1891962dea1304e5ecc8"
+    },
+    "referencia_v2": {
+      "manifiesto": "hito1-v2-2026-11-30.json",
+      "productos_drive": "https://drive.google.com/drive/folders/1DMa5RCSKzXsWdTDMeavSjo4KdJWzZseu"
+    },
+    "referencia_v3": {
+      "manifiesto": "hito1-v3-2026-11-30.json",
+      "productos_drive": "https://drive.google.com/drive/folders/1VcObCKBi0rEPhftPlhF7RehrTDYf47Xk"
+    },
+    "referencia_v4": {
+      "manifiesto": "hito1-v4-2026-11-30.json",
+      "ubicación": "https://drive.google.com/drive/folders/1LKS9868nLa3ma1b1j8G0lmU0npaQd-ls",
+      "huella_paquete": "35225d416eaf318f69c8e00906f8fd13a205a4192d54caec9e994f226b564d3e"
+    },
+    "exclusión_Enel": {
+      "archivo": "03_respuestas_recibidas/Cartas/Enel/Anexo_EAF089-2025.V4.xlsx",
+      "drive_id": "1OczXOybp_U_n0b7FVjSjmEInf1aJSOHc",
+      "bytes_metadatos": 348545,
+      "tratamiento": "Inventario de Drive. Excluido de lectura, diagnóstico, consolidado y reportes"
+    },
+    "inventario_directo_Drive": 167,
+    "archivos_directos_procesables": 165,
+    "entradas_procesadas_con_miembros_ZIP": 187,
+    "planilla_interna": {
+      "ruta": "01_base_calculo/01_base_interna/Planilla de Recálculo.xlsx",
+      "drive_id": "1AopSFG70f3wM-gQG4gkIJx9plG1KMoE8",
+      "bytes_metadatos": 26258782,
+      "estado": "Inventariada. Fuera del corte V5 basado en la base congelada"
+    }
+  },
+  "incidencia_V4": {
+    "archivo": "01 Consolidado de respuestas.xlsx",
+    "drive_id": "1bzqZprB63g-fJHVceLGRTmxwwkJKnhGu",
+    "sha256 publicado": "8c6a24223d5f8be0514d93a8c600a51bca086026c5f257772fffa22d29df16b6",
+    "sha256 recuperado": "416b5ad3e01bfb8b9f7faa8382cc9d7686694c9cf84314a85ea5ea604a79a483",
+    "bytes publicados": 416286,
+    "bytes recuperados": 409507,
+    "coincide": false,
+    "partes añadidas": [
+      "xl/drawings/drawing1.xml",
+      "xl/drawings/drawing10.xml",
+      "xl/drawings/drawing11.xml",
+      "xl/drawings/drawing12.xml",
+      "xl/drawings/drawing13.xml",
+      "xl/drawings/drawing2.xml",
+      "xl/drawings/drawing3.xml",
+      "xl/drawings/drawing4.xml",
+      "xl/drawings/drawing5.xml",
+      "xl/drawings/drawing6.xml",
+      "xl/drawings/drawing7.xml",
+      "xl/drawings/drawing8.xml",
+      "xl/drawings/drawing9.xml",
+      "xl/metadata",
+      "xl/tables/table1.xml",
+      "xl/worksheets/_rels/sheet10.xml.rels",
+      "xl/worksheets/_rels/sheet11.xml.rels",
+      "xl/worksheets/_rels/sheet12.xml.rels",
+      "xl/worksheets/_rels/sheet13.xml.rels",
+      "xl/worksheets/_rels/sheet3.xml.rels"
+    ],
+    "partes ausentes": [
+      "docProps/app.xml",
+      "xl/printerSettings/v3_11_printerSettings1.bin",
+      "xl/printerSettings/v3_2_printerSettings1.bin",
+      "xl/printerSettings/v3_4_printerSettings2.bin",
+      "xl/printerSettings/v3_6_printerSettings1.bin",
+      "xl/printerSettings/v3_8_printerSettings1.bin",
+      "xl/printerSettings/v3_9_printerSettings2.bin",
+      "xl/tables/v3_10_table1.xml",
+      "xl/tables/v3_1_table1.xml",
+      "xl/tables/v3_3_table2.xml",
+      "xl/tables/v3_5_table1.xml",
+      "xl/tables/v3_7_table1.xml"
+    ],
+    "partes distintas": [
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "docProps/core.xml",
+      "xl/_rels/workbook.xml.rels",
+      "xl/sharedStrings.xml",
+      "xl/styles.xml",
+      "xl/theme/theme1.xml",
+      "xl/workbook.xml",
+      "xl/worksheets/_rels/sheet1.xml.rels",
+      "xl/worksheets/_rels/sheet2.xml.rels",
+      "xl/worksheets/_rels/sheet4.xml.rels",
+      "xl/worksheets/_rels/sheet5.xml.rels",
+      "xl/worksheets/_rels/sheet6.xml.rels",
+      "xl/worksheets/_rels/sheet7.xml.rels",
+      "xl/worksheets/_rels/sheet8.xml.rels",
+      "xl/worksheets/_rels/sheet9.xml.rels",
+      "xl/worksheets/sheet1.xml",
+      "xl/worksheets/sheet10.xml",
+      "xl/worksheets/sheet11.xml",
+      "xl/worksheets/sheet12.xml",
+      "xl/worksheets/sheet13.xml",
+      "xl/worksheets/sheet2.xml",
+      "xl/worksheets/sheet3.xml",
+      "xl/worksheets/sheet4.xml",
+      "xl/worksheets/sheet5.xml",
+      "xl/worksheets/sheet6.xml",
+      "xl/worksheets/sheet7.xml",
+      "xl/worksheets/sheet8.xml",
+      "xl/worksheets/sheet9.xml"
+    ],
+    "causa": "No acreditada. Se preservó la copia recuperada como evidencia y se usó la salida V4 original como referencia."
+  },
+  "destino": "https://drive.google.com/drive/folders/1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0",
+  "antecedentes_comunas": "https://drive.google.com/drive/folders/1ahwmwIz3Cuerf8amgr84esy2n8kPisen",
+  "productos": [
+    {
+      "archivo": "01 Consolidado de respuestas.xlsx",
+      "drive_id": "1WLSj1zj-cNuQNVT_cmyBz1CUsAiKSe-S",
+      "carpeta_drive": "1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0",
+      "ubicación": "https://drive.google.com/file/d/1WLSj1zj-cNuQNVT_cmyBz1CUsAiKSe-S/view",
+      "bytes": 416328,
+      "sha256": "b5431740bfd9ad793f0e82eddbc71d44d75d0afac0d2188321470cf0aa578c01"
+    },
+    {
+      "archivo": "02 Base de cálculo identificada.xlsx",
+      "drive_id": "1BQNvxaciippoNV3hjOa8UwC8wVf6nSAw",
+      "carpeta_drive": "1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0",
+      "ubicación": "https://drive.google.com/file/d/1BQNvxaciippoNV3hjOa8UwC8wVf6nSAw/view",
+      "bytes": 4279790,
+      "sha256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b"
+    },
+    {
+      "archivo": "03 Libro maestro de gestión.xlsx",
+      "drive_id": "1Oh8-nH9xGUotvxeZCFDsGXwf5fCliOzh",
+      "carpeta_drive": "1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0",
+      "ubicación": "https://drive.google.com/file/d/1Oh8-nH9xGUotvxeZCFDsGXwf5fCliOzh/view",
+      "bytes": 158648,
+      "sha256": "c07a03c7000a2fad31da4d625c8034490b821f49210fd17d9800f03a6966771a"
+    },
+    {
+      "archivo": "04 Reporte de estado de respuesta.xlsx",
+      "drive_id": "1volD8UXKumc1UCJFRYoaiy9sG0P8KQZZ",
+      "carpeta_drive": "1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0",
+      "ubicación": "https://drive.google.com/file/d/1volD8UXKumc1UCJFRYoaiy9sG0P8KQZZ/view",
+      "bytes": 48588,
+      "sha256": "362a8ff459b87458d45df07ecd887f396c0371829711c2874c449c6802988f24"
+    },
+    {
+      "archivo": "05 Análisis de sensibilidad mecanismos.xlsx",
+      "drive_id": "1ysyVOQgzVC9tfu3788oQFCLWsXPNGF7g",
+      "carpeta_drive": "1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0",
+      "ubicación": "https://drive.google.com/file/d/1ysyVOQgzVC9tfu3788oQFCLWsXPNGF7g/view",
+      "bytes": 221225,
+      "sha256": "fc14d3c09f28c819bf5e20bcefe4dfaf8d2735d959e5cbfd7144b8aa970c09c4"
+    },
+    {
+      "archivo": "06 Paquete técnico Hito 1 V5.zip",
+      "drive_id": "1nFlpLqA-AvvS5wXpzZbAW_q8cdmnWAYp",
+      "carpeta_drive": "1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0",
+      "ubicación": "https://drive.google.com/file/d/1nFlpLqA-AvvS5wXpzZbAW_q8cdmnWAYp/view",
+      "bytes": 5794740,
+      "sha256": "af1d312e96b4b499a76f8be0467c0a6812f760c9fa32e8d81ff0d1aa4d851939"
+    },
+    {
+      "archivo": "Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "drive_id": "1z9luBjB1IcJ4Jd6U9hvayJDaaTv366gz",
+      "carpeta_drive": "1ahwmwIz3Cuerf8amgr84esy2n8kPisen",
+      "ubicación": "https://drive.google.com/file/d/1z9luBjB1IcJ4Jd6U9hvayJDaaTv366gz/view",
+      "bytes": 102468,
+      "sha256": "b61b864799ce1fb1a9fa9df5aaf500c0e7a45e15cc62fe18476f883ab79e2335"
+    },
+    {
+      "archivo": "Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "drive_id": "1MfoixAuEBSuw4snTjeZ6wsrQZ4xojcYk",
+      "carpeta_drive": "1ahwmwIz3Cuerf8amgr84esy2n8kPisen",
+      "ubicación": "https://drive.google.com/file/d/1MfoixAuEBSuw4snTjeZ6wsrQZ4xojcYk/view",
+      "bytes": 8423,
+      "sha256": "760373b5bf6bbd29141db1c413ac79f30ec105ac36f92b32df93b1e708e19ab6"
+    },
+    {
+      "archivo": "Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "drive_id": "1tDA-Y4GJZ8uYNTfEKQT9kO_aByjTRjeA",
+      "carpeta_drive": "1ahwmwIz3Cuerf8amgr84esy2n8kPisen",
+      "ubicación": "https://drive.google.com/file/d/1tDA-Y4GJZ8uYNTfEKQT9kO_aByjTRjeA/view",
+      "bytes": 18562,
+      "sha256": "06c47e907ba04e12f090f8436f5dda3c714be340e18aaaf0347ca24c69e58780"
+    },
+    {
+      "archivo": "Informe de resultados Hito 1 V5.md",
+      "drive_id": "1F4plYACK2frz340cu-QNGEDrrZsmW8sr",
+      "carpeta_drive": "1XEckC6JlGsw0ddEX25E3YyH9DuFXeTq0",
+      "ubicación": "https://drive.google.com/file/d/1F4plYACK2frz340cu-QNGEDrrZsmW8sr/view",
+      "bytes": 20149,
+      "sha256": "234e7534c12cc8a985ad7f205baee15260096e14ea76f9e42e51d0e609780ed2"
+    }
+  ],
+  "resultados": {
+    "consultadas": 2378,
+    "respondidas": 2369,
+    "clasificación": {
+      "Manual": 413,
+      "Insuficiente": 4,
+      "Automático potencial": 1952,
+      "Sin respuesta": 9
+    },
+    "inconsistencias": 2145,
+    "cierres_verificados": 0,
+    "potencial": {
+      "Acreditada en diagnóstico": 1938,
+      "Bloqueada": 14
+    },
+    "potencial_por_eje": {
+      "Alimentadores": {
+        "Acreditada en diagnóstico": 42
+      },
+      "Comunas": {
+        "Acreditada en diagnóstico": 1033,
+        "Bloqueada": 13
+      },
+      "Mecanismos": {
+        "Acreditada en diagnóstico": 861,
+        "Bloqueada": 1
+      },
+      "SE no informadas": {
+        "Acreditada en diagnóstico": 2
+      }
+    },
+    "G1_listados_homologados": 569,
+    "G1_nuevas_diferencias": {
+      "Sobrante": 6,
+      "Faltante": 9
+    },
+    "G2_diferencias": 99,
+    "G2_G3_misma_ficha": 58,
+    "G3_consultas": 479,
+    "G3_reservas_vínculo": 13,
+    "mecanismos_consultas_multibloque_emitidas": 111,
+    "mecanismos_escenarios": {
+      "5 min": 582,
+      "15 min": 632,
+      "30 min": 759,
+      "60 min": 771,
+      "Sin límite": 862
+    },
+    "EnS": "NO CALCULADO",
+    "transiciones_V4_V5": {
+      "Alimentadores · Insuficiente a Manual": 1,
+      "Comunas · Manual a Automático potencial": 47,
+      "Mecanismos · Automático potencial a Manual": 7,
+      "Mecanismos · Manual a Automático potencial": 8,
+      "SE no informadas · Insuficiente a Manual": 1,
+      "SE no informadas · Manual a Automático potencial": 1,
+      "LD no informados · Insuficiente a Manual": 1
+    }
+  },
+  "verificación": {
+    "pruebas_unitarias_y_reales": 31,
+    "casos_preflight_memoria": 6,
+    "cotejo_archivos_descargados_Drive": 10,
+    "celdas_originales": 570216,
+    "fórmulas_Consolidado": 45991,
+    "partes_base_intactas": 39,
+    "registro_reproducido": true,
+    "hojas_formulario_iguales_V4": 8,
+    "navegación": [
+      [
+        "ME-1080",
+        "'Mecanismos de recuperación'!A1003"
+      ],
+      [
+        "CO-296",
+        "'Comunas sin registro previo'!A37"
+      ],
+      [
+        "CO-101",
+        "'Comunas con registro previo'!A148"
+      ],
+      [
+        "SE-005",
+        "'SE no informadas RE'!A10"
+      ],
+      [
+        "AL-014",
+        "'Respuestas fuera de formato'!A28"
+      ]
+    ],
+    "evidencia_visual": [
+      "verificacion/navegacion.png",
+      "verificacion/reportes_comunas.png"
+    ]
+  }
+}

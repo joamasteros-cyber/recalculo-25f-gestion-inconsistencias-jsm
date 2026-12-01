@@ -1,0 +1,117 @@
+{
+  "version": "Hito 1 V2",
+  "id_ejecución": "H1-25F-V2-20261130142202",
+  "fecha": "2026-11-30T14:22:02-03:00",
+  "motor": {
+    "rama": "desarrollo",
+    "commit": "e306024aa21859c0c30995016d42280224d8cfba",
+    "encargo_sha256": "c4488d521ec491dbb2fcc9bac14b81882885259fd099d4ed6abc83c739d8fd3f",
+    "reglas": "docs/reglas_negocio/"
+  },
+  "evento": "EAF 089-2025 / 2451",
+  "entradas": {
+    "fuente_operativa": "https://drive.google.com/drive/folders/1K3yargJqIjvLPnuXCSzXlVshoV13ht__",
+    "archivos_directos": 166,
+    "base": {
+      "drive_id": "1AdYUiPNPF6pTj1oQkPgJLwzurbWSq2Mx",
+      "sha256": "9fe8cf19806799a12bcd683f3f3b86c0026ac6a7ede8441b343b28750c057bb7"
+    },
+    "auditoría": {
+      "drive_id": "11r5R2zeDRaLcR9ZXSJ6lyRvmblPzdCVo",
+      "sha256": "013e5e82fc5c956718812ea869690e6dfe7b2cc0c4cdebe733581daedfd911c5"
+    },
+    "referencia_v1": {
+      "manifiesto": "hito1-2026-11-30.json",
+      "drive_id": "1hwtQdGltIFVKoBa9hABdEwoJlt2mJNSd",
+      "sha256": "e19d34a1c8b9b1e1bb53bbbd72cb48625a3c6afe8f6b1891962dea1304e5ecc8"
+    }
+  },
+  "destino": "https://drive.google.com/drive/folders/1DMa5RCSKzXsWdTDMeavSjo4KdJWzZseu",
+  "productos": [
+    {
+      "archivo": "01 Consolidado de respuestas.xlsx",
+      "drive_id": "1MPOMW_0TErlEcWbj_plszK3THufntYmp",
+      "ubicación": "https://drive.google.com/file/d/1MPOMW_0TErlEcWbj_plszK3THufntYmp/view",
+      "bytes": 790459,
+      "sha256": "2c687333064607dc20e2eac4f0adba11288938f7d0f7641294f857afc9f22883"
+    },
+    {
+      "archivo": "02 Base de cálculo identificada.xlsx",
+      "drive_id": "1nZ4BTU-l8TmEaQrge2ha_ePEmU9Zn63d",
+      "ubicación": "https://drive.google.com/file/d/1nZ4BTU-l8TmEaQrge2ha_ePEmU9Zn63d/view",
+      "bytes": 4360212,
+      "sha256": "48803cdb30158040f242aba8be4d51b171ffa740ebcff24abe0c189f7fc3ed7a"
+    },
+    {
+      "archivo": "03 Libro maestro de gestión.xlsx",
+      "drive_id": "1MoO9USkWtbxHM0ArxFhcigopFlamD7_W",
+      "ubicación": "https://drive.google.com/file/d/1MoO9USkWtbxHM0ArxFhcigopFlamD7_W/view",
+      "bytes": 943765,
+      "sha256": "1532887f99975bd6f024c00e418d6a02be69ea227f7f4b5f819a486bc9abb6c6"
+    },
+    {
+      "archivo": "04 Reporte de estado de respuesta.xlsx",
+      "drive_id": "1AmxnpWrp0iN1JzoyYlB_J9pJWsjwUS-j",
+      "ubicación": "https://drive.google.com/file/d/1AmxnpWrp0iN1JzoyYlB_J9pJWsjwUS-j/view",
+      "bytes": 48847,
+      "sha256": "521cacb266334913b6e9dde1ccd2171977a4ef8ce9c44b8e24024a5ecbb1919b"
+    },
+    {
+      "archivo": "05 Análisis de sensibilidad mecanismos.xlsx",
+      "drive_id": "1RWu63DrJxck0uDWy_KuQXRN5wunyiwlQ",
+      "ubicación": "https://drive.google.com/file/d/1RWu63DrJxck0uDWy_KuQXRN5wunyiwlQ/view",
+      "bytes": 200567,
+      "sha256": "64f1a2dac355f4d895a2e3020644d703509622054a21e1acb8d224d94936f194"
+    },
+    {
+      "archivo": "06 Paquete técnico Hito 1 V2.zip",
+      "drive_id": "1OtgUhJ2EMxRz_rE_MWe31fkRxXD7n_S1",
+      "ubicación": "https://drive.google.com/file/d/1OtgUhJ2EMxRz_rE_MWe31fkRxXD7n_S1/view",
+      "bytes": 4051968,
+      "sha256": "5faae03b22a7911d0a457ccfd8c43966ececce2349b851ca44e37b5ea34a5e98"
+    },
+    {
+      "archivo": "Informe de resultados Hito 1 V2.md",
+      "drive_id": "1khVysP1sSLPqu05osMlaJo_GDCOPhrCs",
+      "ubicación": "https://drive.google.com/file/d/1khVysP1sSLPqu05osMlaJo_GDCOPhrCs/view",
+      "bytes": 28203,
+      "sha256": "749cda54f4a1d053c13fddfb48604978da286d477f795a8229ecd68fdecab8fb"
+    }
+  ],
+  "resultados": {
+    "consultadas": 2378,
+    "respondidas": 2367,
+    "automático_potencial": 1903,
+    "manual": 454,
+    "insuficiente": 10,
+    "alimentadores": {
+      "consultadas": 88,
+      "respondidas": 84,
+      "automático_potencial": 42,
+      "manual": 37,
+      "insuficiente": 5
+    },
+    "mecanismos": {
+      "consultadas": 1135,
+      "automático_potencial": 861,
+      "manual": 274,
+      "grupos_equivalentes": 36
+    },
+    "escenarios_mecanismos": {
+      "5 min": 575,
+      "15 min": 625,
+      "30 min": 752,
+      "60 min": 765,
+      "sin límite": 861,
+      "EnS": "NO CALCULADO"
+    }
+  },
+  "verificaciones": [
+    "12 pruebas unitarias, regresiones A1/A3 y reproducción de diagnóstico",
+    "Seis reportes conciliados, apertura de los cinco XLSX, revisión visual desde libros y navegación real por DXI/DXQ",
+    "Integridad independiente de XML de cálculo y protección de gestión humana",
+    "Filtros, detalle y descarga en Streamlit/Chromium",
+    "SHA-256 de los siete productos descargados desde Drive; ubicación y tipo verificados"
+  ],
+  "estado_de_aprobación": "Ejecución verificada y pendiente de revisión independiente y aprobación"
+}

@@ -1,0 +1,144 @@
+{
+  "version": "Hito 1 V3",
+  "fecha": "2026-11-30T15:06:22-03:00",
+  "estado": "Publicado para revisión",
+  "evento": "EAF 089-2025 / 2451",
+  "motor": {
+    "rama": "desarrollo",
+    "commit": "1e4f0d40fd9b4aca321c2a81820757cde57e19a4",
+    "encargo_sha256": "118803a6d27cd22f143cf50847fdc58aa99464faef9c4eed9fd8ebbe83d90066",
+    "reglas": "docs/reglas_negocio/",
+    "equivalencias": "hito1/identificadores_v3.csv"
+  },
+  "entradas": {
+    "fuente_operativa": "https://drive.google.com/drive/folders/1K3yargJqIjvLPnuXCSzXlVshoV13ht__",
+    "archivos_directos": 166,
+    "base": {
+      "drive_id": "1AdYUiPNPF6pTj1oQkPgJLwzurbWSq2Mx",
+      "sha256": "9fe8cf19806799a12bcd683f3f3b86c0026ac6a7ede8441b343b28750c057bb7"
+    },
+    "auditoría": {
+      "drive_id": "11r5R2zeDRaLcR9ZXSJ6lyRvmblPzdCVo",
+      "sha256": "013e5e82fc5c956718812ea869690e6dfe7b2cc0c4cdebe733581daedfd911c5"
+    },
+    "referencia_v1": {
+      "manifiesto": "hito1-2026-11-30.json",
+      "drive_id": "1hwtQdGltIFVKoBa9hABdEwoJlt2mJNSd",
+      "sha256": "e19d34a1c8b9b1e1bb53bbbd72cb48625a3c6afe8f6b1891962dea1304e5ecc8"
+    },
+    "miembros_revisados_contenedores_incluidos": 188,
+    "formularios_emitidos_cotejados_sha256": 44,
+    "referencia_v2": {
+      "manifiesto": "hito1-v2-2026-11-30.json",
+      "productos_drive": "https://drive.google.com/drive/folders/1DMa5RCSKzXsWdTDMeavSjo4KdJWzZseu"
+    }
+  },
+  "destino": "https://drive.google.com/drive/folders/1VcObCKBi0rEPhftPlhF7RehrTDYf47Xk",
+  "productos": [
+    {
+      "archivo": "01 Consolidado de respuestas.xlsx",
+      "drive_id": "1BQEfS9uYi-M_-xHDoQ0qiZTjD574HZtr",
+      "ubicación": "https://drive.google.com/file/d/1BQEfS9uYi-M_-xHDoQ0qiZTjD574HZtr/view",
+      "bytes": 3400393,
+      "sha256": "de8bd116414c9adb83a2235793c144c8d90575ed302a4a56d9a40c7ec9695005"
+    },
+    {
+      "archivo": "02 Base de cálculo identificada.xlsx",
+      "drive_id": "1sznop1FZnFMa6aHckJc9o55Tt1N2hRg1",
+      "ubicación": "https://drive.google.com/file/d/1sznop1FZnFMa6aHckJc9o55Tt1N2hRg1/view",
+      "bytes": 4283254,
+      "sha256": "e7dce64bace29971831f140ca5f35abeb5fb0b543b72fbdb9478458e540235c4"
+    },
+    {
+      "archivo": "03 Libro maestro de gestión.xlsx",
+      "drive_id": "1oJM8MRhN6zciPvYPPI4udknUlPzprNAh",
+      "ubicación": "https://drive.google.com/file/d/1oJM8MRhN6zciPvYPPI4udknUlPzprNAh/view",
+      "bytes": 151589,
+      "sha256": "f62430d70e88cd685a8dc0099f0fbc7a9b564ec15218a4e909775acfb44d4ecf"
+    },
+    {
+      "archivo": "04 Reporte de estado de respuesta.xlsx",
+      "drive_id": "1h_aWVOuDRJaZnmJ6NQX87sifA-7fBpJM",
+      "ubicación": "https://drive.google.com/file/d/1h_aWVOuDRJaZnmJ6NQX87sifA-7fBpJM/view",
+      "bytes": 48857,
+      "sha256": "929b53aa6607608a93059637c09f98ea07304e569db1d9e0098974fbfb17578b"
+    },
+    {
+      "archivo": "05 Análisis de sensibilidad mecanismos.xlsx",
+      "drive_id": "1d7hkctoKykpwsDx_p0WRfZgFRdE87CQf",
+      "ubicación": "https://drive.google.com/file/d/1d7hkctoKykpwsDx_p0WRfZgFRdE87CQf/view",
+      "bytes": 200567,
+      "sha256": "3feb5f6f9aabf2a3c518f4b5b8b433a46a86fed21e074df14289201c5f58875b"
+    },
+    {
+      "archivo": "06 Paquete técnico Hito 1 V3.zip",
+      "drive_id": "1rNxv9gq0D9EN6D8UvrZZDJsNWrr_S4Vo",
+      "ubicación": "https://drive.google.com/file/d/1rNxv9gq0D9EN6D8UvrZZDJsNWrr_S4Vo/view",
+      "bytes": 4452045,
+      "sha256": "c4833669e47cbada8f9b1173015a7e2b25b87ec1d338269e207d51039c988dfb"
+    },
+    {
+      "archivo": "Informe de resultados Hito 1 V3.md",
+      "drive_id": "1V7hMEmS2d3BNn3-xi5jjumODQY9PYzdU",
+      "ubicación": "https://drive.google.com/file/d/1V7hMEmS2d3BNn3-xi5jjumODQY9PYzdU/view",
+      "bytes": 9629,
+      "sha256": "c8e24e3d42a6a25a25f8ff451be5a5fc70eb373149b1ddad13d8957d8f049a3d"
+    }
+  ],
+  "resultados": {
+    "inconsistencias_activas": 2145,
+    "cierres_verificados": 0,
+    "consultadas": 2378,
+    "respondidas": 2367,
+    "pendientes": 11,
+    "automático_potencial": 1903,
+    "manual": 454,
+    "insuficiente": 10,
+    "cobertura_calculo": {
+      "Alimentadores": {
+        "casos": 55,
+        "identificados": 55,
+        "columna": "BW"
+      },
+      "Comunas": {
+        "casos": 857,
+        "identificados": 850,
+        "columna": "BV"
+      },
+      "Mecanismos": {
+        "casos": 1135,
+        "identificados": 1117,
+        "columna": "BX"
+      },
+      "SE no informadas": {
+        "casos": 5,
+        "identificados": 0
+      },
+      "LD no informados": {
+        "casos": 93,
+        "identificados": 0
+      }
+    },
+    "sensibilidad_5_15_30_60_sin_límite": [
+      575,
+      625,
+      752,
+      765,
+      861
+    ],
+    "sensibilidad_EnS": "NO CALCULADO"
+  },
+  "verificaciones": {
+    "pruebas_unitarias": 15,
+    "clasificaciones_distintas_respecto_de_v2": 0,
+    "equivalencias_y_diagnóstico_dxq_reproducidos": true,
+    "plantillas_celdas_cabecera_estilo_y_contenido": 2793,
+    "plantillas_anchos": 1532,
+    "plantillas_validaciones": 115,
+    "base_celdas_originales_cotejadas": 570216,
+    "base_componentes_internos_intactos": 39,
+    "revisión_visual": "Extractos de los cinco libros renderizados y revisados en Chromium",
+    "revisión_binaria": "Siete productos descargados de Drive y cotejados contra su SHA-256 local",
+    "versiones_previas": "V1 y V2 comprobadas en sus ubicaciones previas"
+  }
+}

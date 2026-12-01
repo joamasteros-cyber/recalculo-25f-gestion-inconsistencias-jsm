@@ -1,0 +1,43 @@
+# Reglas, ejecución y auditoría del Hito 1 V5
+
+El diagnóstico conserva los identificadores definitivos V4, 2.378 DXQ y 2.145 DXI de gestión. El consolidado y sus nueve hojas operativas se construyen antes de aplicar las nuevas reglas de diagnóstico. La rama `desarrollo` almacena código, reglas, pruebas y manifiesto. Los resultados se publican en Drive para auditoría independiente. Una aprobación explícita permitirá iniciar la entrega corporativa del Hito 1 y preparar el Pull Request. La autorización para aplicar correcciones requiere un encargo separado.
+
+## Comunas
+
+- G1 evalúa la identidad de la ficha y la disponibilidad de un listado habitual. El catálogo tiene como fuentes las denominaciones del Consolidado original y los maestros G2/G3. Se quitan diferencias de mayúsculas, diacríticos y puntuación. La tabla de alias explícitos conserva TILTIL/TIL TIL, Alto Biobío y San Vicente de Tagua Tagua. La segmentación acepta separadores escritos cuando todas las partes se homologan de forma inequívoca. El literal, el comentario y la fuente se conservan por separado.
+- H es el listado validado, C la cobertura de las filas de cálculo acreditadas. Intersección, faltantes y sobrantes se guardan por ficha y comuna con referencia estable. La coexistencia histórica se cruza por Dx, SE, barra, paño y alimentador. Una diferencia nueva de cobertura sirve como antecedente y requiere evaluación separada de la afectación.
+- La falta de listado puede considerarse aprovechable cuando H es completo y la ficha está acreditada. Se conserva la conciliación de titularidad cuando la Dx niega pertenencia y los registros previos contradicen la declaración. FRONTERA y CAMILO HENRÍQUEZ conservan la reserva por homonimia geográfica. Estos casos se localizan por ID V4 y se cotejan con su ficha y declaración, con reserva hasta acreditar identidad.
+- G2 representa 82 DXI históricos y 99 diferencias, con 58 fichas en coexistencia G3. Su plan retira exclusivamente la cláusula de sobrante cuando se acredite el destino. El valor de comuna y los consumos forman parte del conjunto protegido. Si las cláusulas son inseparables, el caso requiere revisión manual. Los registros G2 quedan fuera de la reportería de consultas y del maestro de gestión.
+- G3 valida la comuna consultada y preserva la causal con fuente. Se admite la causal declarada de cobertura referencial o desactualizada cuando el formulario y la comuna acreditan el alcance. Incorporar consumos corresponde a ingeniería con verificación del nuevo registro y la desaparición de la observación de ese alcance. Se conservan las reservas si divergen la barra o el paño en la ficha de cálculo. BO únicamente puede cambiar en una etapa posterior y con evidencia por alcance.
+
+## Mecanismos de recuperación
+
+1. El cálculo congelado y el formulario emitido determinan el ámbito de la consulta. La comparación de horas redondea cada fecha completa al segundo más cercano, con medios segundos hacia adelante. Si la desconexión y la disponibilidad cruzan medianoche, una hora textual requiere fecha expresa. Se conservan los seriales originales.
+2. La disponibilidad cuestionada se registra por separado con referencia de barra, hora vigente, hora declarada y fuente. Una normalización explícita debe resultar consistente con la desconexión y ambas disponibilidades. Un mecanismo estructurado puede respaldar una normalización anticipada bajo ambas horas si la declaración de alcance y origen es suficiente. Las contradicciones de hora, atribución, naturaleza de la recuperación o episodio requieren conciliación.
+3. La normalización textual requiere una declaración inequívoca de normalización del consumo y alcance temporal válido. La ratificación de una hora o la mención de disponibilidad por sí sola no autoriza cambiar la normalización. Ante una recuperación parcial, se puede separar una comuna con declaración explícita y consistente de no participación. La otra comuna y sus respaldos quedan protegidos.
+4. Se agrupan los registros por Dx, instalación, barra, paño, alimentador, episodio y horas AI/AJ. Se conservan dentro de cada grupo la normalización exacta, tipo, comuna y cliente. Las cláusulas compuestas tienen un identificador posicional y su marca temporal. Una hora de minuto solo autoriza edición si corresponde a un único segundo de ese episodio. Un mecanismo histórico válido, una cláusula no separable o una variante material del comentario se protegen hasta validar el alcance.
+5. Los casos PAMPINO y COVIEFI S/E CENTRO reproducen la contradicción material entre una inferencia de normalización y una afirmación explícita de diferencia inferior a diez minutos en un comentario multibloque. Los 15 minutos corresponden a sensibilidad, con escenarios de 5, 15, 30, 60 minutos y sin límite solo para igualaciones inferidas. La variación de EnS requiere recálculo posterior.
+6. La correspondencia ambigua exige cobertura completa del grupo, confrontación de las filas de cálculo y acciones compatibles. Se conservan los ID individuales. El plan por C25 se deduplica por conjunto y tiene una sola acción por fila. Los casos con atribución cuestionada, episodio incierto o grupo discordante conservan expediente para revisión humana.
+
+### Contrato del preflight para Hito 2
+
+El ajuste futuro partirá de una copia con la misma huella de referencia y un mapa acreditado de C25, claves originales, alcance y campos autorizables. El validador compara las mismas filas y los mismos campos antes/después. Solo acepta el valor previsto de cada modificación autorizable. Las demás celdas, las otras filas, los respaldos de otros bloques, la disponibilidad, la desconexión, los cálculos y los comentarios de otros ejes forman parte del conjunto protegido. Se rechazan altas/bajas, modificaciones fuera de alcance y sustituciones globales de un comentario compuesto. La auditoría posterior usa resultados independientes y preserva los libros de trabajo de ingeniería.
+
+## Suficiencia y formato operativo
+
+La ausencia acreditada descarta exigir los mínimos de un consumo inexistente. En un consumo declarado se aplican los mínimos correspondientes a la rama, incluidos los requisitos específicos de RE/LD y la instrucción original de STZ. Si una rama completa coexiste con una reserva, su acción queda registrada por separado. Un respaldo informativo en la rama sin afectación, por sí solo, no constituye otro trabajo automático. El maestro distingue el tratamiento de gestión del potencial por consulta mediante una reserva y el paquete técnico.
+
+Para San Javier de LuzLinares, coincidencia de RUT y horas en Nirivilo indica riesgo de duplicidad. El punto de suministro sigue pendiente de cotejo. La potencia del medidor es un atributo distinto de la pérdida informada. Los candidatos C25-6730 y C25-6731 conservan sus respectivas comunas y medidores. Para Enel LD-053, la barra, nombre de alimentador y hora delimitan el candidato C10 y queda pendiente contrastarlo con el E10 y el punto de suministro declarado. AL-010 conserva la rama RE y un examen de afectación LD con sus literales. Codiner mantiene Cpph y STZ pendientes. EEPA requiere conciliación sin contabilizar pronunciamiento por paño hasta acreditarlo.
+
+## Archivos técnicos y reproducibilidad
+
+- `transiciones_V4_V5_DXQ.csv` y `transiciones_V4_V5_DXI.csv` contienen cortes, reglas, fuentes y reservas en el grano correspondiente.
+- `ejecucion_potencial.csv` separa el alcance acreditado, la exclusión documental y las reservas. Sus registros representan propuestas de diagnóstico.
+- `comunas_G1_G2_G3.json` registra ficha, literal, conjuntos, referencias históricas y causales G3. Los tres Excel auxiliares presentan sus respectivas vistas filtrables.
+- `mecanismos_bloques.json` conserva inventario C25, comentarios, planes por alcance, registros protegidos, grupos de candidatos y revisiones por barra. El mapa de autorización necesita contraste posterior de la huella original.
+- `suficiencia.json` y `mixtos.json` contienen mínimos literales, aplicabilidad, candidatos internos y ramas aprovechables. Las brechas condicionales en conciliación están identificadas.
+- `incidencia_V4_consolidado.json` registra los hashes extraídos de Drive, el manifiesto anterior y el cotejo de componentes. La comparación V4 emplea el paquete técnico cuyo hash coincide con el manifiesto.
+
+`python -m hito1.ejecutar --datos /ruta/datos --salida /ruta/v5 --referencia-v4 "/ruta/06 Paquete técnico Hito 1 V4.zip" --enlaces-fuentes /ruta/enlaces-drive.json`
+
+`HITO1_V5_RESULTADOS=/ruta/v5 python -m unittest discover -s tests` ejecuta los controles unitarios y las regresiones sobre la salida del corte real. La comprobación posterior a la publicación coteja el SHA-256 y el tamaño de cada uno de los diez archivos.
