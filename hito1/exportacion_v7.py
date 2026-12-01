@@ -118,6 +118,32 @@ def preflight(motor,ref,candidata,canon_path,contrato,plan):
     return result
 
 
+def contrato_co_desarrollo(ref, canon, plan):
+    """Contrato estructural de la copia común H2.1; ajeno a la aprobación del motor."""
+    from hito2.base_comun import CAMPO, COLUMNAS, ESQUEMA
+
+    return {'esquema':ESQUEMA, 'base H1 sha256':archivo_sha(ref),
+            'canon H1 sha256':archivo_sha(canon), 'plan de ensayo sha256':archivo_sha(plan),
+            'campo editable':CAMPO, 'metadatos excluidos de exportación':COLUMNAS,
+            'aplicación oficial autorizada':False}
+
+
+def preflight_co_desarrollo(ref, candidata, canon, plan, contrato):
+    from hito2.base_comun import auditar
+
+    if contrato!=contrato_co_desarrollo(ref,canon,plan):
+        return resultado_bloqueado('Referencias H2.1 incompatibles',contrato.get('esquema'))
+    e=abrir_json(plan)
+    if any(e.get(k)!=contrato[k] for k in ('esquema','base H1 sha256','canon H1 sha256')):
+        return resultado_bloqueado('Plan de ensayo ajeno al corte',contrato['esquema'])
+    try:
+        prueba=auditar(ref,candidata,e['plan por C25'])
+    except (ValueError,KeyError,BadZipFile,XMLSyntaxError) as error:
+        return resultado_bloqueado(str(error),contrato['esquema'])
+    return Resultado({**prueba,'dictamen':'CONFORME ESTRUCTURAL','bloqueos':[],
+                      'aplicación oficial autorizada':False})
+
+
 def borrador(ref,candidata,xlsx):
     with Libro(ref) as r,Libro(candidata) as c:
         _,a,_=leer_bd(r)

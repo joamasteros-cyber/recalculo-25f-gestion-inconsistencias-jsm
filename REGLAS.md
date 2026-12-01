@@ -1,5 +1,9 @@
 # Principios y reglas de negocio
 
+## Hito 2.1 · Tratamiento automático de Comunas
+
+La V3 del encargo rige la ejecución de Comunas sobre las copias de desarrollo. Se distinguen H habitual, E declarada en el evento y C acreditada de cálculo. G1 resuelve la falta de listado y gestiona aparte las diferencias pendientes. G3 ratifica, incorpora o sustituye respaldos por comuna y destino. G2 retira únicamente la cláusula histórica acreditada. La correspondencia especial se limita a los comentarios de Comunas y conserva reservas concretas. [Reglas y casos V3](docs/reglas_negocio/comunas_tratamiento_automatico.md)
+
 ## Hito 1 V8.2.1
 
 Evaluar negaciones, afirmaciones independientes, fechas y referentes según su alcance. Los siete casos AL definidos separan las preparaciones válidas del trabajo Manual o pendiente mediante subíndices auxiliares. La memoria y el protocolo regulan el mantenimiento del conocimiento. [Reglas V8.2.1](docs/reglas_negocio/reglas_v8_2_1.md) · [Protocolo](docs/PROTOCOLO_CONTINUIDAD_25F.md)

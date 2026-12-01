@@ -8,6 +8,10 @@ La regularización H1 recuperó los seis binarios exactos faltantes y cotejó la
 
 El siguiente paso H2.1 es aplicar los comentarios acreditados a 02A, actualizar el maestro transversal y generar los borradores de consulta, con comprobación de integridad antes de publicar. Motor oficial, eventual envío, H2.2, H2.3 y consolidación quedan para etapas posteriores. [Estado](../ESTADO.md)
 
+### Bitácora H2.1 · reglas materializadas en la primera ejecución
+
+Se recompuso por C25 el comentario CO de la candidata y se conciliaron las relaciones entre los datos de cálculo, los formularios y las cláusulas. La primera comprobación permitió localizar los trece DXQ G3-A sobre 39 C25, las cuatro diferencias G2 especiales y la reserva de MALLERMO para PICHILEMU. VILLA DULCE conserva recepción pendiente y curso Manual. FRONTERA y CAMILO HENRÍQUEZ pasan a Insuficiente. Los apartados 0 y 18 del encargo rigen la verificación final. [Reglas definitivas](reglas_negocio/comunas_tratamiento_automatico.md)
+
 ## Hito 1 V8.2.1 · Punto de partida aprobado
 
 **EAF 089-2025, interrupción 2451. Corte V8.2.1 del 1 de diciembre de 2026.** El Hito 1 cierra el diagnóstico y la preparación de tratamientos. El PR #2 registra el resultado efectivo de la consolidación. El producto final del proyecto sigue siendo la planilla completa de recálculo 25-F, con las correcciones aceptadas incorporadas y sus efectos verificados. La validación de ingeniería de Mecanismos y el Hito 2 permanecen pendientes. El cierre registra cero aplicaciones y cero cierres operativos, con EnS corregida **NO CALCULADO**.

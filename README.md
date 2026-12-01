@@ -1,5 +1,21 @@
 # Gestión y cierre de inconsistencias del recálculo 25-F
 
+## Hito 2.1 Comunas · Ejecución en desarrollo
+
+H2.1 utiliza la base aprobada H1 V8.2.1 para materializar comentarios de Comunas en la copia común 02A. El libro de consultas reúne el maestro habitual y los borradores, y el 03 común presenta el resultado por inconsistencia. H2.2 aborda Mecanismos, H2.3 aborda Alimentadores y la integración posterior verifica el efecto sobre el motor oficial. [Reglas V3](docs/reglas_negocio/comunas_tratamiento_automatico.md) · [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md)
+
+Desde la raíz del repositorio, instalar `requirements-hito1.txt` y ejecutar:
+
+```sh
+python -m hito2.ejecutar_comunas \
+  --referencia resultados/hito1-v8-2-1 --datos datos \
+  --destino /ruta/a/productos-h21 --evidencia /ruta/a/evidencia-h21
+H21_PRODUCTOS=/ruta/a/productos-h21 H21_EVIDENCIA=/ruta/a/evidencia-h21 \
+  python -m unittest discover -s tests -p 'test_h21_comunas.py' -v
+```
+
+Para correr las regresiones H1 con los binarios históricos, seguir las variables y fuentes fijadas en [la reproducción V8.2.1](docs/reglas_negocio/reglas_v8_2_1.md#reproducción). Para abrir los hipervínculos relativos en Excel, descargar juntos los tres libros del corte y añadir a esa carpeta el [consolidado 01 histórico](https://drive.google.com/file/d/1j3jDuu5z0_4uOYbBGgDPYCJRni5wv3JK/view) y el ZIP técnico del mismo corte H2.1. Las referencias H1 conservan sus rutas. [Fuente operacional de publicaciones](DATOS.md)
+
 ## Para continuar el proyecto
 
 Leer primero [AGENTS.md](AGENTS.md) y el [punto de reanudación de la memoria de negocio](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación). El [protocolo de continuidad](docs/PROTOCOLO_CONTINUIDAD_25F.md) define su mantenimiento.

@@ -1,5 +1,11 @@
 # Registro de decisiones
 
+## H2.1 · Base y maestro comunes, trazabilidad por eje
+
+La V3 autoriza modificar efectivamente el comentario de Comunas de la copia de desarrollo de 02A. Se usa una sola base y un solo maestro transversales. Las cuatro columnas CO de gestión registran código, curso, aplicación binaria y valor anterior íntegro. Un C25 aplicado se acredita por el par antes/después, aunque la reejecución no genere otra escritura. La falta de comentario es un valor literal vacío. Los códigos auxiliares y los borradores dejan intacto el universo persistente H1.
+
+El 03 mantiene sus columnas, resultados humanos, identificadores y enlaces. Usa su campo Resultado automático para el tratamiento real y agrega Casuísticas CO con condiciones, variantes y conteos deduplicados. La hoja de consultas conserva las opciones de Config mediante celdas auxiliares ocultas en Comunas habituales, sin agregar una hoja. La auditoría independiente revisará esta entrega antes de su eventual consolidación y del trabajo sobre el motor oficial. [Especificación](docs/reglas_negocio/comunas_tratamiento_automatico.md)
+
 ## Publicación completa de resultados operativos
 
 El encargo V3 de H2.1 acuerda completar los resultados operativos de cada hito tanto en GitHub privado como en Drive. Las excepciones requieren aprobación expresa y deben identificar ubicación, ID, huella, causa y límite de portabilidad. La regularización histórica H1 conserva su commit y manifiesto independiente. [Registro](manifiestos/publicacion-hito1-v8-2-1.json)

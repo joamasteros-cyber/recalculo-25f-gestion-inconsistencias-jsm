@@ -23,6 +23,13 @@ Cuando el usuario solicite cerrar una versión:
 4. Registrar en un manifiesto la correspondencia entre código, reglas, antecedentes y entregables. Preparar un único pull request desde `desarrollo` hacia `main`. La fusión y cualquier modificación de `main` requieren autorización explícita.
 5. Tras la aprobación confirmada, conservar la versión aprobada de los entregables en `resultados/aprobados/`, preservando los históricos. Declarar la consolidación completa solo después de resolver las operaciones pendientes y las discrepancias entre plataformas. [Entregables aprobados](https://drive.google.com/drive/folders/1xfGZ2nab1O8Lj8uOjrXjbFkcvprY6Y-p)
 
+## Desarrollo de automatismos por eje
+
+- Mantener 02A y 03 como libros comunes de desarrollo. Tras cada eje, cotejar por C25, conservar el valor anterior y publicar la versión operativa con el libro de gestión específico y la evidencia.
+- Mantener las cuatro columnas auxiliares por eje al final de 02A. Separar casuística, curso de tratamiento, aplicación binaria y literal original. El contrato de cada corte define las columnas admitidas y las excluye de la exportación al motor.
+- Conservar las columnas y hojas de gestión del maestro 03. Actualizar su Resultado automático y agregar sólo el catálogo del eje que se desarrolla. Preservar otros ejes, aportes humanos y navegación.
+- Conciliar las escrituras, verificaciones sin escritura, reservas, consultas y cierres por sus distintas unidades. Un producto de ensayo requiere su posterior revisión. [Reglas H2.1](docs/reglas_negocio/comunas_tratamiento_automatico.md)
+
 ## Continuidad obligatoria del proyecto
 
 - `docs/CONTINUIDAD_NEGOCIO_25F.md` es la memoria principal de negocio y el punto de entrada obligatorio para retomar el proyecto.

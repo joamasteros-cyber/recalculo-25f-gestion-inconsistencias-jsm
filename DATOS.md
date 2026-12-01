@@ -1,5 +1,11 @@
 # Fuentes e inventario de antecedentes
 
+## Diccionario del 02A común y evidencia H2.1
+
+La lectura del diccionario confirmó AO como comentario de Comunas y BA como C25. El 02 identificado conserva el homólogo BO. El esquema H2.1 agrega BB Casuística CO, BC Tratamiento CO, BD Aplicación CO y BE Valor anterior CO. La tabla y el filtro incluyen las cuatro columnas. El plan de ensayo y el nuevo preflight se vinculan a las huellas del canon y la base aprobados. Las columnas de gestión quedan excluidas de un eventual plan de exportación al motor. Los contratos históricos conservan su esquema.
+
+Se cotejan los 7.656 C25 con su origen en 02. En 11 registros difiere la subestación derivada entre 02 y 02A. La identidad y el comentario se compararon en ambos libros y se preservaron sus valores. En las dos fichas CO afectadas se retienen las escrituras sin identidad inequívoca. Los originales de las cartas DESA/Litoral y las consultas existentes se conservan. [Reglas y trazabilidad](docs/reglas_negocio/comunas_tratamiento_automatico.md)
+
 ## Regularización de publicación H1 V8.2.1
 
 Se recuperaron seis productos binarios exactos del corte aprobado, con 9.227.576 bytes en total. La copia divergente del maestro se cotejó con la referencia de Git. Diez de once descargas aprobadas coinciden con el hash de cierre y el maestro vigente de Drive mantiene la divergencia documentada. [Registro](manifiestos/publicacion-hito1-v8-2-1.json)
