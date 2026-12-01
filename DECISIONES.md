@@ -1,5 +1,9 @@
 # Registro de decisiones
 
+## Publicación completa de resultados operativos
+
+El encargo V3 de H2.1 acuerda completar los resultados operativos de cada hito tanto en GitHub privado como en Drive. Las excepciones requieren aprobación expresa y deben identificar ubicación, ID, huella, causa y límite de portabilidad. La regularización histórica H1 conserva su commit y manifiesto independiente. [Registro](manifiestos/publicacion-hito1-v8-2-1.json)
+
 ## Hito 1 V8.2.1 · Subíndices, continuidad y trabajo posterior
 
 **Acordado en el encargo de cierre del 1 de diciembre de 2026.** Se separa el trabajo de AL-018, AL-019, AL-027, AL-029, AL-040, AL-045 y AL-050 por ámbito automático y Manual o pendiente. La propuesta de convertir íntegramente esos padres en Manual queda reemplazada. La convención técnica es `-A` y `-M`, manteniendo los 22 DXQ y sus estados. Los ámbitos preservan las 12 preparaciones, nueve consultas Manual y un pendiente documental, AL-040-03. El propósito es evitar bloquear las actuaciones acreditadas o cerrar el padre al resolver sólo un componente.

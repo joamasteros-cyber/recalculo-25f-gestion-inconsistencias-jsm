@@ -1,0 +1,393 @@
+{
+  "base aprobada": "84c106d7eb311364ddf44ef4464e80efbfb737eb",
+  "base desarrollo": "15285a4347c1c235bd2595c2cba4637073913a9b",
+  "referencia": "manifiestos/hito1-v8-2-1.json",
+  "corte H1": "Metodológicamente cerrado. Se preservan las 11 huellas originales.",
+  "inventario": [
+    {
+      "ruta Git": "resultados/hito1-v8-2-1/01 Consolidado de respuestas.xlsx",
+      "ID Drive aprobado": "1j3jDuu5z0_4uOYbBGgDPYCJRni5wv3JK",
+      "URL Drive": "https://drive.google.com/file/d/1j3jDuu5z0_4uOYbBGgDPYCJRni5wv3JK/view",
+      "sha256 V8.2.1": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "sha256 Drive actual": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "bytes Drive actual": 416711,
+      "modificado Drive": "2026-12-01T20:14:13.984Z",
+      "existía en main": true,
+      "existía en desarrollo": true
+    },
+    {
+      "ruta Git": "resultados/hito1-v8-2-1/02 Base de cálculo identificada.xlsx",
+      "ID Drive aprobado": "1mFeJcqmhb_LSCIlOY5j1bE9K63lAPxwI",
+      "URL Drive": "https://drive.google.com/file/d/1mFeJcqmhb_LSCIlOY5j1bE9K63lAPxwI/view",
+      "sha256 V8.2.1": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b",
+      "sha256 Drive actual": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b",
+      "bytes Drive actual": 4279790,
+      "modificado Drive": "2026-12-01T20:14:20.288Z",
+      "existía en main": false,
+      "existía en desarrollo": false,
+      "incorporado": true
+    },
+    {
+      "ruta Git": "resultados/hito1-v8-2-1/02A BD Consolidado de trabajo.xlsx",
+      "ID Drive aprobado": "1tzOolif844xWgkZr-Ve80MivJfJBPIjb",
+      "URL Drive": "https://drive.google.com/file/d/1tzOolif844xWgkZr-Ve80MivJfJBPIjb/view",
+      "sha256 V8.2.1": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26",
+      "sha256 Drive actual": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26",
+      "bytes Drive actual": 4586631,
+      "modificado Drive": "2026-12-01T20:14:45.870Z",
+      "existía en main": false,
+      "existía en desarrollo": false,
+      "incorporado": true
+    },
+    {
+      "ruta Git": "resultados/hito1-v8-2-1/03 Libro maestro de gestión.xlsx",
+      "ID Drive aprobado": "1Mj4wiGIPhCjZ2mtZ88FbTbdsVUmGo9lG",
+      "URL Drive": "https://drive.google.com/file/d/1Mj4wiGIPhCjZ2mtZ88FbTbdsVUmGo9lG/view",
+      "sha256 V8.2.1": "444b2d138057486308f9d53cb2b2e81ba73e2cc6129bdc314c7d1519fbe96c52",
+      "sha256 Drive actual": "0e2484ac8ceea4d943030a02c7e08f52a7e88ef5cb13800e0047ed1f9ff54ed8",
+      "bytes Drive actual": 191015,
+      "modificado Drive": "2026-12-01T20:36:17.152Z",
+      "existía en main": true,
+      "existía en desarrollo": true,
+      "cotejo": {
+        "celdas no vacías equivalentes": 18876,
+        "comentarios históricos equivalentes": 9,
+        "enlaces about:blank observados": 2145,
+        "valores humanos recuperados": 0,
+        "comentarios humanos recuperados": 0
+      }
+    },
+    {
+      "ruta Git": "resultados/hito1-v8-2-1/04 Reporte de estado de respuesta.xlsx",
+      "ID Drive aprobado": "1QLTVOc-WkAr2LDbBEPGQ2sjFoVE3EiX5",
+      "URL Drive": "https://drive.google.com/file/d/1QLTVOc-WkAr2LDbBEPGQ2sjFoVE3EiX5/view",
+      "sha256 V8.2.1": "ba69c67e5d0850d55357106f715a7632a813546cf20fa271423b1c46e15a529e",
+      "sha256 Drive actual": "ba69c67e5d0850d55357106f715a7632a813546cf20fa271423b1c46e15a529e",
+      "bytes Drive actual": 48574,
+      "modificado Drive": "2026-12-01T20:14:39.613Z",
+      "existía en main": true,
+      "existía en desarrollo": true
+    },
+    {
+      "ruta Git": "resultados/hito1-v8-2-1/05 Análisis de sensibilidad mecanismos.xlsx",
+      "ID Drive aprobado": "166tBBxvDVBVaE_2dZL6lmGEb8tRjVueG",
+      "URL Drive": "https://drive.google.com/file/d/166tBBxvDVBVaE_2dZL6lmGEb8tRjVueG/view",
+      "sha256 V8.2.1": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6",
+      "sha256 Drive actual": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6",
+      "bytes Drive actual": 221225,
+      "modificado Drive": "2026-12-01T20:14:33.287Z",
+      "existía en main": false,
+      "existía en desarrollo": false,
+      "incorporado": true
+    },
+    {
+      "ruta Git": "resultados/hito1-v8-2-1/06 Paquete técnico Hito 1 V8.2.1.zip",
+      "ID Drive aprobado": "1S45HpfcewtNnue6aTFpiXSJ87XbFmw7n",
+      "URL Drive": "https://drive.google.com/file/d/1S45HpfcewtNnue6aTFpiXSJ87XbFmw7n/view",
+      "sha256 V8.2.1": "1d694aaa551ff4ffff51ebe8506006e17f3e54f4c9053a6dfc7d28046ee45f1d",
+      "sha256 Drive actual": "1d694aaa551ff4ffff51ebe8506006e17f3e54f4c9053a6dfc7d28046ee45f1d",
+      "bytes Drive actual": 3874575,
+      "modificado Drive": "2026-12-01T20:15:01.673Z",
+      "existía en main": true,
+      "existía en desarrollo": true
+    },
+    {
+      "ruta Git": "resultados/hito1-v8-2-1/Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "ID Drive aprobado": "1X56usTJVnSbgGuYJZ00cuyYlj7tpfX2L",
+      "URL Drive": "https://drive.google.com/file/d/1X56usTJVnSbgGuYJZ00cuyYlj7tpfX2L/view",
+      "sha256 V8.2.1": "c91f97c15918ec2a012d1b0e6bc13b2f1490b458a0a6e68ba63932bb686bfb2a",
+      "sha256 Drive actual": "c91f97c15918ec2a012d1b0e6bc13b2f1490b458a0a6e68ba63932bb686bfb2a",
+      "bytes Drive actual": 103034,
+      "modificado Drive": "2026-12-01T20:15:22.037Z",
+      "existía en main": false,
+      "existía en desarrollo": false,
+      "incorporado": true
+    },
+    {
+      "ruta Git": "resultados/hito1-v8-2-1/Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "ID Drive aprobado": "1wYySNh_-ZH81DdwuaXC9R6vXIp0vcRh1",
+      "URL Drive": "https://drive.google.com/file/d/1wYySNh_-ZH81DdwuaXC9R6vXIp0vcRh1/view",
+      "sha256 V8.2.1": "ddb121bb5ceee193576f4602e31d3e44a3cb7143ba310785210a3bf8f7eb4f5e",
+      "sha256 Drive actual": "ddb121bb5ceee193576f4602e31d3e44a3cb7143ba310785210a3bf8f7eb4f5e",
+      "bytes Drive actual": 18003,
+      "modificado Drive": "2026-12-01T20:15:09.098Z",
+      "existía en main": false,
+      "existía en desarrollo": false,
+      "incorporado": true
+    },
+    {
+      "ruta Git": "resultados/hito1-v8-2-1/Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "ID Drive aprobado": "17sRUgGgz9ORj9Wm4OosorZuqIIBvgKsv",
+      "URL Drive": "https://drive.google.com/file/d/17sRUgGgz9ORj9Wm4OosorZuqIIBvgKsv/view",
+      "sha256 V8.2.1": "a16fd26603bb2b5acb25faa548adafb6e5a490b5b535e8043341791e155b8eb8",
+      "sha256 Drive actual": "a16fd26603bb2b5acb25faa548adafb6e5a490b5b535e8043341791e155b8eb8",
+      "bytes Drive actual": 18893,
+      "modificado Drive": "2026-12-01T20:14:55.293Z",
+      "existía en main": false,
+      "existía en desarrollo": false,
+      "incorporado": true
+    },
+    {
+      "ruta Git": "resultados/hito1-v8-2-1/Informe de resultados Hito 1 V8.2.1.md",
+      "ID Drive aprobado": "1AqwtDbTSfOhzZyMfinrSqCI4wL8XepdS",
+      "URL Drive": "https://drive.google.com/file/d/1AqwtDbTSfOhzZyMfinrSqCI4wL8XepdS/view",
+      "sha256 V8.2.1": "31adfcdff7c5aa8b673f315edf4fa00012ba2f2657aa78466304a4057fa67209",
+      "sha256 Drive actual": "31adfcdff7c5aa8b673f315edf4fa00012ba2f2657aa78466304a4057fa67209",
+      "bytes Drive actual": 5305,
+      "modificado Drive": "2026-12-01T20:14:26.944Z",
+      "existía en main": true,
+      "existía en desarrollo": true
+    }
+  ],
+  "Drive aprobado": "10/11 binarios idénticos al cierre. Maestro divergente preservado con su ID y huella; 2.145 destinos about:blank y cero aportes humanos detectados. Atribución sin acreditar.",
+  "cotejo OOXML del maestro": {
+    "sólo histórico": [
+      "docProps/app.xml"
+    ],
+    "sólo Drive": [
+      "xl/_rels/comments1.xml.rels",
+      "xl/_rels/comments2.xml.rels",
+      "xl/_rels/comments3.xml.rels",
+      "xl/commentsmeta0",
+      "xl/commentsmeta1",
+      "xl/commentsmeta2",
+      "xl/drawings/drawing1.xml",
+      "xl/drawings/drawing2.xml",
+      "xl/drawings/drawing3.xml",
+      "xl/drawings/drawing4.xml",
+      "xl/drawings/drawing5.xml",
+      "xl/drawings/drawing6.xml",
+      "xl/drawings/drawing7.xml",
+      "xl/drawings/drawing8.xml",
+      "xl/metadata",
+      "xl/worksheets/_rels/sheet1.xml.rels",
+      "xl/worksheets/_rels/sheet8.xml.rels"
+    ],
+    "modificados": [
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "docProps/core.xml",
+      "xl/_rels/workbook.xml.rels",
+      "xl/comments1.xml",
+      "xl/comments2.xml",
+      "xl/comments3.xml",
+      "xl/drawings/vmlDrawing1.vml",
+      "xl/drawings/vmlDrawing2.vml",
+      "xl/drawings/vmlDrawing3.vml",
+      "xl/sharedStrings.xml",
+      "xl/styles.xml",
+      "xl/theme/theme1.xml",
+      "xl/workbook.xml",
+      "xl/worksheets/_rels/sheet2.xml.rels",
+      "xl/worksheets/_rels/sheet3.xml.rels",
+      "xl/worksheets/_rels/sheet4.xml.rels",
+      "xl/worksheets/_rels/sheet5.xml.rels",
+      "xl/worksheets/_rels/sheet6.xml.rels",
+      "xl/worksheets/_rels/sheet7.xml.rels",
+      "xl/worksheets/sheet1.xml",
+      "xl/worksheets/sheet2.xml",
+      "xl/worksheets/sheet3.xml",
+      "xl/worksheets/sheet4.xml",
+      "xl/worksheets/sheet5.xml",
+      "xl/worksheets/sheet6.xml",
+      "xl/worksheets/sheet7.xml",
+      "xl/worksheets/sheet8.xml"
+    ],
+    "relaciones históricas": [
+      [
+        [
+          "Relationship",
+          "comments",
+          "internal",
+          false
+        ],
+        3
+      ],
+      [
+        [
+          "Relationship",
+          "core-properties",
+          "internal",
+          false
+        ],
+        1
+      ],
+      [
+        [
+          "Relationship",
+          "extended-properties",
+          "internal",
+          false
+        ],
+        1
+      ],
+      [
+        [
+          "Relationship",
+          "hyperlink",
+          "External",
+          false
+        ],
+        2167
+      ],
+      [
+        [
+          "Relationship",
+          "officeDocument",
+          "internal",
+          false
+        ],
+        1
+      ],
+      [
+        [
+          "Relationship",
+          "sharedStrings",
+          "internal",
+          false
+        ],
+        1
+      ],
+      [
+        [
+          "Relationship",
+          "styles",
+          "internal",
+          false
+        ],
+        1
+      ],
+      [
+        [
+          "Relationship",
+          "theme",
+          "internal",
+          false
+        ],
+        1
+      ],
+      [
+        [
+          "Relationship",
+          "vmlDrawing",
+          "internal",
+          false
+        ],
+        3
+      ],
+      [
+        [
+          "Relationship",
+          "worksheet",
+          "internal",
+          false
+        ],
+        8
+      ]
+    ],
+    "relaciones Drive": [
+      [
+        [
+          "Relationship",
+          "comments",
+          "internal",
+          false
+        ],
+        3
+      ],
+      [
+        [
+          "Relationship",
+          "core-properties",
+          "internal",
+          false
+        ],
+        1
+      ],
+      [
+        [
+          "Relationship",
+          "drawing",
+          "internal",
+          false
+        ],
+        8
+      ],
+      [
+        [
+          "Relationship",
+          "hyperlink",
+          "External",
+          true
+        ],
+        2167
+      ],
+      [
+        [
+          "Relationship",
+          "officeDocument",
+          "internal",
+          false
+        ],
+        1
+      ],
+      [
+        [
+          "Relationship",
+          "sharedStrings",
+          "internal",
+          false
+        ],
+        1
+      ],
+      [
+        [
+          "Relationship",
+          "styles",
+          "internal",
+          false
+        ],
+        1
+      ],
+      [
+        [
+          "Relationship",
+          "theme",
+          "internal",
+          false
+        ],
+        1
+      ],
+      [
+        [
+          "Relationship",
+          "vmlDrawing",
+          "internal",
+          false
+        ],
+        3
+      ],
+      [
+        [
+          "Relationship",
+          "workbookmetadata",
+          "internal",
+          false
+        ],
+        4
+      ],
+      [
+        [
+          "Relationship",
+          "worksheet",
+          "internal",
+          false
+        ],
+        8
+      ]
+    ]
+  },
+  "Git desarrollo": "11 binarios históricos verificados por SHA-256; el cut inicial de main contiene cinco.",
+  "publicación remota": "El commit que incorpora este manifiesto y los seis faltantes es la referencia para comprobar los blobs publicados.",
+  "copia divergente preservada": "Será incluida íntegra en la evidencia técnica de la ejecución H2.1. La referencia histórica exacta está en la ruta Git 03 de este manifiesto."
+}

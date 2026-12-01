@@ -4,7 +4,9 @@
 
 **1 de diciembre de 2026, America/Santiago.** Comienza H2.1 Comunas, autorizado por la especificación V3 para `desarrollo`. El H1 V8.2.1 aprobado corresponde a `main` `84c106d7eb311364ddf44ef4464e80efbfb737eb`, con el mismo árbol inicial en `desarrollo` `15285a4347c1c235bd2595c2cba4637073913a9b`. [Manifiesto de partida](../manifiestos/hito1-v8-2-1.json)
 
-El primer punto de verificación es la conciliación del inventario H1, incluyendo los seis binarios faltantes en Git y la copia vigente divergente del maestro en Drive. El H1 permanece metodológicamente cerrado. Se conserva el maestro aprobado y se preparará la copia común de trabajo con los aportes legítimos cotejados. El objetivo H2.1 es aplicar los comentarios acreditados a 02A, actualizar el maestro transversal y generar los borradores de consulta, con comprobación de integridad antes de publicar. Motor oficial, eventual envío, H2.2, H2.3 y consolidación quedan sujetos a etapas posteriores. [Estado](../ESTADO.md)
+La regularización H1 recuperó los seis binarios exactos faltantes y cotejó las once descargas. El maestro de Drive aprobado contiene 2.145 enlaces `about:blank`, con 18.876 celdas y nueve notas equivalentes y cero ediciones humanas detectadas. Se continúa sobre el maestro histórico de Git. Se preservan ambas copias y la divergencia del aprobado queda registrada. El H1 permanece metodológicamente cerrado. [Regularización](../manifiestos/publicacion-hito1-v8-2-1.json)
+
+El siguiente paso H2.1 es aplicar los comentarios acreditados a 02A, actualizar el maestro transversal y generar los borradores de consulta, con comprobación de integridad antes de publicar. Motor oficial, eventual envío, H2.2, H2.3 y consolidación quedan para etapas posteriores. [Estado](../ESTADO.md)
 
 ## Hito 1 V8.2.1 · Punto de partida aprobado
 

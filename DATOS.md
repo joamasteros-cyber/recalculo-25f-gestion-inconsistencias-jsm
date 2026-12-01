@@ -1,5 +1,9 @@
 # Fuentes e inventario de antecedentes
 
+## Regularización de publicación H1 V8.2.1
+
+Se recuperaron seis productos binarios exactos del corte aprobado, con 9.227.576 bytes en total. La copia divergente del maestro se cotejó con la referencia de Git. Diez de once descargas aprobadas coinciden con el hash de cierre y el maestro vigente de Drive mantiene la divergencia documentada. [Registro](manifiestos/publicacion-hito1-v8-2-1.json)
+
 ## Entradas y productos de cierre V8.2.1
 
 El repositorio conserva los cuatro originales DESA/Litoral transferidos desde Drive y los productos de cierre nuevos o necesarios para consultar la navegación, evidencia y reportería. El cierre queda parcialmente reproducible con GitHub. Las referencias históricas y el motor que permanecen en Drive se identifican por fuente, versión, ruta, tamaño y SHA-256 en el manifiesto. Los productos completos se conservan en las carpetas de desarrollo y aprobados del corte. [Manifiesto y recuperación](manifiestos/hito1-v8-2-1.json) · [Reglas y reproducción](docs/reglas_negocio/reglas_v8_2_1.md)
