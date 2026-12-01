@@ -76,3 +76,7 @@ Se mantienen 2.369 respuestas acreditadas, nueve pendientes, 1.952 consultas con
 6. Con la versión completa del libro disponible, revisar dependencias, aplicar los tratamientos con trazabilidad, recalcular, verificar los resultados y comprobar qué inconsistencias cerraron. Entregar el Excel descargable y verificar su regeneración.
 
 La hoja de ruta se ajustará con la exploración. Siguen pendientes la estrategia de recálculo y verificación, el diseño de las planillas manuales y la tecnología, alojamiento y actualización del dashboard. La posible incorporación de indicadores de energía no suministrada (EnS) queda sujeta a validación de las unidades de análisis y al control de doble contabilización. [Decisiones y propuestas](DECISIONES.md)
+
+## Hito 1 V7 · Auditoría de integridad y exportación
+
+La V7 se destina a auditoría independiente. Recupera asociaciones de grupo y refuerza la validación de cambios, comentarios, altas y relaciones. Continúan pendientes el recálculo en Excel compatible y la aprobación del Hito 1. [Productos V7](https://drive.google.com/drive/folders/1t52_8aZq5xORw4dLQg0OVWStbiYJajqq) · [Manifiesto V7](manifiestos/hito1-v7.json).

@@ -56,3 +56,7 @@ Usar una copia local autorizada del árbol operativo y un directorio nuevo por e
 ## Alcance actual
 
 Hito 1 V6 incorpora `02A BD Consolidado de trabajo.xlsx` como base de entrada editable. La planilla interna completa es el motor congelado y el libro 02 conserva la referencia SEC. El exportador valida las modificaciones por C25 en una nueva copia del motor. Las propuestas de diagnóstico y la revisión técnica de los casos se mantienen separadas de su ejecución y cierre. El recálculo efectivo se verificará en Excel compatible. [Uso y pruebas de la base ligera](docs/base_ligera_v6.md) · [Estado](ESTADO.md)
+
+## Hito 1 V7
+
+La V7 añade diagnóstico canónico, vínculos de Mecanismos por grupo, revisión de cambios por C25 y auditoría independiente de la exportación. [Operación y ensayo en Excel](docs/base_ligera_v7.md) · [Controles de negocio V7](docs/reglas_negocio/reglas_v7.md).

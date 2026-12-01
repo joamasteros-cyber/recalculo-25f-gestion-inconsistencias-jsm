@@ -13,6 +13,8 @@ import tempfile
 from zipfile import ZipFile, ZIP_DEFLATED
 
 from lxml import etree as X
+from openpyxl.formula.translate import Translator
+from openpyxl.utils.cell import range_boundaries
 
 from .motor_v6 import (
     BD, CALCULADAS, EVENTO, IDS, SCHEMA, S, WB, Libro, archivo_sha, asociaciones,
@@ -36,7 +38,14 @@ def guardar_json(path,obj):
 
 
 def abrir_json(path):
-    return json.loads(path.read_text(encoding='utf-8'),parse_float=Decimal)
+    def claves_unicas(pares):
+        datos={}
+        for k,v in pares:
+            if k in datos:
+                raise ValueError(f'Propiedad JSON repetida: {k}')
+            datos[k]=v
+        return datos
+    return json.loads(path.read_text(encoding='utf-8'),parse_float=Decimal,object_pairs_hook=claves_unicas)
 
 
 def precinto(motor,light,puente,contrato,specs):
@@ -48,6 +57,32 @@ def precinto(motor,light,puente,contrato,specs):
         'primera_alta':7670,'campos de edición':sorted(EDICION),
     })
 
+
+
+def expandir_compartida(c,grupos):
+    f=c.find(S+'f')
+    if f is None or f.get('t')!='shared':
+        return c
+    indice=f.get('si')
+    if indice is None:
+        raise ValueError('Fórmula compartida sin identificador')
+    pos=c.get('r')
+    if f.text:
+        if indice in grupos or not f.get('ref'):
+            raise ValueError('Ancla compartida repetida o sin rango')
+        grupos[indice]=(pos,f.text,range_boundaries(f.get('ref')))
+    if indice not in grupos:
+        raise ValueError('Fórmula compartida sin ancla previa')
+    origen,formula,(x1,y1,x2,y2)=grupos[indice]
+    k=col(columna(c))
+    n=int(re.search(r'\d+$',pos)[0])
+    if not (x1<=k<=x2 and y1<=n<=y2):
+        raise ValueError('Fórmula compartida fuera de su rango')
+    copia=deepcopy(c)
+    ff=copia.find(S+'f')
+    ff.attrib.clear()
+    ff.text=Translator('='+formula,origin=origen).translate_formula(pos)[1:]
+    return copia
 
 def formula_canonica(c,ref):
     if c is None or c.find(S+'f') is None:
@@ -78,10 +113,19 @@ def leer_bd(l):
     errores=[]
     datos={}
     vistos_n=set()
-    for n,row in filas(l.parse(l.hojas[hoja])).items():
+    grupos={}
+    previo=0
+    for row in l.parse(l.hojas[hoja]).find(S+'sheetData'):
+        n=int(row.get('r'))
+        if n<=previo:
+            errores.append({'fila':n,'causa':'Fila física duplicada o fuera de orden'})
+        previo=n
         if n<=4:
             continue
-        c=celdas(row)
+        cs=list(row.iterchildren(S+'c'))
+        if len({columna(v) for v in cs})!=len(cs) or any(v.get('r')!=f'{columna(v)}{n}' for v in cs):
+            errores.append({'fila':n,'causa':'Coordenada de celda repetida o inválida'})
+        c={columna(v):expandir_compartida(v,grupos) for v in cs}
         id_c=l.valor(c.get('BA'))
         valor={k:l.valor(c.get(k)) for k in ORIGINALES}
         if n>fin and id_c is None and all(v is None for v in valor.values()):
@@ -199,7 +243,7 @@ def permisos(plan,nombre,llave,errores):
     return items
 
 
-def preflight(motor,ref,candidato,contrato,plan):
+def preflight(motor,ref,candidato,contrato,plan,reglas=None):
     prueba={'esquema':SCHEMA,'bloqueos':[],'campos':[],'altas':[],'relaciones':[]}
     f=Resultado(prueba)
     errores=prueba['bloqueos']
@@ -248,11 +292,13 @@ def preflight(motor,ref,candidato,contrato,plan):
                     continue
                 p=pc.pop((id_c,k),None)
                 causa=None
-                if k not in EDICION:
+                if k not in EDICION and not (reglas and reglas.identidad_autorizable(id_c,k)):
                     causa='Campo de identidad o cálculo protegido'
                 elif not p or e.valores[k]!=normalizar(p.get('antes'),k) or n.valores[k]!=normalizar(p.get('después'),k):
                     causa='Edición sin aprobación exacta para C25, campo y valores'
-                elif k in COMENTARIOS and not validar_clausula(e.valores[k],n.valores[k],p):
+                elif reglas and (motivo:=reglas.validar_campo(id_c,k,e,n,p)):
+                    causa=motivo
+                elif not reglas and k in COMENTARIOS and not validar_clausula(e.valores[k],n.valores[k],p):
                     causa='La edición no conserva cláusulas protegidas o excede el reemplazo autorizado'
                 if causa:
                     bloquear(causa,C25=id_c,campo=k)
@@ -337,6 +383,8 @@ def preflight(motor,ref,candidato,contrato,plan):
             f.altas[id_c]=campos
             prueba['altas'].append({'C25':id_c,'ID común':[x for x in n.comunes if x],'valores':valores_json(campos),
                 'evidencia':ap.get('evidencia') if ap else None,'relación':key if v['I']=='LD' else 'No aplica a RE'})
+    if reglas:
+        reglas.validar_lote(aa,bb,f,plan,bloquear)
     if pc or pa or ps:
         bloquear('Aprobaciones sin cambio, alta o relación correspondiente',claves=list(pc)+list(pa)+list(ps))
     prueba['originales']=len(aa)
@@ -397,7 +445,15 @@ def extender_limpio(raw,old,altas):
     inicio=raw.index(f'<row r="{old}" '.encode())
     fin=raw.index(b'</row>',inicio)+len(b'</row>')
     additions=b''.join(X.tostring(r,encoding='UTF-8',with_tail=False) for r in altas)
-    return ampliar_rangos(raw[:fin]+additions+raw[fin:],old,old+len(altas))
+    resto=raw[fin:]
+    for n in range(old+1,old+len(altas)+1):
+        patron=rb'<row\b[^>]*\br="'+str(n).encode()+rb'"[^>]*(?:/>|>.*?</row>)'
+        coincidencia=re.search(patron,resto,re.DOTALL)
+        if coincidencia:
+            if re.search(rb'<(?:f|v|is)(?:[\s/>])',coincidencia[0]):
+                raise ValueError(f'El alta ocuparía la fila auxiliar con datos {n}')
+            resto=resto[:coincidencia.start()]+resto[coincidencia.end():]
+    return ampliar_rangos(raw[:fin]+additions+resto,old,old+len(altas))
 
 
 def plantilla_salida(m,h,old):
@@ -451,6 +507,12 @@ def exportar_cambios(motor,salida,result):
                 old2=int(re.search(r'\d+$',t2.get('ref'))[0])
                 if old!=old2:
                     raise ValueError('Las tablas de entrada/salida no tienen alineación posicional')
+                for n in range(old+1,old+len(alt)+1):
+                    preexistente=it_rows.get(n)
+                    if preexistente is not None:
+                        if any(c.find(S+'f') is not None or m.valor(c) not in (None,'') for c in preexistente):
+                            raise ValueError(f'El alta ocuparía la fila auxiliar con datos {n} de {hi}')
+                        preexistente.getparent().remove(preexistente)
                 tabla_out=plantilla_salida(m,ho,old)
                 rows_out=[]
                 anterior=it_rows[old]

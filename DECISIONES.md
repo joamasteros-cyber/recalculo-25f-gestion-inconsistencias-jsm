@@ -63,3 +63,7 @@ V5 separa diagnóstico, reserva de ejecución y verificación de cierre. Conserv
 ### D-13 · Base ligera y exportación V6
 
 La edición del Hito 2 se realizará en una copia de BD Consolidado, separada de la referencia SEC. Las modificaciones se transferirán a una copia versionada del motor, con trazabilidad y verificación posterior al recálculo. La entrega V6 ingresa en auditoría. [Procedimiento](docs/base_ligera_v6.md)
+
+### D-14 · Integridad y revisión de V7
+
+El contrato enlaza el diagnóstico V7 con las referencias congeladas. En casos complejos se conserva el alcance de cada cláusula y se documenta la decisión de revisión. La V7 y sus ensayos se someten a auditoría independiente antes de aprobar el Hito 1. [Procedimiento](docs/base_ligera_v7.md).

@@ -47,3 +47,7 @@ La falta de listado habitual se evalúa por identidad y suficiencia de G1. Las n
 ## V6 · Entrada del motor y recepción
 
 Las acciones preparadas para el Hito 2 se dirigen a BD Consolidado con preflight por C25. La recepción se conserva por DXQ en los reportes. El maestro registra la acción manual por DXI cuando la tarea es conciliar antecedentes o verificar recepción. La normalización y los respaldos se evalúan por campo, registro y cláusula acreditada. [Reglas V6](docs/reglas_negocio/reglas_v6.md)
+
+## V7 · Preflight integrado y auditoría independiente
+
+La correspondencia de grupo conserva todas las consultas y los destinos acreditados. La edición requiere alcance por C25, regla de negocio y respaldo. El auditor coteja la exportación y el recálculo de forma independiente. [Reglas V7](docs/reglas_negocio/reglas_v7.md).
