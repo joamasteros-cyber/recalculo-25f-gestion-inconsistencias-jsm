@@ -1,0 +1,207 @@
+{
+  "esquema": "H2.1-25F-CO-PRESENTACIÓN-V7.3",
+  "fecha": "2026-12-02",
+  "zona": "America/Santiago",
+  "evento": "EAF 089-2025",
+  "interrupción": 2451,
+  "rama": "desarrollo",
+  "repositorio oficial": "https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias",
+  "estado": "Candidata publicada para cotejo focalizado y aceptación funcional en Excel.",
+  "desarrollo antes": "12658329f911933777e0f99d5afbddec12591bef",
+  "main aprobado": "84c106d7eb311364ddf44ef4464e80efbfb737eb",
+  "implementación": "910f38f3e533d54c4dd586dd040f716c94f43cf4",
+  "reglas de negocio": "V7.1 auditada, docs/reglas_negocio/comunas_post_auditoria_v7_1.md",
+  "encargo de presentación": {
+    "ruta Git": "docs/reglas_negocio/comunas_presentacion_maestro_v7_3.md",
+    "SHA-256 Git": "f1af5450f388fbbc17a45de283041ff63f49598bfd6a6c54f524ba24e753bbc4",
+    "SHA-256 original": "ff0cf9b7847c6c52b3c83aec74dd23849b1c88d4fe829f8ed8f6d96b23f50674"
+  },
+  "registro persistente": "manifiestos/catalogo-comunas-v7-3.json",
+  "corte de entrada": "manifiestos/hito2-1-comunas-v7-2.json",
+  "productos V7.2 cotejados antes de escribir": {
+    "01 Consolidado de respuestas.xlsx": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+    "02A BD Consolidado de trabajo.xlsx": "911c60e4960b22d173038643146b064f2f89e0f1222726407eaae48788cd85e1",
+    "03 Libro maestro de gestión.xlsx": "4c89b441e9b0e2154b24babfb7977ad54d614576276bf528b1c8acc9fc818d31",
+    "Libro de nuevas consultas de Comunas.xlsx": "d367cc6b14f55621b8c3c9c2d90cbce2bcb408b08aa716635c108b3e858d611b",
+    "Planilla de registros propuestos para incorporación.xlsx": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336",
+    "Informe H2.1 Comunas V7.2.md": "d4acce5b64d0dc7aa6582ffa3adada547e28b168865d22feacf45102ee184dc9",
+    "Paquete técnico H2.1 Comunas.zip": "691699e76978cd0d4e1e5de7275dd774820114e97fb0f470f0ce013552b623e1"
+  },
+  "Drive V7.3": "https://drive.google.com/drive/folders/1nxCcLTJ3fp8gyxhLgjrF_cYZUwmLkb3X",
+  "productos cotejados por descarga": {
+    "01 Consolidado de respuestas.xlsx": {
+      "ID Drive": "10bksgGGxcY7TytavPYxmAAeH7MwNinHj",
+      "Drive": "https://drive.google.com/file/d/10bksgGGxcY7TytavPYxmAAeH7MwNinHj/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3/01 Consolidado de respuestas.xlsx",
+      "SHA-256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "bytes": 416711
+    },
+    "02A BD Consolidado de trabajo.xlsx": {
+      "ID Drive": "1ncY9OZt2h_FpNVbtE8tGDYNjaoe02Ter",
+      "Drive": "https://drive.google.com/file/d/1ncY9OZt2h_FpNVbtE8tGDYNjaoe02Ter/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3/02A BD Consolidado de trabajo.xlsx",
+      "SHA-256": "911c60e4960b22d173038643146b064f2f89e0f1222726407eaae48788cd85e1",
+      "bytes": 4743959
+    },
+    "Libro de nuevas consultas de Comunas.xlsx": {
+      "ID Drive": "16ePS0fh35aAznD9wGs5ewKNrlIK37INC",
+      "Drive": "https://drive.google.com/file/d/16ePS0fh35aAznD9wGs5ewKNrlIK37INC/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3/Libro de nuevas consultas de Comunas.xlsx",
+      "SHA-256": "d367cc6b14f55621b8c3c9c2d90cbce2bcb408b08aa716635c108b3e858d611b",
+      "bytes": 290507
+    },
+    "Planilla de registros propuestos para incorporación.xlsx": {
+      "ID Drive": "1uvkDmrkj05f6NcyGvF2c0sv7aYbkobFH",
+      "Drive": "https://drive.google.com/file/d/1uvkDmrkj05f6NcyGvF2c0sv7aYbkobFH/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3/Planilla de registros propuestos para incorporación.xlsx",
+      "SHA-256": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336",
+      "bytes": 6840
+    },
+    "03 Libro maestro de gestión.xlsx": {
+      "ID Drive": "1vnqymmxpElCQGWWBX8l-2wVa0r_90ZFt",
+      "Drive": "https://drive.google.com/file/d/1vnqymmxpElCQGWWBX8l-2wVa0r_90ZFt/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3/03 Libro maestro de gestión.xlsx",
+      "SHA-256": "9637dff15bff79b6b90fd24d0b8a7b055b5f061613638f7a9fc884cc22619261",
+      "bytes": 221866
+    },
+    "Informe H2.1 Comunas V7.3.md": {
+      "ID Drive": "12xd4VNoEv17N3yRis6OpA9QAX3wtQfYL",
+      "Drive": "https://drive.google.com/file/d/12xd4VNoEv17N3yRis6OpA9QAX3wtQfYL/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3/Informe H2.1 Comunas V7.3.md",
+      "SHA-256": "4feb151ec8cf53371d53f9e25b3dba0280d324d254e4d47f4dd1937632c9a783",
+      "bytes": 35426
+    },
+    "Paquete técnico H2.1 Comunas.zip": {
+      "ID Drive": "1t2-SOX2NcAZaWeW4JMn4QABcounztxUW",
+      "Drive": "https://drive.google.com/file/d/1t2-SOX2NcAZaWeW4JMn4QABcounztxUW/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3/Paquete técnico H2.1 Comunas.zip",
+      "SHA-256": "fa259c98477d7372405f16475abf0c551dfec6938d52c5af981a90572d331ccb",
+      "bytes": 706052
+    }
+  },
+  "binarios idénticos a V7.2": {
+    "01 Consolidado de respuestas.xlsx": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+    "02A BD Consolidado de trabajo.xlsx": "911c60e4960b22d173038643146b064f2f89e0f1222726407eaae48788cd85e1",
+    "Libro de nuevas consultas de Comunas.xlsx": "d367cc6b14f55621b8c3c9c2d90cbce2bcb408b08aa716635c108b3e858d611b",
+    "Planilla de registros propuestos para incorporación.xlsx": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336"
+  },
+  "publicación Drive": "Autorización específica del usuario para los cuatro compañeros y para el maestro, informe y paquete. Permisos y fuentes originales preservados.",
+  "evidencia": {
+    "registro estructurado": "registro-presentación-v7-3.json",
+    "antes/después": "G-antes-después.json",
+    "orígenes": "fuentes-respuestas-sha256.json",
+    "históricos": "Históricos/referencias.json",
+    "preguntas vigentes": "preguntas-manuales-vigentes.json"
+  },
+  "autoauditoría": {
+    "G conformes": 987,
+    "C25 verificados": 7656,
+    "C25 con tratamiento CO": 4007,
+    "AO distintos de H1 sin cambios respecto de V7.2": 3934,
+    "ámbitos por ficha cotejados": 1026,
+    "CO": 987,
+    "fichas transversales": 2275,
+    "casos Manual/Insuficiente": [
+      "CO-002",
+      "CO-036",
+      "CO-054",
+      "CO-132",
+      "CO-187",
+      "CO-209",
+      "CO-255",
+      "CO-282",
+      "CO-285",
+      "CO-337",
+      "CO-378",
+      "CO-985"
+    ],
+    "DXQ CO históricas": 1057,
+    "respuestas originales por SHA-256": 18,
+    "observaciones fuentes": [],
+    "gestiones activas": 175,
+    "retiros archivados": 8,
+    "vínculos": {
+      "Internos": 19,
+      "01 Consolidado de respuestas.xlsx": 2167,
+      "Libro de nuevas consultas de Comunas.xlsx": 119,
+      "02A BD Consolidado de trabajo.xlsx": 11,
+      "Paquete técnico H2.1 Comunas.zip": 1,
+      "destinos agrupados dentro del 01": 90
+    },
+    "02A y compañeros": "Cuatro binarios exactos V7.2",
+    "Excel": "Validación funcional en Excel de escritorio pendiente de aceptación del usuario"
+  },
+  "diferencias de alcance sin nueva actuación": [
+    {
+      "CO": "CO-010",
+      "C25": [
+        "C25-7086",
+        "C25-7087",
+        "C25-7088",
+        "C25-7089"
+      ],
+      "comunas": [
+        "pichilemu"
+      ]
+    },
+    {
+      "CO": "CO-011",
+      "C25": [
+        "C25-1975",
+        "C25-1976",
+        "C25-1977",
+        "C25-1978"
+      ],
+      "comunas": [
+        "paredones"
+      ]
+    },
+    {
+      "CO": "CO-015",
+      "C25": [
+        "C25-0269",
+        "C25-0270"
+      ],
+      "comunas": [
+        "penco"
+      ]
+    },
+    {
+      "CO": "CO-087",
+      "C25": [
+        "C25-1194"
+      ],
+      "comunas": [
+        "los vilos"
+      ]
+    },
+    {
+      "CO": "CO-166",
+      "C25": [
+        "C25-6712"
+      ],
+      "comunas": [
+        "cauquenes",
+        "san javier"
+      ]
+    }
+  ],
+  "pruebas": {
+    "V7.3": 12,
+    "regresiones focalizadas V7.2": 9,
+    "aprobadas": 21,
+    "fallidas": 0,
+    "omitidas": 0,
+    "no ejecutadas": [
+      "Suites históricas completas",
+      "Validación funcional en Excel de escritorio"
+    ]
+  },
+  "fórmulas C25": 122496,
+  "cambios AO frente a V7.2": 0,
+  "altas": 0,
+  "despachos": 0,
+  "exportaciones": 0,
+  "cierres operativos": 0,
+  "EnS corregida": "NO CALCULADO"
+}

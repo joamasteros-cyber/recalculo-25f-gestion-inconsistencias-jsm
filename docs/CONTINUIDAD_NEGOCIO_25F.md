@@ -2,6 +2,113 @@
 
 ## Estado vigente y punto de reanudación
 
+**2 de diciembre de 2026, America/Santiago. Cierre acumulativo de H2.1 Comunas V7.3.** La orden única registra auditoría independiente favorable de V7.3 y autoriza el cierre condicionado. Los cortes de partida comprobados son `main` en `84c106d7eb311364ddf44ef4464e80efbfb737eb` y V7.3 en `desarrollo` en `013adfb17fb844016ec4f6eba5fa89c11f1fef47`. [Manifiesto de consolidación](../manifiestos/hito2-1-comunas-v7-3-consolidado.json) · [Índice](../resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md)
+
+- **Último resultado.** Se reunieron siete productos V7.3 y ocho referencias H1 V8.2.1. Las quince descargas de origen coincidieron con Git en contenido y SHA-256. Los cortes originales preservan su contenido. La lectura adicional del maestro histórico H1 confirmó paridad de valores, cambios en 2.170 hipervínculos y metadatos añadidos en nueve comentarios con sus literales íntegros. El manifiesto registra la divergencia y las dos huellas.
+- **PR de cierre.** Borrador de `desarrollo` hacia `main` con los quince productos y el manifiesto. [PR #1](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias/pull/1)
+- **Pendientes y siguiente paso.** El usuario respondió «ok, sigue con el encargo» a la solicitud de fusionar el PR #1 con la prueba de Excel de escritorio pendiente. La prueba sigue pendiente. Fusionar el PR y luego verificar SHA de `main`, alinear `desarrollo`, copiar y cotejar la entrega aprobada en Drive y registrar la publicación. H2.2 comienza sobre esa entrega verificada.
+- **Límites.** Continúan las diez fichas Manual y dos Insuficiente en revisión de ingeniería. EnS corregida **NO CALCULADO**.
+- **Bitácora.** El encargo precisó la acumulación permanente de productos. Cada entrega incluye el conjunto heredado, las sustituciones autorizadas, el índice y el manifiesto. La versión de simulación adversaria recibida para H2.2 coincide con la huella `75d943cb512a4100ec33b71b2c3eb391568e80698581264ef3e78ca10941b436` y se usa como referencia de contraste.
+
+## Candidata de presentación V7.3
+
+**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V7.3.** Candidata de presentación sobre `12658329`, V7.2 auditada. La auditoría independiente confirmó los tratamientos automáticos. [Encargo V7.3](reglas_negocio/comunas_presentacion_maestro_v7_3.md) · [Manifiesto](../manifiestos/hito2-1-comunas-v7-3.json)
+
+- **Presentación.** Se reconstruyeron las 987 celdas G desde el canon, el 01, V7.2 y las evidencias aprobadas. Se cotejaron 1.026 ámbitos, 1.057 DXQ y 18 archivos originales. El registro distingue diferencias fuera del alcance acreditado en cinco fichas. La titularidad de CANADA permanece en Manual.
+- **Conservación.** 7.656 C25, 122.496 fórmulas y 175 gestiones. Las hojas, la navegación y los campos humanos del maestro conservan su contenido. Los otros cuatro libros son copias exactas de V7.2.
+- **Siguiente acción.** Cotejo focalizado y aceptación funcional en copias de Excel de escritorio con los compañeros co-localizados. Se mantienen las diez fichas Manual y dos Insuficiente para revisión de ingeniería. La consolidación y el siguiente eje requieren una decisión posterior. EnS corregida **NO CALCULADO**. [Informe V7.3](../resultados/hito2-1-comunas-v7-3/Informe%20H2.1%20Comunas%20V7.3.md)
+
+- **Publicación.** Los siete productos de Drive V7.3 se descargaron y cotejaron por tamaño y SHA-256 con las copias Git. El 01 compañero está co-localizado con los demás libros. [Carpeta V7.3](https://drive.google.com/drive/folders/1nxCcLTJ3fp8gyxhLgjrF_cYZUwmLkb3X)
+
+### Bitácora V7.3
+
+El encargo autorizó reorganizar G para revisión de ingeniería. El generador relaciona C25 por identidad y episodio y separa contexto, actuación, respuesta original y gestión interna. La evidencia conserva la prosa anterior y las fuentes de cada explicación. Se comprobó la reproducción desde la referencia congelada y la segunda aplicación sobre el resultado generado.
+
+## Candidata V7.2 antes de la presentación del maestro
+
+**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V7.2.** Candidata de cierre documental sobre V7.1 auditada en `5ad6fdc`. La auditoría independiente confirmó las decisiones de negocio. El 02A, las propuestas y el 01 compañero conservan sus huellas. [Encargo](reglas_negocio/comunas_regularizacion_documental_v7_2.md) · [Manifiesto](../manifiestos/hito2-1-comunas-v7-2.json)
+
+- **Presentación vigente.** CANADA expone la confirmación del artículo para esta identidad y mantiene la titularidad en Manual. La pregunta territorial salió del registro activo y quedó archivada como resuelta. Se cotejaron 857 contadores vigentes y se corrigieron CO-036 = 1, CO-337 = 4 y CO-378 = 5 AO distintos de H1. Se concilió el filtro de Comunas hasta CO-987.
+- **Negocio.** 987 fichas CO, 2.275 transversales, 175 gestiones, ocho retiros archivados, diez Manual y dos Insuficiente. Cero modificaciones de AO desde V7.1. EnS corregida **NO CALCULADO**.
+- **Siguiente acción.** Cotejo focalizado de V7.2 y aceptación funcional en copias de Excel de escritorio con el 01 co-localizado. Registrar la evidencia de apertura, recálculo, guardado y navegación. La consolidación y el siguiente eje quedan para decisión posterior. [Informe V7.2](../resultados/hito2-1-comunas-v7-2/Informe%20H2.1%20Comunas%20V7.2.md)
+
+- **Publicación.** Los siete productos de la carpeta V7.2 se descargaron y sus huellas coincidieron con las copias de Git. El 01 compañero exacto está junto al maestro y los demás libros. [Carpeta V7.2](https://drive.google.com/drive/folders/1a_gwp0hrBlzPiQKHy2D7zDhs_hJiFGVk)
+
+### Bitácora V7.2
+
+La regularización responde a los hallazgos de presentación y entrega de la auditoría independiente V7.1. El generador recompone G y el registro activo de preguntas, aplica el cálculo de los contadores desde los binarios y conserva los aportes humanos. El paquete registra el antes y el después y las dos pruebas distintas de reejecución.
+
+## Candidata V7.1 antes de la regularización documental
+
+**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V7.1.** Regularización final posterior a la auditoría de V7. El trabajo parte de `desarrollo` de la organización en `850997ee`, con V7 fijada en `61ace74` y H1 aprobado en `84c106d7`. [Encargo V7.1](reglas_negocio/comunas_post_auditoria_v7_1.md) · [Manifiesto V7.1](../manifiestos/hito2-1-comunas-v7-1.json)
+
+- Se corrigieron 13 AO, se archivaron ocho diferencias complementarias y quedaron 175 gestiones, incluidas 39 solicitudes de listado. Los 127 G2 y el universo de 1.057 DXQ emitidas conservan sus IDs. Se verificaron los vínculos de maestro y la permanencia de aportes humanos. [Informe](../resultados/hito2-1-comunas-v7-1/Informe%20H2.1%20Comunas%20V7.1.md)
+- ARTIFICIO y LA PALMILLA se acreditaron independientemente por identidad y episodio. VOLCAN y SAN JOSE DE MAIPO quedan Automático/Trabajado y sus listas completas permanecen desconocidas. CANADA conserva su titularidad Manual. CUQUIMO conserva el respaldo de transferencias. EMELCA conserva el RE sin comuna física, con pregunta de validación y tres LD intactos.
+- La auditoría independiente V7.1 confirmó este tratamiento y dejó los hallazgos de presentación y entrega del encargo V7.2. El paso de aceptación funcional en Excel de escritorio y las decisiones Manual legítimas siguen pendientes. EnS corregida **NO CALCULADO**.
+
+- **Publicación.** Los cuatro libros operativos, informe y paquete de evidencia están en la carpeta nueva V7.1 y sus descargas coincidieron con Git. El 01 compañero conserva su ruta Git de H1 y su copia Drive V7. Su copia en la carpeta nueva quedó pendiente de autorización específica. [Drive V7.1](https://drive.google.com/drive/folders/1za4vY0tO412gTxzDuRCbeaoGyi1naKYY) · [Inventario](../manifiestos/hito2-1-comunas-v7-1.json)
+
+### Bitácora V7.1
+
+El encargo del 2 de diciembre fijó el alcance de las correcciones tras la auditoría independiente de V7. Se preservaron los tres binarios V7 verificados por descarga, sus fuentes y publicaciones. Los cambios V7.1 se sustentan en los originales de H1 y en las decisiones de ingeniería. El paquete técnico registra los criterios de exclusión, las pruebas y la evidencia por C25 y por CO/GC. [Decisión](../DECISIONES.md#regularización-v71-después-de-la-auditoría-v7) · [Datos](../DATOS.md#corte-candidato-h21-comunas-v71)
+
+## Candidata V7 antes de la regularización
+
+**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V7.** Candidata sobre desarrollo V6 `5d79744`, implementación `a6b04bc` y H1 aprobado `84c106d7`. Se cotejaron los binarios vigentes de Drive y Git antes de intervenir. [Reglas V7](reglas_negocio/comunas_post_auditoria_v7.md) · [Manifiesto](../manifiestos/hito2-1-comunas-v7.json)
+
+- **Aplicación en desarrollo.** 316 cambios AO. Doce ratificaciones LuzParral se retiraron por H=C, 280 transferencias se homologaron por cláusula y 17 falsas ausencias se retiraron después de verificar C del mismo episodio. Siete AO Manual se precisaron en HELSBY, LOS MOLLES y SAN JAVIER NIRIVILO. Se mantuvieron los 187 CO-03, las 127 fichas G2 y las 1.057 DXQ históricas.
+- **Cobertura y consultas.** Se retiraron 14 borradores CO-02 acreditados y se generaron 39 solicitudes de listado cuando se agotó H. Total 183 filas de gestión. Se conservaron aportes y se trasladaron los enlaces del maestro por ID. Se documentaron las 68 cláusulas topológicas históricas, incluidos los 11 C25 con una gestión Manual.
+- **Fichas y decisiones humanas.** 987 CO, 2.275 fichas de todos los ejes. CO-985 SAN JAVIER NIRIVILO, CO-986 VOLCAN y CO-987 SAN JOSÉ DE MAIPO se incorporaron con pregunta y fuente. Se conservan las reservas de titularidad, ubicación, propuestas y los casos de insuficiencia declarada. El informe contiene el alcance, fuentes y pregunta de cada caso. [Registro interno](../manifiestos/catalogo-comunas-v7.json)
+- **Verificado.** 7.656 C25, 122.496 fórmulas y soportes cotejados. Pasaron 25 pruebas focalizadas, incluida idempotencia con aportes humanos. Los siete archivos de Drive se descargaron y cotejaron por huella. La validación funcional en Excel de escritorio queda pendiente de aceptación. Próxima acción autorizada: auditoría independiente, prueba nativa en copias y conversación de los Manual. [Drive V7](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Informe](../resultados/hito2-1-comunas-v7/Informe%20H2.1%20Comunas%20V7.md)
+
+### Bitácora de migración y portabilidad
+
+El 2 de diciembre de 2026 se verificaron las ramas migradas al [repositorio oficial de la organización](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias). El punto de partida de `desarrollo` es la publicación V7 `61ace74a30047b3c0d6b2143cac28d336cb35bdb` y la línea aprobada de `main` corresponde a `84c106d7eb311364ddf44ef4464e80efbfb737eb`. El repositorio personal conserva su papel de respaldo histórico. [Decisión](../DECISIONES.md#migración-del-repositorio)
+
+La instalación aislada con Python 3.12.14 pasó `pip check` y dos pruebas focalizadas de grafías y cobertura por episodio. La descarga de la planilla de propuestas V7 coincidió con el SHA-256 del manifiesto y de Git. [Instalación](INSTALACION_25F.md) · [Evidencia de Drive](../DATOS.md#corte-operativo-h21-comunas-v7)
+
+**Reanudación.** Partir de la candidata publicada y ejecutar la auditoría independiente con el manifiesto, el contrato del paquete y las fuentes originales del alcance. Registrar hallazgos y evidencia por casuística y C25. Quedan pendientes la revisión de los casos Manual y la prueba funcional en copias con Excel de escritorio. La comprobación de portabilidad se limitó al arranque y la integridad de una descarga.
+
+## Corte V6 confirmado
+
+**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V6.** La candidata para auditoría independiente parte de la V5 auditada `f5576ae`, con implementación `3f57104` y H1 aprobado `84c106d7`. Los tres binarios V5 vigentes de Drive coincidieron con Git antes de la intervención. [Reglas V6](reglas_negocio/comunas_post_auditoria_v6.md) · [Manifiesto V6](../manifiestos/hito2-1-comunas-v6.json)
+
+Se formalizaron 127 G2 internos en las fichas CO-858 a CO-984, con 82 DXI históricos reutilizados y 45 identidades adicionales. El alcance comprende 512 C25, 511 con observación G2 en BO H1 y un antecedente histórico ya sin comentario. Los 47 CEN G2 restantes fueron retirados por cláusula. HIJUELAS conserva NO APLICA y el nuevo ID CO-934 remite a GC-AF5D72D545. Las 1.057 DXQ históricas conservan su universo. [Registro de IDs](../manifiestos/catalogo-comunas-v6.json)
+
+Las reglas V6 distinguen Manual de Pendiente, el estado de avance, y miden BD frente a AO H1. Se verificaron 11 destinos y tres exclusiones G3. Se recuperaron siete vínculos de H1. HELSBY y LOS MOLLES conservan su referencia en Manual. Para EMELCA, el RE sin comuna física requiere gestión y los tres LD conservan la acreditación de CASABLANCA. SAN JAVIER NIRIVILO C25-6729 conserva el antecedente G1 y su pregunta en el catálogo, a falta de ficha histórica acreditada. La ampliación aprobada de filas del maestro corresponde a G2.
+
+Las 33 regresiones de cortes anteriores y las ocho pruebas V6 pasaron. Se verificaron los 7.656 C25, las 122.496 fórmulas de registros, la reejecución con aportes humanos y las descargas de los siete archivos de Drive. La aceptación funcional en Excel nativo sigue pendiente. El informe incluye la prueba en copias y la agenda Manual. Siguiente acción autorizada: auditoría independiente, conversación sobre los Manual y verificación de Excel. [Drive V6](https://drive.google.com/drive/folders/1wdXcRHsqd8nwMKv1N7YjAJCG35AGTzWN) · [Informe](../resultados/hito2-1-comunas-v6/Informe%20H2.1%20Comunas%20V6.md) · [Estado](../ESTADO.md)
+
+## Corte histórico V5 y su auditoría
+
+El encargo V5 fija la restitución de respaldos positivos CO-03, la conservación conjunta de cobertura habitual y evento en CO-04 y la proyección exclusiva de IDs CO auténticos en AV. Se inició desde `desarrollo` en `ce19b175` y H1 V8.2.1 aprobado en `main` en `84c106d7`. [Reglas V5](reglas_negocio/comunas_post_auditoria_v5.md) · [Manifiesto auditado V4](../manifiestos/hito2-1-comunas-v4.json)
+
+- **Actualización del 1 de diciembre de 2026, America/Santiago.** Se abrió el ZIP V5, se cotejaron sus dos inventarios y se confirmó la paridad de los seis archivos V4 entre Drive y Git. Se reconstruyeron los cinco binarios V3 desde su commit y se descargaron para verificar las once copias de las dos instantáneas. [V3](https://drive.google.com/drive/folders/1KKZItI-js5EWSrSPhozF9TkY_rOwacy4) · [V4](https://drive.google.com/drive/folders/1G0_I3nXC3pRtYY1aVhMiUSHdu-y7kO2X) · [Recuperación](../manifiestos/recuperacion-comunas-v3-v4.json)
+- **Aplicación en desarrollo.** 312 escrituras AO frente a V4. Se recuperaron los respaldos de los 187 C25 de 29 fichas Enel. CO-04 mantiene cobertura habitual y afectación del evento. CAMILA preserva la afirmación sobre VITACURA sin deducir exclusividad. CO-08 conserva 247 rectificaciones en la base interna. HIJUELAS conserva su referencia GC fuera de AV. Se mantuvieron 39 destinos G3-A y 122.496 fórmulas de las filas C25.
+- **Reservas.** 16 DXQ conservan al menos una reserva. La corrección en HELSBY y LOS MOLLES devuelve la observación de origen a AO y mantiene el alcance sin correspondencia acreditada. Sus fichas tienen curso Manual en el maestro. Permanecen 50 C25 con reservas editoriales, 29 borradores, dos seguimientos y dos propuestas pendientes de decisión.
+- **Verificación y continuidad.** Los cuatro libros, el 01 compañero, el informe y el paquete técnico se localizan en la carpeta V5. El código, las pruebas y las huellas están versionados en desarrollo. El siguiente paso es auditar la candidata publicada usando los C25, las fuentes y la matriz del informe. H2.2/H2.3, exportación, altas y recálculo oficial quedan fuera del corte. El flujo de escritura habitual de Office/Drive queda pendiente de validación. [Carpeta V5](https://drive.google.com/drive/folders/1DpamSYRThGqu4tGTOBKO4j1qKxSQoBZd) · [Informe](../resultados/hito2-1-comunas-v5/Informe%20H2.1%20Comunas%20V5.md) · [Manifiesto](../manifiestos/hito2-1-comunas-v5.json) · [Estado](../ESTADO.md)
+
+### Bitácora V5
+
+- **Acreditación.** Se separaron los respaldos positivos del evento y las observaciones administrativas, y se recompusieron sus alcances desde H1. Un cotejo inicial detectó que podía volver a introducirse FLORIDA en CO-271 al ratificar NINHUE y QUIRIHUE. Se corrigió la composición conjunta por alcance y se conservó la cláusula histórica de TREHUACO.
+- **Verificación.** Se reconstruyeron los destinos desde los originales y las claves de H1. Se cotejaron 1.055 recepciones, los 2.254 pares G3, 99 G2 y los 1.038 retiros V4. Se probaron las variantes en copias. [Informe y matriz](../resultados/hito2-1-comunas-v5/Informe%20H2.1%20Comunas%20V5.md)
+
+## Estado histórico V4 y punto de reanudación
+
+**H2.1 Comunas V4, corte posterior a la auditoría de `65c38f7`.** H1 V8.2.1 aprobado en main `84c106d7`. La auditoría de V4 motivó el encargo V5. El producto final sigue siendo la planilla de recálculo verificable. [Especificación V4](reglas_negocio/comunas_post_auditoria_v4.md) · [Manifiesto V4](../manifiestos/hito2-1-comunas-v4.json)
+
+- **Decisiones históricas V4.** CO-08 registra cobertura histórica, rectificación y vigencia sustentada en la base interna. AO conserva el respaldo de faltas y deja fuera las observaciones de sobrantes y los CEN. CO-06A admite precisión editorial con fuente y conserva sus reservas por comuna y episodio. AV presenta fichas CO, GC históricos o gestión interna por C25 con un contrato propio. G es prosa visible y su catálogo comienza por G1/G2/G3.
+- **Resultados.** 1.746 escrituras AO y 256 valores AV actualizados. CO-08 registra 247 rectificaciones de cobertura. De los 443 registros con texto topológico genérico, 375 recibieron mejora de algún alcance y 79 conservan un alcance histórico sin nueva acreditación, incluidos 11 de alcance mixto. La reejecución completa conservó las marcas y valores anteriores. [Productos](https://drive.google.com/drive/folders/1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI)
+- **Maestro.** El binario divergente de Drive, con 829 resultados sustituidos y 2.196 enlaces rotos, se preservó en el paquete V4. El cotejo detectó cero aportes humanos nuevos. La reconstrucción conserva los campos protegidos, 857 resultados como texto plano y los destinos por ID. Se verificó un guardado de copia con openpyxl. Queda pendiente el ensayo de guardado habitual de Office/Drive.
+- **Gestión y límites.** 29 borradores, dos seguimientos, 16 consultas con reservas y dos propuestas de registros, VILLA DULCE y MAITENES. Las propuestas conservan sus datos y esperan la decisión de identidad u operación. Las posiciones protegidas de 02A y 122.496 fórmulas se verificaron. Cero altas, aplicaciones al motor y cierres operativos. EnS corregida **NO CALCULADO**.
+- **Reanudación.** Recuperar el paquete V4 y comprobar sus huellas. Revisar la matriz, el plan por C25, las fuentes de las rectificaciones, las reservas y la prueba de aportes humanos. Contrastar las cuatro planillas vigentes con el corte auditado. La auditoría de este corte dio lugar a V5. H2.2/H2.3, despacho de consultas, aplicación y merge quedan sujetos a decisiones posteriores. [Estado](../ESTADO.md) · [Datos](../DATOS.md)
+
+### Bitácora posterior a la auditoría
+
+Se comprobaron las 70 entradas del paquete de auditoría. Se recuperaron las copias vigentes y se conservaron los cambios legítimos. Se retiraron las plantillas descartadas de CO-03/04 y CO-08, y se comprobó la composición en todo el universo, incluidos CO-400, CO-716, TENO y diez cruces CEN/AV. El control independiente volvió a cotejar 1.057 consultas, 2.254 pares G3 y 99 diferencias G2. Pasaron 86 pruebas con cero omisiones. La prueba negativa detectó la pérdida provocada de un campo humano. El H1 conserva su regularización histórica de 11 resultados y su propia divergencia ya registrada en Drive. [Hallazgos y evidencia](https://drive.google.com/file/d/1ck23R4fKLiQTGzGu2XackBgPc1XP32T_/view) · [Registro H1](../manifiestos/publicacion-hito1-v8-2-1.json)
+
+## Hito 1 V8.2.1 · Punto de partida aprobado
+
 **EAF 089-2025, interrupción 2451. Corte V8.2.1 del 1 de diciembre de 2026.** El Hito 1 cierra el diagnóstico y la preparación de tratamientos. El PR #2 registra el resultado efectivo de la consolidación. El producto final del proyecto sigue siendo la planilla completa de recálculo 25-F, con las correcciones aceptadas incorporadas y sus efectos verificados. La validación de ingeniería de Mecanismos y el Hito 2 permanecen pendientes. El cierre registra cero aplicaciones y cero cierres operativos, con EnS corregida **NO CALCULADO**.
 
 | Dimensión | Resultado del corte vigente |
@@ -628,7 +735,8 @@ La tabla explica el alcance de las fuentes, con referencias comprobadas en la se
 
 Ubicaciones conocidas:
 
-- Repositorio: https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias
+- Repositorio oficial para el trabajo vigente: https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias
+- Respaldo histórico de solo lectura: https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias
 - Carpeta operativa: https://drive.google.com/drive/folders/1VuzlF6XmIWzEYa8DKqI62TDbj38xiW2I
 - Datos: https://drive.google.com/drive/folders/1K3yargJqIjvLPnuXCSzXlVshoV13ht__
 - Resultados de desarrollo: https://drive.google.com/drive/folders/103ImIYiBVGhmxXtwAS2HUzCPfizWyUZY

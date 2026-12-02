@@ -1,6 +1,64 @@
 # Estado del proyecto
 
-## Estado vigente · Hito 1 V8.2.1
+## Estado vigente · Cierre acumulativo de H2.1 Comunas V7.3
+
+El encargo del 2 de diciembre registra una auditoría independiente favorable de V7.3 y autoriza la consolidación condicionada. Los 15 productos de la entrega acumulada se cotejaron con Git y con las copias de origen descargadas de Drive. La aceptación funcional en Excel de escritorio está pendiente. El usuario concedió la excepción de fusión con la prueba de Excel pendiente. La publicación del corte aprobado y la transición a H2.2 dependen de verificar la fusión y la entrega aprobada. Se mantienen las diez fichas Manual y dos Insuficiente para ingeniería. EnS corregida **NO CALCULADO**. [Índice](resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3-consolidado.json)
+
+## H2.1 Comunas V7.3 · Candidata de presentación
+
+La auditoría independiente de V7.2 confirmó los tratamientos automáticos. V7.3 reconstruye los 987 resultados de G de Comunas, con 1.026 ámbitos cotejados por identidad y episodio. Se conservan las 2.275 fichas transversales, 175 gestiones, ocho retiros archivados, diez fichas Manual y dos Insuficiente. El 02A, el 01, Consultas y las dos propuestas conservan las huellas V7.2. [Informe](resultados/hito2-1-comunas-v7-3/Informe%20H2.1%20Comunas%20V7.3.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3.json)
+
+La candidata queda para cotejo focalizado y aceptación funcional en Excel de escritorio. Cinco fichas distinguen diferencias respecto de la referencia habitual que quedan fuera de sus actuaciones acreditadas. EnS corregida **NO CALCULADO**.
+
+## H2.1 Comunas V7.2 · Corte auditado
+
+La auditoría independiente de V7.1 confirmó la implementación de negocio. V7.2 recompone G de cinco fichas, aclara la confirmación del artículo para CANADA y retira la pregunta territorial del seguimiento activo. Corrige el metadato local del filtro y reúne los siete archivos del corte. El 02A coincide byte por byte con V7.1. Permanecen 987 fichas CO, diez Manual, dos Insuficiente y 175 gestiones complementarias. [Informe](resultados/hito2-1-comunas-v7-2/Informe%20H2.1%20Comunas%20V7.2.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-2.json)
+
+Siguiente acción autorizada, cotejo focalizado de la candidata y validación funcional en Excel de escritorio con copias exactas. La consolidación y el siguiente eje requieren decisión posterior. EnS corregida **NO CALCULADO**.
+
+## H2.1 Comunas V7.1 · Corte auditado
+
+Candidata posterior a la auditoría independiente de V7. Se regularizaron 13 AO y ocho falsos sobrantes. Quedan 175 gestiones complementarias, incluidas 39 solicitudes de listado. Se conservan 987 fichas CO, 127 G2 internos y 1.057 DXQ emitidas. VOLCAN y SAN JOSE DE MAIPO pasan a Automático/Trabajado. CANADA conserva su titularidad en Manual y EMELCA requiere identificar la comuna del RE. [Informe](resultados/hito2-1-comunas-v7-1/Informe%20H2.1%20Comunas%20V7.1.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-1.json)
+
+La auditoría independiente de V7.1 confirmó el tratamiento aprobado y dejó los hallazgos de presentación y entrega que aborda V7.2. La aceptación en Excel de escritorio y las decisiones humanas se mantienen pendientes. EnS corregida **NO CALCULADO**.
+
+## H2.1 Comunas V7 · Corte auditado
+
+Candidata para auditoría independiente. Se cotejaron 7.656 C25, con 316 AO distintos de V6. Se acreditaron 17 falsas ausencias y se revisaron los 68 históricos. Se retiraron 14 borradores CO-02 y se prepararon 39 solicitudes CO-08. El maestro reúne 987 fichas CO y 2.275 fichas transversales. Se preservan 1.057 DXQ emitidas, 127 G2 internos y las propuestas para decisión humana.
+
+Siguiente acción autorizada: auditoría independiente, revisión de los Manual y aceptación funcional en copias XLSX de Excel de escritorio. [Drive V7](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Informe](resultados/hito2-1-comunas-v7/Informe%20H2.1%20Comunas%20V7.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7.json)
+
+### Continuidad en el repositorio de la organización
+
+El 2 de diciembre de 2026 se verificó en el remoto oficial la línea base aprobada `main` en `84c106d7eb311364ddf44ef4464e80efbfb737eb` y la publicación de la candidata `desarrollo` en `61ace74a30047b3c0d6b2143cac28d336cb35bdb`. La comprobación de portabilidad validó Python 3.12.14, `pip check`, dos pruebas focalizadas y la descarga de un producto V7 con huella coincidente. [Repositorio oficial](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias) · [Instalación](docs/INSTALACION_25F.md) · [Evidencia de Drive](DATOS.md#corte-operativo-h21-comunas-v7)
+
+## H2.1 Comunas V6 · Corte histórico auditado
+
+La candidata V6 incorpora 127 fichas G2 internas con alcance en 512 C25 y 984 fichas CO vigentes. La aplicación G3 acredita 11 destinos y excluye tres candidatos de contexto. Se restituyeron siete IDs previos. Se retiraron 47 observaciones G2 de AO frente a V5 y se conservaron los respaldos técnicos. Hay nueve fichas Manual y dos con suficiencia Insuficiente para decisión humana, más un antecedente G1 sin ficha histórica en el catálogo. Los 7.656 C25, las 122.496 fórmulas de las filas C25 y el canon H1 se preservan.
+
+La validación funcional en Excel de escritorio está pendiente de aceptación del usuario. Siguiente acción autorizada: auditoría independiente, revisión de los Manual y prueba en copias XLSX. [V6](https://drive.google.com/drive/folders/1wdXcRHsqd8nwMKv1N7YjAJCG35AGTzWN) · [Informe](resultados/hito2-1-comunas-v6/Informe%20H2.1%20Comunas%20V6.md) · [Manifiesto](manifiestos/hito2-1-comunas-v6.json)
+
+## H2.1 Comunas V5 · Corte histórico auditado
+
+Se verificaron **7.656 C25**, **1.057 DXQ** y **857 fichas**. V5 ejecutó **312 escrituras de AO frente a V4** y recuperó los respaldos excepcionales de los **187 C25 Enel** auditados. Otros cambios comprenden el contraste completo de cobertura y afectación, y la restauración de observaciones históricas donde el retiro no quedó acreditado. Se conservaron las 39 relaciones G3-A y se conciliaron las 180 antiguas gestiones genéricas de AV y los 37 históricos G2 exclusivos.
+
+El maestro explica las acciones y reservas por ficha. Permanecen 16 DXQ con reservas, 50 C25 con reservas editoriales, 31 consultas y seguimientos preparados y dos propuestas sujetas a decisión. Se preservan las 122.496 fórmulas de las filas C25, los aportes humanos y la navegación original verificada. Los respaldos y productos están en una carpeta V5 independiente. [Informe](resultados/hito2-1-comunas-v5/Informe%20H2.1%20Comunas%20V5.md) · [Drive V5](https://drive.google.com/drive/folders/1DpamSYRThGqu4tGTOBKO4j1qKxSQoBZd) · [Manifiesto](manifiestos/hito2-1-comunas-v5.json) · [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación)
+
+Siguiente acción autorizada, auditoría independiente V5. Cero altas, cierres o aplicaciones al motor. EnS corregida **NO CALCULADO**.
+
+## H2.1 Comunas V4 · Corte histórico auditado
+
+La revisión posterior a la auditoría de `65c38f7` ejecutó **1.746 escrituras de AO** y **256 actualizaciones de AV**, con 3.996 C25 referenciados. El censo completo elimina los 315 CEN, 500 sobrantes, 705 explicaciones CO-08 y 197 giros de listado interpretado. CO-08 registra 247 rectificaciones acotadas en la base interna. Los 79 registros con alcance topológico histórico pendiente conservan su antecedente.
+
+El 03 recupera 857 explicaciones visibles, conserva sus campos humanos y presenta el catálogo y las referencias históricas. Hay 29 borradores, dos seguimientos, dos propuestas por decidir y 16 consultas con reservas. Pasaron 86 pruebas. La reejecución completa preservó los cinco aportes humanos del maestro y una respuesta del formulario, con cero nuevas escrituras AO y AV.
+
+La copia resguardada del maestro se probó con openpyxl. El flujo de apertura y guardado habitual de Office/Drive queda pendiente de comprobar. Cero altas y cierres operativos. EnS corregida **NO CALCULADO**. [Manifiesto](manifiestos/hito2-1-comunas-v4.json) · [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación)
+
+## H2.1 V3 · Corte histórico auditado
+
+La revisión `65c38f7` sirvió de referencia para la auditoría independiente. Sus 3.407 comentarios acreditan la ejecución V3. La sustitución de 829 resultados y los defectos de continuidad y semántica motivaron V4. [Manifiesto de la versión anterior](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/blob/65c38f7/manifiestos/hito2-1-comunas.json)
+
+## Hito 1 V8.2.1 · Línea base aprobada
 
 El diagnóstico y la preparación del Hito 1 concluyen en V8.2.1. La consolidación del código se acredita por el estado y el SHA efectivos del PR #2. La ingeniería del catálogo ME y la aplicación operativa corresponden a decisiones y trabajos posteriores. EnS corregida **NO CALCULADO**.
 

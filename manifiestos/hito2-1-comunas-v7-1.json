@@ -1,0 +1,217 @@
+{
+  "esquema": "H2.1-25F-CO-AV-V7.1",
+  "evento": "EAF 089-2025",
+  "interrupción": 2451,
+  "fecha": "2026-12-02",
+  "zona": "America/Santiago",
+  "rama": "desarrollo",
+  "repositorio oficial": "https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias",
+  "estado": "Candidata regularizada y autoauditada. Auditoría independiente V7.1 y aceptación Excel pendientes.",
+  "desarrollo antes": "850997ee293ac6b979c9ba793d2c039605ee4dd0",
+  "publicación V7": "61ace74a30047b3c0d6b2143cac28d336cb35bdb",
+  "main aprobado": "84c106d7eb311364ddf44ef4464e80efbfb737eb",
+  "implementación": "7199b11e6dc8f8b148f52d24329247297100543a",
+  "encargo": {
+    "ruta Git": "docs/reglas_negocio/comunas_post_auditoria_v7_1.md",
+    "original en paquete": "Entradas/01_Prompt_Cierre_Comunas_V7_1_Codex.md",
+    "SHA-256 original": "c97b638b9386f4d794758adecb9117b22698af2c5477f36ab84900c35917507c",
+    "SHA-256 regla Git": "0c3a6fdd1d65eeb3028ff9bb8cc77ecdbb7480cfe25e3e42c37cea321333d185"
+  },
+  "Drive V7.1": "https://drive.google.com/drive/folders/1za4vY0tO412gTxzDuRCbeaoGyi1naKYY",
+  "productos cotejados por descarga": {
+    "02A BD Consolidado de trabajo.xlsx": {
+      "ID Drive": "19abIpUbK7KeNfOPaRS-1_P99HF80q72_",
+      "Drive": "https://drive.google.com/file/d/19abIpUbK7KeNfOPaRS-1_P99HF80q72_/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-1/02A BD Consolidado de trabajo.xlsx",
+      "SHA-256": "911c60e4960b22d173038643146b064f2f89e0f1222726407eaae48788cd85e1",
+      "bytes": 4743959
+    },
+    "03 Libro maestro de gestión.xlsx": {
+      "ID Drive": "1ef07Vp6RW5muTODCaJYe5lpXkn0j1A2Z",
+      "Drive": "https://drive.google.com/file/d/1ef07Vp6RW5muTODCaJYe5lpXkn0j1A2Z/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-1/03 Libro maestro de gestión.xlsx",
+      "SHA-256": "3d5861d4cc873f6ca2be6169d1cc00617145be0ebc76c4a82f032897a0f5025d",
+      "bytes": 215759
+    },
+    "Libro de nuevas consultas de Comunas.xlsx": {
+      "ID Drive": "1d1GUSIVgpV87klWLwlofwmgY7utjG7I3",
+      "Drive": "https://drive.google.com/file/d/1d1GUSIVgpV87klWLwlofwmgY7utjG7I3/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-1/Libro de nuevas consultas de Comunas.xlsx",
+      "SHA-256": "ad31082fe8d1b184c9d1a4a73696748b1f972da6f28c86822afd5725ef5cd20c",
+      "bytes": 291176
+    },
+    "Planilla de registros propuestos para incorporación.xlsx": {
+      "ID Drive": "1VxDUGMnSwZwFsDrCuKzqhSgfLWFEQWi9",
+      "Drive": "https://drive.google.com/file/d/1VxDUGMnSwZwFsDrCuKzqhSgfLWFEQWi9/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-1/Planilla de registros propuestos para incorporación.xlsx",
+      "SHA-256": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336",
+      "bytes": 6840
+    },
+    "Informe H2.1 Comunas V7.1.md": {
+      "ID Drive": "1s6Bj4CQOH7AvlabrVE9bapBoBJxS4uqO",
+      "Drive": "https://drive.google.com/file/d/1s6Bj4CQOH7AvlabrVE9bapBoBJxS4uqO/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-1/Informe H2.1 Comunas V7.1.md",
+      "SHA-256": "eff857dd11928fe1e3f3baf6057194c3649f795947bc2b672b982200a426bf1e",
+      "bytes": 8151
+    },
+    "Paquete técnico H2.1 Comunas.zip": {
+      "ID Drive": "1xRhCJEGCUca3LNjanTLQmbm9DPd3Saat",
+      "Drive": "https://drive.google.com/file/d/1xRhCJEGCUca3LNjanTLQmbm9DPd3Saat/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-1/Paquete técnico H2.1 Comunas.zip",
+      "SHA-256": "e0cd8b5b8b65e279d32b44cd7e298e4727307e81501fabf7491dbc832d9e2424",
+      "bytes": 61540
+    }
+  },
+  "01 compañero": {
+    "ruta Git": "resultados/hito1-v8-2-1/01 Consolidado de respuestas.xlsx",
+    "SHA-256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+    "bytes": 416711,
+    "Drive V7 preexistente": "https://drive.google.com/file/d/1IDUjgQ2mPvn4Ek2KO95grnlhCsNS4UcT/view",
+    "ID Drive V7 preexistente": "1IDUjgQ2mPvn4Ek2KO95grnlhCsNS4UcT",
+    "estado V7.1": "Copia en carpeta V7.1 pendiente de autorización específica tras rechazo de la revisión automática."
+  },
+  "fuentes binarios V7 cotejadas por descarga": {
+    "02A BD Consolidado de trabajo.xlsx": {
+      "ID Drive": "13V4u9-kOQizDotuuqIQepZSNaNfdxhoC",
+      "Drive": "https://drive.google.com/file/d/13V4u9-kOQizDotuuqIQepZSNaNfdxhoC/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7/02A BD Consolidado de trabajo.xlsx",
+      "SHA-256": "6680fe9239e83af3b8d8e975bb33db40529376e43096ba7598eeb5096951372d",
+      "bytes": 4743852
+    },
+    "03 Libro maestro de gestión.xlsx": {
+      "ID Drive": "178CQYsuTHsDlEkabSbCWTkWA3oy2Ex9r",
+      "Drive": "https://drive.google.com/file/d/178CQYsuTHsDlEkabSbCWTkWA3oy2Ex9r/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7/03 Libro maestro de gestión.xlsx",
+      "SHA-256": "8bde298c8df26167b75461aecf06cf880589871f78d3e3965fc1478d02f06817",
+      "bytes": 212454
+    },
+    "Libro de nuevas consultas de Comunas.xlsx": {
+      "ID Drive": "1owhlYbCLoITmOVNzbnkX9kMmr6w0wXNN",
+      "Drive": "https://drive.google.com/file/d/1owhlYbCLoITmOVNzbnkX9kMmr6w0wXNN/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7/Libro de nuevas consultas de Comunas.xlsx",
+      "SHA-256": "35f48b8ed5f1e378639f38ec745560496d278b758153ca3c7f07ad0dee4e5df2",
+      "bytes": 290479
+    }
+  },
+  "registro persistente": "manifiestos/catalogo-comunas-v7-1.json",
+  "registro G2": "Paquete técnico, registro-g2-v7-1.json",
+  "contrato": "Paquete técnico, contrato-v7-1.json",
+  "resumen": {
+    "C25": 7656,
+    "DXQ CO históricas": 1057,
+    "estados 03": {
+      "Automático/Trabajado": 975,
+      "Manual/Pendiente": 10,
+      "Insuficiente/Pendiente": 2
+    },
+    "G2 persistentes": 127,
+    "consultas V7": 183,
+    "consultas V7.1": 175,
+    "retiros": 8,
+    "consultas por tipo": {
+      "Seguimiento documental": 2,
+      "Faltante": 9,
+      "Sobrante": 125,
+      "Vigencia / listado habitual": 39
+    },
+    "AO modificados": 13,
+    "altas operativas": 0,
+    "cierres operativos": 0,
+    "exportaciones": 0,
+    "EnS corregida": "NO CALCULADO"
+  },
+  "auditoría": {
+    "C25 auditados": 7656,
+    "delta AO": [
+      "C25-0017",
+      "C25-0019",
+      "C25-4358",
+      "C25-4359",
+      "C25-4360",
+      "C25-4605",
+      "C25-4606",
+      "C25-4615",
+      "C25-4616",
+      "C25-4635",
+      "C25-4636",
+      "C25-6828",
+      "C25-7192"
+    ],
+    "LD EMELCA intactos": [
+      "C25-6829",
+      "C25-6830",
+      "C25-6831"
+    ],
+    "conservaciones de V7": 56,
+    "históricos auditados": 68,
+    "estructural": {
+      "filas C25": 7656,
+      "fórmulas en filas C25": 122496,
+      "partes protegidas idénticas": 39,
+      "inspección OOXML": {
+        "H1": {
+          "error de referencia almacenado": {
+            "AQ": 0,
+            "AT": 0,
+            "AU": 0
+          },
+          "celdas fórmula": {
+            "AQ": 7656,
+            "AT": 7656,
+            "AU": 7656
+          },
+          "rango tabla": "A4:BA7660",
+          "rango filtro": "A4:BA7660",
+          "hojas": 9,
+          "hojas ocultas": 6
+        },
+        "V7.1": {
+          "error de referencia almacenado": {
+            "AQ": 0,
+            "AT": 0,
+            "AU": 0
+          },
+          "celdas fórmula": {
+            "AQ": 7656,
+            "AT": 7656,
+            "AU": 7656
+          },
+          "rango tabla": "A4:BE7660",
+          "rango filtro": "A4:BE7660",
+          "hojas": 9,
+          "hojas ocultas": 6
+        }
+      },
+      "validación en Excel nativo": "Pendiente"
+    },
+    "V7": 183,
+    "V7.1": 175,
+    "diferencias retiradas": 8,
+    "nuevas solicitudes": 0,
+    "fichas CO": 987,
+    "fichas totales": 2275,
+    "enlaces maestro verificados": 2317,
+    "automáticas": 975,
+    "manuales": 10,
+    "insuficientes": 2
+  },
+  "pruebas": {
+    "aprobadas": 16,
+    "fallidas": 0,
+    "omitidas": 0,
+    "auditoría adversarial": "Aprobada",
+    "reejecución desde V7": "Coincidencia de contenido OOXML e IDs",
+    "no ejecutadas": [
+      "Suites históricas completas",
+      "Aceptación funcional con Excel de escritorio"
+    ]
+  },
+  "no ejecutado": [
+    "altas",
+    "exportación",
+    "despacho",
+    "recálculo oficial",
+    "fusión a main",
+    "H2.2/H2.3"
+  ]
+}

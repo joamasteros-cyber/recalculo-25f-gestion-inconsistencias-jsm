@@ -1,5 +1,57 @@
 # Fuentes e inventario de antecedentes
 
+## Entrega acumulativa de H2.1 Comunas V7.3
+
+Los quince productos coinciden por descarga con sus orígenes en Drive y con los blobs de Git. La entrega conserva el 01 original, la pareja 02A/03 de V7.3, sus compañeros y los ocho productos históricos de H1 en sus rutas relativas. El inventario identifica por archivo la función, el origen, la huella y el estado de la copia aprobada. En las entregas sucesoras se heredan los productos completos de resultado y se registran las sustituciones. [Índice](resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3-consolidado.json)
+
+## Corte candidato H2.1 Comunas V7.3
+
+La presentación enlaza las 1.057 DXQ del canon y del 01 con las identidades y episodios de 02A. Se cotejaron los literales de las respuestas localizadas contra 18 archivos originales. El paquete conserva las huellas, el registro por CO y C25, el antes y después de G y las referencias a la evidencia histórica. [Manifiesto V7.3](manifiestos/hito2-1-comunas-v7-3.json) · [Informe](resultados/hito2-1-comunas-v7-3/Informe%20H2.1%20Comunas%20V7.3.md)
+
+Los siete productos de Drive V7.3 se descargaron y cotejaron por tamaño y SHA-256 con las copias Git. El 01 compañero está co-localizado con los demás libros. [Carpeta V7.3](https://drive.google.com/drive/folders/1nxCcLTJ3fp8gyxhLgjrF_cYZUwmLkb3X)
+
+## Corte candidato H2.1 Comunas V7.2
+
+La regularización usa el corte V7.1 cotejado por descarga y el 01 exacto de H1 verificado contra la copia de Drive V7. El 01, el 02A y las propuestas se copian con sus huellas originales. El paquete V7.2 identifica la presentación anterior y posterior, la pregunta de CANADA archivada como resuelta y los registros históricos de origen. [Manifiesto V7.2](manifiestos/hito2-1-comunas-v7-2.json) · [Informe](resultados/hito2-1-comunas-v7-2/Informe%20H2.1%20Comunas%20V7.2.md)
+
+Los siete productos de la carpeta V7.2 se descargaron y sus huellas coincidieron con las copias de Git. El 01 compañero exacto está junto al maestro y los demás libros. [Carpeta V7.2](https://drive.google.com/drive/folders/1a_gwp0hrBlzPiQKHy2D7zDhs_hJiFGVk)
+
+## Corte candidato H2.1 Comunas V7.1
+
+Los SHA-256 de 02A, 03 y consultas descargados de V7 coincidieron con Git y el manifiesto de V7. Se cotejaron BO y AO mediante el mapa C25 de H1. El paquete V7.1 conserva los literales, los alcances, las gestiones retiradas y las referencias de las respuestas originales consultadas. El manifiesto identifica la ubicación y las huellas de cada archivo, incluida la ruta exacta del 01 compañero. [Manifiesto V7.1](manifiestos/hito2-1-comunas-v7-1.json) · [Informe](resultados/hito2-1-comunas-v7-1/Informe%20H2.1%20Comunas%20V7.1.md)
+
+Se descargaron y cotejaron los seis productos publicados de V7.1. El 01 compañero se recupera desde el binario H1 versionado o su copia de Drive en V7. La incorporación de una copia en la carpeta nueva quedó pendiente de autorización específica tras el rechazo de la revisión automática. [Carpeta V7.1](https://drive.google.com/drive/folders/1za4vY0tO412gTxzDuRCbeaoGyi1naKYY) · [01 compañero en Drive V7](https://drive.google.com/file/d/1IDUjgQ2mPvn4Ek2KO95grnlhCsNS4UcT/view)
+
+## Corte operativo H2.1 Comunas V7
+
+La reproducción parte de la ligera aprobada H1, del canon y de los productos V6 descargados con huella idéntica. Los anexos del encargo delimitan 68 textos históricos y 15 fichas CO-02. El paquete contiene las fuentes y alcances, comparaciones H1/V6/V7 y el mapa de casos internos, gestiones GC y filas. [Encargo](docs/reglas_negocio/comunas_post_auditoria_v7.md) · [Drive V7](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Manifiesto](manifiestos/hito2-1-comunas-v7.json) · [Registro de nuevos CO](manifiestos/catalogo-comunas-v7.json)
+
+El 2 de diciembre de 2026 se descargó `Planilla de registros propuestos para incorporación.xlsx` (ID `1Zred5_600qjkvp8HqoxxaID-qUQ9tGjV`, 6.840 bytes). El SHA-256 calculado sobre la descarga fue `09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336` y coincidió con el manifiesto y la copia Git del corte `61ace74`. [Producto en Drive](https://drive.google.com/file/d/1Zred5_600qjkvp8HqoxxaID-qUQ9tGjV/view) · [Copia Git del corte](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias/tree/61ace74a30047b3c0d6b2143cac28d336cb35bdb/resultados/hito2-1-comunas-v7)
+
+## Corte operativo H2.1 Comunas V6
+
+El encargo V6 y el inventario de 262 observaciones V5 se archivaron en el paquete técnico. Los originales de cálculo, la referencia BO y las consultas del canon H1 son la base de reconstrucción. AV se vincula con el registro persistente de casos internos G2. La candidata reutiliza la copia binaria de H1 del consolidado 01 para navegación y conserva la planilla de propuestas V5. [Encargo](docs/reglas_negocio/comunas_post_auditoria_v6.md) · [Drive V6](https://drive.google.com/drive/folders/1wdXcRHsqd8nwMKv1N7YjAJCG35AGTzWN) · [Manifiesto](manifiestos/hito2-1-comunas-v6.json) · [Registro de IDs](manifiestos/catalogo-comunas-v6.json)
+
+## Corte operativo H2.1 Comunas V5
+
+La fuente del encargo y su paquete intacto se ubican en `datos/05_adjuntos_encargos/2.1 V5`. Los CSV se utilizan como evidencia de contraste. La producción parte del canon H1, las respuestas originales, y los cortes V3 y V4 fijados por huella. [Encargo](https://drive.google.com/file/d/17uok4hlwshOX46ot2EdT6kFf7qvJ3k6Z/view) · [Evidencias](https://drive.google.com/file/d/1QWW_9w4XjiACByMHmDkfi1pxiqRKwBBU/view) · [Manifiesto V5](manifiestos/hito2-1-comunas-v5.json)
+
+La carpeta Hito 2.1 Comunas en `resultados/desarrollo` contiene cortes separados. Se descargaron y verificaron las instantáneas de 5 binarios V3 y 6 V4. Los archivos V4 originales conservan sus IDs y ubicación. V5 comprende los cuatro libros operativos y el 01 original de H1 como dependencia de navegación, además de su informe y paquete con la evidencia. [V3](https://drive.google.com/drive/folders/1KKZItI-js5EWSrSPhozF9TkY_rOwacy4) · [V4](https://drive.google.com/drive/folders/1G0_I3nXC3pRtYY1aVhMiUSHdu-y7kO2X) · [V5](https://drive.google.com/drive/folders/1DpamSYRThGqu4tGTOBKO4j1qKxSQoBZd) · [Recuperación con huellas](manifiestos/recuperacion-comunas-v3-v4.json)
+
+El maestro divergente de V3 sigue documentado y preservado en el paquete histórico V4. La conciliación de los seis archivos vigentes V4 de Drive y Git arrojó paridad binaria antes de la ejecución V5. [Manifiesto V4](manifiestos/hito2-1-comunas-v4.json)
+
+## Diccionario del 02A común y evidencia H2.1
+
+La lectura del diccionario confirmó AO como comentario de Comunas y BA como C25. El 02 identificado conserva el homólogo BO. El esquema H2.1 agrega BB Casuística CO, BC Tratamiento CO, BD Aplicación CO y BE Valor anterior CO. La tabla y el filtro incluyen las cuatro columnas. El plan de ensayo y el nuevo preflight se vinculan a las huellas del canon y la base aprobados. Las columnas de gestión quedan excluidas de un eventual plan de exportación al motor. Los contratos históricos conservan su esquema.
+
+Se cotejan los 7.656 C25 con su origen en 02. En 11 registros difiere la subestación derivada entre 02 y 02A. La identidad y el comentario se compararon en ambos libros y se preservaron sus valores. En las dos fichas CO afectadas se retienen las escrituras sin identidad inequívoca. Los originales de las cartas DESA/Litoral y las consultas existentes se conservan. [Reglas y trazabilidad](docs/reglas_negocio/comunas_post_auditoria_v5.md)
+
+Los productos 02A y 03 de H2.1 constituyen el corte común de desarrollo para la eventual continuidad, sujeto a auditoría independiente. El libro de consultas, el informe y el paquete técnico comparten su corte y huellas. [Productos V5](https://drive.google.com/drive/folders/1DpamSYRThGqu4tGTOBKO4j1qKxSQoBZd) · [Inventario verificado](manifiestos/hito2-1-comunas-v5.json)
+
+## Regularización de publicación H1 V8.2.1
+
+Se recuperaron seis productos binarios exactos del corte aprobado, con 9.227.576 bytes en total. La copia divergente del maestro se cotejó con la referencia de Git. Diez de once descargas aprobadas coinciden con el hash de cierre y el maestro vigente de Drive mantiene la divergencia documentada. [Registro](manifiestos/publicacion-hito1-v8-2-1.json)
+
 ## Entradas y productos de cierre V8.2.1
 
 El repositorio conserva los cuatro originales DESA/Litoral transferidos desde Drive y los productos de cierre nuevos o necesarios para consultar la navegación, evidencia y reportería. El cierre queda parcialmente reproducible con GitHub. Las referencias históricas y el motor que permanecen en Drive se identifican por fuente, versión, ruta, tamaño y SHA-256 en el manifiesto. Los productos completos se conservan en las carpetas de desarrollo y aprobados del corte. [Manifiesto y recuperación](manifiestos/hito1-v8-2-1.json) · [Reglas y reproducción](docs/reglas_negocio/reglas_v8_2_1.md)
@@ -24,7 +76,7 @@ El encargo y su ZIP de evidencias están en `datos/05_adjuntos_encargos/08_v8`. 
 | Plataforma | Responsabilidad |
 | --- | --- |
 | Google Drive | Fuente operativa vigente para explorar y procesar datos. Aloja antecedentes originales, formularios enviados, respuestas recibidas, bases de cálculo, planillas de trabajo manual, resultados preliminares, bases de recálculo actualizadas y entregables aprobados. |
-| GitHub | Fuente de referencia para el código, las pruebas, la documentación, las reglas de negocio, las decisiones, el historial de implementaciones y los manifiestos. Conserva los antecedentes y entregables de versiones consolidadas cuando su tamaño y naturaleza lo permiten. |
+| [GitHub de la organización](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias) | Fuente de referencia para el código, las pruebas, la documentación, las reglas de negocio, las decisiones, el historial de implementaciones y los manifiestos. Conserva los antecedentes y entregables de versiones consolidadas cuando su tamaño y naturaleza lo permiten. |
 
 ## Ubicaciones en Google Drive
 

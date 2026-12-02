@@ -1,0 +1,311 @@
+{
+  "esquema": "H2.1-25F-CO-AV-V6",
+  "evento": "EAF 089-2025",
+  "interrupción": 2451,
+  "fecha": "2026-12-02",
+  "estado": "Candidata para auditoría independiente. Validación funcional en Excel pendiente de aceptación del usuario.",
+  "rama": "desarrollo",
+  "implementación": "3f571041ff9817d2f6711b4998ae589cec39ad24",
+  "desarrollo V5 auditada": "f5576aec8cb00339653b04d81c9ac9fd4b92a615",
+  "main H1 aprobado": "84c106d7eb311364ddf44ef4464e80efbfb737eb",
+  "carpeta V6": "https://drive.google.com/drive/folders/1wdXcRHsqd8nwMKv1N7YjAJCG35AGTzWN",
+  "fuentes": {
+    "encargo": {
+      "nombre": "01_Prompt_V6_Codex.md",
+      "sha256": "4519df41e811b16c3701e94821325887db797e35184c26f64d96645e45f1abec",
+      "versionado en": "docs/reglas_negocio/comunas_post_auditoria_v6.md"
+    },
+    "auditoría adjunta": {
+      "nombre": "Auditoria_V5_registros_observados.csv",
+      "sha256": "2a8009477a4ff86a3ac4adb7505b4f4714696c25b1f079bb09b7d21de22965e1",
+      "uso": "262 observaciones verificadas contra los binarios originales"
+    },
+    "02A H1": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26",
+    "02A V5": "4fa88ec74ac8cd79b7b0ed168aebd35426d0eec5bbfcc4199d5a2c5212d19aa7",
+    "paquete V5": "9c37f861d365fb5a1be81ed365c9a9ad4c49c0deb35f75a4ef95bda91a8d015d"
+  },
+  "registro persistente": "manifiestos/catalogo-comunas-v6.json",
+  "contrato": "contrato-v6.json en paquete técnico",
+  "productos cotejados por descarga de Drive": {
+    "02A BD Consolidado de trabajo.xlsx": {
+      "ID Drive": "1n-l5kYJHt_LrrkJKtbqtdry6tRYGD-yC",
+      "Drive": "https://drive.google.com/file/d/1n-l5kYJHt_LrrkJKtbqtdry6tRYGD-yC/view",
+      "ruta Git": "resultados/hito2-1-comunas-v6/02A BD Consolidado de trabajo.xlsx",
+      "sha256": "17d0ab5e369ae2c0cdebee07f051f3599b8d3fbca3c234a60aa443c1589a0bfb",
+      "bytes": 4740866
+    },
+    "Libro de nuevas consultas de Comunas.xlsx": {
+      "ID Drive": "1kUEMGSB7quVYoAkHInadMQbd2x3gTxmD",
+      "Drive": "https://drive.google.com/file/d/1kUEMGSB7quVYoAkHInadMQbd2x3gTxmD/view",
+      "ruta Git": "resultados/hito2-1-comunas-v6/Libro de nuevas consultas de Comunas.xlsx",
+      "sha256": "ed1e5f05dd944ca336cf80740a0cc9ffeaf12e0449376e35765002db935169c5",
+      "bytes": 281850
+    },
+    "Planilla de registros propuestos para incorporación.xlsx": {
+      "ID Drive": "1i_oA4ivizGVXlTne2KGSbgSwc6UcVKRX",
+      "Drive": "https://drive.google.com/file/d/1i_oA4ivizGVXlTne2KGSbgSwc6UcVKRX/view",
+      "ruta Git": "resultados/hito2-1-comunas-v6/Planilla de registros propuestos para incorporación.xlsx",
+      "sha256": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336",
+      "bytes": 6840
+    },
+    "01 Consolidado de respuestas.xlsx": {
+      "ID Drive": "19jZSWqP7y4XH2Zpjt_03rOkWF3GNS0e5",
+      "Drive": "https://drive.google.com/file/d/19jZSWqP7y4XH2Zpjt_03rOkWF3GNS0e5/view",
+      "ruta Git": "resultados/hito1-v8-2-1/01 Consolidado de respuestas.xlsx",
+      "sha256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "bytes": 416711
+    },
+    "03 Libro maestro de gestión.xlsx": {
+      "ID Drive": "1rv6Kopl9CtlfVDnt-LMMeDAQcpUJYN8M",
+      "Drive": "https://drive.google.com/file/d/1rv6Kopl9CtlfVDnt-LMMeDAQcpUJYN8M/view",
+      "ruta Git": "resultados/hito2-1-comunas-v6/03 Libro maestro de gestión.xlsx",
+      "sha256": "a479aabdfbc065c2bc74d2a510eb63801d42f29834d5be2e42b878daad7575d3",
+      "bytes": 208033
+    },
+    "Informe H2.1 Comunas V6.md": {
+      "ID Drive": "1n9waOYFj-P9UoOSX3y4A4n6Rt594p010",
+      "Drive": "https://drive.google.com/file/d/1n9waOYFj-P9UoOSX3y4A4n6Rt594p010/view",
+      "ruta Git": "resultados/hito2-1-comunas-v6/Informe H2.1 Comunas V6.md",
+      "sha256": "4aad5377b15c2b3d8027825e301c3028c4d23bfcd054c4d2224f623e7aa5ddf1",
+      "bytes": 16660
+    },
+    "Paquete técnico H2.1 Comunas.zip": {
+      "ID Drive": "1oZX0O9RYcyT5WKxfaQq1ochHSgS924HC",
+      "Drive": "https://drive.google.com/file/d/1oZX0O9RYcyT5WKxfaQq1ochHSgS924HC/view",
+      "ruta Git": "resultados/hito2-1-comunas-v6/Paquete técnico H2.1 Comunas.zip",
+      "sha256": "a8b6567703d87655adfc1ddd3ceb542a09f891de0c1a1875289cee018f6ab611",
+      "bytes": 214723
+    }
+  },
+  "resultados": {
+    "contrato": "H2.1-25F-CO-AV-V6",
+    "pasada sobre V5": true,
+    "C25": 7656,
+    "DXQ históricas": 1057,
+    "DXI históricos H1": 2145,
+    "fichas CO históricas": 857,
+    "fichas CO vigentes": 984,
+    "fichas G2": 127,
+    "G2 DXI históricos reutilizados": 82,
+    "G2 diferencias históricas": 99,
+    "G2 observaciones BO originales": 511,
+    "G2 C25 históricos": 272,
+    "G2 C25 vinculados": 512,
+    "G2 diferencias por caso y comuna": 164,
+    "G2 retiros AO V5 a V6": 47,
+    "G3 aprobados": 11,
+    "G3 excluidos": 3,
+    "cambios situación V5 a V6": {
+      "AO": 59,
+      "AV": 529,
+      "BB": 13,
+      "BC": 355,
+      "BD": 33,
+      "BE": 4
+    },
+    "cambios en esta pasada": {
+      "AO": 59,
+      "AV": 529,
+      "BB": 13,
+      "BC": 355,
+      "BD": 33,
+      "BE": 4
+    },
+    "AO diferentes de H1": 3926,
+    "AO no aplica": 6679,
+    "BD vigentes": {
+      "APLICADO": 3926,
+      "NO APLICADO": 80
+    },
+    "BC por C25": {
+      "Automático": 3980,
+      "Manual": 21,
+      "Insuficiente": 5
+    },
+    "CEN residuales": 10,
+    "manuales y de suficiencia insuficiente": 11,
+    "C25 sin ficha para discusión": 1,
+    "filas consultas total": 158,
+    "filas internas G2 nuevas": 127,
+    "filas consultas conciliadas": 0,
+    "integridad H1": {
+      "filas C25": 7656,
+      "fórmulas en filas C25": 122496,
+      "partes protegidas idénticas": 39
+    },
+    "paridad 02 BO": {
+      "02 C25 cotejados": 7656,
+      "campos por C25": 15,
+      "posición homóloga": "BO",
+      "tolerancia comparación de hora [s]": 1,
+      "divergencias de subestación derivada [02A, 02]": {
+        "C25-0024": [
+          "223",
+          "233"
+        ],
+        "C25-0038": [
+          "283",
+          "877"
+        ],
+        "C25-1821": [
+          "565",
+          "2014"
+        ],
+        "C25-4801": [
+          "794",
+          "676"
+        ],
+        "C25-4802": [
+          "794",
+          "676"
+        ],
+        "C25-4803": [
+          "794",
+          "676"
+        ],
+        "C25-4804": [
+          "794",
+          "676"
+        ],
+        "C25-4805": [
+          "794",
+          "676"
+        ],
+        "C25-5855": [
+          "578",
+          "2163"
+        ],
+        "C25-6267": [
+          "1841",
+          "1919"
+        ],
+        "C25-6268": [
+          "1841",
+          "1919"
+        ]
+      }
+    },
+    "navegación histórica conocida": {
+      "enlaces de casos": 2145,
+      "por pertenencia a grupo": 90,
+      "enlaces a subíndices": 14,
+      "enlaces de consultas auxiliares": 22,
+      "about:blank": 0,
+      "clases de consultas auxiliares": {
+        "Automático potencial": 12,
+        "Manual": 9,
+        "Sin respuesta": 1
+      }
+    },
+    "Excel de escritorio": "validación funcional pendiente de aceptación del usuario",
+    "altas efectivas": 0,
+    "cierres operativos": 0,
+    "exportaciones motor": 0,
+    "EnS corregida": "NO CALCULADO"
+  },
+  "auditoría estructural e independiente": {
+    "C25": 7656,
+    "cotejo CSV": 262,
+    "históricos G2": 272,
+    "claves de observación BO": 126,
+    "observaciones BO": 511,
+    "alcance total G2": 512,
+    "C25 AO modificados V5": 59,
+    "C25 G3-A conservados": 39,
+    "conservación fórmulas": {
+      "filas C25": 7656,
+      "fórmulas en filas C25": 122496,
+      "partes protegidas idénticas": 39,
+      "inspección OOXML": {
+        "H1": {
+          "error de referencia almacenado": {
+            "AQ": 0,
+            "AT": 0,
+            "AU": 0
+          },
+          "celdas fórmula": {
+            "AQ": 7656,
+            "AT": 7656,
+            "AU": 7656
+          },
+          "rango tabla": "A4:BA7660",
+          "rango filtro": "A4:BA7660",
+          "hojas": 9,
+          "hojas ocultas": 6
+        },
+        "V6": {
+          "error de referencia almacenado": {
+            "AQ": 0,
+            "AT": 0,
+            "AU": 0
+          },
+          "celdas fórmula": {
+            "AQ": 7656,
+            "AT": 7656,
+            "AU": 7656
+          },
+          "rango tabla": "A4:BE7660",
+          "rango filtro": "A4:BE7660",
+          "hojas": 9,
+          "hojas ocultas": 6
+        }
+      },
+      "validación en Excel nativo": "Pendiente"
+    },
+    "maestro y consultas": {
+      "fichas": 984,
+      "originales preservadas": 857,
+      "filas de consultas": 158,
+      "filas nuevas de consultas": 127,
+      "partes 03 modificadas": [
+        "xl/worksheets/_rels/sheet4.xml.rels",
+        "xl/worksheets/sheet4.xml",
+        "xl/worksheets/sheet9.xml"
+      ]
+    },
+    "C25 sin AV V5": 237,
+    "C25 sin AV V5 con BD aplicado": 222,
+    "C25 con Pendiente BC V5": 64,
+    "C25 sin AV V6": 0,
+    "C25 con CEN V5": 56,
+    "C25 con CEN V6": 10,
+    "pérdidas AV H1 en V5 y resultado V6": {
+      "C25-0751": "CO-281",
+      "C25-4801": "CO-378",
+      "C25-4802": "CO-378",
+      "C25-4803": "CO-378",
+      "C25-4804": "CO-378",
+      "C25-4805": "CO-378",
+      "C25-5855": "CO-036"
+    },
+    "claves históricas G2": 82,
+    "claves nuevas sin antecedente inventariado G2": 45,
+    "casuísticas": {
+      "G1 – CO-01": 2125,
+      "G2 – CO-09": 512,
+      "G3 – CO-06A": 354,
+      "G3 – CO-08": 716,
+      "G3 – CO-07": 280,
+      "G1 – CO-05": 44,
+      "G3 – CO-06B": 22,
+      "G1-A": 6,
+      "G1 – CO-02": 47,
+      "G1 – CO-03": 187,
+      "G1 – CO-04": 10,
+      "G1-B": 5,
+      "G3-B": 3,
+      "G1-C": 8,
+      "G3-C": 3
+    }
+  },
+  "pruebas": {
+    "regresiones enfocadas V3–V5 aprobadas": 33,
+    "V6 aprobadas sobre candidata final": 8,
+    "idempotencia con aportes de copia": true,
+    "Excel nativo": "Pendiente de aceptación del usuario"
+  },
+  "históricos preservados": [
+    "manifiestos/hito2-1-comunas-v5.json",
+    "manifiestos/recuperacion-comunas-v3-v4.json"
+  ]
+}

@@ -1,5 +1,101 @@
 # Gestión y cierre de inconsistencias del recálculo 25-F
 
+El desarrollo oficial se aloja en [davidrivasdos2/recalculo-25f-gestion-inconsistencias](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias), rama `desarrollo`. Para retomar el proyecto, sigue la [guía de instalación](docs/INSTALACION_25F.md), la [skill de inicio](.agents/skills/inicio-recalculo-25f/SKILL.md) y el [punto de reanudación](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación).
+
+## Cierre acumulativo de H2.1 Comunas V7.3
+
+La candidata de consolidación reúne los siete productos de V7.3 y ocho referencias de Hito 1 V8.2.1 en su estructura de uso. Cada entrega sucesora hereda el conjunto de resultados, conserva las huellas de los productos que corresponda mantener y reúne las sustituciones autorizadas y los productos nuevos. La carpeta de cada corte contiene una pareja vigente 02A/03 y sus compañeros. [Índice de la entrega](resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3-consolidado.json)
+
+## H2.1 Comunas V7.3
+
+El maestro presenta las 987 fichas desde el listado habitual, los registros del ámbito y su actuación acreditada. Los cuatro compañeros conservan el binario V7.2. El registro estructurado y la autoauditoría acompañan al maestro. [Informe](resultados/hito2-1-comunas-v7-3/Informe%20H2.1%20Comunas%20V7.3.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3.json)
+
+```sh
+python -m hito2.ejecutar_comunas_v7_3 --destino /ruta/V73 --evidencia /ruta/evidencia
+```
+
+El procedimiento usa V7.2 por defecto y genera los cinco libros y la evidencia. Conserva los nombres de los compañeros al revisar los enlaces del maestro en Excel de escritorio.
+
+## H2.1 Comunas V7.2
+
+Candidata de cierre documental posterior a la auditoría independiente de V7.1. Se recompusieron cinco resultados del maestro y se incorporó el 01 exacto a la entrega. El 02A reutiliza el binario auditado V7.1. La aceptación funcional en Excel de escritorio sigue pendiente. [Informe](resultados/hito2-1-comunas-v7-2/Informe%20H2.1%20Comunas%20V7.2.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-2.json) · [Encargo](docs/reglas_negocio/comunas_regularizacion_documental_v7_2.md)
+
+```sh
+python -m hito2.ejecutar_comunas_v7_2 \
+  --h1 resultados/hito1-v8-2-1 --v71 resultados/hito2-1-comunas-v7-1 \
+  --destino /ruta/V72 --evidencia /ruta/evidencia
+```
+
+El comando genera las cinco planillas y la evidencia documental. La entrega incluye el informe y el paquete técnico. Mantén los nombres de los archivos y guarda el 01 junto a los demás libros para recorrer los enlaces relativos del maestro.
+
+## H2.1 Comunas V7.1
+
+Regularización posterior a la auditoría independiente de V7, sobre la candidata fijada en `61ace74`. Se corrigieron 13 AO y se retiraron ocho falsos sobrantes del libro complementario. Continúan pendientes la auditoría independiente del nuevo corte y la aceptación funcional en Excel de escritorio. [Encargo](docs/reglas_negocio/comunas_post_auditoria_v7_1.md) · [Informe](resultados/hito2-1-comunas-v7-1/Informe%20H2.1%20Comunas%20V7.1.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-1.json)
+
+La ejecución incremental y su auditoría parten de los libros versionados. Desde la raíz del repositorio, usa una carpeta nueva para cada salida.
+
+```sh
+python -m hito2.ejecutar_comunas_v7_1 \
+  --h1 resultados/hito1-v8-2-1 --v6 resultados/hito2-1-comunas-v6 \
+  --v7 resultados/hito2-1-comunas-v7 --datos datos --destino /ruta/V71 --evidencia /ruta/evidencia
+python -m hito2.auditar_comunas_v7_1 \
+  --h1 resultados/hito1-v8-2-1 --v6 resultados/hito2-1-comunas-v6 \
+  --v7 resultados/hito2-1-comunas-v7 --v71 /ruta/V71 --evidencia /ruta/evidencia
+```
+
+El consolidado 01 se reutiliza desde `resultados/hito1-v8-2-1/`. Para recorrer los hipervínculos externos en Excel, guarda una copia con el mismo nombre junto al maestro y los demás libros.
+
+## H2.1 Comunas V7
+
+Candidata del tratamiento automático para auditoría independiente. Conserva la correspondencia CO y los antecedentes para la futura revisión Manual. La verificación funcional en Excel de escritorio sigue pendiente. [Drive](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Informe](resultados/hito2-1-comunas-v7/Informe%20H2.1%20Comunas%20V7.md) · [Reglas](docs/reglas_negocio/comunas_post_auditoria_v7.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7.json)
+
+Reproducir con las carpetas versionadas H1, V5 y V6. La copia `--vigente` puede ser V6 para la pasada inicial o V7 para comprobar idempotencia.
+
+```sh
+python -m hito2.ejecutar_comunas_v7 \
+  --h1 resultados/hito1-v8-2-1 --v5 resultados/hito2-1-comunas-v5 \
+  --v6 resultados/hito2-1-comunas-v6 --vigente resultados/hito2-1-comunas-v6 \
+  --datos datos --destino /ruta/V7 --evidencia /ruta/evidencia --registro manifiestos/catalogo-comunas-v7.json
+python -m hito2.auditar_comunas_v7 \
+  --h1 resultados/hito1-v8-2-1 --v6 resultados/hito2-1-comunas-v6 \
+  --v7 /ruta/V7 --regla docs/reglas_negocio/comunas_post_auditoria_v7.md --evidencia /ruta/evidencia
+```
+
+## H2.1 Comunas V6
+
+Candidata de desarrollo para auditoría independiente y prueba de Excel de escritorio. Los G2 internos tienen ID CO persistente, el maestro remite a su antecedente en el libro de consultas y los casos Manual incluyen una pregunta de ingeniería. [Reglas](docs/reglas_negocio/comunas_post_auditoria_v6.md) · [Informe](resultados/hito2-1-comunas-v6/Informe%20H2.1%20Comunas%20V6.md) · [Drive V6](https://drive.google.com/drive/folders/1wdXcRHsqd8nwMKv1N7YjAJCG35AGTzWN) · [Manifiesto](manifiestos/hito2-1-comunas-v6.json)
+
+Desde la raíz del repositorio, reproducir con los resultados H1 V8.2.1 y V5. La ruta `--vigente` acepta los tres libros operativos V5 conciliados o un corte V6 para la reejecución.
+
+```sh
+python -m hito2.ejecutar_comunas_v6 \
+  --h1 resultados/hito1-v8-2-1 --v5 resultados/hito2-1-comunas-v5 \
+  --vigente resultados/hito2-1-comunas-v5 --datos datos \
+  --destino /ruta/V6 --evidencia /ruta/evidencia --registro manifiestos/catalogo-comunas-v6.json
+python -m hito2.auditar_comunas_v6 \
+  --h1 resultados/hito1-v8-2-1 --v5 resultados/hito2-1-comunas-v5 \
+  --v6 /ruta/V6 --evidencia /ruta/evidencia --adjunto /ruta/Auditoria_V5_registros_observados.csv
+```
+
+## H2.1 Comunas V5 · Corte histórico
+
+La candidata V5 utilizó Hito 1 V8.2.1. Se recompusieron los comentarios de Comunas por C25, preservando la evidencia técnica de la distribuidora. AV contiene los IDs CO acreditados. El maestro común conserva su navegación y su G visible. Los productos y sus pruebas corresponden a una entrega para auditoría independiente. [Reglas V5](docs/reglas_negocio/comunas_post_auditoria_v5.md) · [Carpeta V5](https://drive.google.com/drive/folders/1DpamSYRThGqu4tGTOBKO4j1qKxSQoBZd) · [Informe](resultados/hito2-1-comunas-v5/Informe%20H2.1%20Comunas%20V5.md) · [Manifiesto](manifiestos/hito2-1-comunas-v5.json)
+
+Para reproducir, instalar `requirements-hito1.txt` y extraer los directorios de resultados de los cortes `65c38f7` y `ce19b175` por separado. Usar como vigente la copia V4 conciliada o ejecutar sobre la candidata V5 para la prueba de idempotencia.
+
+```sh
+python -m hito2.ejecutar_comunas_v5 \
+  --h1 resultados/hito1-v8-2-1 --v3 /ruta/V3 --v4 /ruta/V4 \
+  --vigente /ruta/V4 --datos datos --destino /ruta/V5 --evidencia /ruta/evidencia
+python -m hito2.auditar_comunas_v5 \
+  --h1 resultados/hito1-v8-2-1 --v3 /ruta/V3 --v4 /ruta/V4 \
+  --v5 /ruta/V5 --datos datos --adjuntos /ruta/evidencias-descomprimidas --evidencia /ruta/evidencia
+H21_V5_PRODUCTOS=/ruta/V5 H21_V5_EVIDENCIA=/ruta/evidencia \
+  python -m unittest discover -s tests -p 'test_h21_comunas_v5.py' -v
+```
+
+Mantener juntos los libros V5, el ZIP técnico y la copia binaria del 01 de H1 incluida en Drive para abrir los vínculos relativos. Cada corte entregado a auditoría tiene su carpeta propia. [V3 recuperada](https://drive.google.com/drive/folders/1KKZItI-js5EWSrSPhozF9TkY_rOwacy4) · [V4 preservada](https://drive.google.com/drive/folders/1G0_I3nXC3pRtYY1aVhMiUSHdu-y7kO2X) · [Huellas e IDs de las instantáneas](manifiestos/recuperacion-comunas-v3-v4.json)
+
 ## Para continuar el proyecto
 
 Leer primero [AGENTS.md](AGENTS.md) y el [punto de reanudación de la memoria de negocio](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación). El [protocolo de continuidad](docs/PROTOCOLO_CONTINUIDAD_25F.md) define su mantenimiento.
@@ -53,6 +149,8 @@ Las planillas de trabajo deberán presentar al ingeniero la información origina
 La trazabilidad deberá vincular la inconsistencia y el comentario originales con los registros afectados, la consulta, la respuesta, los respaldos, la regla o evaluación aplicada, la conclusión, el cambio realizado y la verificación del cierre. La reportería deberá mostrar por separado los tratamientos propuestos, los aplicados y los cierres verificados.
 
 ## Repositorio y forma de trabajo
+
+La migración del 2 de diciembre de 2026 conservó las ramas y su historial. El repositorio personal queda como respaldo de solo lectura y como referencia de publicaciones anteriores. Los SHA de migración constan en el [registro de decisiones](DECISIONES.md#migración-del-repositorio).
 
 - Google Drive es la fuente operativa de antecedentes y entregables. `datos/` conserva el inventario inicial versionado en GitHub. [Fuentes e inventario](DATOS.md)
 - GitHub versiona el código, las pruebas, la documentación, las reglas, las decisiones y los manifiestos. La exploración, el diseño y la aprobación de reglas se realizan de forma iterativa con el usuario. Codex publica los cambios incrementales de código y documentación en `desarrollo` y actualiza los entregables afectados en la carpeta operativa de Drive.

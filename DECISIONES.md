@@ -1,5 +1,71 @@
 # Registro de decisiones
 
+## Cierre acumulativo de Comunas V7.3 · 2 de diciembre de 2026
+
+El usuario autorizó por encargo la consolidación del automatismo de Comunas tras la auditoría independiente favorable de V7.3, sujeta a la condición de Excel de escritorio. Cuando se verifiquen el merge, la entrega aprobada y su paridad, se inicia H2.2 sobre esos libros comunes en `desarrollo`. En respuesta a la consulta sobre el PR #1, el usuario autorizó consolidar con la prueba nativa pendiente. La excepción se limita a esa fusión. Las gestiones humanas siguen su curso de revisión de ingeniería. [Manifiesto de cierre](manifiestos/hito2-1-comunas-v7-3-consolidado.json)
+
+Cada corte entregado a auditoría o aprobado reúne todos los resultados operativos y antecedentes de resultado del corte precedente. Las sustituciones autorizadas, el origen y las huellas se documentan y se preservan los cortes históricos. [Índice de la entrega](resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md)
+
+## Migración del repositorio
+
+El usuario estableció el [repositorio de la organización](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias) como sede oficial de desarrollo el 2 de diciembre de 2026. El [repositorio personal](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias) queda como respaldo histórico de solo lectura. Se preservan los enlaces a publicaciones, PR y decisiones anteriores y se usa el remoto de la organización para el trabajo vigente.
+
+| Rama | SHA de migración verificado en la organización |
+| --- | --- |
+| `main` | `84c106d7eb311364ddf44ef4464e80efbfb737eb` |
+| `desarrollo` | `61ace74a30047b3c0d6b2143cac28d336cb35bdb` |
+
+La autorización de esta sesión cubre la comprobación de continuidad y la publicación de documentación y configuración de inicio en `desarrollo`. La siguiente actividad autorizada es la auditoría independiente de Comunas V7. [Estado](ESTADO.md) · [Protocolo](AGENTS.md#ramas-y-publicación)
+
+## Presentación del resultado vigente en Comunas V7.3
+
+La auditoría independiente V7.2 confirmó los tratamientos automáticos de Comunas. El encargo V7.3 autoriza regenerar la presentación de G desde las fuentes y los C25 acreditados. Cada explicación distingue casuística, caso, cobertura habitual, cálculo, diferencia y actuación. Los binarios, los tratamientos de negocio, las gestiones y la aceptación funcional conservan sus estados. [Encargo V7.3](docs/reglas_negocio/comunas_presentacion_maestro_v7_3.md)
+
+## Regularización documental V7.2 después de la auditoría V7.1
+
+La auditoría independiente confirmó las reglas y el tratamiento de AO aplicados en V7.1. Se acordó recomponer la presentación vigente de CANADA y mantener la decisión de titularidad en Manual. Se recalculan los recuentos de presentación por C25 frente a H1, se concilia el metadato del filtro y se incorpora el 01 binario exacto en la entrega. El alcance autoriza presentar la candidata para cotejo focalizado y aceptación en Excel. [Encargo V7.2](docs/reglas_negocio/comunas_regularizacion_documental_v7_2.md) · [Informe](resultados/hito2-1-comunas-v7-2/Informe%20H2.1%20Comunas%20V7.2.md)
+
+## Regularización V7.1 después de la auditoría V7
+
+El encargo del 2 de diciembre de 2026 aprueba las correcciones de alcance territorial y de identidad por alimentador y episodio. Se regularizan las diferencias invalidadas en 02A, 03 y el libro complementario. Se conservan los IDs, el historial de consultas, la titularidad Manual de CANADA y la identificación Manual del RE de EMELCA. El cierre del automatismo requiere auditoría independiente del corte y aceptación en Excel de escritorio. [Encargo V7.1](docs/reglas_negocio/comunas_post_auditoria_v7_1.md)
+
+## Decisiones V7 de Comunas
+
+- Retirar ratificaciones CO-01 redundantes con H igual a C y solicitudes CO-02 cuando H y E ya están explícitamente delimitadas. Preservar AO y los aportes humanos CO-02.
+- Homologar la redacción CO-07 conservando comunas, causa y momento. Crear solicitudes CO-08 solamente cuando la rectificación agota H tras conciliar las fuentes vigentes.
+- Usar el catálogo de variantes inequívocas sustentado en Z y retirar falsas ausencias mediante CO-10 en el mismo ámbito eléctrico y episodio. Conservar las causas coexistentes.
+- Censar el texto topológico histórico, conservar la atribución comprobada y registrar en Manual los ámbitos realmente inciertos. Mantener HELSBY y LOS MOLLES abiertos cuando difiere la subestación, reconociendo la cobertura remitida.
+- Incorporar SAN JAVIER NIRIVILO al maestro como antecedente interno Manual, con ID persistente y pregunta. Conciliar denominadores del maestro. La aceptación funcional requiere Excel nativo. [Encargo V7](docs/reglas_negocio/comunas_post_auditoria_v7.md)
+
+## Decisiones V6 de Comunas
+
+- Formalizar el G2 interno con ID CO y antecedente persistente. Reutilizar los DXI del inventario cuando corresponden. La gestión documental genera filas de sobrantes en el libro de consultas y mantiene las 1.057 DXQ emitidas.
+- Acreditar MALLERMO/PICHILEMU, CENTRAL/CHILLANCITO y ANCUL/NANCUL con su alcance eléctrico y documental. Excluir candidatos de contexto de PUERTO, CHALLAY y LONGOTOMA.
+- Distinguir tratamiento de estado. Las reversiones de intervenciones erróneas vuelven a NO APLICADO si resta el AO H1. Documentar cada caso Manual con pregunta y expediente.
+- Exigir apertura y recálculo en Excel nativo para la aceptación funcional. La verificación OOXML forma parte de la preservación estructural. [Encargo V6](docs/reglas_negocio/comunas_post_auditoria_v6.md)
+
+## Decisiones V5 de Comunas
+
+- Mantener en AO la afectación excepcional acreditada CO-03 y la distinción H/E acreditada CO-04. Las observaciones administrativas se retiran por cláusula cuando la identidad, el alcance y la fuente se acreditan.
+- Limitar AV a IDs CO reales. Registrar G2 históricos y gestiones sin ficha en la evidencia y el catálogo. Conservar los cursos independientes y el valor anterior a la primera intervención.
+- Publicar cada corte entregado para auditoría en su propia carpeta de Drive. Conservar las ubicaciones originales y verificar huellas de los cortes históricos y vigentes.
+
+Estas decisiones reemplazan el retiro generalizado de afectaciones excepcionales, la reducción de CO-04 a faltantes y el uso de referencias internas en AV de V4. El catálogo conserva las reglas anteriores compatibles. [Encargo aprobado](docs/reglas_negocio/comunas_post_auditoria_v5.md) · [Instantáneas](manifiestos/recuperacion-comunas-v3-v4.json)
+
+## Decisiones históricas V4 de Comunas
+
+La V4 sustituye los comentarios de sobrantes de V3 §7.3, §7.4, §8.5 y §12.2, y la explicación referencial de §8.4. Mantiene los antecedentes históricos y la gestión de diferencias. CO-06A de §8.1 admite una mejora sustentada, con escritura efectiva y trazabilidad. Se registran las referencias AV tipadas a fichas CO, GC histórico y gestión por C25. El maestro conserva G como prosa visible, renueva el catálogo y preserva aportes humanos. La cuarta planilla prepara las dos filas recibidas para decisión de ingeniería. [Especificación V4](docs/reglas_negocio/comunas_post_auditoria_v4.md)
+
+## H2.1 · Base y maestro comunes, trazabilidad por eje
+
+La V3 autoriza modificar efectivamente el comentario de Comunas de la copia de desarrollo de 02A. Se usa una sola base y un solo maestro transversales. Las cuatro columnas CO de gestión registran código, curso, aplicación binaria y valor anterior íntegro. Un C25 aplicado se acredita por el par antes/después, aunque la reejecución no genere otra escritura. La falta de comentario es un valor literal vacío. Los códigos auxiliares y los borradores dejan intacto el universo persistente H1.
+
+El 03 mantiene sus columnas, resultados humanos, identificadores y enlaces. Usa su campo Resultado automático para el tratamiento real y agrega Casuísticas CO con condiciones, variantes y conteos deduplicados. La hoja de consultas conserva las opciones de Config mediante celdas auxiliares ocultas en Comunas habituales, sin agregar una hoja. La auditoría independiente revisará esta entrega antes de su eventual consolidación y del trabajo sobre el motor oficial. [Especificación](docs/reglas_negocio/comunas_tratamiento_automatico.md)
+
+## Publicación completa de resultados operativos
+
+El encargo V3 de H2.1 acuerda completar los resultados operativos de cada hito tanto en GitHub privado como en Drive. Las excepciones requieren aprobación expresa y deben identificar ubicación, ID, huella, causa y límite de portabilidad. La regularización histórica H1 conserva su commit y manifiesto independiente. [Registro](manifiestos/publicacion-hito1-v8-2-1.json)
+
 ## Hito 1 V8.2.1 · Subíndices, continuidad y trabajo posterior
 
 **Acordado en el encargo de cierre del 1 de diciembre de 2026.** Se separa el trabajo de AL-018, AL-019, AL-027, AL-029, AL-040, AL-045 y AL-050 por ámbito automático y Manual o pendiente. La propuesta de convertir íntegramente esos padres en Manual queda reemplazada. La convención técnica es `-A` y `-M`, manteniendo los 22 DXQ y sus estados. Los ámbitos preservan las 12 preparaciones, nueve consultas Manual y un pendiente documental, AL-040-03. El propósito es evitar bloquear las actuaciones acreditadas o cerrar el padre al resolver sólo un componente.

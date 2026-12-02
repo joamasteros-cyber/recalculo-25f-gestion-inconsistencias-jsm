@@ -1,0 +1,220 @@
+{
+  "esquema": "H2.1-25F-CO-AV-V7",
+  "evento": "EAF 089-2025",
+  "interrupción": 2451,
+  "fecha": "2026-12-02",
+  "estado": "Candidata para auditoría independiente. Validación funcional en Excel pendiente de aceptación del usuario.",
+  "rama": "desarrollo",
+  "desarrollo antes": "5d79744cdccec7a2ed91f87de49ec8192351b77b",
+  "implementación": "a6b04bc6b4d0b1f12e7203ef2403b60b6718aaf6",
+  "main aprobado": "84c106d7eb311364ddf44ef4464e80efbfb737eb",
+  "encargo": {
+    "archivo": "01_Prompt_V7_Codex.md",
+    "SHA-256": "9ef46c96b152a834f8051f0435d3eca9f1906b0b2cac753a1549edfc097fd2fe",
+    "ruta Git": "docs/reglas_negocio/comunas_post_auditoria_v7.md"
+  },
+  "fuentes binarios": {
+    "resultados/hito1-v8-2-1/02A BD Consolidado de trabajo.xlsx": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26",
+    "resultados/hito2-1-comunas-v6/02A BD Consolidado de trabajo.xlsx": "17d0ab5e369ae2c0cdebee07f051f3599b8d3fbca3c234a60aa443c1589a0bfb",
+    "resultados/hito2-1-comunas-v6/03 Libro maestro de gestión.xlsx": "a479aabdfbc065c2bc74d2a510eb63801d42f29834d5be2e42b878daad7575d3",
+    "resultados/hito2-1-comunas-v6/Libro de nuevas consultas de Comunas.xlsx": "ed1e5f05dd944ca336cf80740a0cc9ffeaf12e0449376e35765002db935169c5",
+    "resultados/hito2-1-comunas-v6/Paquete técnico H2.1 Comunas.zip": "a8b6567703d87655adfc1ddd3ceb542a09f891de0c1a1875289cee018f6ab611"
+  },
+  "registro persistente": "manifiestos/catalogo-comunas-v7.json",
+  "contrato": "Paquete técnico, contrato-v7.json",
+  "Drive V7": "https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ",
+  "productos cotejados por descarga": {
+    "02A BD Consolidado de trabajo.xlsx": {
+      "ID Drive": "13V4u9-kOQizDotuuqIQepZSNaNfdxhoC",
+      "Drive": "https://drive.google.com/file/d/13V4u9-kOQizDotuuqIQepZSNaNfdxhoC/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7/02A BD Consolidado de trabajo.xlsx",
+      "SHA-256": "6680fe9239e83af3b8d8e975bb33db40529376e43096ba7598eeb5096951372d",
+      "bytes": 4743852
+    },
+    "03 Libro maestro de gestión.xlsx": {
+      "ID Drive": "178CQYsuTHsDlEkabSbCWTkWA3oy2Ex9r",
+      "Drive": "https://drive.google.com/file/d/178CQYsuTHsDlEkabSbCWTkWA3oy2Ex9r/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7/03 Libro maestro de gestión.xlsx",
+      "SHA-256": "8bde298c8df26167b75461aecf06cf880589871f78d3e3965fc1478d02f06817",
+      "bytes": 212454
+    },
+    "Libro de nuevas consultas de Comunas.xlsx": {
+      "ID Drive": "1owhlYbCLoITmOVNzbnkX9kMmr6w0wXNN",
+      "Drive": "https://drive.google.com/file/d/1owhlYbCLoITmOVNzbnkX9kMmr6w0wXNN/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7/Libro de nuevas consultas de Comunas.xlsx",
+      "SHA-256": "35f48b8ed5f1e378639f38ec745560496d278b758153ca3c7f07ad0dee4e5df2",
+      "bytes": 290479
+    },
+    "Planilla de registros propuestos para incorporación.xlsx": {
+      "ID Drive": "1Zred5_600qjkvp8HqoxxaID-qUQ9tGjV",
+      "Drive": "https://drive.google.com/file/d/1Zred5_600qjkvp8HqoxxaID-qUQ9tGjV/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7/Planilla de registros propuestos para incorporación.xlsx",
+      "SHA-256": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336",
+      "bytes": 6840
+    },
+    "01 Consolidado de respuestas.xlsx": {
+      "ID Drive": "1IDUjgQ2mPvn4Ek2KO95grnlhCsNS4UcT",
+      "Drive": "https://drive.google.com/file/d/1IDUjgQ2mPvn4Ek2KO95grnlhCsNS4UcT/view",
+      "ruta Git": "resultados/hito1-v8-2-1/01 Consolidado de respuestas.xlsx",
+      "SHA-256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "bytes": 416711
+    },
+    "Informe H2.1 Comunas V7.md": {
+      "ID Drive": "127a52E5DocKoWs9Nm9yid1-bu-F1RQiz",
+      "Drive": "https://drive.google.com/file/d/127a52E5DocKoWs9Nm9yid1-bu-F1RQiz/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7/Informe H2.1 Comunas V7.md",
+      "SHA-256": "b6d8ac5c33eb328b3aeca40429102d90fb6b7753ea1a150a066269e9f7888b32",
+      "bytes": 41801
+    },
+    "Paquete técnico H2.1 Comunas.zip": {
+      "ID Drive": "1Ib2hRWJ7zAqa4Al0BlT_V50xzhsthMjy",
+      "Drive": "https://drive.google.com/file/d/1Ib2hRWJ7zAqa4Al0BlT_V50xzhsthMjy/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7/Paquete técnico H2.1 Comunas.zip",
+      "SHA-256": "8b5eda48d473c2da9346828bac67af8f18e295a683462aad4111d0ef541af20e",
+      "bytes": 178267
+    }
+  },
+  "pruebas": {
+    "regresión V5 aprobadas": 9,
+    "regresión V6 aprobadas": 8,
+    "V7 final aprobadas": 8,
+    "idempotencia con aportes": true,
+    "prueba funcional Excel desktop": "Pendiente"
+  },
+  "resultados": {
+    "C25": 7656,
+    "DXQ emitidas": 1057,
+    "CO históricos": 857,
+    "G2 internos preservados": 127,
+    "nuevos CO internos": 3,
+    "fichas CO vigentes": 987,
+    "casos totales del maestro": 2275,
+    "estados": {
+      "Automático / Trabajado": 973,
+      "Manual / Pendiente": 12,
+      "Insuficiente / Pendiente": 2
+    },
+    "consultas V7": 183,
+    "retiros CO-02": 14,
+    "nuevas CO-08": 39,
+    "grupos H por alcance y episodio": 157,
+    "CO-01 removidas": 12,
+    "CO-07 homologadas": 280,
+    "falsas ausencias": 17,
+    "históricos inventariados": 68,
+    "históricos adicionales": 0,
+    "históricos por decisión": {
+      "Manual: atribución territorial incierta. El G2 de la fila no acredita esta ausencia.": 2,
+      "Se conserva el literal histórico de BO. C del mismo ámbito no lo contradice y no hay respuesta aplicable que lo sustituya.": 40,
+      "Manual vigente. Se preserva la cláusula para decidir su propio alcance.": 9,
+      "Retiro de ausencia contradicha por C del mismo ámbito y episodio": 17
+    },
+    "AO distintos de H1": 3933,
+    "AO con texto": 959,
+    "cambios V6→V7": {
+      "AO": 316,
+      "AV": 3,
+      "BB": 20,
+      "BC": 3,
+      "BD": 7,
+      "BE": 1
+    },
+    "cambios en pasada": {
+      "AO": 316,
+      "AV": 3,
+      "BB": 20,
+      "BC": 3,
+      "BD": 7,
+      "BE": 1
+    },
+    "integridad": {
+      "filas C25": 7656,
+      "fórmulas en filas C25": 122496,
+      "partes protegidas idénticas": 39
+    },
+    "Excel nativo": "Validación funcional en Excel pendiente de aceptación del usuario",
+    "altas efectivas": 0,
+    "cierres operativos": 0,
+    "exportaciones": 0,
+    "EnS corregida": "NO CALCULADO"
+  },
+  "auditoría": {
+    "estructural": {
+      "filas C25": 7656,
+      "fórmulas en filas C25": 122496,
+      "partes protegidas idénticas": 39,
+      "inspección OOXML": {
+        "H1": {
+          "error de referencia almacenado": {
+            "AQ": 0,
+            "AT": 0,
+            "AU": 0
+          },
+          "celdas fórmula": {
+            "AQ": 7656,
+            "AT": 7656,
+            "AU": 7656
+          },
+          "rango tabla": "A4:BA7660",
+          "rango filtro": "A4:BA7660",
+          "hojas": 9,
+          "hojas ocultas": 6
+        },
+        "V6": {
+          "error de referencia almacenado": {
+            "AQ": 0,
+            "AT": 0,
+            "AU": 0
+          },
+          "celdas fórmula": {
+            "AQ": 7656,
+            "AT": 7656,
+            "AU": 7656
+          },
+          "rango tabla": "A4:BE7660",
+          "rango filtro": "A4:BE7660",
+          "hojas": 9,
+          "hojas ocultas": 6
+        }
+      },
+      "validación en Excel nativo": "Pendiente"
+    },
+    "históricos": 68,
+    "claves": 23,
+    "falsas ausencias con presencia reconstruida desde H1": [
+      "C25-7177",
+      "C25-7178",
+      "C25-7179",
+      "C25-7180",
+      "C25-7181",
+      "C25-7182",
+      "C25-7614",
+      "C25-7615",
+      "C25-7616",
+      "C25-7617",
+      "C25-7618",
+      "C25-7619",
+      "C25-7620",
+      "C25-7621",
+      "C25-7625",
+      "C25-7626",
+      "C25-7627"
+    ],
+    "C25 AO cotejados": 7656,
+    "cambios AO acreditados": 316,
+    "transferencias": 280,
+    "CO-03 intactos": 187,
+    "consultas": {
+      "bajas": 14,
+      "altas": 39,
+      "final": 183,
+      "internas G2": 127
+    },
+    "maestro": {
+      "CO": 987,
+      "transversal": 2275,
+      "rangos válidos": true
+    },
+    "prueba funcional Excel nativo": "Pendiente"
+  }
+}

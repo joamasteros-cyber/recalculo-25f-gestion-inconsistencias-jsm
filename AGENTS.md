@@ -8,9 +8,11 @@
 
 ## Ramas y publicación
 
+- Desde el 2 de diciembre de 2026, usar el [repositorio oficial de la organización](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias) como remoto `origin` para desarrollo y publicación. El [repositorio personal](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias) es respaldo histórico de solo lectura. Conservar sus referencias en los registros de publicaciones y decisiones anteriores.
 - Trabajar en la rama permanente `desarrollo`, creada desde `main`. Recuperar la última versión publicada de `desarrollo` antes de implementar y comprobar los cambios concurrentes antes de publicar.
 - En cada iteración ordinaria, consultar solo los antecedentes vigentes necesarios en `datos/`, publicar los cambios de código y documentación directamente en `desarrollo` y generar o actualizar los entregables afectados en `resultados/desarrollo/`. Evitar duplicar resultados intermedios en GitHub y hacer sincronizaciones completas entre plataformas. Los cambios menores se publican sin pull request. [Antecedentes](https://drive.google.com/drive/folders/1K3yargJqIjvLPnuXCSzXlVshoV13ht__) · [Entregables de desarrollo](https://drive.google.com/drive/folders/103ImIYiBVGhmxXtwAS2HUzCPfizWyUZY)
 - Al informar el resultado, indicar qué archivos cambiaron y dónde quedaron disponibles.
+- Publicar cada iteración enviada a revisión o auditoría en una carpeta de Drive independiente y conservar los IDs de archivos previos. Verificar por descarga su paridad con Git. [Ubicaciones](DATOS.md#corte-candidato-h21-comunas-v73)
 - Conservar `desarrollo`, el historial y los cambios ajenos al encargo. Usar commits que agrupen cambios relacionados.
 
 ## Consolidación de versiones
@@ -19,13 +21,23 @@ Cuando el usuario solicite cerrar una versión:
 
 1. Identificar el commit de código, la versión de las reglas, los antecedentes efectivamente usados y los entregables definitivos.
 2. Incorporar a GitHub las entradas y salidas necesarias para la portabilidad y reproducibilidad que puedan conservarse allí por su tamaño y naturaleza. Transferir únicamente archivos nuevos o modificados y comparar los hashes de origen y destino después de la transferencia. Para los archivos que deban permanecer en Drive, registrar ID, versión, ubicación y hash en GitHub e informar si la versión no queda autocontenida. [Gestión de archivos grandes](DATOS.md#archivos-grandes)
-3. Registrar en un manifiesto la correspondencia entre código, reglas, antecedentes y entregables. Preparar un único pull request desde `desarrollo` hacia `main`. La fusión y cualquier modificación de `main` requieren autorización explícita.
-4. Tras la aprobación confirmada, conservar la versión aprobada de los entregables en `resultados/aprobados/`, preservando los históricos. Declarar la consolidación completa solo después de resolver las operaciones pendientes y las discrepancias entre plataformas. [Entregables aprobados](https://drive.google.com/drive/folders/1xfGZ2nab1O8Lj8uOjrXjbFkcvprY6Y-p)
+3. Reunir en cada entrega a auditoría o aprobada todos los productos de resultado del corte precedente, incluidas las subcarpetas y los compañeros de navegación. Conservar los heredados por SHA-256, sustituir sólo los productos autorizados y agregar los nuevos. Mantener una única pareja 02A/03 por corte. Publicar el mismo inventario en el GitHub privado y en Drive con índice, manifiesto, procedencia, IDs y comprobación por descarga. Preservar las entregas históricas y documentar las excepciones autorizadas con motivo, ubicación y huella. OneDrive sólo consume los archivos versionados en Git.
+4. Registrar en un manifiesto la correspondencia entre código, reglas, antecedentes y entregables. Preparar un único pull request desde `desarrollo` hacia `main`. La fusión y cualquier modificación de `main` requieren autorización explícita.
+5. Tras la aprobación confirmada, conservar la versión aprobada de los entregables en `resultados/aprobados/`, preservando los históricos. Declarar la consolidación completa solo después de resolver las operaciones pendientes y las discrepancias entre plataformas. [Entregables aprobados](https://drive.google.com/drive/folders/1xfGZ2nab1O8Lj8uOjrXjbFkcvprY6Y-p)
+
+## Desarrollo de automatismos por eje
+
+- Mantener 02A y 03 como libros comunes de desarrollo. Tras cada eje, cotejar por C25, conservar el valor anterior y publicar la versión operativa con el libro de gestión específico y la evidencia.
+- Mantener las cuatro columnas auxiliares por eje al final de 02A. Separar casuística, curso de tratamiento, aplicación binaria y literal original. El contrato de cada corte define las columnas admitidas y las excluye de la exportación al motor.
+- Conservar las columnas y hojas de gestión del maestro 03. Actualizar su Resultado automático y agregar sólo el catálogo del eje que se desarrolla. Preservar otros ejes, aportes humanos y navegación.
+- Preservar en los libros comunes los aportes humanos y las extensiones posteriores. Cotejar la copia vigente antes de aplicar y comprobar el flujo completo sobre su salida. Usar la prosa visible en Resultado automático y la proyección de IDs CO reales en AV según el contrato V7, con casos internos persistentes y alcance de C25 comprobado.
+- Conciliar las escrituras, verificaciones sin escritura, reservas, consultas y cierres por sus distintas unidades. Un producto de ensayo requiere su posterior revisión. [Reglas H2.1 V7.1](docs/reglas_negocio/comunas_post_auditoria_v7_1.md)
 
 ## Continuidad obligatoria del proyecto
 
 - `docs/CONTINUIDAD_NEGOCIO_25F.md` es la memoria principal de negocio y el punto de entrada obligatorio para retomar el proyecto.
 - Al iniciar o reanudar una sesión, lee este archivo de instrucciones, la continuidad y `docs/PROTOCOLO_CONTINUIDAD_25F.md` antes de decidir o implementar.
+- Usa la [skill de inicio](.agents/skills/inicio-recalculo-25f/SKILL.md) y la [guía de instalación](docs/INSTALACION_25F.md) para preparar y verificar una sesión reproducible.
 - Comprueba la rama, los commits publicados y los cambios locales frente al último punto de reanudación; consulta las fuentes vigentes del alcance.
 - Retoma desde la última acción verificada y persistida, distinguiendo lo terminado, lo pendiente y el siguiente paso autorizado.
 - Actualiza la continuidad cuando cambien materialmente decisiones, reglas, fuentes, implementación, verificaciones, productos, publicación o bloqueos.

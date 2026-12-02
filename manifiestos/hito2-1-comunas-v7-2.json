@@ -1,0 +1,149 @@
+{
+  "esquema": "H2.1-25F-CO-DOC-V7.2",
+  "fecha": "2026-12-02",
+  "zona": "America/Santiago",
+  "evento": "EAF 089-2025",
+  "interrupción": 2451,
+  "rama": "desarrollo",
+  "repositorio oficial": "https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias",
+  "estado": "Candidata documental publicada. Cotejo focalizado y aceptación de Excel de escritorio pendientes.",
+  "desarrollo antes": "5ad6fdc4fa53f53b85d1b67b32c1d7add5d264f6",
+  "main aprobado": "84c106d7eb311364ddf44ef4464e80efbfb737eb",
+  "implementación": "34f68d4d5e28e64ecb269e3b4c847c1360451194",
+  "reglas de negocio": "V7.1 auditada, docs/reglas_negocio/comunas_post_auditoria_v7_1.md",
+  "encargo": {
+    "ruta Git": "docs/reglas_negocio/comunas_regularizacion_documental_v7_2.md",
+    "SHA-256 Git": "f7cc312ce464e041ad21f256c6df18a1cfdd035bf5295030e871ac9e45ccbb49",
+    "SHA-256 original": "2a6fbc509f61a6fa5cff9a6b2d3af3727678c5be4e5746f204c92cbf188dde12"
+  },
+  "registro persistente": "manifiestos/catalogo-comunas-v7-2.json",
+  "fuente V7.1": "manifiestos/hito2-1-comunas-v7-1.json",
+  "antecedentes inmutables": {
+    "01 compañero": {
+      "ruta histórica Git": "resultados/hito1-v8-2-1/01 Consolidado de respuestas.xlsx",
+      "copia verificada en Drive V7": "https://drive.google.com/file/d/1IDUjgQ2mPvn4Ek2KO95grnlhCsNS4UcT/view",
+      "carga V7.2": "Autorización específica del usuario. Permisos preservados."
+    },
+    "02A H1 para cotejo": {
+      "ruta Git": "resultados/hito1-v8-2-1/02A BD Consolidado de trabajo.xlsx",
+      "publicación histórica": "12cb9961da652c9b0de28c33acd3180381c4710f",
+      "SHA-256": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26"
+    },
+    "binarios V7.2 con huella exacta de origen": {
+      "01 Consolidado de respuestas.xlsx": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "02A BD Consolidado de trabajo.xlsx": "911c60e4960b22d173038643146b064f2f89e0f1222726407eaae48788cd85e1",
+      "Planilla de registros propuestos para incorporación.xlsx": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336"
+    }
+  },
+  "Drive V7.2": "https://drive.google.com/drive/folders/1a_gwp0hrBlzPiQKHy2D7zDhs_hJiFGVk",
+  "productos cotejados por descarga": {
+    "01 Consolidado de respuestas.xlsx": {
+      "ID Drive": "1Fl3hKMaZT9gl-HagImG4vjjzW-3lLJOh",
+      "Drive": "https://drive.google.com/file/d/1Fl3hKMaZT9gl-HagImG4vjjzW-3lLJOh/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-2/01 Consolidado de respuestas.xlsx",
+      "bytes": 416711,
+      "SHA-256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c"
+    },
+    "02A BD Consolidado de trabajo.xlsx": {
+      "ID Drive": "15W8UvzjLQPZn7OHmNkBkbvYbz_pHK0fi",
+      "Drive": "https://drive.google.com/file/d/15W8UvzjLQPZn7OHmNkBkbvYbz_pHK0fi/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-2/02A BD Consolidado de trabajo.xlsx",
+      "bytes": 4743959,
+      "SHA-256": "911c60e4960b22d173038643146b064f2f89e0f1222726407eaae48788cd85e1"
+    },
+    "03 Libro maestro de gestión.xlsx": {
+      "ID Drive": "1R9WEBfHT1UpSsTP-DsaA1xt6CBCiySBf",
+      "Drive": "https://drive.google.com/file/d/1R9WEBfHT1UpSsTP-DsaA1xt6CBCiySBf/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-2/03 Libro maestro de gestión.xlsx",
+      "bytes": 216007,
+      "SHA-256": "4c89b441e9b0e2154b24babfb7977ad54d614576276bf528b1c8acc9fc818d31"
+    },
+    "Libro de nuevas consultas de Comunas.xlsx": {
+      "ID Drive": "1756bclUrtPqgevmV70vawS6wvY-4meZo",
+      "Drive": "https://drive.google.com/file/d/1756bclUrtPqgevmV70vawS6wvY-4meZo/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-2/Libro de nuevas consultas de Comunas.xlsx",
+      "bytes": 290507,
+      "SHA-256": "d367cc6b14f55621b8c3c9c2d90cbce2bcb408b08aa716635c108b3e858d611b"
+    },
+    "Planilla de registros propuestos para incorporación.xlsx": {
+      "ID Drive": "1hbqw2Qk7EvKOeBD_JtBoHYEE-xlTG-YB",
+      "Drive": "https://drive.google.com/file/d/1hbqw2Qk7EvKOeBD_JtBoHYEE-xlTG-YB/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-2/Planilla de registros propuestos para incorporación.xlsx",
+      "bytes": 6840,
+      "SHA-256": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336"
+    },
+    "Informe H2.1 Comunas V7.2.md": {
+      "ID Drive": "16vga30aLFJ715i0RY5B9QmiVbf0W2Cjb",
+      "Drive": "https://drive.google.com/file/d/16vga30aLFJ715i0RY5B9QmiVbf0W2Cjb/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-2/Informe H2.1 Comunas V7.2.md",
+      "bytes": 15247,
+      "SHA-256": "d4acce5b64d0dc7aa6582ffa3adada547e28b168865d22feacf45102ee184dc9"
+    },
+    "Paquete técnico H2.1 Comunas.zip": {
+      "ID Drive": "1zFfcMjqq0jxTFZLOdZcD4k2NB1raSy65",
+      "Drive": "https://drive.google.com/file/d/1zFfcMjqq0jxTFZLOdZcD4k2NB1raSy65/view",
+      "ruta Git": "resultados/hito2-1-comunas-v7-2/Paquete técnico H2.1 Comunas.zip",
+      "bytes": 38414,
+      "SHA-256": "691699e76978cd0d4e1e5de7275dd774820114e97fb0f470f0ce013552b623e1"
+    }
+  },
+  "evidencia histórica de los ocho retiros": "V7.1, Paquete técnico H2.1 Comunas.zip, consultas-retiradas.json",
+  "auditoría estructural V7.2": {
+    "fichas CO": 987,
+    "fichas totales": 2275,
+    "contadores vigentes revisados": 857,
+    "contadores corregidos": {
+      "CO-036": 1,
+      "CO-337": 4,
+      "CO-378": 5
+    },
+    "nombre local de filtro": "Comunas!$A$1:$L$988",
+    "G regularizadas": [
+      "CO-036",
+      "CO-255",
+      "CO-337",
+      "CO-378",
+      "CO-959"
+    ],
+    "filtro probado en Excel de escritorio": false,
+    "gestiones activas": 175,
+    "retiros históricos": 8,
+    "celda habitual regularizada": "G1716",
+    "vínculos cotejados por destino": {
+      "Internos": 19,
+      "01 Consolidado de respuestas.xlsx": 2167,
+      "Libro de nuevas consultas de Comunas.xlsx": 119,
+      "02A BD Consolidado de trabajo.xlsx": 11,
+      "Paquete técnico H2.1 Comunas.zip": 1,
+      "destinos agrupados dentro del 01": 90
+    },
+    "fuente CGE": {
+      "ruta": "datos/03_respuestas_recibidas/Cartas/CGE/CGE_Comunas Resp.CGE.xlsx",
+      "hoja": "Comunas sin Registro Previo",
+      "celdas": "J6, K6, L6",
+      "SHA-256": "499f422945184f9393259fa847f13fec1221de7585aafe62c1b397dc98b40249"
+    },
+    "02A, 01 y propuestas": "Coincidencia byte por byte con sus cortes fijados",
+    "C25": 7656,
+    "fórmulas en filas C25": 122496,
+    "AO modificados desde V7.1": 0,
+    "Excel": "Validación funcional en Excel de escritorio pendiente de aceptación del usuario"
+  },
+  "pruebas V7.2": {
+    "contrapruebas V7.2": 9,
+    "regresiones focalizadas V7.1": 5,
+    "aprobadas": 14,
+    "fallidas": 0,
+    "omitidas": 0,
+    "no ejecutadas": [
+      "Suites históricas completas",
+      "Aceptación funcional en Excel de escritorio"
+    ]
+  },
+  "DXQ CO históricas emitidas": 1057,
+  "altas": 0,
+  "despachos": 0,
+  "exportaciones": 0,
+  "cierres operativos": 0,
+  "EnS corregida": "NO CALCULADO"
+}
