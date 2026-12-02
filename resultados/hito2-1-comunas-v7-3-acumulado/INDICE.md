@@ -6,7 +6,7 @@ Esta entrega reúne siete productos del corte auditado V7.3 y ocho referencias e
 
 La aceptación funcional en Excel de escritorio y el cierre del PR están pendientes. EnS corregida **NO CALCULADO**.
 
-[Manifiesto acumulativo](hito2-1-comunas-v7-3-consolidado.json)
+[Manifiesto acumulativo](hito2-1-comunas-v7-3-consolidado.json) · [PR de cierre](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias/pull/1)
 
 | Producto | Función | Procedencia | SHA-256 |
 | --- | --- | --- | --- |

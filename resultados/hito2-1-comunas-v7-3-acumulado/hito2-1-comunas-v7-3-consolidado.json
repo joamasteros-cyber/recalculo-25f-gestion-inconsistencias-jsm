@@ -5,7 +5,7 @@
   "interrupción": 2451,
   "estado": "Entrega acumulativa candidata. Consolidación y publicación aprobada pendientes.",
   "repositorio": "https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias",
-  "PR": null,
+  "PR": "https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias/pull/1",
   "main anterior": "84c106d7eb311364ddf44ef4464e80efbfb737eb",
   "desarrollo V7.3": "013adfb17fb844016ec4f6eba5fa89c11f1fef47",
   "implementación V7.3": "910f38f3e533d54c4dd586dd040f716c94f43cf4",
