@@ -4,7 +4,7 @@ Abra las copias de 02A y 03 desde esta carpeta. Mantenga el 01, el libro de nuev
 
 Esta entrega reúne siete productos del corte auditado V7.3 y ocho referencias exactas de Hito 1 V8.2.1. El 02A y el maestro de V7.3 son la pareja vigente. La comprobación estructural cotejó 7.656 C25 y 987 explicaciones de Comunas. Continúan abiertas diez fichas Manual y dos Insuficiente.
 
-La aceptación funcional en Excel de escritorio y el cierre del PR están pendientes. EnS corregida **NO CALCULADO**.
+La aceptación funcional en Excel de escritorio sigue pendiente. El usuario autorizó la fusión bajo esa condición. El PR acredita el estado de consolidación. EnS corregida **NO CALCULADO**.
 
 [Manifiesto acumulativo](hito2-1-comunas-v7-3-consolidado.json) · [PR de cierre](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias/pull/1)
 

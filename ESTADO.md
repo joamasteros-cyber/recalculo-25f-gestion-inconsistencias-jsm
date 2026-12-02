@@ -2,7 +2,7 @@
 
 ## Estado vigente · Cierre acumulativo de H2.1 Comunas V7.3
 
-El encargo del 2 de diciembre registra una auditoría independiente favorable de V7.3 y autoriza la consolidación condicionada. Los 15 productos de la entrega acumulada se cotejaron con Git y con las copias de origen descargadas de Drive. La aceptación funcional en Excel de escritorio está pendiente. La fusión requiere esa evidencia o una excepción expresa del usuario. La publicación del corte aprobado y la transición a H2.2 dependen de verificar la fusión y la entrega aprobada. Se mantienen las diez fichas Manual y dos Insuficiente para ingeniería. EnS corregida **NO CALCULADO**. [Índice](resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3-consolidado.json)
+El encargo del 2 de diciembre registra una auditoría independiente favorable de V7.3 y autoriza la consolidación condicionada. Los 15 productos de la entrega acumulada se cotejaron con Git y con las copias de origen descargadas de Drive. La aceptación funcional en Excel de escritorio está pendiente. El usuario concedió la excepción de fusión con la prueba de Excel pendiente. La publicación del corte aprobado y la transición a H2.2 dependen de verificar la fusión y la entrega aprobada. Se mantienen las diez fichas Manual y dos Insuficiente para ingeniería. EnS corregida **NO CALCULADO**. [Índice](resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3-consolidado.json)
 
 ## H2.1 Comunas V7.3 · Candidata de presentación
 

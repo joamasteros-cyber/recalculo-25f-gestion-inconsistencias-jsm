@@ -3,7 +3,7 @@
   "zona": "America/Santiago",
   "evento": "EAF 089-2025",
   "interrupción": 2451,
-  "estado": "Entrega acumulativa candidata. Consolidación y publicación aprobada pendientes.",
+  "estado": "Entrega acumulativa auditada para consolidación. Fusión autorizada con Excel de escritorio pendiente. El PR y el registro posterior acreditan la ejecución.",
   "repositorio": "https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias",
   "PR": "https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias/pull/1",
   "main anterior": "84c106d7eb311364ddf44ef4464e80efbfb737eb",
@@ -31,9 +31,13 @@
     }
   },
   "Excel de escritorio": {
-    "estado": "Pendiente de aceptación funcional en Excel de escritorio. Fusión condicionada a evidencia o excepción expresa.",
+    "estado": "Pendiente de aceptación funcional nativa. Excepción concedida para consolidar el automatismo CO y verificar la entrega acumulada.",
     "prueba ejecutada": false,
-    "excepción expresa": null
+    "excepción expresa": {
+      "fecha": "2026-12-02",
+      "respuesta del usuario": "ok, sigue con el encargo",
+      "alcance": "Respuesta afirmativa a la consulta concreta de fusión del PR #1 con la prueba pendiente. Conserva pendiente la aceptación nativa. H2.2 comienza tras verificar la fusión y la publicación aprobada de H2.1."
+    }
   },
   "Drive aprobado": {
     "carpeta base": "1xfGZ2nab1O8Lj8uOjrXjbFkcvprY6Y-p",
@@ -160,7 +164,7 @@
     "Excel de escritorio",
     "Paridad por descarga de la carpeta aprobada y comprobación de un empaquetado completo desde Drive"
   ],
-  "siguiente acción": "Acreditar Excel o registrar excepción expresa, fusionar el PR, verificar SHA remoto de main y alinear desarrollo. Copiar y cotejar la entrega aprobada y registrar su publicación antes de intervenir los libros comunes para H2.2.",
+  "siguiente acción": "Fusionar el PR #1, verificar el SHA remoto de main y alinear desarrollo. Copiar y cotejar la entrega aprobada y registrar la publicación antes de intervenir los libros comunes para H2.2.",
   "EnS corregida": "NO CALCULADO",
   "productos": [
     {
