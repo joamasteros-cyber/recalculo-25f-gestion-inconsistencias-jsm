@@ -11,6 +11,10 @@ El usuario estableció el [repositorio de la organización](https://github.com/d
 
 La autorización de esta sesión cubre la comprobación de continuidad y la publicación de documentación y configuración de inicio en `desarrollo`. La siguiente actividad autorizada es la auditoría independiente de Comunas V7. [Estado](ESTADO.md) · [Protocolo](AGENTS.md#ramas-y-publicación)
 
+## Regularización documental V7.2 después de la auditoría V7.1
+
+La auditoría independiente confirmó las reglas y el tratamiento de AO aplicados en V7.1. Se acordó recomponer la presentación vigente de CANADA y mantener la decisión de titularidad en Manual. Se recalculan los recuentos de presentación por C25 frente a H1, se concilia el metadato del filtro y se incorpora el 01 binario exacto en la entrega. El alcance autoriza presentar la candidata para cotejo focalizado y aceptación en Excel. [Encargo V7.2](docs/reglas_negocio/comunas_regularizacion_documental_v7_2.md) · [Informe](resultados/hito2-1-comunas-v7-2/Informe%20H2.1%20Comunas%20V7.2.md)
+
 ## Regularización V7.1 después de la auditoría V7
 
 El encargo del 2 de diciembre de 2026 aprueba las correcciones de alcance territorial y de identidad por alimentador y episodio. Se regularizan las diferencias invalidadas en 02A, 03 y el libro complementario. Se conservan los IDs, el historial de consultas, la titularidad Manual de CANADA y la identificación Manual del RE de EMELCA. El cierre del automatismo requiere auditoría independiente del corte y aceptación en Excel de escritorio. [Encargo V7.1](docs/reglas_negocio/comunas_post_auditoria_v7_1.md)

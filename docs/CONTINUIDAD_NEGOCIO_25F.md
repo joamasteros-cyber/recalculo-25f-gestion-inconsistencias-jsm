@@ -2,11 +2,25 @@
 
 ## Estado vigente y punto de reanudación
 
+**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V7.2.** Candidata de cierre documental sobre V7.1 auditada en `5ad6fdc`. La auditoría independiente confirmó las decisiones de negocio. El 02A, las propuestas y el 01 compañero conservan sus huellas. [Encargo](reglas_negocio/comunas_regularizacion_documental_v7_2.md) · [Manifiesto](../manifiestos/hito2-1-comunas-v7-2.json)
+
+- **Presentación vigente.** CANADA expone la confirmación del artículo para esta identidad y mantiene la titularidad en Manual. La pregunta territorial salió del registro activo y quedó archivada como resuelta. Se cotejaron 857 contadores vigentes y se corrigieron CO-036 = 1, CO-337 = 4 y CO-378 = 5 AO distintos de H1. Se concilió el filtro de Comunas hasta CO-987.
+- **Negocio.** 987 fichas CO, 2.275 transversales, 175 gestiones, ocho retiros archivados, diez Manual y dos Insuficiente. Cero modificaciones de AO desde V7.1. EnS corregida **NO CALCULADO**.
+- **Siguiente acción.** Cotejo focalizado de V7.2 y aceptación funcional en copias de Excel de escritorio con el 01 co-localizado. Registrar la evidencia de apertura, recálculo, guardado y navegación. La consolidación y el siguiente eje quedan para decisión posterior. [Informe V7.2](../resultados/hito2-1-comunas-v7-2/Informe%20H2.1%20Comunas%20V7.2.md)
+
+- **Publicación.** Los siete productos de la carpeta V7.2 se descargaron y sus huellas coincidieron con las copias de Git. El 01 compañero exacto está junto al maestro y los demás libros. [Carpeta V7.2](https://drive.google.com/drive/folders/1a_gwp0hrBlzPiQKHy2D7zDhs_hJiFGVk)
+
+### Bitácora V7.2
+
+La regularización responde a los hallazgos de presentación y entrega de la auditoría independiente V7.1. El generador recompone G y el registro activo de preguntas, aplica el cálculo de los contadores desde los binarios y conserva los aportes humanos. El paquete registra el antes y el después y las dos pruebas distintas de reejecución.
+
+## Candidata V7.1 antes de la regularización documental
+
 **2 de diciembre de 2026, America/Santiago. H2.1 Comunas V7.1.** Regularización final posterior a la auditoría de V7. El trabajo parte de `desarrollo` de la organización en `850997ee`, con V7 fijada en `61ace74` y H1 aprobado en `84c106d7`. [Encargo V7.1](reglas_negocio/comunas_post_auditoria_v7_1.md) · [Manifiesto V7.1](../manifiestos/hito2-1-comunas-v7-1.json)
 
 - Se corrigieron 13 AO, se archivaron ocho diferencias complementarias y quedaron 175 gestiones, incluidas 39 solicitudes de listado. Los 127 G2 y el universo de 1.057 DXQ emitidas conservan sus IDs. Se verificaron los vínculos de maestro y la permanencia de aportes humanos. [Informe](../resultados/hito2-1-comunas-v7-1/Informe%20H2.1%20Comunas%20V7.1.md)
 - ARTIFICIO y LA PALMILLA se acreditaron independientemente por identidad y episodio. VOLCAN y SAN JOSE DE MAIPO quedan Automático/Trabajado y sus listas completas permanecen desconocidas. CANADA conserva su titularidad Manual. CUQUIMO conserva el respaldo de transferencias. EMELCA conserva el RE sin comuna física, con pregunta de validación y tres LD intactos.
-- Siguiente acción autorizada, auditoría independiente de V7.1 y aceptación funcional en copias con Excel de escritorio. Conservar el 01 compañero junto al maestro para la prueba. Quedan las decisiones Manual legítimas. EnS corregida **NO CALCULADO**.
+- La auditoría independiente V7.1 confirmó este tratamiento y dejó los hallazgos de presentación y entrega del encargo V7.2. El paso de aceptación funcional en Excel de escritorio y las decisiones Manual legítimas siguen pendientes. EnS corregida **NO CALCULADO**.
 
 - **Publicación.** Los cuatro libros operativos, informe y paquete de evidencia están en la carpeta nueva V7.1 y sus descargas coincidieron con Git. El 01 compañero conserva su ruta Git de H1 y su copia Drive V7. Su copia en la carpeta nueva quedó pendiente de autorización específica. [Drive V7.1](https://drive.google.com/drive/folders/1za4vY0tO412gTxzDuRCbeaoGyi1naKYY) · [Inventario](../manifiestos/hito2-1-comunas-v7-1.json)
 

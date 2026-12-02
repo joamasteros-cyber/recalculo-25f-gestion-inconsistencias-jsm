@@ -2,6 +2,18 @@
 
 El desarrollo oficial se aloja en [davidrivasdos2/recalculo-25f-gestion-inconsistencias](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias), rama `desarrollo`. Para retomar el proyecto, sigue la [guía de instalación](docs/INSTALACION_25F.md), la [skill de inicio](.agents/skills/inicio-recalculo-25f/SKILL.md) y el [punto de reanudación](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación).
 
+## H2.1 Comunas V7.2
+
+Candidata de cierre documental posterior a la auditoría independiente de V7.1. Se recompusieron cinco resultados del maestro y se incorporó el 01 exacto a la entrega. El 02A reutiliza el binario auditado V7.1. La aceptación funcional en Excel de escritorio sigue pendiente. [Informe](resultados/hito2-1-comunas-v7-2/Informe%20H2.1%20Comunas%20V7.2.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-2.json) · [Encargo](docs/reglas_negocio/comunas_regularizacion_documental_v7_2.md)
+
+```sh
+python -m hito2.ejecutar_comunas_v7_2 \
+  --h1 resultados/hito1-v8-2-1 --v71 resultados/hito2-1-comunas-v7-1 \
+  --destino /ruta/V72 --evidencia /ruta/evidencia
+```
+
+El comando genera las cinco planillas y la evidencia documental. La entrega incluye el informe y el paquete técnico. Mantén los nombres de los archivos y guarda el 01 junto a los demás libros para recorrer los enlaces relativos del maestro.
+
 ## H2.1 Comunas V7.1
 
 Regularización posterior a la auditoría independiente de V7, sobre la candidata fijada en `61ace74`. Se corrigieron 13 AO y se retiraron ocho falsos sobrantes del libro complementario. Continúan pendientes la auditoría independiente del nuevo corte y la aceptación funcional en Excel de escritorio. [Encargo](docs/reglas_negocio/comunas_post_auditoria_v7_1.md) · [Informe](resultados/hito2-1-comunas-v7-1/Informe%20H2.1%20Comunas%20V7.1.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-1.json)

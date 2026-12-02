@@ -1,5 +1,11 @@
 # Fuentes e inventario de antecedentes
 
+## Corte candidato H2.1 Comunas V7.2
+
+La regularización usa el corte V7.1 cotejado por descarga y el 01 exacto de H1 verificado contra la copia de Drive V7. El 01, el 02A y las propuestas se copian con sus huellas originales. El paquete V7.2 identifica la presentación anterior y posterior, la pregunta de CANADA archivada como resuelta y los registros históricos de origen. [Manifiesto V7.2](manifiestos/hito2-1-comunas-v7-2.json) · [Informe](resultados/hito2-1-comunas-v7-2/Informe%20H2.1%20Comunas%20V7.2.md)
+
+Los siete productos de la carpeta V7.2 se descargaron y sus huellas coincidieron con las copias de Git. El 01 compañero exacto está junto al maestro y los demás libros. [Carpeta V7.2](https://drive.google.com/drive/folders/1a_gwp0hrBlzPiQKHy2D7zDhs_hJiFGVk)
+
 ## Corte candidato H2.1 Comunas V7.1
 
 Los SHA-256 de 02A, 03 y consultas descargados de V7 coincidieron con Git y el manifiesto de V7. Se cotejaron BO y AO mediante el mapa C25 de H1. El paquete V7.1 conserva los literales, los alcances, las gestiones retiradas y las referencias de las respuestas originales consultadas. El manifiesto identifica la ubicación y las huellas de cada archivo, incluida la ruta exacta del 01 compañero. [Manifiesto V7.1](manifiestos/hito2-1-comunas-v7-1.json) · [Informe](resultados/hito2-1-comunas-v7-1/Informe%20H2.1%20Comunas%20V7.1.md)

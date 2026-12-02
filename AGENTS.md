@@ -12,7 +12,7 @@
 - Trabajar en la rama permanente `desarrollo`, creada desde `main`. Recuperar la última versión publicada de `desarrollo` antes de implementar y comprobar los cambios concurrentes antes de publicar.
 - En cada iteración ordinaria, consultar solo los antecedentes vigentes necesarios en `datos/`, publicar los cambios de código y documentación directamente en `desarrollo` y generar o actualizar los entregables afectados en `resultados/desarrollo/`. Evitar duplicar resultados intermedios en GitHub y hacer sincronizaciones completas entre plataformas. Los cambios menores se publican sin pull request. [Antecedentes](https://drive.google.com/drive/folders/1K3yargJqIjvLPnuXCSzXlVshoV13ht__) · [Entregables de desarrollo](https://drive.google.com/drive/folders/103ImIYiBVGhmxXtwAS2HUzCPfizWyUZY)
 - Al informar el resultado, indicar qué archivos cambiaron y dónde quedaron disponibles.
-- Publicar cada iteración enviada a revisión o auditoría en una carpeta de Drive independiente y conservar los IDs de archivos previos. Verificar por descarga su paridad con Git. [Ubicaciones](DATOS.md#corte-candidato-h21-comunas-v71)
+- Publicar cada iteración enviada a revisión o auditoría en una carpeta de Drive independiente y conservar los IDs de archivos previos. Verificar por descarga su paridad con Git. [Ubicaciones](DATOS.md#corte-candidato-h21-comunas-v72)
 - Conservar `desarrollo`, el historial y los cambios ajenos al encargo. Usar commits que agrupen cambios relacionados.
 
 ## Consolidación de versiones

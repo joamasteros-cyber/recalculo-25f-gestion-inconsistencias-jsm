@@ -1,10 +1,16 @@
 # Estado del proyecto
 
-## Estado vigente · H2.1 Comunas V7.1
+## Estado vigente · H2.1 Comunas V7.2
+
+La auditoría independiente de V7.1 confirmó la implementación de negocio. V7.2 recompone G de cinco fichas, aclara la confirmación del artículo para CANADA y retira la pregunta territorial del seguimiento activo. Corrige el metadato local del filtro y reúne los siete archivos del corte. El 02A coincide byte por byte con V7.1. Permanecen 987 fichas CO, diez Manual, dos Insuficiente y 175 gestiones complementarias. [Informe](resultados/hito2-1-comunas-v7-2/Informe%20H2.1%20Comunas%20V7.2.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-2.json)
+
+Siguiente acción autorizada, cotejo focalizado de la candidata y validación funcional en Excel de escritorio con copias exactas. La consolidación y el siguiente eje requieren decisión posterior. EnS corregida **NO CALCULADO**.
+
+## H2.1 Comunas V7.1 · Corte auditado
 
 Candidata posterior a la auditoría independiente de V7. Se regularizaron 13 AO y ocho falsos sobrantes. Quedan 175 gestiones complementarias, incluidas 39 solicitudes de listado. Se conservan 987 fichas CO, 127 G2 internos y 1.057 DXQ emitidas. VOLCAN y SAN JOSE DE MAIPO pasan a Automático/Trabajado. CANADA conserva su titularidad en Manual y EMELCA requiere identificar la comuna del RE. [Informe](resultados/hito2-1-comunas-v7-1/Informe%20H2.1%20Comunas%20V7.1.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-1.json)
 
-La siguiente acción es la auditoría independiente de V7.1 y la aceptación en Excel de escritorio con copias de H1 y V7.1. Las decisiones humanas pendientes se mantienen en el maestro. EnS corregida **NO CALCULADO**.
+La auditoría independiente de V7.1 confirmó el tratamiento aprobado y dejó los hallazgos de presentación y entrega que aborda V7.2. La aceptación en Excel de escritorio y las decisiones humanas se mantienen pendientes. EnS corregida **NO CALCULADO**.
 
 ## H2.1 Comunas V7 · Corte auditado
 
