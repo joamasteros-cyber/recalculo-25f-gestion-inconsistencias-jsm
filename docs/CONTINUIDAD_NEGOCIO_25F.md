@@ -2,6 +2,13 @@
 
 ## Estado vigente y punto de reanudación
 
+**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V6 en implementación.** Punto de partida verificado: `desarrollo` en `f5576ae`, H1 aprobado en `84c106d7`. Los binarios 02A, 03 y Consultas de Drive coinciden con Git. El CSV adjunto contiene 262 registros observados y se utiliza como evidencia de auditoría. [Encargo V6](reglas_negocio/comunas_post_auditoria_v6.md) · [Manifiesto V5](../manifiestos/hito2-1-comunas-v5.json)
+
+Las decisiones V6 incorporan G2 internos al maestro con ID CO real, distinguen curso Manual y estado Pendiente, autorizan 11 destinos G3 y tres exclusiones con verificación y exigen comparar las aplicaciones vigentes contra AO H1. Se reprodujeron 511 C25 con observación G2 original y 272 con antecedente histórico acreditado. La validación funcional exige Excel de escritorio. Siguiente acción: proyectar los casos desde sus fuentes, conciliar el maestro y verificar la estructura y la regresión.
+
+
+## Corte histórico V5 y su auditoría
+
 El encargo V5 fija la restitución de respaldos positivos CO-03, la conservación conjunta de cobertura habitual y evento en CO-04 y la proyección exclusiva de IDs CO auténticos en AV. Se inició desde `desarrollo` en `ce19b175` y H1 V8.2.1 aprobado en `main` en `84c106d7`. [Reglas V5](reglas_negocio/comunas_post_auditoria_v5.md) · [Manifiesto auditado V4](../manifiestos/hito2-1-comunas-v4.json)
 
 - **Actualización del 1 de diciembre de 2026, America/Santiago.** Se abrió el ZIP V5, se cotejaron sus dos inventarios y se confirmó la paridad de los seis archivos V4 entre Drive y Git. Se reconstruyeron los cinco binarios V3 desde su commit y se descargaron para verificar las once copias de las dos instantáneas. [V3](https://drive.google.com/drive/folders/1KKZItI-js5EWSrSPhozF9TkY_rOwacy4) · [V4](https://drive.google.com/drive/folders/1G0_I3nXC3pRtYY1aVhMiUSHdu-y7kO2X) · [Recuperación](../manifiestos/recuperacion-comunas-v3-v4.json)
