@@ -2,6 +2,11 @@
 
 ## Estado vigente y punto de reanudación
 
+**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V7 en ejecución.** Corte de desarrollo `5d79744` y H1 aprobado `84c106d7`. Los tres binarios V6 descargados coinciden con los versionados. Se revisará AO por cláusula y episodio, se conciliarán las gestiones CO-02 y CO-08 y se integrará SAN JAVIER NIRIVILO al maestro. El flujo de Excel nativo requiere validación de aceptación. [Encargo V7](reglas_negocio/comunas_post_auditoria_v7.md) · [Manifiesto V6](../manifiestos/hito2-1-comunas-v6.json)
+
+
+## Corte V6 confirmado
+
 **2 de diciembre de 2026, America/Santiago. H2.1 Comunas V6.** La candidata para auditoría independiente parte de la V5 auditada `f5576ae`, con implementación `3f57104` y H1 aprobado `84c106d7`. Los tres binarios V5 vigentes de Drive coincidieron con Git antes de la intervención. [Reglas V6](reglas_negocio/comunas_post_auditoria_v6.md) · [Manifiesto V6](../manifiestos/hito2-1-comunas-v6.json)
 
 Se formalizaron 127 G2 internos en las fichas CO-858 a CO-984, con 82 DXI históricos reutilizados y 45 identidades adicionales. El alcance comprende 512 C25, 511 con observación G2 en BO H1 y un antecedente histórico ya sin comentario. Los 47 CEN G2 restantes fueron retirados por cláusula. HIJUELAS conserva NO APLICA y el nuevo ID CO-934 remite a GC-AF5D72D545. Las 1.057 DXQ históricas conservan su universo. [Registro de IDs](../manifiestos/catalogo-comunas-v6.json)
