@@ -164,6 +164,14 @@ def auditar(h1,v5,v6,evidencia,adjunto):
 
     manual=json.loads((evidencia/'preguntas-manuales-v6.json').read_text())
     ma,lib=cotejar_maestro(v5,v6,internos,manual['fichas'])
+    w=load_workbook(v6/MAESTRO,read_only=True)
+    try:
+        catálogo=list(w['Casuísticas CO'].values)
+        conteos=Counter(t for r in b6.values() for t in (r['BB'] or '').split(' | ') if t)
+        assert any(x[0]=='Resultado' and x[2]==sum(bool(r['BB']) for r in b6.values()) for x in catálogo)
+        assert all(x[2]==conteos[x[0]] for x in catálogo if x[1]=='C25 únicos con ese código')
+    finally:
+        w.close()
     restablecer={c:co for co,x in manual['fichas'].items() for c in x['destinos Manual']
                 if co in ('CO-036','CO-378')}
     once=set(APROBADOS)

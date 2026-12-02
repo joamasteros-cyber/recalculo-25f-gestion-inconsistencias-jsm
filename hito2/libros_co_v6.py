@@ -178,9 +178,11 @@ def prosa_fichas(modelo, final, h1, v5, manual, especiales, casos_g2):
     return salida
 
 
-def escribir_maestro(origen, salida, prosa, internos, manual, especiales, trabajo, huérfanos):
+def escribir_maestro(origen, salida, prosa, internos, manual, especiales, trabajo, huérfanos, final):
     internos_por_id={x['ID CO']:x for x in internos}
-    catálogo,_=catalogar({}, {}, trabajo, version=5)
+    resumen={c:{'acciones':[{'código':t.split(' – ')[-1]} for t in r['BB'].split(' | ')]}
+             for c,r in final.items() if r['BB']}
+    catálogo,_=catalogar(resumen, {}, trabajo, version=5)
     filas_cat=filas(catálogo)
     cambio_en(filas_cat[3],{'B':'Diferencia interna de comunas sobrantes.','C':'Se retira CO-09 por cláusula. Se registra como caso interno CO y sobrante sin emisión.'})
     dcat=catálogo.find(S+'sheetData')

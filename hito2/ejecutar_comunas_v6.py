@@ -49,7 +49,7 @@ def ejecutar(h1, v5, vigente, datos, destino, evidencia, registro=None):
     integridad=escribir_02a(h1/LIGERA,destino/LIGERA,plan)
     form=escribir_consultas(vigente/NUEVAS,destino/NUEVAS,g2,t,modelo['diagnóstico por DXQ'],g3)
     prosa=prosa_fichas(modelo,plan,base,vieja,manual,g3,g2)
-    maestros=escribir_maestro(vigente/MAESTRO,destino/MAESTRO,prosa,g2,manual,g3,t,excepciones)
+    maestros=escribir_maestro(vigente/MAESTRO,destino/MAESTRO,prosa,g2,manual,g3,t,excepciones,plan)
     for name in (CONSOLIDADO,PROPUESTAS):
         copyfile((v5 if (v5/name).exists() else h1)/name,destino/name)
 
