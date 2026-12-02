@@ -106,6 +106,26 @@ def informe(salida, fecha, publicación, memoria, fuentes, comparación, estado_
       '',
       'Siguiente acción autorizada: auditoría independiente de esta candidata y revisión de las bandejas. Los resultados no acreditan cierre operativo de ME.',
     ])
+    conciliación=memoria.get('conciliación AM')
+    if conciliación:
+        s.extend([
+            '', '## Conciliación de AM', '',
+            f'El paquete técnico coteja los {conciliación["C25 examinados"]} C25 de las 150 CLAVE. '
+            f'La hoja Comentarios permite identificar {conciliación["propuestas históricas individualizadas"]} propuestas '
+            f'en diez claves completas. De ellas, {conciliación["históricos acreditados excluidos de escritura V1"]} '
+            'quedaron sin escritura en V1 y tienen su fundamento por C25.',
+            '',
+            f'Quedan {conciliación["propuestas históricas sin identidad publicada"]} propuestas históricas '
+            'sin identificación individual en el XLSX. La diferencia global de 792 es un saldo entre totales. '
+            'La composición V1 documenta por separado 792 destinos excluidos y 620 celdas que ya coincidían '
+            'con su literal. La igualdad de totales no establece la identidad de los destinos históricos.',
+            '',
+            '## Verificación focalizada de ME-0001',
+            '',
+            'SANCHINA, C25-7367. La ficha ME-0001 aplica M05. La distribuidora confirma la recuperación con la barra. '
+            'La normalización pasó de las 20:54:59 a las 21:27:00 del 25 de febrero de 2025. '
+            'Se conservaron la disponibilidad y el respaldo adicional.',
+        ])
     salida.write_text('\n'.join(s)+'\n')
 
 

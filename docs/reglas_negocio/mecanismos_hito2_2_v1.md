@@ -34,6 +34,6 @@ El 02A común modifica W, AM y AN donde corresponda y agrega BF:BI después de l
 
 ## Maestro y publicación
 
-El esquema observado de la hoja Mecanismos reserva E para Acción requerida, F para Tratamiento, G para Estado, H para Resultado automático e I para Resultado manual. Se solicitó confirmar la adaptación a esos encabezados porque el encargo asigna G al resultado y protege H:L. El ensayo descartable coteja que la adaptación conserva E, I:M, cualquier resultado existente, las 987 explicaciones CO y los otros ejes. La salida operativa del maestro depende de esa decisión.
+El usuario confirmó el uso de los encabezados reales de Mecanismos. F corresponde a Tratamiento, G a Estado y H a Resultado automático. Se conservan E (Acción requerida), I:M, los aportes humanos, la navegación y los otros ejes. El único catálogo nuevo es Casuísticas ME. Las referencias de Comunas se aplican por función del encabezado. El cotejo final verificó cada una de las 1.135 fichas ME y la identidad de las 987 explicaciones CO. El ensayo en copia preservó el aporte sintético de ME-0001, que se distingue de la ficha 02A/03 aprobada usada en la entrega.
 
 La candidata completa debe reunir 18 productos, índice y manifiesto. Los trece heredados y las dos sustituciones deben cotejarse por huella junto con los tres nuevos productos. Las versiones y ubicaciones aprobadas de Comunas se conservan. El destino de Mecanismos es la rama `desarrollo` y su carpeta privada de revisión.

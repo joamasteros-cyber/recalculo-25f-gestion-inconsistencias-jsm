@@ -68,8 +68,12 @@ def narrar(q, historial):
     if d['disponibilidad_alegada']:
         textos.append(f'La disponibilidad informada {hora(d["disponibilidad_alegada"])} queda trazada para revisar.')
     pendiente=linea_pendiente(q,historial)
-    respaldo=d['mecanismo'] or ('Normalización indicada: '+hora(d['normalizacion'])
-                              if d['normalizacion'] is not None else 'Ver los literales recibidos en la evidencia')
+    if regla=='M05':
+        respaldo='Confirmó la recuperación con la barra. La hora de disponibilidad en cálculo determina la corrección'
+    elif d['normalizacion'] is not None:
+        respaldo='Normalización informada en la respuesta: '+hora(d['normalizacion'])
+    else:
+        respaldo=d['mecanismo'] or 'Ver los literales recibidos en la evidencia'
     partes=[titulo,
         f'Caso: {q["consumo"] or "Alcance en revisión"} · {q["ID consulta"]}.',
         f'Bloque y alcance: {q["tipo"] or "Tipo por conciliar"} · {c or "C25 por conciliar"} · {q["CLAVE"] or "CLAVE por conciliar"}.',
@@ -132,7 +136,8 @@ def maestro(origen, salida, decisiones, historial, *, usar_encabezados=False):
         raise ValueError('Pendiente el alcance de escritura F:H en la hoja real de Mecanismos')
     por_caso=fichas(decisiones,historial)
     ejecutadas={}
-    preservadas=[]
+    preservadas={}
+    verificación={}
     with Libro(origen) as b:
         p=b.hojas['Mecanismos']
         if CATALOGO in b.hojas:
@@ -148,25 +153,39 @@ def maestro(origen, salida, decisiones, historial, *, usar_encabezados=False):
             ident=b.valor(cs['A'])
             if not isinstance(ident,str) or not ident.startswith('ME-'):
                 continue
+            if ident in verificación:
+                raise ValueError(f'Ficha de Mecanismos duplicada: {ident}')
+            original={k:b.valor(cs.get(k)) for k in ('F','G','H')}
+            verificación[ident]={'fila':n,'antes':original,'después':original}
             if ident not in por_caso:
-                preservadas.append(ident)
+                preservadas[ident]='Ficha sin decisión vinculada en el inventario.'
                 continue
-            texto=b.valor(cs.get('H'))
-            if texto not in (None,'') or any(b.valor(cs.get(k)) not in (None,'') for k in ('I','J','K')):
-                preservadas.append(ident)
+            ocupados=[k for k in ('H','I','J','K') if b.valor(cs.get(k)) not in (None,'')
+                      or cs.get(k) is not None and cs[k].find(S+'f') is not None]
+            for k in ('L','M'):
+                if b.valor(cs.get(k)) not in (None,'','Pendiente') or (
+                        cs.get(k) is not None and cs[k].find(S+'f') is not None):
+                    ocupados.append(k)
+            if ocupados:
+                preservadas[ident]='Campos con aportes previos: '+', '.join(ocupados)+'.'
                 continue
             curso,estado,mensaje=por_caso[ident]
             if len(mensaje)>32767:
-                preservadas.append(ident)
+                preservadas[ident]='La explicación íntegra excede la capacidad de la celda.'
                 continue
             valores={'H':mensaje}
             previo=b.valor(cs.get('G'))
             if previo in ('Pendiente','Falta información',None):
                 valores.update({'F':curso,'G':estado})
+            valores={k:v for k,v in valores.items() if v!=original[k]}
             cambio_en(r,valores)
             r.set('ht',str(min(409,max(30,15*(mensaje.count('\n')+len(mensaje)//78+1)))))
             r.set('customHeight','1')
             ejecutadas[ident]=valores
+            verificación[ident]['después']={**original,**valores}
+        faltantes=por_caso.keys()-verificación.keys()
+        if faltantes:
+            raise ValueError(f'Decisiones sin ficha en el maestro aprobado: {sorted(faltantes)}')
         layout=sheet.find(S+'cols')
         if layout is not None:
             for col in layout:
@@ -206,7 +225,9 @@ def maestro(origen, salida, decisiones, historial, *, usar_encabezados=False):
                     assert b.valor(cell)==permitidas[col]
                 else:
                     assert col in antes and normalizar_xml(cell)==normalizar_xml(antes[col])
-    return {'fichas actualizadas':len(ejecutadas),'fichas preservadas por aporte o cobertura':preservadas,
+    return {'fichas comprobadas':len(verificación),'fichas actualizadas':len(ejecutadas),
+            'fichas preservadas por aporte o cobertura':sorted(preservadas),'justificación de preservaciones':preservadas,
+            'cotejo por ficha':verificación,
             'cambios autorizados':{i:sorted(v) for i,v in ejecutadas.items()},'hoja Comunas':'XML íntegro'}
 
 
