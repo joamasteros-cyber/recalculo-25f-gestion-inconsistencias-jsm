@@ -2,6 +2,23 @@
 
 El desarrollo oficial se aloja en [davidrivasdos2/recalculo-25f-gestion-inconsistencias](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias), rama `desarrollo`. Para retomar el proyecto, sigue la [guía de instalación](docs/INSTALACION_25F.md), la [skill de inicio](.agents/skills/inicio-recalculo-25f/SKILL.md) y el [punto de reanudación](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación).
 
+## H2.1 Comunas V7.1
+
+Regularización posterior a la auditoría independiente de V7, sobre la candidata fijada en `61ace74`. Se corrigieron 13 AO y se retiraron ocho falsos sobrantes del libro complementario. Continúan pendientes la auditoría independiente del nuevo corte y la aceptación funcional en Excel de escritorio. [Encargo](docs/reglas_negocio/comunas_post_auditoria_v7_1.md) · [Informe](resultados/hito2-1-comunas-v7-1/Informe%20H2.1%20Comunas%20V7.1.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-1.json)
+
+La ejecución incremental y su auditoría parten de los libros versionados. Desde la raíz del repositorio, usa una carpeta nueva para cada salida.
+
+```sh
+python -m hito2.ejecutar_comunas_v7_1 \
+  --h1 resultados/hito1-v8-2-1 --v6 resultados/hito2-1-comunas-v6 \
+  --v7 resultados/hito2-1-comunas-v7 --datos datos --destino /ruta/V71 --evidencia /ruta/evidencia
+python -m hito2.auditar_comunas_v7_1 \
+  --h1 resultados/hito1-v8-2-1 --v6 resultados/hito2-1-comunas-v6 \
+  --v7 resultados/hito2-1-comunas-v7 --v71 /ruta/V71 --evidencia /ruta/evidencia
+```
+
+El consolidado 01 se reutiliza desde `resultados/hito1-v8-2-1/`. Para recorrer los hipervínculos externos en Excel, guarda una copia con el mismo nombre junto al maestro y los demás libros.
+
 ## H2.1 Comunas V7
 
 Candidata del tratamiento automático para auditoría independiente. Conserva la correspondencia CO y los antecedentes para la futura revisión Manual. La verificación funcional en Excel de escritorio sigue pendiente. [Drive](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Informe](resultados/hito2-1-comunas-v7/Informe%20H2.1%20Comunas%20V7.md) · [Reglas](docs/reglas_negocio/comunas_post_auditoria_v7.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7.json)

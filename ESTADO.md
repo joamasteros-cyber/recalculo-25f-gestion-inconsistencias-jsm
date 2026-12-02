@@ -1,6 +1,12 @@
 # Estado del proyecto
 
-## Estado vigente · H2.1 Comunas V7
+## Estado vigente · H2.1 Comunas V7.1
+
+Candidata posterior a la auditoría independiente de V7. Se regularizaron 13 AO y ocho falsos sobrantes. Quedan 175 gestiones complementarias, incluidas 39 solicitudes de listado. Se conservan 987 fichas CO, 127 G2 internos y 1.057 DXQ emitidas. VOLCAN y SAN JOSE DE MAIPO pasan a Automático/Trabajado. CANADA conserva su titularidad en Manual y EMELCA requiere identificar la comuna del RE. [Informe](resultados/hito2-1-comunas-v7-1/Informe%20H2.1%20Comunas%20V7.1.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-1.json)
+
+La siguiente acción es la auditoría independiente de V7.1 y la aceptación en Excel de escritorio con copias de H1 y V7.1. Las decisiones humanas pendientes se mantienen en el maestro. EnS corregida **NO CALCULADO**.
+
+## H2.1 Comunas V7 · Corte auditado
 
 Candidata para auditoría independiente. Se cotejaron 7.656 C25, con 316 AO distintos de V6. Se acreditaron 17 falsas ausencias y se revisaron los 68 históricos. Se retiraron 14 borradores CO-02 y se prepararon 39 solicitudes CO-08. El maestro reúne 987 fichas CO y 2.275 fichas transversales. Se preservan 1.057 DXQ emitidas, 127 G2 internos y las propuestas para decisión humana.
 

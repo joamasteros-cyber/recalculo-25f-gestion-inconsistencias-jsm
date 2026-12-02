@@ -2,6 +2,20 @@
 
 ## Estado vigente y punto de reanudación
 
+**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V7.1.** Regularización final posterior a la auditoría de V7. El trabajo parte de `desarrollo` de la organización en `850997ee`, con V7 fijada en `61ace74` y H1 aprobado en `84c106d7`. [Encargo V7.1](reglas_negocio/comunas_post_auditoria_v7_1.md) · [Manifiesto V7.1](../manifiestos/hito2-1-comunas-v7-1.json)
+
+- Se corrigieron 13 AO, se archivaron ocho diferencias complementarias y quedaron 175 gestiones, incluidas 39 solicitudes de listado. Los 127 G2 y el universo de 1.057 DXQ emitidas conservan sus IDs. Se verificaron los vínculos de maestro y la permanencia de aportes humanos. [Informe](../resultados/hito2-1-comunas-v7-1/Informe%20H2.1%20Comunas%20V7.1.md)
+- ARTIFICIO y LA PALMILLA se acreditaron independientemente por identidad y episodio. VOLCAN y SAN JOSE DE MAIPO quedan Automático/Trabajado y sus listas completas permanecen desconocidas. CANADA conserva su titularidad Manual. CUQUIMO conserva el respaldo de transferencias. EMELCA conserva el RE sin comuna física, con pregunta de validación y tres LD intactos.
+- Siguiente acción autorizada, auditoría independiente de V7.1 y aceptación funcional en copias con Excel de escritorio. Conservar el 01 compañero junto al maestro para la prueba. Quedan las decisiones Manual legítimas. EnS corregida **NO CALCULADO**.
+
+- **Publicación.** Los cuatro libros operativos, informe y paquete de evidencia están en la carpeta nueva V7.1 y sus descargas coincidieron con Git. El 01 compañero conserva su ruta Git de H1 y su copia Drive V7. Su copia en la carpeta nueva quedó pendiente de autorización específica. [Drive V7.1](https://drive.google.com/drive/folders/1za4vY0tO412gTxzDuRCbeaoGyi1naKYY) · [Inventario](../manifiestos/hito2-1-comunas-v7-1.json)
+
+### Bitácora V7.1
+
+El encargo del 2 de diciembre fijó el alcance de las correcciones tras la auditoría independiente de V7. Se preservaron los tres binarios V7 verificados por descarga, sus fuentes y publicaciones. Los cambios V7.1 se sustentan en los originales de H1 y en las decisiones de ingeniería. El paquete técnico registra los criterios de exclusión, las pruebas y la evidencia por C25 y por CO/GC. [Decisión](../DECISIONES.md#regularización-v71-después-de-la-auditoría-v7) · [Datos](../DATOS.md#corte-candidato-h21-comunas-v71)
+
+## Candidata V7 antes de la regularización
+
 **2 de diciembre de 2026, America/Santiago. H2.1 Comunas V7.** Candidata sobre desarrollo V6 `5d79744`, implementación `a6b04bc` y H1 aprobado `84c106d7`. Se cotejaron los binarios vigentes de Drive y Git antes de intervenir. [Reglas V7](reglas_negocio/comunas_post_auditoria_v7.md) · [Manifiesto](../manifiestos/hito2-1-comunas-v7.json)
 
 - **Aplicación en desarrollo.** 316 cambios AO. Doce ratificaciones LuzParral se retiraron por H=C, 280 transferencias se homologaron por cláusula y 17 falsas ausencias se retiraron después de verificar C del mismo episodio. Siete AO Manual se precisaron en HELSBY, LOS MOLLES y SAN JAVIER NIRIVILO. Se mantuvieron los 187 CO-03, las 127 fichas G2 y las 1.057 DXQ históricas.

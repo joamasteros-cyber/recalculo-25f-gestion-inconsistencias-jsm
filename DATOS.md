@@ -1,5 +1,11 @@
 # Fuentes e inventario de antecedentes
 
+## Corte candidato H2.1 Comunas V7.1
+
+Los SHA-256 de 02A, 03 y consultas descargados de V7 coincidieron con Git y el manifiesto de V7. Se cotejaron BO y AO mediante el mapa C25 de H1. El paquete V7.1 conserva los literales, los alcances, las gestiones retiradas y las referencias de las respuestas originales consultadas. El manifiesto identifica la ubicación y las huellas de cada archivo, incluida la ruta exacta del 01 compañero. [Manifiesto V7.1](manifiestos/hito2-1-comunas-v7-1.json) · [Informe](resultados/hito2-1-comunas-v7-1/Informe%20H2.1%20Comunas%20V7.1.md)
+
+Se descargaron y cotejaron los seis productos publicados de V7.1. El 01 compañero se recupera desde el binario H1 versionado o su copia de Drive en V7. La incorporación de una copia en la carpeta nueva quedó pendiente de autorización específica tras el rechazo de la revisión automática. [Carpeta V7.1](https://drive.google.com/drive/folders/1za4vY0tO412gTxzDuRCbeaoGyi1naKYY) · [01 compañero en Drive V7](https://drive.google.com/file/d/1IDUjgQ2mPvn4Ek2KO95grnlhCsNS4UcT/view)
+
 ## Corte operativo H2.1 Comunas V7
 
 La reproducción parte de la ligera aprobada H1, del canon y de los productos V6 descargados con huella idéntica. Los anexos del encargo delimitan 68 textos históricos y 15 fichas CO-02. El paquete contiene las fuentes y alcances, comparaciones H1/V6/V7 y el mapa de casos internos, gestiones GC y filas. [Encargo](docs/reglas_negocio/comunas_post_auditoria_v7.md) · [Drive V7](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Manifiesto](manifiestos/hito2-1-comunas-v7.json) · [Registro de nuevos CO](manifiestos/catalogo-comunas-v7.json)

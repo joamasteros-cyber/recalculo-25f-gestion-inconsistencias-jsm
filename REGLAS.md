@@ -1,5 +1,9 @@
 # Principios y reglas de negocio
 
+## H2.1 · Regularización Comunas V7.1
+
+El BO/AO histórico atribuido sirve como antecedente mientras conserve sustento. Las correcciones se acreditan por distribuidora, alimentador o subalimentador y episodio. Las diferencias invalidadas se retiran por cláusula y por comuna de la gestión activa, conservando respaldos independientes, IDs y decisiones humanas. CO-11 registra correcciones históricas territoriales o de identidad expresamente aprobadas. La equivalencia del artículo en CANADA se limita a su ámbito y conserva la titularidad en Manual. [Encargo V7.1](docs/reglas_negocio/comunas_post_auditoria_v7_1.md)
+
 ## H2.1 · Reglas vigentes V7
 
 En CO-01 se retira la ratificación redundante cuando el listado coincide con C. En CO-02 una respuesta que distingue H de E acredita la diferencia revisada y retira la reconsulta equivalente. CO-07 conserva la causal y las comunas de las transferencias anteriores al evento. CO-08 solicita un listado sólo cuando se agotan las comunas habituales acreditadas del ámbito.
