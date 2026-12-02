@@ -1,5 +1,8 @@
 # Encargo Codex — Hito 2.1 Comunas | V3 definitiva | implementación y ejecución en desarrollo
 
+> Corte histórico. Para nuevas ejecuciones de Comunas rige [V5](comunas_post_auditoria_v5.md). Consultar sus decisiones sobre CO-03, CO-04, reservas y AV antes de reproducir una variante.
+
+
 > **Corte histórico V3.** En la candidata corregida rige [V4](comunas_post_auditoria_v4.md). Sustituye la redacción y sobrantes de §7.3 y §7.4, la ratificación sin mejora de §8.1, la cláusula referencial de §8.4 y la conservación previa de sobrantes de §8.5 y §12.2. También sustituye las partes incompatibles del contrato de productos, AV, maestro y consultas del apartado 0. La especificación V3 íntegra del corte auditado se conserva en Git en `65c38f7`.
 
 **Encargo consolidado al 1 de diciembre de 2026.** Sustituye V1 y V2 del encargo H2.1. Es autocontenido: ejecutar esta versión, sin depender de recuperar el chat. Los acuerdos de trazabilidad en 02A y de catálogo en 03 se incorporan al contrato de entrega; las reglas funcionales, ejemplos y excepciones de los apartados 1–20 permanecen vigentes. En caso de conflicto sobre productos, estructura o estados, prevalece el apartado 0 de esta V3. No confundir este número de versión del encargo con una versión ya implementada de H2.1.

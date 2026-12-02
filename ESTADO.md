@@ -1,12 +1,20 @@
 # Estado del proyecto
 
-## Estado vigente · H2.1 Comunas V4 en desarrollo
+## Estado vigente · H2.1 Comunas V5 en desarrollo
+
+Se verificaron **7.656 C25**, **1.057 DXQ** y **857 fichas**. V5 ejecutó **312 escrituras de AO frente a V4** y recuperó los respaldos excepcionales de los **187 C25 Enel** auditados. Otros cambios comprenden el contraste completo de cobertura y afectación, y la restauración de observaciones históricas donde el retiro no quedó acreditado. Se conservaron las 39 relaciones G3-A y se conciliaron las 180 antiguas gestiones genéricas de AV y los 37 históricos G2 exclusivos.
+
+El maestro explica las acciones y reservas por ficha. Permanecen 16 DXQ con reservas, 50 C25 con reservas editoriales, 31 consultas y seguimientos preparados y dos propuestas sujetas a decisión. Se preservan las 122.496 fórmulas de las filas C25, los aportes humanos y la navegación original verificada. Los respaldos y productos están en una carpeta V5 independiente. [Informe](resultados/hito2-1-comunas-v5/Informe%20H2.1%20Comunas%20V5.md) · [Drive V5](https://drive.google.com/drive/folders/1DpamSYRThGqu4tGTOBKO4j1qKxSQoBZd) · [Manifiesto](manifiestos/hito2-1-comunas-v5.json) · [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación)
+
+Siguiente acción autorizada, auditoría independiente V5. Cero altas, cierres o aplicaciones al motor. EnS corregida **NO CALCULADO**.
+
+## H2.1 Comunas V4 · Corte histórico auditado
 
 La revisión posterior a la auditoría de `65c38f7` ejecutó **1.746 escrituras de AO** y **256 actualizaciones de AV**, con 3.996 C25 referenciados. El censo completo elimina los 315 CEN, 500 sobrantes, 705 explicaciones CO-08 y 197 giros de listado interpretado. CO-08 registra 247 rectificaciones acotadas en la base interna. Los 79 registros con alcance topológico histórico pendiente conservan su antecedente.
 
 El 03 recupera 857 explicaciones visibles, conserva sus campos humanos y presenta el catálogo y las referencias históricas. Hay 29 borradores, dos seguimientos, dos propuestas por decidir y 16 consultas con reservas. Pasaron 86 pruebas. La reejecución completa preservó los cinco aportes humanos del maestro y una respuesta del formulario, con cero nuevas escrituras AO y AV.
 
-Siguiente paso autorizado: auditoría de aceptación. La copia resguardada del maestro se probó con openpyxl. El flujo de apertura y guardado habitual de Office/Drive queda pendiente de comprobar. Cero altas y cierres operativos. EnS corregida **NO CALCULADO**. [Manifiesto](manifiestos/hito2-1-comunas-v4.json) · [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación)
+La copia resguardada del maestro se probó con openpyxl. El flujo de apertura y guardado habitual de Office/Drive queda pendiente de comprobar. Cero altas y cierres operativos. EnS corregida **NO CALCULADO**. [Manifiesto](manifiestos/hito2-1-comunas-v4.json) · [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación)
 
 ## H2.1 V3 · Corte histórico auditado
 

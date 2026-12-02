@@ -1,16 +1,20 @@
 # Fuentes e inventario de antecedentes
 
-## Corte vigente V4 y fuentes de auditoría
+## Corte operativo H2.1 Comunas V5
 
-La auditoría independiente del corte 65c38f7 se fijó mediante su [paquete de evidencias](https://drive.google.com/file/d/1ck23R4fKLiQTGzGu2XackBgPc1XP32T_/view). El maestro divergente queda preservado en el paquete técnico de la V4. AV es metadato de gestión con los tres tipos definidos en §6.3. El contrato V4 conserva los historiales de AO, AV y BB:BE, y el valor anterior anterior a la primera intervención. Los cuatro libros operativos se publican en el corte de desarrollo. [Manifiesto V4](manifiestos/hito2-1-comunas-v4.json) · [Especificación V4](docs/reglas_negocio/comunas_post_auditoria_v4.md)
+La fuente del encargo y su paquete intacto se ubican en `datos/05_adjuntos_encargos/2.1 V5`. Los CSV se utilizan como evidencia de contraste. La producción parte del canon H1, las respuestas originales, y los cortes V3 y V4 fijados por huella. [Encargo](https://drive.google.com/file/d/17uok4hlwshOX46ot2EdT6kFf7qvJ3k6Z/view) · [Evidencias](https://drive.google.com/file/d/1QWW_9w4XjiACByMHmDkfi1pxiqRKwBBU/view) · [Manifiesto V5](manifiestos/hito2-1-comunas-v5.json)
+
+La carpeta Hito 2.1 Comunas en `resultados/desarrollo` contiene cortes separados. Se descargaron y verificaron las instantáneas de 5 binarios V3 y 6 V4. Los archivos V4 originales conservan sus IDs y ubicación. V5 comprende los cuatro libros operativos y el 01 original de H1 como dependencia de navegación, además de su informe y paquete con la evidencia. [V3](https://drive.google.com/drive/folders/1KKZItI-js5EWSrSPhozF9TkY_rOwacy4) · [V4](https://drive.google.com/drive/folders/1G0_I3nXC3pRtYY1aVhMiUSHdu-y7kO2X) · [V5](https://drive.google.com/drive/folders/1DpamSYRThGqu4tGTOBKO4j1qKxSQoBZd) · [Recuperación con huellas](manifiestos/recuperacion-comunas-v3-v4.json)
+
+El maestro divergente de V3 sigue documentado y preservado en el paquete histórico V4. La conciliación de los seis archivos vigentes V4 de Drive y Git arrojó paridad binaria antes de la ejecución V5. [Manifiesto V4](manifiestos/hito2-1-comunas-v4.json)
 
 ## Diccionario del 02A común y evidencia H2.1
 
 La lectura del diccionario confirmó AO como comentario de Comunas y BA como C25. El 02 identificado conserva el homólogo BO. El esquema H2.1 agrega BB Casuística CO, BC Tratamiento CO, BD Aplicación CO y BE Valor anterior CO. La tabla y el filtro incluyen las cuatro columnas. El plan de ensayo y el nuevo preflight se vinculan a las huellas del canon y la base aprobados. Las columnas de gestión quedan excluidas de un eventual plan de exportación al motor. Los contratos históricos conservan su esquema.
 
-Se cotejan los 7.656 C25 con su origen en 02. En 11 registros difiere la subestación derivada entre 02 y 02A. La identidad y el comentario se compararon en ambos libros y se preservaron sus valores. En las dos fichas CO afectadas se retienen las escrituras sin identidad inequívoca. Los originales de las cartas DESA/Litoral y las consultas existentes se conservan. [Reglas y trazabilidad](docs/reglas_negocio/comunas_tratamiento_automatico.md)
+Se cotejan los 7.656 C25 con su origen en 02. En 11 registros difiere la subestación derivada entre 02 y 02A. La identidad y el comentario se compararon en ambos libros y se preservaron sus valores. En las dos fichas CO afectadas se retienen las escrituras sin identidad inequívoca. Los originales de las cartas DESA/Litoral y las consultas existentes se conservan. [Reglas y trazabilidad](docs/reglas_negocio/comunas_post_auditoria_v5.md)
 
-Los productos 02A y 03 de H2.1 constituyen el corte común de desarrollo para la eventual continuidad, sujeto a auditoría independiente. El libro de consultas, el informe y el paquete técnico comparten su corte y huellas. [Productos](https://drive.google.com/drive/folders/1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI) · [Inventario verificado](manifiestos/hito2-1-comunas.json)
+Los productos 02A y 03 de H2.1 constituyen el corte común de desarrollo para la eventual continuidad, sujeto a auditoría independiente. El libro de consultas, el informe y el paquete técnico comparten su corte y huellas. [Productos V5](https://drive.google.com/drive/folders/1DpamSYRThGqu4tGTOBKO4j1qKxSQoBZd) · [Inventario verificado](manifiestos/hito2-1-comunas-v5.json)
 
 ## Regularización de publicación H1 V8.2.1
 

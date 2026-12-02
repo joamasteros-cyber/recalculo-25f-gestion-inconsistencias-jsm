@@ -1,0 +1,265 @@
+{
+  "esquema": "H2.1-25F-CO-AV-V5",
+  "evento": "EAF 089-2025",
+  "interrupción": 2451,
+  "rama de publicación": "desarrollo",
+  "implementación": "56f892736593b4f8524e305c422a4fadd8030210",
+  "desarrollo inicial": "ce19b175be82f2a52428f223f47fa9e4e58b9838",
+  "main base aprobada": "84c106d7eb311364ddf44ef4464e80efbfb737eb",
+  "estado": "Candidata a auditoría independiente",
+  "cortes de entrada": {
+    "H1": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26",
+    "V3": "3ba644da9d963e5fe36aa8e3f572c99447d934d9a286e84b79beb6e3a655710d",
+    "V4": "f51209d589f981689b78bd1aa8585f24fc356d1698a091346295553a26f86f8b"
+  },
+  "reglas": "docs/reglas_negocio/comunas_post_auditoria_v5.md",
+  "evidencia de entrada": {
+    "01_Prompt_V5_Codex.md": {
+      "ID Drive": "17uok4hlwshOX46ot2EdT6kFf7qvJ3k6Z",
+      "SHA-256": "ffc509465c1aa613c5e6c3748b21fad29d0668c907e73f451d8b03bed9c10e74"
+    },
+    "02_Evidencias_V5.zip": {
+      "ID Drive": "1QWW_9w4XjiACByMHmDkfi1pxiqRKwBBU",
+      "SHA-256": "d5837488b63c7e7c12f565d5eb6bace5e2450e0c2712610d92f3276169882436"
+    }
+  },
+  "carpeta Drive V5": "https://drive.google.com/drive/folders/1DpamSYRThGqu4tGTOBKO4j1qKxSQoBZd",
+  "instantáneas verificadas": "manifiestos/recuperacion-comunas-v3-v4.json",
+  "productos y evidencias": {
+    "02A BD Consolidado de trabajo.xlsx": {
+      "ID Drive": "1MSTyv1vRsGkXX_38CgXNFzNp8-44h6HM",
+      "SHA-256": "4fa88ec74ac8cd79b7b0ed168aebd35426d0eec5bbfcc4199d5a2c5212d19aa7",
+      "bytes": 4740940,
+      "Drive": "https://drive.google.com/file/d/1MSTyv1vRsGkXX_38CgXNFzNp8-44h6HM/view",
+      "ruta Git": "resultados/hito2-1-comunas-v5/02A BD Consolidado de trabajo.xlsx"
+    },
+    "03 Libro maestro de gestión.xlsx": {
+      "ID Drive": "13XbcmjaWUVhIC4eeW6qAy9cEFZQF0srf",
+      "SHA-256": "8d2e13d98201f83722c72affc2726290475b70193065a7eb1b0cf52ddb8d560f",
+      "bytes": 203033,
+      "Drive": "https://drive.google.com/file/d/13XbcmjaWUVhIC4eeW6qAy9cEFZQF0srf/view",
+      "ruta Git": "resultados/hito2-1-comunas-v5/03 Libro maestro de gestión.xlsx"
+    },
+    "Libro de nuevas consultas de Comunas.xlsx": {
+      "ID Drive": "16I0mr0ARKPotZVaq4c6qJbA3mhMECGll",
+      "SHA-256": "9edb470254f111957330a20c3d5a0e85468185af5c0e5dc2f5c7613d97522bc7",
+      "bytes": 260335,
+      "Drive": "https://drive.google.com/file/d/16I0mr0ARKPotZVaq4c6qJbA3mhMECGll/view",
+      "ruta Git": "resultados/hito2-1-comunas-v5/Libro de nuevas consultas de Comunas.xlsx"
+    },
+    "Planilla de registros propuestos para incorporación.xlsx": {
+      "ID Drive": "1AD3Zxueh1TzXJWQ7nl3pjgqxFGuq82r7",
+      "SHA-256": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336",
+      "bytes": 6840,
+      "Drive": "https://drive.google.com/file/d/1AD3Zxueh1TzXJWQ7nl3pjgqxFGuq82r7/view",
+      "ruta Git": "resultados/hito2-1-comunas-v5/Planilla de registros propuestos para incorporación.xlsx"
+    },
+    "01 Consolidado de respuestas.xlsx": {
+      "ID Drive": "1YDQi5-U58KyghJBEMb5mXDJAoXxv9flf",
+      "SHA-256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "bytes": 416711,
+      "Drive": "https://drive.google.com/file/d/1YDQi5-U58KyghJBEMb5mXDJAoXxv9flf/view",
+      "ruta Git": "resultados/hito1-v8-2-1/01 Consolidado de respuestas.xlsx"
+    },
+    "Paquete técnico H2.1 Comunas.zip": {
+      "ID Drive": "1A5FLTm1w5kHzeWe7MFbUOtXrnJdSi3o1",
+      "SHA-256": "9c37f861d365fb5a1be81ed365c9a9ad4c49c0deb35f75a4ef95bda91a8d015d",
+      "bytes": 2449137,
+      "Drive": "https://drive.google.com/file/d/1A5FLTm1w5kHzeWe7MFbUOtXrnJdSi3o1/view",
+      "ruta Git": "resultados/hito2-1-comunas-v5/Paquete técnico H2.1 Comunas.zip"
+    },
+    "Informe H2.1 Comunas V5.md": {
+      "ID Drive": "13UQ8FohjIcQpZ4LShb3ptZu789rXCeUi",
+      "SHA-256": "00667418049555ad011984c2454717ab49bd8b3d8ca383c5502511b94d308599",
+      "bytes": 20517,
+      "Drive": "https://drive.google.com/file/d/13UQ8FohjIcQpZ4LShb3ptZu789rXCeUi/view",
+      "ruta Git": "resultados/hito2-1-comunas-v5/Informe H2.1 Comunas V5.md"
+    }
+  },
+  "verificaciones sobre las descargas de Drive": {
+    "estructura 02A": {
+      "filas C25": 7656,
+      "fórmulas en filas C25": 122496,
+      "partes protegidas idénticas": 39
+    },
+    "navegación maestro": {
+      "enlaces de casos": 2145,
+      "por pertenencia a grupo": 90,
+      "enlaces a subíndices": 14,
+      "enlaces de consultas auxiliares": 22,
+      "about:blank": 0,
+      "clases de consultas auxiliares": {
+        "Automático potencial": 12,
+        "Manual": 9,
+        "Sin respuesta": 1
+      }
+    },
+    "consulta": {
+      "Seguimiento documental": 2,
+      "Faltante": 23,
+      "Sobrante": 6
+    },
+    "archivos cotejados": 7,
+    "entradas internas con SHA-256": 21
+  },
+  "pruebas": {
+    "históricas aprobadas": 86,
+    "V5 aprobadas": 9,
+    "idempotencia integral": true,
+    "Office/Drive habitual": "Pendiente de validación"
+  },
+  "resultados": {
+    "contrato": "H2.1-25F-CO-AV-V5",
+    "entradas": {
+      "H1": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26",
+      "V3": "3ba644da9d963e5fe36aa8e3f572c99447d934d9a286e84b79beb6e3a655710d",
+      "V4": "f51209d589f981689b78bd1aa8585f24fc356d1698a091346295553a26f86f8b"
+    },
+    "escrituras": {
+      "AO": 312,
+      "BE": 14,
+      "AV": 224,
+      "BC": 264,
+      "BB": 219,
+      "BD": 14,
+      "enlaces AV retirados": 3996
+    },
+    "integridad": {
+      "contrato": "H2.1-25F-CO-AV-V5",
+      "C25": 7656,
+      "fórmulas preservadas": 122498,
+      "celdas y partes protegidas": "Cotejadas"
+    },
+    "navegación": {
+      "enlaces de casos": 2145,
+      "por pertenencia a grupo": 90,
+      "enlaces a subíndices": 14,
+      "enlaces de consultas auxiliares": 22,
+      "about:blank": 0,
+      "clases de consultas auxiliares": {
+        "Automático potencial": 12,
+        "Manual": 9,
+        "Sin respuesta": 1
+      }
+    },
+    "prosa G": 857,
+    "aplicaciones AO vigentes": 3934,
+    "registros con AV": 3773,
+    "V4 Gestión CO": 180,
+    "V4 G2 exclusivo": 37,
+    "V5 G3-A C25": 39,
+    "casos G2": 99,
+    "G2 DXI": 82,
+    "DXQ": 1057,
+    "curso": {
+      "Automático": 1047,
+      "Manual": 7,
+      "Insuficiente": 2,
+      "Pendiente": 1
+    },
+    "reservas DXQ": 16,
+    "reservas editoriales C25": 50,
+    "cobertura CO-08": 247,
+    "consultas y habituales": {
+      "filas habituales": 1667,
+      "consultas": 31,
+      "rectificaciones CO-08": 247
+    },
+    "tipos de consultas": {
+      "Seguimiento documental": 2,
+      "Faltante": 23,
+      "Sobrante": 6
+    },
+    "propuestas": 2,
+    "cotejo 02": {
+      "02 C25 cotejados": 7656,
+      "campos por C25": 15,
+      "posición homóloga": "BO",
+      "tolerancia comparación de hora [s]": 1,
+      "divergencias de subestación derivada [02A, 02]": {
+        "C25-0024": [
+          "223",
+          "233"
+        ],
+        "C25-0038": [
+          "283",
+          "877"
+        ],
+        "C25-1821": [
+          "565",
+          "2014"
+        ],
+        "C25-4801": [
+          "794",
+          "676"
+        ],
+        "C25-4802": [
+          "794",
+          "676"
+        ],
+        "C25-4803": [
+          "794",
+          "676"
+        ],
+        "C25-4804": [
+          "794",
+          "676"
+        ],
+        "C25-4805": [
+          "794",
+          "676"
+        ],
+        "C25-5855": [
+          "578",
+          "2163"
+        ],
+        "C25-6267": [
+          "1841",
+          "1919"
+        ],
+        "C25-6268": [
+          "1841",
+          "1919"
+        ]
+      }
+    },
+    "altas": 0,
+    "exportaciones al motor": 0,
+    "cierres operativos": 0,
+    "EnS corregida": "NO CALCULADO"
+  },
+  "lectura independiente": {
+    "C25": 7656,
+    "fuentes releídas": 1055,
+    "archivos de recepción": 18,
+    "fuentes divergentes": 0,
+    "DXQ": 1057,
+    "clave fuera de alcance": 0,
+    "clave sin acreditar ni reservar": 0,
+    "G3 pares": 2254,
+    "G3 pares sin prueba semántica": 0,
+    "G2 referencias": 99,
+    "G2 fuera de alcance": 0,
+    "G2 sin acreditar ni reservar": 0,
+    "AV divergencias": 0,
+    "censo o BE divergentes": 0,
+    "retiros V4 reproducidos": 1038,
+    "identidad inventario 1038": true,
+    "casos Enel": 29,
+    "C25 Enel inventario": 187,
+    "C25 Enel corroborados": 187,
+    "filas G1 sin prueba semántica": 0,
+    "comentarios por corte": {
+      "H1": 3940,
+      "V3": 1774,
+      "V4": 736,
+      "V5": 1018
+    },
+    "distintos por corte": {
+      "H1": 258,
+      "V3": 323,
+      "V4": 129,
+      "V5": 176
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-01",
+  "alcance": "Instantáneas verificadas por descarga. Se preservan ubicaciones originales y manifiestos previos. La planilla de propuestas se incorporó en V4. El paquete V4 conserva el maestro divergente histórico.",
+  "versiones": {
+    "V3": {
+      "corte": "65c38f7127646215e3eae4125ee91592d2913790",
+      "carpeta": "1KKZItI-js5EWSrSPhozF9TkY_rOwacy4",
+      "manifiesto original": "manifiestos/hito2-1-comunas.json",
+      "huellas": {
+        "03 Libro maestro de gestión.xlsx": {
+          "ID nueva instantánea": "1v0kfnRDTDsATofY6DTV1x6fDzZr1OeEz",
+          "sha256": "c28d9091dbd5cf597297796aed3a215decf06679f0601d66657e684d75e4c635",
+          "bytes": 192778,
+          "ruta Git histórica": "resultados/hito2-1-comunas/03 Libro maestro de gestión.xlsx"
+        },
+        "Informe H2.1 Comunas.md": {
+          "ID nueva instantánea": "1kRHu0FvadQNbtCu7Kwr6O5mJw2jEziF4",
+          "sha256": "53f8f4fed06049d7a0e251bf18d58230bdfa83210ef703edd703a10fa68aa864",
+          "bytes": 16321,
+          "ruta Git histórica": "resultados/hito2-1-comunas/Informe H2.1 Comunas.md"
+        },
+        "Libro de nuevas consultas de Comunas.xlsx": {
+          "ID nueva instantánea": "1QK_Hlst3P2fJRHQ6CieV8ckQj0KT3vv-",
+          "sha256": "fac3c9f4c5cdbbe08513852416e43b5434c73a0774c6b4703915ab6cbb895411",
+          "bytes": 156266,
+          "ruta Git histórica": "resultados/hito2-1-comunas/Libro de nuevas consultas de Comunas.xlsx"
+        },
+        "02A BD Consolidado de trabajo.xlsx": {
+          "ID nueva instantánea": "1b8DkJqEIJdlOuzMzZwR57cVAqDuQI506",
+          "sha256": "3ba644da9d963e5fe36aa8e3f572c99447d934d9a286e84b79beb6e3a655710d",
+          "bytes": 4748155,
+          "ruta Git histórica": "resultados/hito2-1-comunas/02A BD Consolidado de trabajo.xlsx"
+        },
+        "Paquete técnico H2.1 Comunas.zip": {
+          "ID nueva instantánea": "1feFTZUeBnAaTS3cJTJQZD021lMosnTWY",
+          "sha256": "232634fb87d84b0948df0585e341b9bea68680eeb212023f56a8a86135380f2e",
+          "bytes": 1692309,
+          "ruta Git histórica": "resultados/hito2-1-comunas/Paquete técnico H2.1 Comunas.zip"
+        }
+      },
+      "Drive": "https://drive.google.com/drive/folders/1KKZItI-js5EWSrSPhozF9TkY_rOwacy4"
+    },
+    "V4": {
+      "corte": "ce19b175be82f2a52428f223f47fa9e4e58b9838",
+      "carpeta": "1G0_I3nXC3pRtYY1aVhMiUSHdu-y7kO2X",
+      "manifiesto original": "manifiestos/hito2-1-comunas-v4.json",
+      "huellas": {
+        "Libro de nuevas consultas de Comunas.xlsx": {
+          "ID nueva instantánea": "1ATxppKp9M9i0f7VCBs3wKGy1IolRQvie",
+          "sha256": "cbbdb377f04500e5d13cb2bea2e5fcfee89421756fb0b15c8bb18e528dfecbb1",
+          "bytes": 260335,
+          "ruta Git histórica": "resultados/hito2-1-comunas/Libro de nuevas consultas de Comunas.xlsx"
+        },
+        "Paquete técnico H2.1 Comunas.zip": {
+          "ID nueva instantánea": "138bHuO_zBNfYJ64P1tm1S7rEUvvNsj4a",
+          "sha256": "fd1a8f9f1296412466d2e530b9db3f09aca496e1d33baa12e049265fea661074",
+          "bytes": 1979321,
+          "ruta Git histórica": "resultados/hito2-1-comunas/Paquete técnico H2.1 Comunas.zip"
+        },
+        "02A BD Consolidado de trabajo.xlsx": {
+          "ID nueva instantánea": "1elymOlNf_ICZZr1jJwe9vj7jVgXqa9-Y",
+          "sha256": "f51209d589f981689b78bd1aa8585f24fc356d1698a091346295553a26f86f8b",
+          "bytes": 4753010,
+          "ruta Git histórica": "resultados/hito2-1-comunas/02A BD Consolidado de trabajo.xlsx"
+        },
+        "Planilla de registros propuestos para incorporación.xlsx": {
+          "ID nueva instantánea": "18mb05sUPpq7NUcrD9vVHvlUBEM3diwZ9",
+          "sha256": "99ab96e0b821ba6c53393deb0bda14476d3a2957d0a780f245a1b68774c05129",
+          "bytes": 6841,
+          "ruta Git histórica": "resultados/hito2-1-comunas/Planilla de registros propuestos para incorporación.xlsx"
+        },
+        "Informe H2.1 Comunas.md": {
+          "ID nueva instantánea": "1dfP_WYEYnZQ7NqPEGiMrNlbEAcld6Jwp",
+          "sha256": "2bf771b105b702d3774263fcf421f2fd2480469a2da76231add54bb67c65e862",
+          "bytes": 16541,
+          "ruta Git histórica": "resultados/hito2-1-comunas/Informe H2.1 Comunas.md"
+        },
+        "03 Libro maestro de gestión.xlsx": {
+          "ID nueva instantánea": "1d3fD-sbzR3y49qQiBh3dlI6Iwd_Pc2G1",
+          "sha256": "4541d96bd5d3c6f6672191c9fcfcf0f4d2561022e4b855af4ab5dc14d9de3217",
+          "bytes": 200291,
+          "ruta Git histórica": "resultados/hito2-1-comunas/03 Libro maestro de gestión.xlsx"
+        }
+      },
+      "Drive": "https://drive.google.com/drive/folders/1G0_I3nXC3pRtYY1aVhMiUSHdu-y7kO2X"
+    }
+  }
+}

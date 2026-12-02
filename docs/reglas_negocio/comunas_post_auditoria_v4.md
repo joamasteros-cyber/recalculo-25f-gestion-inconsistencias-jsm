@@ -1,5 +1,8 @@
 # Prompt para Codex — Correcciones de H2.1 Comunas después de auditoría
 
+> Corte histórico. Para nuevas ejecuciones de Comunas rige [V5](comunas_post_auditoria_v5.md). Consultar sus decisiones sobre CO-03, CO-04, reservas y AV antes de reproducir una variante.
+
+
 ## 0. Mandato y resultado esperado
 
 Trabaja en el proyecto **recalculo-25f-gestion-inconsistencias**, repositorio:

@@ -1,24 +1,23 @@
 # Gestión y cierre de inconsistencias del recálculo 25-F
 
-## H2.1 Comunas · Revisión V4 después de auditoría
+## H2.1 Comunas V5
 
-El corte vigente de desarrollo aplica las decisiones del encargo V4 y conserva el corte V3 en el historial. La 02A, el 03, el libro de consultas y la planilla de propuestas requieren una auditoría de aceptación antes de consolidarse. Para reproducir, extraer los resultados V3 desde el commit `65c38f7` a una ruta separada y usar `python -m hito2.ejecutar_comunas_v4 --h1 … --v3 … --vigente … --datos … --destino … --evidencia …`. El directorio vigente contiene las copias controladas de 02A, 03 y el libro de consultas. Para abrir los vínculos relativos, conservar juntos los cuatro libros V4, el ZIP técnico y el consolidado 01 de H1. [Especificación V4](docs/reglas_negocio/comunas_post_auditoria_v4.md) · [Manifiesto V4](manifiestos/hito2-1-comunas-v4.json)
+La candidata de desarrollo utiliza Hito 1 V8.2.1. Se recompusieron los comentarios de Comunas por C25, preservando la evidencia técnica de la distribuidora. AV contiene los IDs CO acreditados. El maestro común conserva su navegación y su G visible. Los productos y sus pruebas corresponden a una entrega para auditoría independiente. [Reglas V5](docs/reglas_negocio/comunas_post_auditoria_v5.md) · [Carpeta V5](https://drive.google.com/drive/folders/1DpamSYRThGqu4tGTOBKO4j1qKxSQoBZd) · [Informe](resultados/hito2-1-comunas-v5/Informe%20H2.1%20Comunas%20V5.md) · [Manifiesto](manifiestos/hito2-1-comunas-v5.json)
 
-## Hito 2.1 Comunas · Ejecución en desarrollo
-
-H2.1 utiliza la base aprobada H1 V8.2.1 para materializar comentarios de Comunas en la copia común 02A. El libro de consultas reúne el maestro habitual y los borradores, y el 03 común presenta el resultado por inconsistencia. H2.2 aborda Mecanismos, H2.3 aborda Alimentadores y la integración posterior verifica el efecto sobre el motor oficial. [Reglas V3](docs/reglas_negocio/comunas_tratamiento_automatico.md) · [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md)
-
-Desde la raíz del repositorio, instalar `requirements-hito1.txt` y ejecutar:
+Para reproducir, instalar `requirements-hito1.txt` y extraer los directorios de resultados de los cortes `65c38f7` y `ce19b175` por separado. Usar como vigente la copia V4 conciliada o ejecutar sobre la candidata V5 para la prueba de idempotencia.
 
 ```sh
-python -m hito2.ejecutar_comunas \
-  --referencia resultados/hito1-v8-2-1 --datos datos \
-  --destino /ruta/a/productos-h21 --evidencia /ruta/a/evidencia-h21
-H21_PRODUCTOS=/ruta/a/productos-h21 H21_EVIDENCIA=/ruta/a/evidencia-h21 \
-  python -m unittest discover -s tests -p 'test_h21_comunas.py' -v
+python -m hito2.ejecutar_comunas_v5 \
+  --h1 resultados/hito1-v8-2-1 --v3 /ruta/V3 --v4 /ruta/V4 \
+  --vigente /ruta/V4 --datos datos --destino /ruta/V5 --evidencia /ruta/evidencia
+python -m hito2.auditar_comunas_v5 \
+  --h1 resultados/hito1-v8-2-1 --v3 /ruta/V3 --v4 /ruta/V4 \
+  --v5 /ruta/V5 --datos datos --adjuntos /ruta/evidencias-descomprimidas --evidencia /ruta/evidencia
+H21_V5_PRODUCTOS=/ruta/V5 H21_V5_EVIDENCIA=/ruta/evidencia \
+  python -m unittest discover -s tests -p 'test_h21_comunas_v5.py' -v
 ```
 
-Para correr las regresiones H1 con los binarios históricos, seguir las variables y fuentes fijadas en [la reproducción V8.2.1](docs/reglas_negocio/reglas_v8_2_1.md#reproducción). Para abrir los hipervínculos relativos en Excel, descargar juntos los tres libros del corte y añadir a esa carpeta el [consolidado 01 histórico](https://drive.google.com/file/d/1j3jDuu5z0_4uOYbBGgDPYCJRni5wv3JK/view) y el ZIP técnico del mismo corte H2.1. Las referencias H1 conservan sus rutas. [Fuente operacional de publicaciones](DATOS.md)
+Mantener juntos los libros V5, el ZIP técnico y la copia binaria del 01 de H1 incluida en Drive para abrir los vínculos relativos. Cada corte entregado a auditoría tiene su carpeta propia. [V3 recuperada](https://drive.google.com/drive/folders/1KKZItI-js5EWSrSPhozF9TkY_rOwacy4) · [V4 preservada](https://drive.google.com/drive/folders/1G0_I3nXC3pRtYY1aVhMiUSHdu-y7kO2X) · [Huellas e IDs de las instantáneas](manifiestos/recuperacion-comunas-v3-v4.json)
 
 ## Para continuar el proyecto
 

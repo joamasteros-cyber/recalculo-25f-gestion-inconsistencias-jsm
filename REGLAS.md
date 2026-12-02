@@ -1,12 +1,10 @@
 # Principios y reglas de negocio
 
-## H2.1 · Reglas vigentes después de auditoría
+## H2.1 · Reglas vigentes V5
 
-Rige V4 para el eje Comunas. CO-08 actualiza la cobertura interna específica y retira la cláusula referencial de AO. Toda observación de sobra y las cláusulas genéricas CEN se gestionan fuera de AO. CO-06A conserva la causal y actualiza el texto cuando la fuente acredita no afectación y alcance temporal. CO-03 y CO-04 de V3 dejan de escribir sobrantes. Las excepciones y reservas se conservan por comuna, identidad y episodio. [Especificación V4](docs/reglas_negocio/comunas_post_auditoria_v4.md)
+H identifica la cobertura habitual con evidencia de identidad y vigencia, E la afectación declarada del evento y C los registros de cálculo acreditados. Una E parcial sólo acredita sus afirmaciones explícitas. AO conserva el respaldo técnico acreditado, incluidas las afectaciones excepcionales CO-03 y ambos conjuntos declarados en CO-04. CO-08 rectifica la cobertura interna y retira la cláusula referencial acotada. CO-09 retira sólo el alcance acreditado de la observación histórica y preserva las otras cláusulas y los consumos.
 
-## Hito 2.1 · Tratamiento automático de Comunas
-
-La V3 del encargo rige la ejecución de Comunas sobre las copias de desarrollo. Se distinguen H habitual, E declarada en el evento y C acreditada de cálculo. G1 resuelve la falta de listado y gestiona aparte las diferencias pendientes. G3 ratifica, incorpora o sustituye respaldos por comuna y destino. G2 retira únicamente la cláusula histórica acreditada. La correspondencia especial se limita a los comentarios de Comunas y conserva reservas concretas. [Reglas y casos V3](docs/reglas_negocio/comunas_tratamiento_automatico.md)
+AV identifica únicamente fichas CO reales con relación acreditada. Las gestiones históricas sin ficha quedan en el catálogo y la evidencia. BD distingue escritura efectiva de ratificación, reserva o actualización de cobertura o AV. Las reservas se delimitan por identidad, comuna y episodio. El catálogo de diez tratamientos y ejemplos prevalece sobre las reglas incompatibles de V3 y V4. [Especificación V5](docs/reglas_negocio/comunas_post_auditoria_v5.md) · [V3 histórica](docs/reglas_negocio/comunas_tratamiento_automatico.md) · [V4 histórica](docs/reglas_negocio/comunas_post_auditoria_v4.md)
 
 ## Hito 1 V8.2.1
 

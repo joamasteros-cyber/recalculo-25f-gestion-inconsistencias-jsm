@@ -1,6 +1,14 @@
 # Registro de decisiones
 
-## Sustituciones posteriores a la auditoría de Comunas
+## Decisiones V5 de Comunas
+
+- Mantener en AO la afectación excepcional acreditada CO-03 y la distinción H/E acreditada CO-04. Las observaciones administrativas se retiran por cláusula cuando la identidad, el alcance y la fuente se acreditan.
+- Limitar AV a IDs CO reales. Registrar G2 históricos y gestiones sin ficha en la evidencia y el catálogo. Conservar los cursos independientes y el valor anterior a la primera intervención.
+- Publicar cada corte entregado para auditoría en su propia carpeta de Drive. Conservar las ubicaciones originales y verificar huellas de los cortes históricos y vigentes.
+
+Estas decisiones reemplazan el retiro generalizado de afectaciones excepcionales, la reducción de CO-04 a faltantes y el uso de referencias internas en AV de V4. El catálogo conserva las reglas anteriores compatibles. [Encargo aprobado](docs/reglas_negocio/comunas_post_auditoria_v5.md) · [Instantáneas](manifiestos/recuperacion-comunas-v3-v4.json)
+
+## Decisiones históricas V4 de Comunas
 
 La V4 sustituye los comentarios de sobrantes de V3 §7.3, §7.4, §8.5 y §12.2, y la explicación referencial de §8.4. Mantiene los antecedentes históricos y la gestión de diferencias. CO-06A de §8.1 admite una mejora sustentada, con escritura efectiva y trazabilidad. Se registran las referencias AV tipadas a fichas CO, GC histórico y gestión por C25. El maestro conserva G como prosa visible, renueva el catálogo y preserva aportes humanos. La cuarta planilla prepara las dos filas recibidas para decisión de ingeniería. [Especificación V4](docs/reglas_negocio/comunas_post_auditoria_v4.md)
 
