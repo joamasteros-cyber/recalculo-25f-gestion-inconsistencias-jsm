@@ -2,6 +2,8 @@
 
 ## Estado vigente y punto de reanudación
 
+**Revisión V4 iniciada.** Se comprobó el corte auditado de desarrollo `65c38f7` y el H1 aprobado en `84c106d7`. La auditoría encontró una divergencia en el 03 de Drive, fallos de continuidad y semántica y ajustes de negocio. La copia divergente se preservó. El siguiente trabajo aplica el encargo V4, con limpieza global, actualización interna CO-08, trazabilidad AV y propuesta de registros para revisión. Los resultados del corte V3 se conservan como antecedente.
+
 **1 de diciembre de 2026, America/Santiago.** H2.1 Comunas ejecutado y verificado en la copia común de desarrollo con la especificación V3. El producto final del proyecto sigue siendo la planilla completa de recálculo del 25-F, EAF 089-2025 e interrupción 2451. La línea base aprobada es H1 V8.2.1, main `84c106d7eb311364ddf44ef4464e80efbfb737eb`. El código H2.1 está identificado en el manifiesto y se publica exclusivamente en desarrollo. [Reglas V3](reglas_negocio/comunas_tratamiento_automatico.md) · [Manifiesto H2.1](../manifiestos/hito2-1-comunas.json)
 
 - **Ejecución.** 3.407 comentarios de AO modificados, 333 C25 ratificados sin escritura y 4.298 acciones por cláusula. Se conservan 7.656 C25, 2.145 DXI y 2.378 DXQ. Los cuatro campos BB:BE conservan la casuística, curso, marca binaria y valor anterior. La repetición preserva el valor anterior y las marcas con cero escrituras nuevas.

@@ -2,6 +2,8 @@
 
 ## Estado vigente · Hito 2.1 Comunas en desarrollo
 
+**Revisión V4 iniciada.** Se comprobó el corte auditado de desarrollo `65c38f7` y el H1 aprobado en `84c106d7`. La auditoría encontró una divergencia en el 03 de Drive, fallos de continuidad y semántica y ajustes de negocio. La copia divergente se preservó. El siguiente trabajo aplica el encargo V4, con limpieza global, actualización interna CO-08, trazabilidad AV y propuesta de registros para revisión. Los resultados del corte V3 se conservan como antecedente.
+
 La candidata H2.1 ejecutó **3.407 cambios** de comentarios CO en la copia de 02A y acreditó **333 C25 ratificados sin escritura**. La repetición produce cero nuevas escrituras. El maestro presenta resultados de 857 DXI de Comunas y su catálogo. El libro de dos hojas conserva 572 listados habituales acreditados, prepara 29 borradores y reutiliza dos claves de seguimiento.
 
 En el universo de 1.057 consultas CO se conservan 1.055 recepciones acreditadas y dos pendientes. Los cursos son 1.049 Automático, cinco Manual, dos Insuficiente y uno Pendiente. Se liberaron 13 DXQ G3-A en 39 C25. La evidencia lista 16 consultas con reservas residuales. Pasaron 79 pruebas. Aplicaciones oficiales y cierres operativos = 0. EnS corregida **NO CALCULADO**.
