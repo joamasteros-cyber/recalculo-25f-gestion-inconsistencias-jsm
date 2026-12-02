@@ -1,0 +1,211 @@
+{
+  "fecha": "2026-12-02",
+  "zona": "America/Santiago",
+  "PR": "https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias/pull/1",
+  "main consolidado": "7cada151f9dded208579afe3ae198dbc9cbe199d",
+  "main anterior": "84c106d7eb311364ddf44ef4464e80efbfb737eb",
+  "desarrollo alineada": "7cada151f9dded208579afe3ae198dbc9cbe199d",
+  "versión": "H2.1 Comunas V7.3 acumulada",
+  "carpeta aprobada Drive": "https://drive.google.com/drive/folders/14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+  "cotejo": "Quince productos, índice y manifiesto completos y descargados. Se reconstruyó localmente el ZIP de la carpeta con las rutas relativas del inventario.",
+  "audiencia Drive": "Permisos restringidos heredados, cotejados por tipo y rol.",
+  "Excel de escritorio": {
+    "estado": "Pendiente de aceptación funcional nativa. Excepción concedida para consolidar el automatismo CO y verificar la entrega acumulada.",
+    "prueba ejecutada": false,
+    "excepción expresa": {
+      "fecha": "2026-12-02",
+      "respuesta del usuario": "ok, sigue con el encargo",
+      "alcance": "Respuesta afirmativa a la consulta concreta de fusión del PR #1 con la prueba pendiente. Conserva pendiente la aceptación nativa. H2.2 comienza tras verificar la fusión y la publicación aprobada de H2.1."
+    }
+  },
+  "EnS corregida": "NO CALCULADO",
+  "archivos": [
+    {
+      "ruta relativa": "01 Consolidado de respuestas.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/01 Consolidado de respuestas.xlsx",
+      "bytes": 416711,
+      "sha256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "id Drive": "14q9KLZrVeKdV_pSrLH_mAHSbvbwYD1yf",
+      "Drive": "https://drive.google.com/file/d/14q9KLZrVeKdV_pSrLH_mAHSbvbwYD1yf/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "02 Base de cálculo identificada.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/02 Base de cálculo identificada.xlsx",
+      "bytes": 4279790,
+      "sha256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b",
+      "id Drive": "1DP8SFgP-RV4CET6yFa8wb2QjG9PFW3jy",
+      "Drive": "https://drive.google.com/file/d/1DP8SFgP-RV4CET6yFa8wb2QjG9PFW3jy/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "02A BD Consolidado de trabajo.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/02A BD Consolidado de trabajo.xlsx",
+      "bytes": 4743959,
+      "sha256": "911c60e4960b22d173038643146b064f2f89e0f1222726407eaae48788cd85e1",
+      "id Drive": "1yxNSWoiiRxX7o7kuoCLP_EmbA153P6KD",
+      "Drive": "https://drive.google.com/file/d/1yxNSWoiiRxX7o7kuoCLP_EmbA153P6KD/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "03 Libro maestro de gestión.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/03 Libro maestro de gestión.xlsx",
+      "bytes": 221866,
+      "sha256": "9637dff15bff79b6b90fd24d0b8a7b055b5f061613638f7a9fc884cc22619261",
+      "id Drive": "1UT_J_aogQVI-ymCcdt2XrimAt2hvl45C",
+      "Drive": "https://drive.google.com/file/d/1UT_J_aogQVI-ymCcdt2XrimAt2hvl45C/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "04 Reporte de estado de respuesta.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/04 Reporte de estado de respuesta.xlsx",
+      "bytes": 48574,
+      "sha256": "ba69c67e5d0850d55357106f715a7632a813546cf20fa271423b1c46e15a529e",
+      "id Drive": "1lk21iOX_-U0ZHa24JK6pLD4zz1a407KG",
+      "Drive": "https://drive.google.com/file/d/1lk21iOX_-U0ZHa24JK6pLD4zz1a407KG/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "05 Análisis de sensibilidad mecanismos.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/05 Análisis de sensibilidad mecanismos.xlsx",
+      "bytes": 221225,
+      "sha256": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6",
+      "id Drive": "1caGImzPspL-u3ctbumoD6xzJtAxOLd_J",
+      "Drive": "https://drive.google.com/file/d/1caGImzPspL-u3ctbumoD6xzJtAxOLd_J/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "06 Paquete técnico Hito 1 V8.2.1.zip",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/06 Paquete técnico Hito 1 V8.2.1.zip",
+      "bytes": 3874575,
+      "sha256": "1d694aaa551ff4ffff51ebe8506006e17f3e54f4c9053a6dfc7d28046ee45f1d",
+      "id Drive": "1i_wLKm9jO6McsJJNufwm1UUkhollG1nX",
+      "Drive": "https://drive.google.com/file/d/1i_wLKm9jO6McsJJNufwm1UUkhollG1nX/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "bytes": 103034,
+      "sha256": "c91f97c15918ec2a012d1b0e6bc13b2f1490b458a0a6e68ba63932bb686bfb2a",
+      "id Drive": "1tmdf9wfZ7cBjzrsxtZFw3kVwB1QMeLPL",
+      "Drive": "https://drive.google.com/file/d/1tmdf9wfZ7cBjzrsxtZFw3kVwB1QMeLPL/view",
+      "carpeta Drive": "1P-wQN3EKB3e39XFWCh3HBAHvBNqHJJ1Z",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "bytes": 18003,
+      "sha256": "ddb121bb5ceee193576f4602e31d3e44a3cb7143ba310785210a3bf8f7eb4f5e",
+      "id Drive": "1yuD-VRrjySAW0Wuw8pVGEAHDGYlmryQM",
+      "Drive": "https://drive.google.com/file/d/1yuD-VRrjySAW0Wuw8pVGEAHDGYlmryQM/view",
+      "carpeta Drive": "1P-wQN3EKB3e39XFWCh3HBAHvBNqHJJ1Z",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "bytes": 18893,
+      "sha256": "a16fd26603bb2b5acb25faa548adafb6e5a490b5b535e8043341791e155b8eb8",
+      "id Drive": "1u-M6cTvssxeKabAXSuj0UaGnIV2zHFCj",
+      "Drive": "https://drive.google.com/file/d/1u-M6cTvssxeKabAXSuj0UaGnIV2zHFCj/view",
+      "carpeta Drive": "1P-wQN3EKB3e39XFWCh3HBAHvBNqHJJ1Z",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "INDICE.md",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md",
+      "bytes": 5572,
+      "sha256": "a8840f3098e0ca27241614096dda133acc94e3884f4dc6c97a1ccd17815b9ed4",
+      "id Drive": "19ApTzG1rNFd-iYB_f6JBgJN9tJvlrZP4",
+      "Drive": "https://drive.google.com/file/d/19ApTzG1rNFd-iYB_f6JBgJN9tJvlrZP4/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "documento de entrega",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "Informe H2.1 Comunas V7.3.md",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/Informe H2.1 Comunas V7.3.md",
+      "bytes": 35426,
+      "sha256": "4feb151ec8cf53371d53f9e25b3dba0280d324d254e4d47f4dd1937632c9a783",
+      "id Drive": "1617Ec1kTy9qQRIU6tQjqP0ZV0qLvICgc",
+      "Drive": "https://drive.google.com/file/d/1617Ec1kTy9qQRIU6tQjqP0ZV0qLvICgc/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "Informe de resultados Hito 1 V8.2.1.md",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/Informe de resultados Hito 1 V8.2.1.md",
+      "bytes": 5305,
+      "sha256": "31adfcdff7c5aa8b673f315edf4fa00012ba2f2657aa78466304a4057fa67209",
+      "id Drive": "1xu7whJIt96qXfoH7I6Zgjo9LS5RFUCQT",
+      "Drive": "https://drive.google.com/file/d/1xu7whJIt96qXfoH7I6Zgjo9LS5RFUCQT/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "Libro de nuevas consultas de Comunas.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/Libro de nuevas consultas de Comunas.xlsx",
+      "bytes": 290507,
+      "sha256": "d367cc6b14f55621b8c3c9c2d90cbce2bcb408b08aa716635c108b3e858d611b",
+      "id Drive": "1NBZw9lgwF3AHSDnxK_a-cn3PaZNn87cn",
+      "Drive": "https://drive.google.com/file/d/1NBZw9lgwF3AHSDnxK_a-cn3PaZNn87cn/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "Paquete técnico H2.1 Comunas.zip",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/Paquete técnico H2.1 Comunas.zip",
+      "bytes": 706052,
+      "sha256": "fa259c98477d7372405f16475abf0c551dfec6938d52c5af981a90572d331ccb",
+      "id Drive": "1HxjhnLIwhOs_EDw6mKF8fMkPLrUx8kQ2",
+      "Drive": "https://drive.google.com/file/d/1HxjhnLIwhOs_EDw6mKF8fMkPLrUx8kQ2/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "Planilla de registros propuestos para incorporación.xlsx",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/Planilla de registros propuestos para incorporación.xlsx",
+      "bytes": 6840,
+      "sha256": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336",
+      "id Drive": "1f_Hvl-2oyf_zRkA5s7sMQNgKRsNF8bN5",
+      "Drive": "https://drive.google.com/file/d/1f_Hvl-2oyf_zRkA5s7sMQNgKRsNF8bN5/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "producto",
+      "cotejo": "Paridad binaria por descarga con main"
+    },
+    {
+      "ruta relativa": "hito2-1-comunas-v7-3-consolidado.json",
+      "ruta Git": "resultados/hito2-1-comunas-v7-3-acumulado/hito2-1-comunas-v7-3-consolidado.json",
+      "bytes": 19272,
+      "sha256": "80a182cbc4a34fd41c37dcd826c866c241820daaf18e931bd5145d24f688fa8b",
+      "id Drive": "1yzsxkY08KMCq2osufhfrOKKZkxYReAa-",
+      "Drive": "https://drive.google.com/file/d/1yzsxkY08KMCq2osufhfrOKKZkxYReAa-/view",
+      "carpeta Drive": "14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR",
+      "clase": "documento de entrega",
+      "cotejo": "Paridad binaria por descarga con main"
+    }
+  ]
+}

@@ -1,6 +1,10 @@
 # Estado del proyecto
 
-## Estado vigente · Cierre acumulativo de H2.1 Comunas V7.3
+## Estado vigente · Transición a H2.2
+
+Comunas V7.3 quedó consolidada por el PR #1 en `7cada151f9dded208579afe3ae198dbc9cbe199d`. Se descargaron y cotejaron los quince productos aprobados, el índice y su manifiesto. El usuario autorizó la fusión con la prueba de Excel de escritorio pendiente. El punto de partida autorizado de H2.2 son los libros comunes de esta entrega en `desarrollo`. EnS corregida **NO CALCULADO**. [Registro de publicación](manifiestos/publicacion-hito2-1-comunas-v7-3.json) · [Carpeta aprobada](https://drive.google.com/drive/folders/14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR)
+
+## Cierre acumulativo de H2.1 Comunas V7.3 · Preparación
 
 El encargo del 2 de diciembre registra una auditoría independiente favorable de V7.3 y autoriza la consolidación condicionada. Los 15 productos de la entrega acumulada se cotejaron con Git y con las copias de origen descargadas de Drive. La aceptación funcional en Excel de escritorio está pendiente. El usuario concedió la excepción de fusión con la prueba de Excel pendiente. La publicación del corte aprobado y la transición a H2.2 dependen de verificar la fusión y la entrega aprobada. Se mantienen las diez fichas Manual y dos Insuficiente para ingeniería. EnS corregida **NO CALCULADO**. [Índice](resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3-consolidado.json)
 

@@ -2,6 +2,12 @@
 
 ## Estado vigente y punto de reanudación
 
+**2 de diciembre de 2026, America/Santiago. Punto de transición a H2.2.**
+
+Comunas V7.3 quedó consolidada por el PR #1 en `7cada151f9dded208579afe3ae198dbc9cbe199d`. Se descargaron y cotejaron los quince productos aprobados, el índice y su manifiesto. El usuario autorizó la fusión con la prueba de Excel de escritorio pendiente. El punto de partida autorizado de H2.2 son los libros comunes de esta entrega en `desarrollo`. EnS corregida **NO CALCULADO**. [Registro de publicación](../manifiestos/publicacion-hito2-1-comunas-v7-3.json) · [Carpeta aprobada](https://drive.google.com/drive/folders/14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR)
+
+## Cierre acumulativo V7.3 · Preparación
+
 **2 de diciembre de 2026, America/Santiago. Cierre acumulativo de H2.1 Comunas V7.3.** La orden única registra auditoría independiente favorable de V7.3 y autoriza el cierre condicionado. Los cortes de partida comprobados son `main` en `84c106d7eb311364ddf44ef4464e80efbfb737eb` y V7.3 en `desarrollo` en `013adfb17fb844016ec4f6eba5fa89c11f1fef47`. [Manifiesto de consolidación](../manifiestos/hito2-1-comunas-v7-3-consolidado.json) · [Índice](../resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md)
 
 - **Último resultado.** Se reunieron siete productos V7.3 y ocho referencias H1 V8.2.1. Las quince descargas de origen coincidieron con Git en contenido y SHA-256. Los cortes originales preservan su contenido. La lectura adicional del maestro histórico H1 confirmó paridad de valores, cambios en 2.170 hipervínculos y metadatos añadidos en nueve comentarios con sus literales íntegros. El manifiesto registra la divergencia y las dos huellas.
