@@ -2,6 +2,7 @@
 from argparse import ArgumentParser
 from collections import Counter, defaultdict
 from pathlib import Path
+from textwrap import wrap
 import json
 import re
 
@@ -153,6 +154,9 @@ def auditar(v72,v73,evidencia,datos=DATOS):
             assert (r['curso'],r['estado'])==(b.valor(c['E']),b.valor(c['F']))
             texto = b.valor(c['G'])
             previo = a.valor(celdas(iniciales[n])['G'])
+            altura = float(row.get('ht','15'))
+            líneas = sum(max(1,len(wrap(l,width=56))) for l in texto.splitlines())
+            fail_si(not 15*líneas<=altura<=409,f'{co}: altura guardada insuficiente para el texto')
             fail_si(c['G'].find(S+'f') is not None or c['G'].get('t') not in ('inlineStr','s') or texto==previo,
                     f'{co}: G no es prosa nueva visible')
             for p in (iniciales[n],row):

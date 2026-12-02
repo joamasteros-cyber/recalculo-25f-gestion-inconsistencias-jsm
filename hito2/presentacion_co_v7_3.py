@@ -123,8 +123,6 @@ def h_cubierta(f,co,clave,cs,qs):
         inicial = f'Referencia anterior: {natural(f.nombres_co(previo))}.'
         vigente = (f' El antecedente habitual rectificado conserva {natural(f.nombres_co(actual))}.' if actual
                    else ' Listado habitual vigente desconocido.')
-        if correspondencias:
-            vigente += f' Correspondencia acreditada con {clave[-1].upper()} en el cálculo.'
         return {'estado':'rectificada' if actual else 'agotada','vigente':actual,'histórica':previo,
                 'rectificadas':descartadas,'texto':inicial+vigente,'fuentes':rects}
     parcial = normalizadas(x.get('D') for x in atadas if x.get('F') in (
@@ -536,6 +534,9 @@ def renderizar(r):
     caso = f'{r["alimentador"]} — {r["Dx"]} ({r["ID CO"]})'
     if r['ficha relacionada']:
         caso += f'; ficha relacionada {r["ficha relacionada"]}'
+    correspondencias = sorted({a['identidad'][-1].upper() for a in r['ámbitos'] if a['correspondencias específicas']})
+    if correspondencias:
+        caso += f'. Correspondencia acreditada con {natural(correspondencias)} en el cálculo'
     líneas = [entrada,'Caso: '+caso+'.']
     labels = ['Comunas habituales','Comunas en cálculo','Diferencia',
               'Acción automática' if r['pregunta vigente'] else 'Acción']
