@@ -1,5 +1,9 @@
 # Principios y reglas de negocio
 
+## H2.2 · Evaluación de Mecanismos de Recuperación
+
+La evaluación resuelve cada bloque de recuperación por separado. La composición integra los bloques y conserva las observaciones pendientes por CLAVE original. Las decisiones, las escrituras de desarrollo y el cierre operativo tienen estados independientes. [Casuísticas y contrato ME](docs/reglas_negocio/mecanismos_hito2_2_v1.md)
+
 ## H2.1 · Alcance del cierre acumulativo V7.3
 
 Se preservan los tratamientos, las fichas, los C25, los campos CO y la evidencia del corte auditado. La entrega conserva la pareja 02A/03 de V7.3, el consolidado original 01 y las referencias de H1 consignadas en el inventario. Continúan abiertas las diez gestiones Manual y dos Insuficiente. Se conserva la condición de aceptación funcional de Excel de escritorio y se mantiene EnS corregida **NO CALCULADO**. [Manifiesto](manifiestos/hito2-1-comunas-v7-3-consolidado.json)

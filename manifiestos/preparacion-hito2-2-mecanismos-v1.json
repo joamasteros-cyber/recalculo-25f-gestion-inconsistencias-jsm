@@ -1,0 +1,106 @@
+{
+  "estado": "Preparación verificada de H2.2. Maestro operativo y publicación V1 pendientes.",
+  "fecha": "2026-12-02",
+  "zona": "America/Santiago",
+  "main H2.1": "7cada151f9dded208579afe3ae198dbc9cbe199d",
+  "punto de transición desarrollo": "0089df397b3ee915ab947362707a3851dd599e25",
+  "publicación H2.1": "manifiestos/publicacion-hito2-1-comunas-v7-3.json",
+  "encargo unificado sha256": "e717b48f52fcdfa3d248fa5a9229d05970c2d30bba5954520acc25176dd57b0c",
+  "simulación sha256": "75d943cb512a4100ec33b71b2c3eb391568e80698581264ef3e78ca10941b436",
+  "huellas de código": {
+    "hito2/base_mecanismos.py": "5a8cc2d85e69f7b5ac3ff7bb407ec38df93f5d5aafc7cfa5865fdba4fe859702",
+    "hito2/ejecutar_mecanismos.py": "c6d21a585305cdf23e24f7f54fbd389d3d718bb568a8f879ab24d8d60ffdeb5a",
+    "hito2/fuentes_mecanismos.py": "a900de177136a3382b775cc1345463e74bf3f3bb2d3e78fc0bfa098653b4b159",
+    "hito2/libros_mecanismos.py": "d986cf34220a1d5dccdc0aec4acea0ac9bb5ce012051f4828fb0403290479c67",
+    "hito2/mecanismos.py": "07a74ee90578f4b4386a5bf6fd30d76951117645567ea0ed29839ecd5b139664",
+    "hito2/plan_mecanismos.py": "d73a7e3b2afabf74782c8b5343570272c3194f3876c6ab000091b8ba4a5231f2",
+    "tests/test_h22_mecanismos.py": "d31e7320fa095f2686e730abf6d77ebf568e344bf73e0c7ea7840b8a4c0b03dc"
+  },
+  "resultado por consulta": {
+    "Candidata preparada": 857,
+    "Manual": 243,
+    "Reserva localizada": 35
+  },
+  "diferencias de presentación del censo": "29 consultas históricamente Manual tienen además reserva de asignación. Cañete conserva su reserva con M01 como evaluación sustantiva. Las 857 preparadas conservan sus IDs.",
+  "resultado por unidad": {
+    "Evaluaciones consulta–C25": 1225,
+    "DXI únicos": 1135,
+    "C25 del universo lógico por CLAVE": 2256,
+    "Bloques físicos identificados": 992,
+    "CLAVE con consultas ME": 150,
+    "Réplicas AM sin consulta propia": 5,
+    "Verificaciones M09 sin escritura horaria": 1
+  },
+  "escrituras verificadas en 02A de ensayo": {
+    "W": 835,
+    "AM": 844,
+    "AN": 16
+  },
+  "02A": {
+    "registros cotejados": 7656,
+    "fórmulas cotejadas": 122496,
+    "diferencias en campos protegidos": 0,
+    "huella local de ensayo": "0b01769e4c57901b9999887cfd90e29999b2c8d12367d7fb6d1a9f27448aa15e",
+    "lectura de X": "835 celdas con X esperado 0. La salida conserva el resultado original cacheado."
+  },
+  "referencia histórica AM": "1.636 cambios de simulación. 844 escrituras de la candidata con destino acreditado. Deltas y fundamento se registran en el mapa de cada CLAVE.",
+  "maestro": {
+    "estado": "Pendiente de confirmación sobre F/G/H. El corte aprobado conserva el binario exacto.",
+    "encabezados reales": {
+      "E": "Acción requerida",
+      "F": "Tratamiento",
+      "G": "Estado",
+      "H": "Resultado automático",
+      "I": "Resultado manual"
+    },
+    "ensayo descartable": {
+      "hoja Comunas": "XML íntegro",
+      "ficha preservada": "ME-0001",
+      "explicaciones de ensayo": 1134,
+      "celdas alteradas por columna": {
+        "F": 1134,
+        "G": 1134,
+        "H": 1134
+      }
+    }
+  },
+  "contrapruebas": {
+    "unitarias ME": 10,
+    "regresiones CO V7.1 a V7.3": 26,
+    "controles dirigidos": [
+      "Coelemu: dos respaldos y corrección por su bloque",
+      "Collipulli: queda el pendiente 20:01",
+      "Picoltué: se acreditaron los dos destinos",
+      "Olivar: dos horarios originales y pendiente LD",
+      "Paredones: se cubren cinco destinos RE a las 23:00 y se conservan los LD",
+      "Chonchi–Notuco: sólo corrección horaria",
+      "Santa Augusta: verificación sin escritura",
+      "Leyda: dos normalizaciones y decisión editorial pendiente",
+      "ASCENTY: objeción de disponibilidad conservada",
+      "Dalcahue LD: cada recuperación acredita su origen",
+      "Consultas históricas en reserva",
+      "Contrastes de identidad, evento, parcialidad y hora",
+      "Conservación de fórmulas y control X esperado"
+    ],
+    "precondiciones físicas": {
+      "reejecución": {
+        "REAPLICACIÓN SIN CAMBIO": 1695
+      },
+      "reserva concurrente": {
+        "W concurrente conservada": "C25-7618",
+        "AM humana conservada": "C25-7614",
+        "AM dependientes reservados": 4
+      }
+    },
+    "entorno": "pip check sin dependencias rotas"
+  },
+  "productos locales de ensayo": {
+    "02A BD Consolidado de trabajo.xlsx": "0b01769e4c57901b9999887cfd90e29999b2c8d12367d7fb6d1a9f27448aa15e",
+    "Libro de validación y gestión de Mecanismos.xlsx": "26ca206b3155ef076476bda28b65647089ba0bea4ac96258a41fc097dfd60084",
+    "Informe H2.2 Mecanismos V1.md": "1e15205aebcf0042732300c740a6e7daa6f2cfe5fe724596b34a10f4dbd1f5a2",
+    "Paquete técnico H2.2 Mecanismos.zip": "1952e07384fc3d7f96d1cc8c3ff6e1f1bae7c35a275bdcaa32e26ae1e84a53af"
+  },
+  "próximo paso": "Confirmar el uso de H conforme al encabezado de la hoja Mecanismos. Generar los 18 productos, índice y manifiesto, publicar exclusivamente en desarrollo y verificar la paridad Git y Drive.",
+  "EnS corregida": "NO CALCULADO",
+  "prueba nativa Excel": "Pendiente"
+}

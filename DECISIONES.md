@@ -1,5 +1,9 @@
 # Registro de decisiones
 
+## Desarrollo H2.2 · Alcance de escritura del maestro
+
+La evaluación y composición se ejecutan sobre el corte H2.1 aprobado. La hoja Mecanismos del maestro usa H para Resultado automático y G para Estado. Está pendiente confirmar el alcance de escritura según los encabezados reales, dado que el encargo ubica el resultado en G y protege H:L. Los ensayos de esa adaptación se hacen en copias descartables. [Contrato ME](docs/reglas_negocio/mecanismos_hito2_2_v1.md)
+
 ## Cierre acumulativo de Comunas V7.3 · 2 de diciembre de 2026
 
 El usuario autorizó por encargo la consolidación del automatismo de Comunas tras la auditoría independiente favorable de V7.3, sujeta a la condición de Excel de escritorio. Cuando se verifiquen el merge, la entrega aprobada y su paridad, se inicia H2.2 sobre esos libros comunes en `desarrollo`. En respuesta a la consulta sobre el PR #1, el usuario autorizó consolidar con la prueba nativa pendiente. La excepción se limita a esa fusión. Las gestiones humanas siguen su curso de revisión de ingeniería. [Manifiesto de cierre](manifiestos/hito2-1-comunas-v7-3-consolidado.json)

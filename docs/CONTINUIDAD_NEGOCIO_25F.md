@@ -2,6 +2,14 @@
 
 ## Estado vigente y punto de reanudación
 
+**2 de diciembre de 2026, America/Santiago. Preparación de H2.2 en desarrollo.** La evaluación usa el corte de Comunas acumulado y aprobado en `7cada151f9dded208579afe3ae198dbc9cbe199d`. [Punto de reanudación ME](../manifiestos/preparacion-hito2-2-mecanismos-v1.json) · [Reglas ME](reglas_negocio/mecanismos_hito2_2_v1.md) · [Publicación de entrada](../manifiestos/publicacion-hito2-1-comunas-v7-3.json)
+
+- **Último resultado verificado.** Se evaluaron 1.135 consultas en 1.225 combinaciones consulta–C25 y se compusieron 150 CLAVE. El 02A de ensayo preserva los 7.656 C25, AX, los campos Comunas, las fórmulas y los soportes. La prueba con edición humana conserva sus literales y reserva los comentarios dependientes de una W bloqueada.
+- **Pendiente.** El maestro tiene Resultado automático en H y Estado en G. Confirmar el alcance ante la diferencia con las letras del encargo. Tras decidirlo, generar la entrega de 18 productos, cotejar el ZIP, el índice y el manifiesto, y publicar en desarrollo con lectura posterior de Drive.
+- **Trabajo en curso.** `hito2.ejecutar_mecanismos` reproduce la candidata y sus trazas desde el manifiesto H2.1 y el XLSX verificado. Las contrapruebas integradas y la ejecución local quedaron en el directorio de trabajo `h22-aislado`. La verificación nativa de Excel y las gestiones humanas siguen pendientes. EnS corregida **NO CALCULADO**.
+
+## Transición acreditada a H2.2
+
 **2 de diciembre de 2026, America/Santiago. Punto de transición a H2.2.**
 
 Comunas V7.3 quedó consolidada por el PR #1 en `7cada151f9dded208579afe3ae198dbc9cbe199d`. Se descargaron y cotejaron los quince productos aprobados, el índice y su manifiesto. El usuario autorizó la fusión con la prueba de Excel de escritorio pendiente. El punto de partida autorizado de H2.2 son los libros comunes de esta entrega en `desarrollo`. EnS corregida **NO CALCULADO**. [Registro de publicación](../manifiestos/publicacion-hito2-1-comunas-v7-3.json) · [Carpeta aprobada](https://drive.google.com/drive/folders/14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR)

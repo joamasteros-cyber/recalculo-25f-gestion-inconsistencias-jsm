@@ -1,6 +1,10 @@
 # Estado del proyecto
 
-## Estado vigente · Transición a H2.2
+## H2.2 Mecanismos · Preparación en desarrollo
+
+Se implementaron la lectura de fuentes acreditadas, el dictamen por bloque, la composición por CLAVE y la escritura selectiva. El 02A, el libro de revisión y sus trazas están generados en una copia local. La actualización del maestro y la entrega acumulativa siguen pendientes de confirmar el alcance de escritura F/G/H de la hoja Mecanismos. [Contrato ME](docs/reglas_negocio/mecanismos_hito2_2_v1.md)
+
+## Transición acreditada a H2.2
 
 Comunas V7.3 quedó consolidada por el PR #1 en `7cada151f9dded208579afe3ae198dbc9cbe199d`. Se descargaron y cotejaron los quince productos aprobados, el índice y su manifiesto. El usuario autorizó la fusión con la prueba de Excel de escritorio pendiente. El punto de partida autorizado de H2.2 son los libros comunes de esta entrega en `desarrollo`. EnS corregida **NO CALCULADO**. [Registro de publicación](manifiestos/publicacion-hito2-1-comunas-v7-3.json) · [Carpeta aprobada](https://drive.google.com/drive/folders/14XazNz8F2EXrQ5brlmyc3F2LRS6JHDpR)
 

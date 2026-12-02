@@ -2,6 +2,10 @@
 
 El desarrollo oficial se aloja en [davidrivasdos2/recalculo-25f-gestion-inconsistencias](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias), rama `desarrollo`. Para retomar el proyecto, sigue la [guía de instalación](docs/INSTALACION_25F.md), la [skill de inicio](.agents/skills/inicio-recalculo-25f/SKILL.md) y el [punto de reanudación](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación).
 
+## H2.2 Mecanismos de Recuperación
+
+El punto de partida es Comunas V7.3 aprobada, cotejada por descarga de sus quince productos e inventario. El desarrollo evalúa cada bloque con el archivo original y compone luego por CLAVE verificada. Para ejecutar la verificación local, usar `python -m hito2.ejecutar_mecanismos --help` y el XLSX de simulación identificado por huella. La publicación requiere el 02A y 03 comunes, los trece antecedentes heredados y los tres productos nuevos. [Reglas y contrato](docs/reglas_negocio/mecanismos_hito2_2_v1.md) · [Publicación aprobada H2.1](manifiestos/publicacion-hito2-1-comunas-v7-3.json)
+
 ## Cierre acumulativo de H2.1 Comunas V7.3
 
 La candidata de consolidación reúne los siete productos de V7.3 y ocho referencias de Hito 1 V8.2.1 en su estructura de uso. Cada entrega sucesora hereda el conjunto de resultados, conserva las huellas de los productos que corresponda mantener y reúne las sustituciones autorizadas y los productos nuevos. La carpeta de cada corte contiene una pareja vigente 02A/03 y sus compañeros. [Índice de la entrega](resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3-consolidado.json)
