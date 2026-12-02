@@ -4,6 +4,8 @@
 
 La reproducción parte de la ligera aprobada H1, del canon y de los productos V6 descargados con huella idéntica. Los anexos del encargo delimitan 68 textos históricos y 15 fichas CO-02. El paquete contiene las fuentes y alcances, comparaciones H1/V6/V7 y el mapa de casos internos, gestiones GC y filas. [Encargo](docs/reglas_negocio/comunas_post_auditoria_v7.md) · [Drive V7](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Manifiesto](manifiestos/hito2-1-comunas-v7.json) · [Registro de nuevos CO](manifiestos/catalogo-comunas-v7.json)
 
+El 2 de diciembre de 2026 se descargó `Planilla de registros propuestos para incorporación.xlsx` (ID `1Zred5_600qjkvp8HqoxxaID-qUQ9tGjV`, 6.840 bytes). El SHA-256 calculado sobre la descarga fue `09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336` y coincidió con el manifiesto y la copia Git del corte `61ace74`. [Producto en Drive](https://drive.google.com/file/d/1Zred5_600qjkvp8HqoxxaID-qUQ9tGjV/view) · [Copia Git del corte](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias/tree/61ace74a30047b3c0d6b2143cac28d336cb35bdb/resultados/hito2-1-comunas-v7)
+
 ## Corte operativo H2.1 Comunas V6
 
 El encargo V6 y el inventario de 262 observaciones V5 se archivaron en el paquete técnico. Los originales de cálculo, la referencia BO y las consultas del canon H1 son la base de reconstrucción. AV se vincula con el registro persistente de casos internos G2. La candidata reutiliza la copia binaria de H1 del consolidado 01 para navegación y conserva la planilla de propuestas V5. [Encargo](docs/reglas_negocio/comunas_post_auditoria_v6.md) · [Drive V6](https://drive.google.com/drive/folders/1wdXcRHsqd8nwMKv1N7YjAJCG35AGTzWN) · [Manifiesto](manifiestos/hito2-1-comunas-v6.json) · [Registro de IDs](manifiestos/catalogo-comunas-v6.json)
@@ -52,7 +54,7 @@ El encargo y su ZIP de evidencias están en `datos/05_adjuntos_encargos/08_v8`. 
 | Plataforma | Responsabilidad |
 | --- | --- |
 | Google Drive | Fuente operativa vigente para explorar y procesar datos. Aloja antecedentes originales, formularios enviados, respuestas recibidas, bases de cálculo, planillas de trabajo manual, resultados preliminares, bases de recálculo actualizadas y entregables aprobados. |
-| GitHub | Fuente de referencia para el código, las pruebas, la documentación, las reglas de negocio, las decisiones, el historial de implementaciones y los manifiestos. Conserva los antecedentes y entregables de versiones consolidadas cuando su tamaño y naturaleza lo permiten. |
+| [GitHub de la organización](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias) | Fuente de referencia para el código, las pruebas, la documentación, las reglas de negocio, las decisiones, el historial de implementaciones y los manifiestos. Conserva los antecedentes y entregables de versiones consolidadas cuando su tamaño y naturaleza lo permiten. |
 
 ## Ubicaciones en Google Drive
 

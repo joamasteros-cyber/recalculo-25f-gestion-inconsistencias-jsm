@@ -8,6 +8,7 @@
 
 ## Ramas y publicación
 
+- Desde el 2 de diciembre de 2026, usar el [repositorio oficial de la organización](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias) como remoto `origin` para desarrollo y publicación. El [repositorio personal](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias) es respaldo histórico de solo lectura. Conservar sus referencias en los registros de publicaciones y decisiones anteriores.
 - Trabajar en la rama permanente `desarrollo`, creada desde `main`. Recuperar la última versión publicada de `desarrollo` antes de implementar y comprobar los cambios concurrentes antes de publicar.
 - En cada iteración ordinaria, consultar solo los antecedentes vigentes necesarios en `datos/`, publicar los cambios de código y documentación directamente en `desarrollo` y generar o actualizar los entregables afectados en `resultados/desarrollo/`. Evitar duplicar resultados intermedios en GitHub y hacer sincronizaciones completas entre plataformas. Los cambios menores se publican sin pull request. [Antecedentes](https://drive.google.com/drive/folders/1K3yargJqIjvLPnuXCSzXlVshoV13ht__) · [Entregables de desarrollo](https://drive.google.com/drive/folders/103ImIYiBVGhmxXtwAS2HUzCPfizWyUZY)
 - Al informar el resultado, indicar qué archivos cambiaron y dónde quedaron disponibles.
@@ -36,6 +37,7 @@ Cuando el usuario solicite cerrar una versión:
 
 - `docs/CONTINUIDAD_NEGOCIO_25F.md` es la memoria principal de negocio y el punto de entrada obligatorio para retomar el proyecto.
 - Al iniciar o reanudar una sesión, lee este archivo de instrucciones, la continuidad y `docs/PROTOCOLO_CONTINUIDAD_25F.md` antes de decidir o implementar.
+- Usa la [skill de inicio](.agents/skills/inicio-recalculo-25f/SKILL.md) y la [guía de instalación](docs/INSTALACION_25F.md) para preparar y verificar una sesión reproducible.
 - Comprueba la rama, los commits publicados y los cambios locales frente al último punto de reanudación; consulta las fuentes vigentes del alcance.
 - Retoma desde la última acción verificada y persistida, distinguiendo lo terminado, lo pendiente y el siguiente paso autorizado.
 - Actualiza la continuidad cuando cambien materialmente decisiones, reglas, fuentes, implementación, verificaciones, productos, publicación o bloqueos.

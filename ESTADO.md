@@ -6,6 +6,10 @@ Candidata para auditoría independiente. Se cotejaron 7.656 C25, con 316 AO dist
 
 Siguiente acción autorizada: auditoría independiente, revisión de los Manual y aceptación funcional en copias XLSX de Excel de escritorio. [Drive V7](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Informe](resultados/hito2-1-comunas-v7/Informe%20H2.1%20Comunas%20V7.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7.json)
 
+### Continuidad en el repositorio de la organización
+
+El 2 de diciembre de 2026 se verificó en el remoto oficial la línea base aprobada `main` en `84c106d7eb311364ddf44ef4464e80efbfb737eb` y la publicación de la candidata `desarrollo` en `61ace74a30047b3c0d6b2143cac28d336cb35bdb`. La comprobación de portabilidad validó Python 3.12.14, `pip check`, dos pruebas focalizadas y la descarga de un producto V7 con huella coincidente. [Repositorio oficial](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias) · [Instalación](docs/INSTALACION_25F.md) · [Evidencia de Drive](DATOS.md#corte-operativo-h21-comunas-v7)
+
 ## H2.1 Comunas V6 · Corte histórico auditado
 
 La candidata V6 incorpora 127 fichas G2 internas con alcance en 512 C25 y 984 fichas CO vigentes. La aplicación G3 acredita 11 destinos y excluye tres candidatos de contexto. Se restituyeron siete IDs previos. Se retiraron 47 observaciones G2 de AO frente a V5 y se conservaron los respaldos técnicos. Hay nueve fichas Manual y dos con suficiencia Insuficiente para decisión humana, más un antecedente G1 sin ficha histórica en el catálogo. Los 7.656 C25, las 122.496 fórmulas de las filas C25 y el canon H1 se preservan.

@@ -1,5 +1,7 @@
 # Gestión y cierre de inconsistencias del recálculo 25-F
 
+El desarrollo oficial se aloja en [davidrivasdos2/recalculo-25f-gestion-inconsistencias](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias), rama `desarrollo`. Para retomar el proyecto, sigue la [guía de instalación](docs/INSTALACION_25F.md), la [skill de inicio](.agents/skills/inicio-recalculo-25f/SKILL.md) y el [punto de reanudación](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación).
+
 ## H2.1 Comunas V7
 
 Candidata del tratamiento automático para auditoría independiente. Conserva la correspondencia CO y los antecedentes para la futura revisión Manual. La verificación funcional en Excel de escritorio sigue pendiente. [Drive](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Informe](resultados/hito2-1-comunas-v7/Informe%20H2.1%20Comunas%20V7.md) · [Reglas](docs/reglas_negocio/comunas_post_auditoria_v7.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7.json)
@@ -104,6 +106,8 @@ Las planillas de trabajo deberán presentar al ingeniero la información origina
 La trazabilidad deberá vincular la inconsistencia y el comentario originales con los registros afectados, la consulta, la respuesta, los respaldos, la regla o evaluación aplicada, la conclusión, el cambio realizado y la verificación del cierre. La reportería deberá mostrar por separado los tratamientos propuestos, los aplicados y los cierres verificados.
 
 ## Repositorio y forma de trabajo
+
+La migración del 2 de diciembre de 2026 conservó las ramas y su historial. El repositorio personal queda como respaldo de solo lectura y como referencia de publicaciones anteriores. Los SHA de migración constan en el [registro de decisiones](DECISIONES.md#migración-del-repositorio).
 
 - Google Drive es la fuente operativa de antecedentes y entregables. `datos/` conserva el inventario inicial versionado en GitHub. [Fuentes e inventario](DATOS.md)
 - GitHub versiona el código, las pruebas, la documentación, las reglas, las decisiones y los manifiestos. La exploración, el diseño y la aprobación de reglas se realizan de forma iterativa con el usuario. Codex publica los cambios incrementales de código y documentación en `desarrollo` y actualiza los entregables afectados en la carpeta operativa de Drive.

@@ -1,5 +1,16 @@
 # Registro de decisiones
 
+## Migración del repositorio
+
+El usuario estableció el [repositorio de la organización](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias) como sede oficial de desarrollo el 2 de diciembre de 2026. El [repositorio personal](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias) queda como respaldo histórico de solo lectura. Se preservan los enlaces a publicaciones, PR y decisiones anteriores y se usa el remoto de la organización para el trabajo vigente.
+
+| Rama | SHA de migración verificado en la organización |
+| --- | --- |
+| `main` | `84c106d7eb311364ddf44ef4464e80efbfb737eb` |
+| `desarrollo` | `61ace74a30047b3c0d6b2143cac28d336cb35bdb` |
+
+La autorización de esta sesión cubre la comprobación de continuidad y la publicación de documentación y configuración de inicio en `desarrollo`. La siguiente actividad autorizada es la auditoría independiente de Comunas V7. [Estado](ESTADO.md) · [Protocolo](AGENTS.md#ramas-y-publicación)
+
 ## Decisiones V7 de Comunas
 
 - Retirar ratificaciones CO-01 redundantes con H igual a C y solicitudes CO-02 cuando H y E ya están explícitamente delimitadas. Preservar AO y los aportes humanos CO-02.

@@ -9,6 +9,14 @@
 - **Fichas y decisiones humanas.** 987 CO, 2.275 fichas de todos los ejes. CO-985 SAN JAVIER NIRIVILO, CO-986 VOLCAN y CO-987 SAN JOSÉ DE MAIPO se incorporaron con pregunta y fuente. Se conservan las reservas de titularidad, ubicación, propuestas y los casos de insuficiencia declarada. El informe contiene el alcance, fuentes y pregunta de cada caso. [Registro interno](../manifiestos/catalogo-comunas-v7.json)
 - **Verificado.** 7.656 C25, 122.496 fórmulas y soportes cotejados. Pasaron 25 pruebas focalizadas, incluida idempotencia con aportes humanos. Los siete archivos de Drive se descargaron y cotejaron por huella. La validación funcional en Excel de escritorio queda pendiente de aceptación. Próxima acción autorizada: auditoría independiente, prueba nativa en copias y conversación de los Manual. [Drive V7](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Informe](../resultados/hito2-1-comunas-v7/Informe%20H2.1%20Comunas%20V7.md)
 
+### Bitácora de migración y portabilidad
+
+El 2 de diciembre de 2026 se verificaron las ramas migradas al [repositorio oficial de la organización](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias). El punto de partida de `desarrollo` es la publicación V7 `61ace74a30047b3c0d6b2143cac28d336cb35bdb` y la línea aprobada de `main` corresponde a `84c106d7eb311364ddf44ef4464e80efbfb737eb`. El repositorio personal conserva su papel de respaldo histórico. [Decisión](../DECISIONES.md#migración-del-repositorio)
+
+La instalación aislada con Python 3.12.14 pasó `pip check` y dos pruebas focalizadas de grafías y cobertura por episodio. La descarga de la planilla de propuestas V7 coincidió con el SHA-256 del manifiesto y de Git. [Instalación](INSTALACION_25F.md) · [Evidencia de Drive](../DATOS.md#corte-operativo-h21-comunas-v7)
+
+**Reanudación.** Partir de la candidata publicada y ejecutar la auditoría independiente con el manifiesto, el contrato del paquete y las fuentes originales del alcance. Registrar hallazgos y evidencia por casuística y C25. Quedan pendientes la revisión de los casos Manual y la prueba funcional en copias con Excel de escritorio. La comprobación de portabilidad se limitó al arranque y la integridad de una descarga.
+
 ## Corte V6 confirmado
 
 **2 de diciembre de 2026, America/Santiago. H2.1 Comunas V6.** La candidata para auditoría independiente parte de la V5 auditada `f5576ae`, con implementación `3f57104` y H1 aprobado `84c106d7`. Los tres binarios V5 vigentes de Drive coincidieron con Git antes de la intervención. [Reglas V6](reglas_negocio/comunas_post_auditoria_v6.md) · [Manifiesto V6](../manifiestos/hito2-1-comunas-v6.json)
@@ -675,7 +683,8 @@ La tabla explica el alcance de las fuentes, con referencias comprobadas en la se
 
 Ubicaciones conocidas:
 
-- Repositorio: https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias
+- Repositorio oficial para el trabajo vigente: https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias
+- Respaldo histórico de solo lectura: https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias
 - Carpeta operativa: https://drive.google.com/drive/folders/1VuzlF6XmIWzEYa8DKqI62TDbj38xiW2I
 - Datos: https://drive.google.com/drive/folders/1K3yargJqIjvLPnuXCSzXlVshoV13ht__
 - Resultados de desarrollo: https://drive.google.com/drive/folders/103ImIYiBVGhmxXtwAS2HUzCPfizWyUZY
