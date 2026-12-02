@@ -6,6 +6,7 @@
 
 - **Resultado.** Se escribieron 1.135 explicaciones en H. Se actualizaron F/G según el tratamiento y estado. Se preservaron E, I:M, la navegación, las hojas ajenas y las 987 fichas CO. ME-0001 documenta M05 y C25-7367 con normalización de 20:54:59 a 21:27:00.
 - **Conciliación.** El 02A conserva 7.656 C25 y 122.496 fórmulas. Se verificaron 835 W, 844 AM y 16 AN. El ZIP acredita 792 destinos excluidos con su fundamento y 620 sin delta. El libro adversarial permite individualizar 142 de las 1.636 propuestas históricas. La identificación de las restantes requiere el detalle de la simulación.
+- **Publicación verificada.** Veinte descargas coinciden con los blobs de la entrega en `cec89f7bfbee812085ccc64827ba9b173bf7184e` de `desarrollo`. [Registro de publicación](../manifiestos/publicacion-hito2-2-mecanismos-v1.json)
 - **Siguiente paso.** Auditoría independiente de Mecanismos y revisión de la bandeja y reservas. La prueba funcional de Excel sigue pendiente. EnS corregida **NO CALCULADO**. El punto de partida de `main` es Comunas V7.3 aprobada. [Índice](../resultados/hito2-2-mecanismos-v1/INDICE.md)
 
 ## Preparación verificada de H2.2

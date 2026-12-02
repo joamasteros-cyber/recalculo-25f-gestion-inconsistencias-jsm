@@ -1,0 +1,142 @@
+{
+  "estado": "Entrega acumulativa candidata a auditoría independiente, cotejada en remoto",
+  "fecha": "2026-12-02",
+  "zona": "America/Santiago",
+  "desarrollo (commit de entrega)": "cec89f7bfbee812085ccc64827ba9b173bf7184e",
+  "main (corte aprobado Comunas)": "7cada151f9dded208579afe3ae198dbc9cbe199d",
+  "Drive V1": {
+    "id": "1OiL12DPCxT4t1DPMJNGIfbpo4gkGA7b2",
+    "url": "https://drive.google.com/drive/folders/1OiL12DPCxT4t1DPMJNGIfbpo4gkGA7b2",
+    "antecedentes": "1biOlF8HJqlX3Uy1tgIjqQHvgvFHcyhaS",
+    "permisos": "Acceso restringido heredado, cotejado por tipo y rol"
+  },
+  "manifiesto de productos": "manifiestos/hito2-2-mecanismos-v1.json",
+  "inventario": {
+    "productos": 18,
+    "documentos de entrega": 2,
+    "total cotejado": 20
+  },
+  "verificación": "Se compararon las veinte descargas binarias de Drive con los blobs del commit remoto. Se comprobó la descarga completa mediante el empaquetado de las rutas relativas cotejadas.",
+  "archivos": [
+    {
+      "ruta relativa": "01 Consolidado de respuestas.xlsx",
+      "id Drive": "1j39NQ-VcTuCEV4aD2qDJRIAPryDAylrN",
+      "sha256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "bytes": 416711
+    },
+    {
+      "ruta relativa": "02 Base de cálculo identificada.xlsx",
+      "id Drive": "1OpSGQII9t1MjEingABAbLScoiNSGBwpu",
+      "sha256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b",
+      "bytes": 4279790
+    },
+    {
+      "ruta relativa": "02A BD Consolidado de trabajo.xlsx",
+      "id Drive": "1ofti1RPnZRSDZNHDgkfWtq8rSABU7nY2",
+      "sha256": "0b01769e4c57901b9999887cfd90e29999b2c8d12367d7fb6d1a9f27448aa15e",
+      "bytes": 4809825
+    },
+    {
+      "ruta relativa": "03 Libro maestro de gestión.xlsx",
+      "id Drive": "1ruIfRIbxvnngjNv2vKEPlR8jRKH3yOZB",
+      "sha256": "bb567d015e907af9c282d771deabd6ba99abf54d9186c71abb23dd87f3e46a48",
+      "bytes": 260735
+    },
+    {
+      "ruta relativa": "04 Reporte de estado de respuesta.xlsx",
+      "id Drive": "1U61WSpF1dKSBNXLImZ083jtB5dYr_td5",
+      "sha256": "ba69c67e5d0850d55357106f715a7632a813546cf20fa271423b1c46e15a529e",
+      "bytes": 48574
+    },
+    {
+      "ruta relativa": "05 Análisis de sensibilidad mecanismos.xlsx",
+      "id Drive": "130U3f5t3Ry37r-IxxOKrHoG8BBIhwoMc",
+      "sha256": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6",
+      "bytes": 221225
+    },
+    {
+      "ruta relativa": "06 Paquete técnico Hito 1 V8.2.1.zip",
+      "id Drive": "1FB5Z16YeEXKJnkYMtd853r2_oKf2u5cx",
+      "sha256": "1d694aaa551ff4ffff51ebe8506006e17f3e54f4c9053a6dfc7d28046ee45f1d",
+      "bytes": 3874575
+    },
+    {
+      "ruta relativa": "Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "id Drive": "1ErZ1PJAsdk-mD5c-KRtH5iWcuDz2ibPQ",
+      "sha256": "c91f97c15918ec2a012d1b0e6bc13b2f1490b458a0a6e68ba63932bb686bfb2a",
+      "bytes": 103034
+    },
+    {
+      "ruta relativa": "Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "id Drive": "1mHSrhJPSFyzA0gLJs3c1GmYgJ9Msdj2y",
+      "sha256": "ddb121bb5ceee193576f4602e31d3e44a3cb7143ba310785210a3bf8f7eb4f5e",
+      "bytes": 18003
+    },
+    {
+      "ruta relativa": "Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "id Drive": "1pA8UuOtwgR3ymSr47Qky8HpLXihwYPb5",
+      "sha256": "a16fd26603bb2b5acb25faa548adafb6e5a490b5b535e8043341791e155b8eb8",
+      "bytes": 18893
+    },
+    {
+      "ruta relativa": "INDICE.md",
+      "id Drive": "1AazPVjhWFY-CPE-5ipH4mFkQm0HeRzaq",
+      "sha256": "c087c1d390b461ba886de159d1021abe0436579ad512f944cc230c98c8a4b05d",
+      "bytes": 4179
+    },
+    {
+      "ruta relativa": "Informe H2.1 Comunas V7.3.md",
+      "id Drive": "1aWRc8LNH8Y2Gjer_VSrbmjonRtB5XGO1",
+      "sha256": "4feb151ec8cf53371d53f9e25b3dba0280d324d254e4d47f4dd1937632c9a783",
+      "bytes": 35426
+    },
+    {
+      "ruta relativa": "Informe H2.2 Mecanismos V1.md",
+      "id Drive": "1kxB0VAqusFTf3WTcdy_W_6cK4MmVs8lY",
+      "sha256": "735e1c687852c6663387d1311690053662119797e467cc1b4a57c377c761a825",
+      "bytes": 3705
+    },
+    {
+      "ruta relativa": "Informe de resultados Hito 1 V8.2.1.md",
+      "id Drive": "1ZSNT2J5EM5hK-pWylCurihlAbcs8_59f",
+      "sha256": "31adfcdff7c5aa8b673f315edf4fa00012ba2f2657aa78466304a4057fa67209",
+      "bytes": 5305
+    },
+    {
+      "ruta relativa": "Libro de nuevas consultas de Comunas.xlsx",
+      "id Drive": "1jNdrKYdr5rTJHboWSvOpGCSsNDkmCJBw",
+      "sha256": "d367cc6b14f55621b8c3c9c2d90cbce2bcb408b08aa716635c108b3e858d611b",
+      "bytes": 290507
+    },
+    {
+      "ruta relativa": "Libro de validación y gestión de Mecanismos.xlsx",
+      "id Drive": "1ULI361psgPwYVKe7_RiAPYbcJ4mO-xvf",
+      "sha256": "f38dcdc1ec5e9138af4770f22dea19166acf2093769d413e07d4731b98255023",
+      "bytes": 166206
+    },
+    {
+      "ruta relativa": "Paquete técnico H2.1 Comunas.zip",
+      "id Drive": "16f-c-NAKvY6r4tNT7AWJBisKzHKRueWx",
+      "sha256": "fa259c98477d7372405f16475abf0c551dfec6938d52c5af981a90572d331ccb",
+      "bytes": 706052
+    },
+    {
+      "ruta relativa": "Paquete técnico H2.2 Mecanismos.zip",
+      "id Drive": "1E2mBSFvib1b8aB_EEafOPpHSxi2fn03A",
+      "sha256": "9dcbfb8af869c9618389690b10e4f39f83c79573c2799bc7f8a3dac4abfa02d0",
+      "bytes": 731568
+    },
+    {
+      "ruta relativa": "Planilla de registros propuestos para incorporación.xlsx",
+      "id Drive": "1r_Kcn7GxfsRmhYJ6n5ZqZfFUZgBQ2lRI",
+      "sha256": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336",
+      "bytes": 6840
+    },
+    {
+      "ruta relativa": "hito2-2-mecanismos-v1.json",
+      "id Drive": "1Co9MpGCVjmAzW5awU8-cBAP9cVMFgmuU",
+      "sha256": "7cc377e388633db76de15c313f1ad4feded558da21b282abcb735a27654c9bae",
+      "bytes": 20376
+    }
+  ]
+}
