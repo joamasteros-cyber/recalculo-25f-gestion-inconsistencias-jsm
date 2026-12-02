@@ -1,168 +1,72 @@
-# Informe de ejecución y autoauditoría · Hito 2.1 Comunas
+# H2.1 Comunas · Correcciones V4 y autoauditoría
 
-**EAF 089-2025, interrupción 2451.** Corte del 1 de diciembre de 2026. Línea base H1 V8.2.1, main 84c106d7eb311364ddf44ef4464e80efbfb737eb y desarrollo inicial 15285a4347c1c235bd2595c2cba4637073913a9b. La implementación es 91a0cbd3ffd14e281e24b46c11afeae81efd5080. El commit independiente de regularización H1 es 12cb9961da652c9b0de28c33acd3180381c4710f. [Carpeta H2.1](https://drive.google.com/drive/folders/1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI) · [Manifiesto H2.1](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/blob/desarrollo/manifiestos/hito2-1-comunas.json)
+La versión corregida parte del desarrollo auditado `65c38f7` y del H1 aprobado `84c106d7`. Implementación `b60a70ae250cb4164d3bc3c4df5c7a6410a1e6ad`. El ZIP de auditoría original se verificó por SHA-256 y por las 70 entradas de su inventario. [Paquete de auditoría](https://drive.google.com/file/d/1ck23R4fKLiQTGzGu2XackBgPc1XP32T_/view)
 
-## 1. Resultado de la ejecución
+## Resultado y reservas
 
-Se materializaron 3.407 cambios en comentarios CO de 02A y se ratificaron 333 C25 sin escritura. El plan contiene 4.298 acciones de cláusula y 3.810 C25 con trazabilidad. De ellos, 384 C25 tuvieron ratificación o verificación de ausencia sin escritura y 19 quedaron con trazabilidad de Manual, Insuficiente o Pendiente. Se cotejaron 1.055 filas recibidas y 20.687 campos. La reejecución produjo cero escrituras nuevas y preservó marcas y valores anteriores. Se conservaron fórmulas, cachés y soportes con una edición localizada en dos partes OOXML. Aplicaciones oficiales y cierres operativos = 0. EnS corregida **NO CALCULADO**.
+La pasada V4 modificó 1.746 comentarios y 256 valores AV. En total 3.996 C25 tienen trazabilidad, con 3.934 intervenciones de AO acreditadas acumuladas. La pasada repetida conservó el plan y la prosa y dejó cero nuevas escrituras de AO, AV y metadatos. La conservación se contrastó por contenido OOXML. Los metadatos externos del ZIP pueden variar.
 
-El universo CO conserva 1.057 DXQ, 1.055 recepciones acreditadas y dos pendientes. Quedaron 1.049 Automático, cinco Manual, dos Insuficiente y uno Pendiente. Se acredita tratamiento en algún C25 para 1.045 DXQ. Se liberaron 13 DXQ G3-A de siete fichas con 39 C25 únicos. Las 99 diferencias G2 pertenecen a 82 DXI históricos. Las tres respuestas DESA/Litoral de H1 conservaron sus IDs, C25 y fuentes.
+Las 1.057 consultas históricas conservan 1.049 cursos automáticos, cinco Manual, dos Insuficiente y un Pendiente. Se mantienen 16 consultas con reservas en uno o más destinos. NANCUL, LOS MOLLES y HELSBY conservan sus reservas de identidad. Se mantuvieron 29 borradores y dos seguimientos identificados. El libro habitual incorpora 247 exclusiones puntuales de CO-08 en la historia por ficha, sin completar H con el conjunto de cálculo. La vista de ocho campos deja disponibles los antecedentes técnicos y tiene 1667 filas de historial, reserva o cobertura.
 
-### Cambios de curso respecto de V8.2.1
+El censo completo distingue 315 CEN, 500 observaciones de sobrante, 705 textos CO-08 y 197 usos de «listado habitual interpretado» antes de V4. Los cuatro grupos quedan en cero. Las categorías de partida se superponen. Los 79 C25 que conservan algún alcance topológico histórico no acreditado en esta pasada incluyen los 11 de CO-271 con el tramo TREHUACO, las seis cláusulas de LLAI LLAY, los seis manuales y el respaldo RÍO NEGRO de CUQUIMO. El informe de cobertura vincula cada C25 a su literal y fuente o a su reserva histórica.
 
-| Consulta | V8.2.1 | H2.1 | Fundamento |
+El maestro nuevo restablece 857 resultados visibles. La copia divergente tenía 829 resultados sustituidos y 2.196 enlaces rotos, sin diferencias humanas detectadas. Se preservó como evidencia, y la navegación del maestro corregido contiene 2.145 enlaces de padres y conserva los subíndices AL. Se comprobaron el ajuste, la alineación y el ancho en OOXML y se guardó una copia con openpyxl. El guardado mediante el flujo real de Office/Drive queda pendiente de probar.
+
+Se prepararon VILLA DULCE y MAITENES para revisión. VILLA DULCE conserva el paño recibido 23757, el emitido 4602 y la posible duplicidad con C25-4694. MAITENES conserva CPPH 0 y los 2,87 MW comparados con C25-4806 de QUINTERO, con la operación por decidir. Aplicaciones al motor y altas = 0. EnS corregida **NO CALCULADO**.
+
+## Cotejo de ejemplos y diez cruces
+
+| Caso | C25 | Original H1 | Vigente V3 | Resultado V4 | AV V4 |
+| --- | --- | --- | --- | --- | --- |
+| INDUSTRIAL | C25-5211 | Comentario CEN: Empresa Distribuidora no se pronuncia respecto a las Consultas referentes a las Comunas del Alimentador. | NO APLICA | NO APLICA | CO-001 |
+| CHALLAY | C25-0181 | NO APLICA | Respecto a la falta de la comuna MOSTAZAL la Empresa Distribuidora indica que esta comuna, si bien había sido declarada anteriormente, no correspondía a su cobertura efectiva, debido a que dicha declaración era referencial o se encontraba desactualizada. | NO APLICA | CO-083 |
+| RED COIHUECO | C25-0908 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: COIHUECO, PINTO. | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: PINTO. Respecto a la falta de las comunas CHILLAN, CHILLAN VIEJO la Empresa Distribuidora indica que esta situación es dependiente de la configuración topológica de la red de distribución al momento del evento. | Respecto de la ausencia de registros de las comunas de CHILLAN y CHILLAN VIEJO, la Empresa Distribuidora informa que estas comunas no resultaron afectadas debido a la configuración topológica de la red de distribución al momento del evento. | CO-045 |
+| RED PINTO | C25-0909 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: COIHUECO, PINTO. | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: COIHUECO. Respecto a la falta de las comunas CHILLAN, CHILLAN VIEJO la Empresa Distribuidora indica que esta situación es dependiente de la configuración topológica de la red de distribución al momento del evento. | Respecto de la ausencia de registros de las comunas de CHILLAN y CHILLAN VIEJO, la Empresa Distribuidora informa que estas comunas no resultaron afectadas debido a la configuración topológica de la red de distribución al momento del evento. | CO-046 |
+| ROMERAL / TENO | C25-0077 | Respecto a la falta de la comuna TENO la Empresa Distribuidora indica que esta situación es dependiente de la topología en la red. | Respecto a la falta de la comuna TENO la Empresa Distribuidora indica que esta situación es dependiente de la topología en la red. | Respecto de la ausencia de registros de la comuna de TENO, la Empresa Distribuidora informa que esta comuna no resultó afectada debido a la configuración topológica de la red de distribución al momento del evento. | CO-224 |
+| MANUEL MONTT | C25-1706 | Respecto a la falta de la comuna RIO NEGRO la Empresa Distribuidora indica que esta situación es dependiente de la topología en la red. | Respecto a la falta de la comuna RIO NEGRO la Empresa Distribuidora indica que esta situación es dependiente de la topología en la red. | Respecto de la ausencia de registros de la comuna de RIO NEGRO, la Empresa Distribuidora informa que esta comuna no resultó afectada debido a la configuración topológica de la red de distribución al momento del evento. | CO-850 |
+| HIJUELAS | C25-4631 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: LA CALERA. | NO APLICA | NO APLICA | G2 histórico: GC-AF5D72D545 |
+| LO PINTO | C25-2691 | Comentario CEN: Empresa Distribuidora no se pronuncia respecto a las Consultas referentes a las Comunas del Alimentador. | Respecto a los consumos asociados a la comuna adicional COLINA, la Empresa Distribuidora indica que esta comuna resultó afectada durante el evento y está fuera de la cobertura habitual informada. El listado habitual interpretado es LAMPA. En el cálculo figuran consumos de COLINA y LAMPA. | NO APLICA | CO-400 |
+| COPIHUES | C25-4131 | Comentario CEN: Empresa Distribuidora no se pronuncia respecto a las Consultas referentes a las Comunas del Alimentador. | Respecto a la falta de la comuna LA CISTERNA la Empresa Distribuidora indica que el alimentador abastece habitualmente LA CISTERNA, LA GRANJA y SAN JOAQUIN. La respuesta identifica afectación de LA GRANJA, SAN JOAQUIN y SAN MIGUEL al momento del evento y sustenta la ausencia de LA CISTERNA. Respecto a los consumos asociados a la comuna adicional SAN MIGUEL, la Empresa Distribuidora indica que esta comuna resultó afectada durante el evento y está fuera de la cobertura habitual informada. El listado habitual interpretado es LA CISTERNA, LA GRANJA y SAN JOAQUIN. En el cálculo figuran consumos de LA GRANJA, SAN JOAQUIN y SAN MIGUEL. | Respecto de la ausencia de registros de LA CISTERNA, la Empresa Distribuidora informa que esta comuna forma parte de la topología basal del alimentador COPIHUES, pero no figura entre las comunas afectadas al momento de la falla, según el listado informado para ese evento. | CO-716 |
+| P TITANIUM | C25-4491 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: LAS CONDES. | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: LAS CONDES. Respecto a los consumos asociados a la comuna adicional PROVIDENCIA, la Empresa Distribuidora indica que esta comuna resultó afectada durante el evento y está fuera de la cobertura habitual informada. El listado habitual interpretado es LAS CONDES. En el cálculo figuran consumos de LAS CONDES y PROVIDENCIA. | NO APLICA | CO-811 |
+| Cruce CEN / AV | C25-0375 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: MARIQUINA, TOLTEN. | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: TOLTEN. | NO APLICA | G2 histórico: GC-924FE1D7C2 |
+| Cruce CEN / AV | C25-0377 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: MARIQUINA, TOLTEN. | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: MARIQUINA. | NO APLICA | G2 histórico: GC-FE4CDF68DA |
+| Cruce CEN / AV | C25-5499 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: OSORNO, PUERTO VARAS. | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: OSORNO. | NO APLICA | G2 histórico: GC-C460C9A79F |
+| Cruce CEN / AV | C25-5500 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: OSORNO, PUERTO VARAS. | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: OSORNO. | NO APLICA | G2 histórico: GC-C460C9A79F |
+| Cruce CEN / AV | C25-5501 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: OSORNO, PUERTO VARAS. | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: OSORNO. | NO APLICA | G2 histórico: GC-C460C9A79F |
+| Cruce CEN / AV | C25-5502 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: OSORNO, PUERTO VARAS. | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: OSORNO. | NO APLICA | G2 histórico: GC-C460C9A79F |
+| Cruce CEN / AV | C25-5503 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: OSORNO, PUERTO VARAS. | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: OSORNO. | NO APLICA | G2 histórico: GC-C460C9A79F |
+| Cruce CEN / AV | C25-5504 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: OSORNO, PUERTO VARAS. | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: OSORNO. | NO APLICA | G2 histórico: GC-C460C9A79F |
+| Cruce CEN / AV | C25-5836 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: CURACO DE VELEZ, QUINCHAO. | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: QUINCHAO. | NO APLICA | G2 histórico: GC-D52FFC8F4E |
+| Cruce CEN / AV | C25-5839 | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: CURACO DE VELEZ, QUINCHAO. | Comentario CEN: Empresa Distribuidora informa comunas adicionales a las declaradas por Alimentador: CURACO DE VELEZ. | NO APLICA | G2 histórico: GC-493BA9E574 |
+
+## Matriz de aceptación
+
+| Hallazgo o decisión | Cambio o prueba | Resultado | Evidencia |
 | --- | --- | --- | --- |
-| CO-187-01 | Manual | Insuficiente | ARICA no responde por la ficha PANAMERICANA/FRONTERA/CERRILLOS. Revisar homonimia LD. |
-| CO-209-01 | Manual | Insuficiente | S/E ANDALIEN/CONCEPCION no responde por PUENTE ALTO (TEC)/CAMILO HENRIQUEZ. Revisar homonimia LD. |
-| CO-282-01 | Sin respuesta | Manual | ¿Basta el respaldo vigente de QUILPUE o corresponde recuperar una respuesta, complementarlo o evaluar afectación? |
+| H21-01 · G | G como texto plano, ancho 64, alineación superior y altura por ajuste | 857 textos, 2.145 accesos originales y cero destinos about:blank | casos-v4.json, resumen-v4.json |
+| H21-01 · guardado | Abrir y guardar una copia con openpyxl | Valores y enlaces preservados. Pendiente el guardado con el flujo habitual de Office/Drive. | resumen-v4.json y comprobación postpublicación |
+| H21-02 | Escribir sobre el maestro común y preservar la tabla de consultas | Cinco aportes del maestro y una respuesta del formulario preservados. El control rechazó una pérdida provocada. | reejecución-v4.json |
+| H21-03 | Reconocer H desde el comentario CAMILA con literal VITACURA | LO BARNECHEA queda en gestión pendiente sin respaldo de ausencia inventado. | pruebas.log |
+| H21-04 · retractación | Evaluar la retractación en el campo existente de FLOR DEL LLANO | La variante sintética no escribe un respaldo en MAULE. | pruebas.log |
+| H21-04 · hora | Resolver grupos horarios a partir de la respuesta completa de LLUTA | La variante sintética acredita seis destinos y reserva los cuatro del día 26. El caso real conserva diez. | pruebas.log, claves-v4.json |
+| H21-05 | Hacer visible la pregunta y retirar causal obligatoria en sobrantes | Seis sobrantes con respuesta libre. Causales restringidas a 23 faltantes. Dos seguimientos. | resumen-v4.json, libro de consultas |
+| H21-06 | Recuperar vigencia de LuzParral | CO-841 y CO-842 muestran el 25-02-2025 y conservan el XLSX original como fuente. | casos-v4.json, pruebas.log |
+| H21-07 | Separar negaciones y afirmaciones positivas | Las dos formas de RENCA generan seguimiento. Las dos negaciones de LO BARNECHEA conservan la polaridad. | pruebas.log |
+| H21-08 | Crear proyección AV tipada por C25 | 39 destinos G3-A, 37 G2 exclusivos y 180 referencias internas. Diez cruces con CEN recompuestos. | claves-v4.json, plan-v4.json, contrato-v4.json |
+| Catálogo | Definir G1, G2 y G3, diez casuísticas y casos especiales | Una hoja existente, con sección final de antecedentes y enlace al ZIP. | maestro 03 |
+| Censo y redacción | Cotejar el universo AO y revisar todos los textos G | 7.656 registros, 857 explicaciones. CEN 315→0, sobrantes 500→0, «interpretado» 197→0. | censo-comentarios-v4.json, casos-v4.json |
+| CO-400 | Retirar íntegramente el sobrante COLINA | Tres C25 con NO APLICA; LAMPA se conserva en la base habitual sin atribuir vigencia histórica. | plan-v4.json |
+| CO-716 y equivalentes | Separar la falta acreditada de los sobrantes | LA CISTERNA, RENCA y SAN JOAQUÍN conservan respaldo. Se retiran SAN MIGUEL, SANTIAGO y PROVIDENCIA donde corresponde. | plan-v4.json |
+| CO-06A y CO-06B | Precisar la topología con una fuente para cada comuna | 375 C25 incluyen mejora acreditada y los 79 con algún alcance histórico conservan ese antecedente. TENO mantiene sus siete destinos. | censo-comentarios-v4.json, plan-v4.json |
+| CO-08 y CHALLAY | Registrar cobertura específica antes de retirar el comentario referencial | 247 rectificaciones acreditadas. Se retiran 705 textos y se preservan los 19 C25 con respaldo coexistente. CHALLAY vuelve a NO APLICA como escritura. | plan-v4.json, libro de consultas |
+| Identidad y expansión | Cotejar contra el inventario de claves reconstruido por la auditoría | 1.057 consultas, 2.254 pares G3, 99 antecedentes G2. Sin cruces ajenos ni omisiones de la clave sin reserva. | claves-v4.json |
+| Base habitual | Conservar la ficha, su versión y las ocho columnas visibles | Vista de ocho campos. Identidades, literales y catálogos auxiliares quedan disponibles en columnas ocultas. | libro de consultas, plan-v4.json |
+| Propuestas | Leer XLSX recibidos, preservar ceros y documentar operación pendiente | Dos propuestas, cero altas. Datos extraídos de 19 XLSX y 479 filas G3. | propuestas-v4.json |
+| Integridad e idempotencia | Comparar partes OOXML, campos protegidos y plan | 7.656 C25, 122.496 fórmulas. Segunda pasada con cero cambios AO, AV o metadatos. | resumen-v4.json, reejecución-v4.json |
+| Publicación | Descarga de archivos operativos y cotejo Git–Drive | Los SHA y los enlaces se fijan en el manifiesto del corte. | manifiestos/hito2-1-comunas-v4.json |
 
-## 2. Casuísticas y destinos
+## Verificación y continuidad
 
-Los C25 pueden pertenecer a varias casuísticas. La ratificación sin escritura excluye C25 con otra escritura efectiva. El detalle conserva las ratificaciones coexistentes y las verificaciones de observación ya ausente. Los recuentos G2 quedan fuera de los DXQ emitidos.
+Se ejecutaron 86 pruebas, incluidas las 79 regresiones del corte previo y las siete pruebas nuevas sobre datos reales y variantes sintéticas. Ninguna falló o quedó omitida. El cotejo independiente utiliza las claves reconstruidas por la auditoría y vuelve a contrastar las relaciones, no sólo los conteos.
 
-| Casuística | Dx | DXQ tratadas | DXQ reservadas | C25 modificados | C25 ratificados sin escritura | C25 reservados | Diferencias G2 | Consultas adicionales |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CO-01 | Todos | 511 | 3 | 2079 | 0 | 6 | 0 | 0 |
-| CO-02 | Todos | 15 | 0 | 47 | 0 | 0 | 0 | 14 |
-| CO-03 | Todos | 29 | 0 | 187 | 0 | 0 | 0 | 0 |
-| CO-04 | Todos | 3 | 0 | 10 | 0 | 0 | 0 | 0 |
-| CO-05 | Todos | 12 | 0 | 40 | 0 | 0 | 0 | 15 |
-| CO-06A | Todos | 111 | 0 | 0 | 333 | 0 | 0 | 0 |
-| CO-06B | Todos | 19 | 0 | 22 | 0 | 0 | 0 | 0 |
-| CO-07 | Todos | 98 | 3 | 280 | 0 | 1 | 0 | 0 |
-| CO-08 | Todos | 247 | 10 | 705 | 0 | 13 | 0 | 0 |
-| CO-09 | Todos | 0 | 0 | 271 | 0 | 0 | 99 | 0 |
-| G1-A | Todos | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| G1-B | Todos | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| G1-C | Todos | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| G3-B | Todos | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| G3-C | Todos | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Total únicos | Todos | 1045 | 16 | 3407 | 333 | 20 | 99 | 31 |
-
-En INDUSTRIAL se retiró la observación por falta de listado. CAMILA incorpora el respaldo por LO BARNECHEA. CENTENARIO distingue la declaración sobre VITACURA del conjunto de cálculo. W MARTINEZ separa RENCA y SANTIAGO. SELVA OSCURA y RECINTO preparan PERQUENCO y CHILLÁN fuera de AO. ÁLAMOS conserva su literal. FLOR DEL LLANO y PORVENIR incorporan respaldo de MAULE. En RED PELARCO se conserva TALCA junto a los respaldos acreditados. C25-1200 agrupa CODEGUA y GRANEROS por transferencias previas. MALLERMO sólo afecta destinos acreditados. G2-B conserva OSORNO en TREBOL SUR y RIO NEGRO en CRUCERO. Los pares G3-A/G2-A se componen por destino con identidad y consumos preservados.
-
-### Resultados por distribuidora y casuística
-
-| Casuística | Dx | DXQ tratadas | DXQ reservadas | C25 modificados | C25 ratificados sin escritura | C25 reservados | Diferencias G2 | Consultas adicionales |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CO-01 | CEC | 6 | 0 | 29 | 0 | 0 | 0 | 0 |
-| CO-01 | CGE | 8 | 1 | 4 | 0 | 1 | 0 | 0 |
-| CO-01 | Chilquinta | 2 | 0 | 1 | 0 | 0 | 0 | 0 |
-| CO-01 | Codiner | 6 | 0 | 31 | 0 | 0 | 0 | 0 |
-| CO-01 | Coelcha | 2 | 0 | 8 | 0 | 0 | 0 | 0 |
-| CO-01 | Coopersol | 2 | 0 | 2 | 0 | 0 | 0 | 0 |
-| CO-01 | Copelec | 12 | 0 | 54 | 0 | 0 | 0 | 0 |
-| CO-01 | DESA | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| CO-01 | EEPA | 19 | 0 | 45 | 0 | 0 | 0 | 0 |
-| CO-01 | Emelca | 1 | 1 | 4 | 0 | 0 | 0 | 0 |
-| CO-01 | Enel Distribución | 438 | 1 | 1868 | 0 | 5 | 0 | 0 |
-| CO-01 | Frontel | 4 | 0 | 3 | 0 | 0 | 0 | 0 |
-| CO-01 | Litoral | 2 | 0 | 3 | 0 | 0 | 0 | 0 |
-| CO-01 | LuzOsorno | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| CO-01 | LuzParral | 2 | 0 | 12 | 0 | 0 | 0 | 0 |
-| CO-01 | Mataquito | 1 | 0 | 4 | 0 | 0 | 0 | 0 |
-| CO-01 | Saesa | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| CO-01 | Socoepa | 2 | 0 | 10 | 0 | 0 | 0 | 0 |
-| CO-02 | Enel Distribución | 15 | 0 | 47 | 0 | 0 | 0 | 14 |
-| CO-03 | Enel Distribución | 29 | 0 | 187 | 0 | 0 | 0 | 0 |
-| CO-04 | Enel Distribución | 3 | 0 | 10 | 0 | 0 | 0 | 0 |
-| CO-05 | CGE | 2 | 0 | 1 | 0 | 0 | 0 | 3 |
-| CO-05 | Chilquinta | 1 | 0 | 2 | 0 | 0 | 0 | 1 |
-| CO-05 | Codiner | 3 | 0 | 15 | 0 | 0 | 0 | 5 |
-| CO-05 | Coelcha | 1 | 0 | 2 | 0 | 0 | 0 | 1 |
-| CO-05 | Copelec | 3 | 0 | 14 | 0 | 0 | 0 | 3 |
-| CO-05 | Enel Distribución | 2 | 0 | 6 | 0 | 0 | 0 | 2 |
-| CO-06A | CGE | 104 | 0 | 0 | 326 | 0 | 0 | 0 |
-| CO-06A | Frontel | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| CO-06A | Saesa | 7 | 0 | 0 | 7 | 0 | 0 | 0 |
-| CO-06B | CGE | 18 | 0 | 16 | 0 | 0 | 0 | 0 |
-| CO-06B | Frontel | 1 | 0 | 6 | 0 | 0 | 0 | 0 |
-| CO-07 | CGE | 95 | 3 | 275 | 0 | 1 | 0 | 0 |
-| CO-07 | Saesa | 3 | 0 | 5 | 0 | 0 | 0 | 0 |
-| CO-08 | CGE | 236 | 10 | 670 | 0 | 13 | 0 | 0 |
-| CO-08 | Chilquinta | 1 | 0 | 11 | 0 | 0 | 0 | 0 |
-| CO-08 | Frontel | 3 | 0 | 10 | 0 | 0 | 0 | 0 |
-| CO-08 | LuzOsorno | 4 | 0 | 4 | 0 | 0 | 0 | 0 |
-| CO-08 | Saesa | 3 | 0 | 10 | 0 | 0 | 0 | 0 |
-| CO-09 | CGE | 0 | 0 | 224 | 0 | 0 | 71 | 0 |
-| CO-09 | COOPERATIVA REGIONAL ELÉCTRICA LLANQUIHUE LTDA | 0 | 0 | 1 | 0 | 0 | 1 | 0 |
-| CO-09 | Chilquinta | 0 | 0 | 20 | 0 | 0 | 5 | 0 |
-| CO-09 | Frontel | 0 | 0 | 5 | 0 | 0 | 5 | 0 |
-| CO-09 | LuzLinares | 0 | 0 | 2 | 0 | 0 | 2 | 0 |
-| CO-09 | LuzOsorno | 0 | 0 | 1 | 0 | 0 | 2 | 0 |
-| CO-09 | LuzParral | 0 | 0 | 2 | 0 | 0 | 2 | 0 |
-| CO-09 | Saesa | 0 | 0 | 16 | 0 | 0 | 11 | 0 |
-| Total únicos | CEC | 6 | 0 | 29 | 0 | 0 | 0 | 1 |
-| Total únicos | CGE | 463 | 14 | 966 | 326 | 15 | 71 | 3 |
-| Total únicos | COOPERATIVA REGIONAL ELÉCTRICA LLANQUIHUE LTDA | 0 | 0 | 1 | 0 | 0 | 1 | 0 |
-| Total únicos | Chilquinta | 4 | 0 | 25 | 0 | 0 | 5 | 2 |
-| Total únicos | Codiner | 9 | 0 | 46 | 0 | 0 | 0 | 5 |
-| Total únicos | Coelcha | 3 | 0 | 10 | 0 | 0 | 0 | 1 |
-| Total únicos | Coopersol | 2 | 0 | 2 | 0 | 0 | 0 | 0 |
-| Total únicos | Copelec | 15 | 0 | 68 | 0 | 0 | 0 | 3 |
-| Total únicos | DESA | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| Total únicos | EEPA | 19 | 0 | 45 | 0 | 0 | 0 | 0 |
-| Total únicos | Emelca | 1 | 1 | 4 | 0 | 0 | 0 | 0 |
-| Total únicos | Enel Distribución | 487 | 1 | 2118 | 0 | 5 | 0 | 16 |
-| Total únicos | Frontel | 8 | 0 | 24 | 0 | 0 | 5 | 0 |
-| Total únicos | Litoral | 2 | 0 | 3 | 0 | 0 | 0 | 0 |
-| Total únicos | LuzLinares | 0 | 0 | 2 | 0 | 0 | 2 | 0 |
-| Total únicos | LuzOsorno | 5 | 0 | 4 | 0 | 0 | 2 | 0 |
-| Total únicos | LuzParral | 2 | 0 | 14 | 0 | 0 | 2 | 0 |
-| Total únicos | Mataquito | 1 | 0 | 4 | 0 | 0 | 0 | 0 |
-| Total únicos | Saesa | 15 | 0 | 31 | 7 | 0 | 11 | 0 |
-| Total únicos | Socoepa | 2 | 0 | 10 | 0 | 0 | 0 | 0 |
-
-### Reservas residuales de las consultas CO
-
-| Consulta | Ficha | Casuística | C25 acreditados | Reserva |
-| --- | --- | --- | --- | --- |
-| CO-010-01 | MALLERMO | CO-08 | C25-7084, C25-7085 | C25-7086 Candidato fuera de la identidad autorizada. C25-7087 Candidato fuera de la identidad autorizada. C25-7088 Candidato fuera de la identidad autorizada. C25-7089 Candidato fuera de la identidad autorizada |
-| CO-010-02 | MALLERMO | CO-08 | C25-7084, C25-7085 | C25-7086 Candidato fuera de la identidad autorizada. C25-7087 Candidato fuera de la identidad autorizada. C25-7088 Candidato fuera de la identidad autorizada. C25-7089 Candidato fuera de la identidad autorizada |
-| CO-011-01 | PICHILEMU | CO-08 | C25-1972, C25-1973, C25-1974, C25-1979 | C25-1975 Candidato fuera de la identidad autorizada. C25-1976 Candidato fuera de la identidad autorizada. C25-1977 Candidato fuera de la identidad autorizada. C25-1978 Candidato fuera de la identidad autorizada |
-| CO-011-02 | PICHILEMU | CO-08 | C25-1972, C25-1973, C25-1974, C25-1979 | C25-1975 Candidato fuera de la identidad autorizada. C25-1976 Candidato fuera de la identidad autorizada. C25-1977 Candidato fuera de la identidad autorizada. C25-1978 Candidato fuera de la identidad autorizada |
-| CO-011-03 | PICHILEMU | CO-08 | C25-1972, C25-1973, C25-1974, C25-1979 | C25-1975 Candidato fuera de la identidad autorizada. C25-1976 Candidato fuera de la identidad autorizada. C25-1977 Candidato fuera de la identidad autorizada. C25-1978 Candidato fuera de la identidad autorizada |
-| CO-016-01 | CHILLANCITO | CO-08 | C25-0260, C25-0261 | C25-0269 Candidato fuera de la identidad autorizada. C25-0270 Candidato fuera de la identidad autorizada |
-| CO-036-01 | LOS MOLLES | CO-01 | — | C25-5855 Identidad de cálculo fuera de la ficha emitida. conjunto C incompleto o identidad discrepante; no concluir afectación faltante |
-| CO-047-01 | PUERTO | CO-08 | C25-6300, C25-6301, C25-6314, C25-6315, C25-6316, C25-6317, C25-6318, C25-6319 | C25-6320 Candidato fuera de la identidad autorizada |
-| CO-083-01 | CHALLAY | CO-08 | C25-0181, C25-0182, C25-0183, C25-0184 | C25-0165 Candidato fuera de la identidad autorizada |
-| CO-219-01 | LONGOTOMA | CO-07 | C25-0439, C25-0440 | C25-0452 Candidato fuera de la identidad autorizada |
-| CO-219-02 | LONGOTOMA | CO-07 | C25-0439, C25-0440 | C25-0452 Candidato fuera de la identidad autorizada |
-| CO-219-03 | LONGOTOMA | CO-07 | C25-0439, C25-0440 | C25-0452 Candidato fuera de la identidad autorizada |
-| CO-281-01 | NANCUL | CO-08 | — | C25-0751 Candidato fuera de la identidad autorizada |
-| CO-281-02 | NANCUL | CO-08 | — | C25-0751 Candidato fuera de la identidad autorizada |
-| CO-337-01 | EMELCA 52C4 | CO-01 | C25-6828, C25-6829, C25-6830, C25-6831 | conjunto C incompleto o identidad discrepante; no concluir afectación faltante |
-| CO-378-01 | HELSBY | CO-01 | — | C25-4801 Identidad de cálculo fuera de la ficha emitida. C25-4802 Identidad de cálculo fuera de la ficha emitida. C25-4803 Identidad de cálculo fuera de la ficha emitida. C25-4804 Identidad de cálculo fuera de la ficha emitida. C25-4805 Identidad de cálculo fuera de la ficha emitida. conjunto C incompleto o identidad discrepante; no concluir afectación faltante |
-
-La comparación 02/02A mostró 11 divergencias de subestación derivada preexistentes. Se conservaron los dos valores históricos y se comprobó que ninguna escritura alcanza esos C25. HELSBY y LOS MOLLES siguen en reserva de identidad. C25-6320 permanece como contexto G2 en PUERTO. C25-5150 conserva NO APLICA como observación ya ausente. Las reservas de candidatos permiten mantener las actuaciones independientes acreditadas.
-
-## 3. Gestión de consultas y casos de ingeniería
-
-El libro de dos hojas conserva 955 filas válidas de 572 listados y registra seis fichas con reserva o seguimiento documental. Se prepararon 29 borradores (23 faltantes y seis sobrantes) y se mantuvieron CO-002-01 y CO-282-01. De las 68 diferencias H/C/E identificadas, 39 tienen respaldo acreditado y 29 requieren pronunciamiento. Se conservaron los tres selectores del formulario mediante rangos con nombre en Comunas habituales. Los borradores quedan para revisión.
-
-Las cinco consultas Manual incluyen tres casos CGE de titularidad, VILLA DULCE y MAITENES. Dos homonimias quedan Insuficiente. El detalle proporciona emisión, respuesta alineada, C25, magnitudes, candidatos RE de la misma distribuidora y subestación cuando corresponde y preguntas de ingeniería. VILLA DULCE y MAITENES permanecen sin escritura. En MAITENES se conservan los dos LD y CPPH 0 declarado.
-
-El maestro conserva sus campos humanos, 2.145 DXI y enlaces. Se actualizaron 857 filas CO y se añadió Casuísticas CO. Para navegar en Excel, colocar en la misma carpeta los tres libros H2.1, el ZIP técnico y el consolidado 01 original. Se cotejaron destinos por ID y relaciones OOXML. [Consolidado 01](https://drive.google.com/file/d/1j3jDuu5z0_4uOYbBGgDPYCJRni5wv3JK/view)
-
-## 4. Matriz de aceptación
-
-| Apartado | Control | Resultado | Evidencia o límite |
-| --- | --- | --- | --- |
-| 0, 15 y 18 | Escritura efectiva por C25 | Conforme | 3.407 celdas AO y 4.298 acciones de cláusula. Plan y preflight cotejados. |
-| 0.3, 0.6 y 0.9 | Integridad, fórmulas y posición de la extensión | Conforme | 7.656 C25. Cotejo 02/02A. Únicamente AO, BB:BE y los rangos de la hoja y tabla se modifican. |
-| 0.6, 0.9 y 13 | Aplicación binaria, valor anterior y conflicto | Conforme | 3.810 C25 con trazabilidad. Los restantes quedan vacíos. Se probaron alcance múltiple, reserva y conflicto. |
-| 0.4, 0.9 y 13 | Reejecución | Conforme | Hash idéntico y cero escrituras nuevas. Se preservan marcas, valores e IDs. |
-| 0.3, 0.9 y 15 | Compatibilidad, G2 y límites del exportador | Conforme estructural | Contrato H2.1 de ensayo. El validador histórico conserva el esquema y el nuevo rechaza referencias y campos ajenos. |
-| 0.2 y 14 | Dos hojas, vigencia, selectores y duplicación | Conforme | 572 listados, 29 borradores y dos seguimientos históricos. Tres selectores adaptados. |
-| 0.7 y 0.8 | Maestro y catálogo | Conforme | 857 resultados CO, cero columnas nuevas, única hoja Casuísticas CO y 2.145 enlaces restaurados. |
-| 6 a 9 | Contenido y excepciones G1/G3 | Conforme | Se distinguen H, E, C y reservas de contenido. Ver pruebas, plan y detalle. |
-| 10 y 12 | Correspondencias especiales | Conforme | 13 DXQ y 39 C25 G3-A. Cuatro diferencias especiales G2. Se excluyen identidades ajenas. |
-| 11 y 16 | Evaluación manual e insuficiencia | Conforme | Emisión, respuesta, cálculo y preguntas. VILLA DULCE conserva recepción pendiente. MAITENES conserva CPPH 0. |
-| 17 y 18 | Universo y regresiones | Conforme | 79 pruebas, 62 de H1 y 17 de H2.1. Cero fallidas y omitidas. Los 82 DXI G2 y sus 99 diferencias se cuentan aparte. |
-| 0.5, 19 y 20 | Publicación y continuidad | Verificación en manifiestos | Regularización H1 en commit independiente. Manifiesto H2.1 con cotejo de ambos destinos. |
-
-## 5. Regularización H1 y punto de reanudación
-
-Los seis binarios faltantes suman 9.227.576 bytes. Las once rutas históricas se verificaron por SHA-256 en GitHub desarrollo. Main conserva sus cinco copias históricas. Drive aprobado conserva 11 productos, diez coincidentes por hash con el cierre. El maestro de Drive contiene 191.015 bytes y 2.145 destinos about:blank. Se conservaron la copia divergente y la referencia exacta. El cotejo confirmó 18.876 celdas y nueve notas equivalentes, con cero ediciones humanas nuevas detectadas. El 03 actualizado se construyó desde la referencia Git, con destinos recuperados. [Manifiesto de regularización](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/blob/desarrollo/manifiestos/publicacion-hito1-v8-2-1.json)
-
-La siguiente acción autorizada es la auditoría independiente de H2.1. La aplicación oficial, los cierres operativos, el recálculo, el envío de consultas, las decisiones manuales, H2.2/H2.3 y una eventual consolidación corresponden a sus etapas posteriores. [Continuidad](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/blob/desarrollo/docs/CONTINUIDAD_NEGOCIO_25F.md)
+La auditoría de aceptación se retoma desde el manifiesto y el paquete. Las propuestas y reservas se mantienen pendientes de decisión técnica. La operación oficial, los cierres y el recálculo corresponden a etapas posteriores. [Manifiesto V4](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/blob/desarrollo/manifiestos/hito2-1-comunas-v4.json) · [Continuidad](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/blob/desarrollo/docs/CONTINUIDAD_NEGOCIO_25F.md) · [Carpeta de desarrollo](https://drive.google.com/drive/folders/1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI)

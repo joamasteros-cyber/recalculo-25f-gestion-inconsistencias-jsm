@@ -1,0 +1,417 @@
+{
+  "versión": "H2.1 Comunas V4",
+  "estado": "Candidata publicada para auditoría de aceptación",
+  "implementación": "b60a70ae250cb4164d3bc3c4df5c7a6410a1e6ad",
+  "desarrollo auditado": "65c38f7127646215e3eae4125ee91592d2913790",
+  "main aprobado H1": "84c106d7eb311364ddf44ef4464e80efbfb737eb",
+  "regularización H1": "12cb9961da652c9b0de28c33acd3180381c4710f",
+  "reglas": "docs/reglas_negocio/comunas_post_auditoria_v4.md",
+  "huella reglas V4": "70026276815cbfe17b2c408d6e346453bcb65f3df7682389d2c3201321c396b7",
+  "auditoría": {
+    "url": "https://drive.google.com/file/d/1ck23R4fKLiQTGzGu2XackBgPc1XP32T_/view",
+    "archivos con huella verificada": 70,
+    "sha256 ZIP": "05dabd0bc98fde1f368d62665cb716ca0dc1a0c9efcd8c8a58d6003b1b544f3d"
+  },
+  "incidencia conservada": {
+    "ID maestro vigente": "18b9i0pQQ08mzUitQpnyITjbcJ01So_-_",
+    "sha256 divergente": "7e70918f9a5aaa80664b4933f42b0678eff497df2acf64568c40b21a44e38c93",
+    "copia en paquete": "Auditoría/03 divergente preservado.xlsx"
+  },
+  "drive desarrollo": "https://drive.google.com/drive/folders/1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI",
+  "productos": [
+    {
+      "nombre": "02A BD Consolidado de trabajo.xlsx",
+      "id": "1OlrBYVAn8dwScVKvYnRhsg_gqdvvGwNj",
+      "url": "https://drive.google.com/file/d/1OlrBYVAn8dwScVKvYnRhsg_gqdvvGwNj/view",
+      "bytes": 4753010,
+      "modificado": "2026-12-02T00:56:44.943Z",
+      "SHA-256": "f51209d589f981689b78bd1aa8585f24fc356d1698a091346295553a26f86f8b",
+      "ruta Git": "resultados/hito2-1-comunas/02A BD Consolidado de trabajo.xlsx"
+    },
+    {
+      "nombre": "03 Libro maestro de gestión.xlsx",
+      "id": "18b9i0pQQ08mzUitQpnyITjbcJ01So_-_",
+      "url": "https://drive.google.com/file/d/18b9i0pQQ08mzUitQpnyITjbcJ01So_-_/view",
+      "bytes": 200291,
+      "modificado": "2026-12-02T00:56:14.940Z",
+      "SHA-256": "4541d96bd5d3c6f6672191c9fcfcf0f4d2561022e4b855af4ab5dc14d9de3217",
+      "ruta Git": "resultados/hito2-1-comunas/03 Libro maestro de gestión.xlsx"
+    },
+    {
+      "nombre": "Libro de nuevas consultas de Comunas.xlsx",
+      "id": "1y3tscqV-Zo4gQEFGPZlJRtBnZ9j183Qn",
+      "url": "https://drive.google.com/file/d/1y3tscqV-Zo4gQEFGPZlJRtBnZ9j183Qn/view",
+      "bytes": 260335,
+      "modificado": "2026-12-02T00:56:31.715Z",
+      "SHA-256": "cbbdb377f04500e5d13cb2bea2e5fcfee89421756fb0b15c8bb18e528dfecbb1",
+      "ruta Git": "resultados/hito2-1-comunas/Libro de nuevas consultas de Comunas.xlsx"
+    },
+    {
+      "nombre": "Planilla de registros propuestos para incorporación.xlsx",
+      "id": "1W2oRl1fVVdp8cwsktP1OrhioywJdRY_p",
+      "url": "https://drive.google.com/file/d/1W2oRl1fVVdp8cwsktP1OrhioywJdRY_p/view",
+      "bytes": 6841,
+      "modificado": "2026-12-02T00:56:13.374Z",
+      "SHA-256": "99ab96e0b821ba6c53393deb0bda14476d3a2957d0a780f245a1b68774c05129",
+      "ruta Git": "resultados/hito2-1-comunas/Planilla de registros propuestos para incorporación.xlsx"
+    },
+    {
+      "nombre": "Paquete técnico H2.1 Comunas.zip",
+      "id": "1RaaOxkNxgB5xgu4CiTwS4DmnhvjhKPq-",
+      "url": "https://drive.google.com/file/d/1RaaOxkNxgB5xgu4CiTwS4DmnhvjhKPq-/view",
+      "bytes": 1979321,
+      "modificado": "2026-12-02T00:58:13.128Z",
+      "SHA-256": "fd1a8f9f1296412466d2e530b9db3f09aca496e1d33baa12e049265fea661074",
+      "ruta Git": "resultados/hito2-1-comunas/Paquete técnico H2.1 Comunas.zip"
+    },
+    {
+      "nombre": "Informe H2.1 Comunas.md",
+      "id": "1hl2znnRLS7Ll9qLzFElNBvyo_RI-cl9Q",
+      "url": "https://drive.google.com/file/d/1hl2znnRLS7Ll9qLzFElNBvyo_RI-cl9Q/view",
+      "bytes": 16541,
+      "modificado": "2026-12-02T00:58:04.129Z",
+      "SHA-256": "2bf771b105b702d3774263fcf421f2fd2480469a2da76231add54bb67c65e862",
+      "ruta Git": "resultados/hito2-1-comunas/Informe H2.1 Comunas.md"
+    }
+  ],
+  "resultados": {
+    "ejecución sobre V4": false,
+    "escrituras nueva pasada": {
+      "AO": 1746,
+      "AV": 256,
+      "metadatos": 1599,
+      "referencias": 3996
+    },
+    "integridad": {
+      "esquema": "H2.1-25F-CO-AV-V4",
+      "celdas AO": 1746,
+      "celdas AV": 256,
+      "vínculos verificados": 3996,
+      "C25": 7656,
+      "fórmulas": 122496,
+      "protegidas": "Cotejo de cada celda y parte OOXML"
+    },
+    "incidencia maestro Drive": {
+      "valores G recuperables": 829,
+      "about:blank": 2196,
+      "ediciones humanas detectadas": 0
+    },
+    "maestro H1 preservado": true,
+    "AV por tipo": {
+      "Ficha CO": 3779,
+      "Gestión CO": 180,
+      "G2 histórico": 37
+    },
+    "AO censo completo": {
+      "V3": {
+        "CEN": 315,
+        "Sobrante": 500,
+        "Topología genérica": 443,
+        "CO-08 en AO": 705,
+        "Interpretado": 197
+      },
+      "V4": {
+        "Topología genérica": 79
+      }
+    },
+    "casos con prosa": 857,
+    "navegación": {
+      "enlaces de casos": 2145,
+      "por pertenencia a grupo": 90,
+      "enlaces a subíndices": 14,
+      "enlaces de consultas auxiliares": 22,
+      "about:blank": 0,
+      "clases de consultas auxiliares": {
+        "Automático potencial": 12,
+        "Manual": 9,
+        "Sin respuesta": 1
+      }
+    },
+    "AO con intervención acreditada": 3934,
+    "correcciones CO-08 de cobertura": 247,
+    "habituales y consultas": {
+      "filas habituales": 1667,
+      "consultas": 31,
+      "rectificaciones CO-08": 247
+    },
+    "tipos consulta": {
+      "Seguimiento documental": 2,
+      "Faltante": 23,
+      "Sobrante": 6
+    },
+    "propuestas": 2,
+    "universo DXQ": 1057,
+    "curso": {
+      "Automático": 1049,
+      "Manual": 5,
+      "Insuficiente": 2,
+      "Pendiente": 1
+    },
+    "reservas DXQ": 16,
+    "comparación con 02": {
+      "02 C25 cotejados": 7656,
+      "campos por C25": 15,
+      "posición homóloga": "BO",
+      "tolerancia comparación de hora [s]": 1,
+      "divergencias de subestación derivada [02A, 02]": {
+        "C25-0024": [
+          "223",
+          "233"
+        ],
+        "C25-0038": [
+          "283",
+          "877"
+        ],
+        "C25-1821": [
+          "565",
+          "2014"
+        ],
+        "C25-4801": [
+          "794",
+          "676"
+        ],
+        "C25-4802": [
+          "794",
+          "676"
+        ],
+        "C25-4803": [
+          "794",
+          "676"
+        ],
+        "C25-4804": [
+          "794",
+          "676"
+        ],
+        "C25-4805": [
+          "794",
+          "676"
+        ],
+        "C25-5855": [
+          "578",
+          "2163"
+        ],
+        "C25-6267": [
+          "1841",
+          "1919"
+        ],
+        "C25-6268": [
+          "1841",
+          "1919"
+        ]
+      }
+    },
+    "cierres operativos": 0,
+    "altas": 0,
+    "EnS corregida": "NO CALCULADO"
+  },
+  "claves independientes": {
+    "consultas contrastadas": 1057,
+    "automáticas": 1049,
+    "G3 pares fuente-C25": 2254,
+    "G2 históricos": 99,
+    "claves fuera de conjunto": 0,
+    "omisiones sin reserva": 0,
+    "cruces AV/BD/CEN recompuestos": 10
+  },
+  "matriz": [
+    {
+      "hallazgo": "H21-01 · G",
+      "cambio o prueba": "G como texto plano, ancho 64, alineación superior y altura por ajuste",
+      "resultado": "857 textos, 2.145 accesos originales y cero destinos about:blank",
+      "evidencia": "casos-v4.json, resumen-v4.json"
+    },
+    {
+      "hallazgo": "H21-01 · guardado",
+      "cambio o prueba": "Abrir y guardar una copia con openpyxl",
+      "resultado": "Valores y enlaces preservados. Pendiente el guardado con el flujo habitual de Office/Drive.",
+      "evidencia": "resumen-v4.json y comprobación postpublicación"
+    },
+    {
+      "hallazgo": "H21-02",
+      "cambio o prueba": "Escribir sobre el maestro común y preservar la tabla de consultas",
+      "resultado": "Cinco aportes del maestro y una respuesta del formulario preservados. El control rechazó una pérdida provocada.",
+      "evidencia": "reejecución-v4.json"
+    },
+    {
+      "hallazgo": "H21-03",
+      "cambio o prueba": "Reconocer H desde el comentario CAMILA con literal VITACURA",
+      "resultado": "LO BARNECHEA queda en gestión pendiente sin respaldo de ausencia inventado.",
+      "evidencia": "pruebas.log"
+    },
+    {
+      "hallazgo": "H21-04 · retractación",
+      "cambio o prueba": "Evaluar la retractación en el campo existente de FLOR DEL LLANO",
+      "resultado": "La variante sintética no escribe un respaldo en MAULE.",
+      "evidencia": "pruebas.log"
+    },
+    {
+      "hallazgo": "H21-04 · hora",
+      "cambio o prueba": "Resolver grupos horarios a partir de la respuesta completa de LLUTA",
+      "resultado": "La variante sintética acredita seis destinos y reserva los cuatro del día 26. El caso real conserva diez.",
+      "evidencia": "pruebas.log, claves-v4.json"
+    },
+    {
+      "hallazgo": "H21-05",
+      "cambio o prueba": "Hacer visible la pregunta y retirar causal obligatoria en sobrantes",
+      "resultado": "Seis sobrantes con respuesta libre. Causales restringidas a 23 faltantes. Dos seguimientos.",
+      "evidencia": "resumen-v4.json, libro de consultas"
+    },
+    {
+      "hallazgo": "H21-06",
+      "cambio o prueba": "Recuperar vigencia de LuzParral",
+      "resultado": "CO-841 y CO-842 muestran el 25-02-2025 y conservan el XLSX original como fuente.",
+      "evidencia": "casos-v4.json, pruebas.log"
+    },
+    {
+      "hallazgo": "H21-07",
+      "cambio o prueba": "Separar negaciones y afirmaciones positivas",
+      "resultado": "Las dos formas de RENCA generan seguimiento. Las dos negaciones de LO BARNECHEA conservan la polaridad.",
+      "evidencia": "pruebas.log"
+    },
+    {
+      "hallazgo": "H21-08",
+      "cambio o prueba": "Crear proyección AV tipada por C25",
+      "resultado": "39 destinos G3-A, 37 G2 exclusivos y 180 referencias internas. Diez cruces con CEN recompuestos.",
+      "evidencia": "claves-v4.json, plan-v4.json, contrato-v4.json"
+    },
+    {
+      "hallazgo": "Catálogo",
+      "cambio o prueba": "Definir G1, G2 y G3, diez casuísticas y casos especiales",
+      "resultado": "Una hoja existente, con sección final de antecedentes y enlace al ZIP.",
+      "evidencia": "maestro 03"
+    },
+    {
+      "hallazgo": "Censo y redacción",
+      "cambio o prueba": "Cotejar el universo AO y revisar todos los textos G",
+      "resultado": "7.656 registros, 857 explicaciones. CEN 315→0, sobrantes 500→0, «interpretado» 197→0.",
+      "evidencia": "censo-comentarios-v4.json, casos-v4.json"
+    },
+    {
+      "hallazgo": "CO-400",
+      "cambio o prueba": "Retirar íntegramente el sobrante COLINA",
+      "resultado": "Tres C25 con NO APLICA; LAMPA se conserva en la base habitual sin atribuir vigencia histórica.",
+      "evidencia": "plan-v4.json"
+    },
+    {
+      "hallazgo": "CO-716 y equivalentes",
+      "cambio o prueba": "Separar la falta acreditada de los sobrantes",
+      "resultado": "LA CISTERNA, RENCA y SAN JOAQUÍN conservan respaldo. Se retiran SAN MIGUEL, SANTIAGO y PROVIDENCIA donde corresponde.",
+      "evidencia": "plan-v4.json"
+    },
+    {
+      "hallazgo": "CO-06A y CO-06B",
+      "cambio o prueba": "Precisar la topología con una fuente para cada comuna",
+      "resultado": "375 C25 incluyen mejora acreditada y los 79 con algún alcance histórico conservan ese antecedente. TENO mantiene sus siete destinos.",
+      "evidencia": "censo-comentarios-v4.json, plan-v4.json"
+    },
+    {
+      "hallazgo": "CO-08 y CHALLAY",
+      "cambio o prueba": "Registrar cobertura específica antes de retirar el comentario referencial",
+      "resultado": "247 rectificaciones acreditadas. Se retiran 705 textos y se preservan los 19 C25 con respaldo coexistente. CHALLAY vuelve a NO APLICA como escritura.",
+      "evidencia": "plan-v4.json, libro de consultas"
+    },
+    {
+      "hallazgo": "Identidad y expansión",
+      "cambio o prueba": "Cotejar contra el inventario de claves reconstruido por la auditoría",
+      "resultado": "1.057 consultas, 2.254 pares G3, 99 antecedentes G2. Sin cruces ajenos ni omisiones de la clave sin reserva.",
+      "evidencia": "claves-v4.json"
+    },
+    {
+      "hallazgo": "Base habitual",
+      "cambio o prueba": "Conservar la ficha, su versión y las ocho columnas visibles",
+      "resultado": "Vista de ocho campos. Identidades, literales y catálogos auxiliares quedan disponibles en columnas ocultas.",
+      "evidencia": "libro de consultas, plan-v4.json"
+    },
+    {
+      "hallazgo": "Propuestas",
+      "cambio o prueba": "Leer XLSX recibidos, preservar ceros y documentar operación pendiente",
+      "resultado": "Dos propuestas, cero altas. Datos extraídos de 19 XLSX y 479 filas G3.",
+      "evidencia": "propuestas-v4.json"
+    },
+    {
+      "hallazgo": "Integridad e idempotencia",
+      "cambio o prueba": "Comparar partes OOXML, campos protegidos y plan",
+      "resultado": "7.656 C25, 122.496 fórmulas. Segunda pasada con cero cambios AO, AV o metadatos.",
+      "evidencia": "resumen-v4.json, reejecución-v4.json"
+    },
+    {
+      "hallazgo": "Publicación",
+      "cambio o prueba": "Descarga de archivos operativos y cotejo Git–Drive",
+      "resultado": "Los SHA y los enlaces se fijan en el manifiesto del corte.",
+      "evidencia": "manifiestos/hito2-1-comunas-v4.json"
+    }
+  ],
+  "contrato": {
+    "esquema": "H2.1-25F-CO-AV-V4",
+    "base H1 sha256": "ba0ef974280ee33454a78fa155a83cbb6a9ccb8b6d6b45da4866d86755d88d26",
+    "base desarrollo sha256": "3ba644da9d963e5fe36aa8e3f572c99447d934d9a286e84b79beb6e3a655710d",
+    "proyección sha256": "0b7aa69c84de070a31dce66d6f3a1d3272863881b4e1d43bf2b6a7503c1d3f19",
+    "campos editables": [
+      "AO",
+      "AV",
+      "BB",
+      "BC",
+      "BD",
+      "BE"
+    ],
+    "tipos AV": [
+      "Ficha CO",
+      "G2 histórico",
+      "Gestión CO"
+    ],
+    "exportación oficial": false
+  },
+  "reejecución": {
+    "pasada completa": {
+      "AO": 0,
+      "AV": 0,
+      "metadatos": 0,
+      "referencias": 3996
+    },
+    "cinco aportes preservados": [
+      "H2",
+      "I2",
+      "J2",
+      "F2",
+      "K2"
+    ],
+    "respuesta humana preservada": "Consultas de comunas!AD6",
+    "prueba negativa detectó pérdida": true,
+    "misma prosa, catálogo, plan y partes OOXML de 02A": true
+  },
+  "pruebas": {
+    "aprobadas": 86,
+    "fallidas": 0,
+    "omitidas": 0,
+    "históricas": 79,
+    "V4": 7
+  },
+  "verificación descarga": {
+    "maestro": {
+      "enlaces de casos": 2145,
+      "por pertenencia a grupo": 90,
+      "enlaces a subíndices": 14,
+      "enlaces de consultas auxiliares": 22,
+      "about:blank": 0,
+      "clases de consultas auxiliares": {
+        "Automático potencial": 12,
+        "Manual": 9,
+        "Sin respuesta": 1
+      }
+    },
+    "02A": {
+      "esquema": "H2.1-25F-CO-AV-V4",
+      "celdas AO": 1746,
+      "celdas AV": 256,
+      "vínculos verificados": 3996,
+      "C25": 7656,
+      "fórmulas": 122496,
+      "protegidas": "Cotejo de cada celda y parte OOXML"
+    },
+    "guardado de copia de maestro con openpyxl": "Conforme",
+    "límite": "Pendiente abrir y guardar una copia con el flujo habitual del equipo en Office/Drive."
+  },
+  "punto de reanudación": "docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación",
+  "ubicación histórica V3": "Recuperar los binarios en resultados/hito2-1-comunas del commit 65c38f7.",
+  "siguiente acción": "Auditoría de aceptación, con propuestas pendientes de ingeniería y validación del flujo habitual de guardado."
+}

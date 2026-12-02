@@ -1,14 +1,16 @@
 # Estado del proyecto
 
-## Estado vigente · Hito 2.1 Comunas en desarrollo
+## Estado vigente · H2.1 Comunas V4 en desarrollo
 
-**Revisión V4 iniciada.** Se comprobó el corte auditado de desarrollo `65c38f7` y el H1 aprobado en `84c106d7`. La auditoría encontró una divergencia en el 03 de Drive, fallos de continuidad y semántica y ajustes de negocio. La copia divergente se preservó. El siguiente trabajo aplica el encargo V4, con limpieza global, actualización interna CO-08, trazabilidad AV y propuesta de registros para revisión. Los resultados del corte V3 se conservan como antecedente.
+La revisión posterior a la auditoría de `65c38f7` ejecutó **1.746 escrituras de AO** y **256 actualizaciones de AV**, con 3.996 C25 referenciados. El censo completo elimina los 315 CEN, 500 sobrantes, 705 explicaciones CO-08 y 197 giros de listado interpretado. CO-08 registra 247 rectificaciones acotadas en la base interna. Los 79 registros con alcance topológico histórico pendiente conservan su antecedente.
 
-La candidata H2.1 ejecutó **3.407 cambios** de comentarios CO en la copia de 02A y acreditó **333 C25 ratificados sin escritura**. La repetición produce cero nuevas escrituras. El maestro presenta resultados de 857 DXI de Comunas y su catálogo. El libro de dos hojas conserva 572 listados habituales acreditados, prepara 29 borradores y reutiliza dos claves de seguimiento.
+El 03 recupera 857 explicaciones visibles, conserva sus campos humanos y presenta el catálogo y las referencias históricas. Hay 29 borradores, dos seguimientos, dos propuestas por decidir y 16 consultas con reservas. Pasaron 86 pruebas. La reejecución completa preservó los cinco aportes humanos del maestro y una respuesta del formulario, con cero nuevas escrituras AO y AV.
 
-En el universo de 1.057 consultas CO se conservan 1.055 recepciones acreditadas y dos pendientes. Los cursos son 1.049 Automático, cinco Manual, dos Insuficiente y uno Pendiente. Se liberaron 13 DXQ G3-A en 39 C25. La evidencia lista 16 consultas con reservas residuales. Pasaron 79 pruebas. Aplicaciones oficiales y cierres operativos = 0. EnS corregida **NO CALCULADO**.
+Siguiente paso autorizado: auditoría de aceptación. La copia resguardada del maestro se probó con openpyxl. El flujo de apertura y guardado habitual de Office/Drive queda pendiente de comprobar. Cero altas y cierres operativos. EnS corregida **NO CALCULADO**. [Manifiesto](manifiestos/hito2-1-comunas-v4.json) · [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación)
 
-El corte está en revisión de desarrollo. La siguiente acción es la auditoría independiente de H2.1. La regularización H1 consta por separado y el maestro aprobado de Drive conserva una divergencia documentada. [Productos](https://drive.google.com/drive/folders/1IuyBDuw3SSX9o-1Q3A-SS09QTldZiHRI) · [Manifiesto y matriz](manifiestos/hito2-1-comunas.json) · [Regularización H1](manifiestos/publicacion-hito1-v8-2-1.json) · [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación)
+## H2.1 V3 · Corte histórico auditado
+
+La revisión `65c38f7` sirvió de referencia para la auditoría independiente. Sus 3.407 comentarios acreditan la ejecución V3. La sustitución de 829 resultados y los defectos de continuidad y semántica motivaron V4. [Manifiesto de la versión anterior](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias/blob/65c38f7/manifiestos/hito2-1-comunas.json)
 
 ## Hito 1 V8.2.1 · Línea base aprobada
 
