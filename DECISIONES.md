@@ -1,5 +1,13 @@
 # Registro de decisiones
 
+## Decisiones V7 de Comunas
+
+- Retirar ratificaciones CO-01 redundantes con H igual a C y solicitudes CO-02 cuando H y E ya están explícitamente delimitadas. Preservar AO y los aportes humanos CO-02.
+- Homologar la redacción CO-07 conservando comunas, causa y momento. Crear solicitudes CO-08 solamente cuando la rectificación agota H tras conciliar las fuentes vigentes.
+- Usar el catálogo de variantes inequívocas sustentado en Z y retirar falsas ausencias mediante CO-10 en el mismo ámbito eléctrico y episodio. Conservar las causas coexistentes.
+- Censar el texto topológico histórico, conservar la atribución comprobada y registrar en Manual los ámbitos realmente inciertos. Mantener HELSBY y LOS MOLLES abiertos cuando difiere la subestación, reconociendo la cobertura remitida.
+- Incorporar SAN JAVIER NIRIVILO al maestro como antecedente interno Manual, con ID persistente y pregunta. Conciliar denominadores del maestro. La aceptación funcional requiere Excel nativo. [Encargo V7](docs/reglas_negocio/comunas_post_auditoria_v7.md)
+
 ## Decisiones V6 de Comunas
 
 - Formalizar el G2 interno con ID CO y antecedente persistente. Reutilizar los DXI del inventario cuando corresponden. La gestión documental genera filas de sobrantes en el libro de consultas y mantiene las 1.057 DXQ emitidas.

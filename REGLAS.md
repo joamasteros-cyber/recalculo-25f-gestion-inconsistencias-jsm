@@ -1,6 +1,12 @@
 # Principios y reglas de negocio
 
-## H2.1 · Reglas vigentes V6
+## H2.1 · Reglas vigentes V7
+
+En CO-01 se retira la ratificación redundante cuando el listado coincide con C. En CO-02 una respuesta que distingue H de E acredita la diferencia revisada y retira la reconsulta equivalente. CO-07 conserva la causal y las comunas de las transferencias anteriores al evento. CO-08 solicita un listado sólo cuando se agotan las comunas habituales acreditadas del ámbito.
+
+CO-10 documenta el retiro de una falsa ausencia histórica corroborada mediante identidad eléctrica, episodio y comuna presente en C. Cada cláusula se evalúa por separado. Las contradicciones técnicas vigentes van a Manual con sus antecedentes. Rigen LLAY LLAY y TREHUACO para comparar variantes inequívocas. CALDERA y LA CALERA son distintas. FLORIDA y LA FLORIDA requieren acreditar el contexto. Se conservan los respaldos, las reconsultas con alcance independiente y los aportes humanos. [Reglas detalladas V7](docs/reglas_negocio/comunas_post_auditoria_v7.md)
+
+## H2.1 · Reglas del corte V6
 
 CO-09 retira de AO sólo la observación interna histórica de comunas sobrantes. Cada ficha G2 interna se vincula mediante un ID CO al final de la serie y se registra como sobrante sin emisión. AO conserva los respaldos de la distribuidora, las otras cláusulas acreditadas y las cuestiones en revisión que siguen siendo pertinentes.
 

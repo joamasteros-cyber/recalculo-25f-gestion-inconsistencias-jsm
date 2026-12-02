@@ -1,6 +1,12 @@
 # Estado del proyecto
 
-## Estado vigente · H2.1 Comunas V6
+## Estado vigente · H2.1 Comunas V7
+
+Candidata para auditoría independiente. Se cotejaron 7.656 C25, con 316 AO distintos de V6. Se acreditaron 17 falsas ausencias y se revisaron los 68 históricos. Se retiraron 14 borradores CO-02 y se prepararon 39 solicitudes CO-08. El maestro reúne 987 fichas CO y 2.275 fichas transversales. Se preservan 1.057 DXQ emitidas, 127 G2 internos y las propuestas para decisión humana.
+
+Siguiente acción autorizada: auditoría independiente, revisión de los Manual y aceptación funcional en copias XLSX de Excel de escritorio. [Drive V7](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Informe](resultados/hito2-1-comunas-v7/Informe%20H2.1%20Comunas%20V7.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7.json)
+
+## H2.1 Comunas V6 · Corte histórico auditado
 
 La candidata V6 incorpora 127 fichas G2 internas con alcance en 512 C25 y 984 fichas CO vigentes. La aplicación G3 acredita 11 destinos y excluye tres candidatos de contexto. Se restituyeron siete IDs previos. Se retiraron 47 observaciones G2 de AO frente a V5 y se conservaron los respaldos técnicos. Hay nueve fichas Manual y dos con suficiencia Insuficiente para decisión humana, más un antecedente G1 sin ficha histórica en el catálogo. Los 7.656 C25, las 122.496 fórmulas de las filas C25 y el canon H1 se preservan.
 

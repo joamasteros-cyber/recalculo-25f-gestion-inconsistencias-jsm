@@ -1,5 +1,9 @@
 # Fuentes e inventario de antecedentes
 
+## Corte operativo H2.1 Comunas V7
+
+La reproducción parte de la ligera aprobada H1, del canon y de los productos V6 descargados con huella idéntica. Los anexos del encargo delimitan 68 textos históricos y 15 fichas CO-02. El paquete contiene las fuentes y alcances, comparaciones H1/V6/V7 y el mapa de casos internos, gestiones GC y filas. [Encargo](docs/reglas_negocio/comunas_post_auditoria_v7.md) · [Drive V7](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Manifiesto](manifiestos/hito2-1-comunas-v7.json) · [Registro de nuevos CO](manifiestos/catalogo-comunas-v7.json)
+
 ## Corte operativo H2.1 Comunas V6
 
 El encargo V6 y el inventario de 262 observaciones V5 se archivaron en el paquete técnico. Los originales de cálculo, la referencia BO y las consultas del canon H1 son la base de reconstrucción. AV se vincula con el registro persistente de casos internos G2. La candidata reutiliza la copia binaria de H1 del consolidado 01 para navegación y conserva la planilla de propuestas V5. [Encargo](docs/reglas_negocio/comunas_post_auditoria_v6.md) · [Drive V6](https://drive.google.com/drive/folders/1wdXcRHsqd8nwMKv1N7YjAJCG35AGTzWN) · [Manifiesto](manifiestos/hito2-1-comunas-v6.json) · [Registro de IDs](manifiestos/catalogo-comunas-v6.json)

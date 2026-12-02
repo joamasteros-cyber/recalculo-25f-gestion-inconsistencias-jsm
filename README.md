@@ -1,5 +1,21 @@
 # Gestión y cierre de inconsistencias del recálculo 25-F
 
+## H2.1 Comunas V7
+
+Candidata del tratamiento automático para auditoría independiente. Conserva la correspondencia CO y los antecedentes para la futura revisión Manual. La verificación funcional en Excel de escritorio sigue pendiente. [Drive](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Informe](resultados/hito2-1-comunas-v7/Informe%20H2.1%20Comunas%20V7.md) · [Reglas](docs/reglas_negocio/comunas_post_auditoria_v7.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7.json)
+
+Reproducir con las carpetas versionadas H1, V5 y V6. La copia `--vigente` puede ser V6 para la pasada inicial o V7 para comprobar idempotencia.
+
+```sh
+python -m hito2.ejecutar_comunas_v7 \
+  --h1 resultados/hito1-v8-2-1 --v5 resultados/hito2-1-comunas-v5 \
+  --v6 resultados/hito2-1-comunas-v6 --vigente resultados/hito2-1-comunas-v6 \
+  --datos datos --destino /ruta/V7 --evidencia /ruta/evidencia --registro manifiestos/catalogo-comunas-v7.json
+python -m hito2.auditar_comunas_v7 \
+  --h1 resultados/hito1-v8-2-1 --v6 resultados/hito2-1-comunas-v6 \
+  --v7 /ruta/V7 --regla docs/reglas_negocio/comunas_post_auditoria_v7.md --evidencia /ruta/evidencia
+```
+
 ## H2.1 Comunas V6
 
 Candidata de desarrollo para auditoría independiente y prueba de Excel de escritorio. Los G2 internos tienen ID CO persistente, el maestro remite a su antecedente en el libro de consultas y los casos Manual incluyen una pregunta de ingeniería. [Reglas](docs/reglas_negocio/comunas_post_auditoria_v6.md) · [Informe](resultados/hito2-1-comunas-v6/Informe%20H2.1%20Comunas%20V6.md) · [Drive V6](https://drive.google.com/drive/folders/1wdXcRHsqd8nwMKv1N7YjAJCG35AGTzWN) · [Manifiesto](manifiestos/hito2-1-comunas-v6.json)

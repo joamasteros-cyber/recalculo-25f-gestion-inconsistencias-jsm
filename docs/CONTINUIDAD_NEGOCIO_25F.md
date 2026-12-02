@@ -2,8 +2,12 @@
 
 ## Estado vigente y punto de reanudación
 
-**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V7 en ejecución.** Corte de desarrollo `5d79744` y H1 aprobado `84c106d7`. Los tres binarios V6 descargados coinciden con los versionados. Se revisará AO por cláusula y episodio, se conciliarán las gestiones CO-02 y CO-08 y se integrará SAN JAVIER NIRIVILO al maestro. El flujo de Excel nativo requiere validación de aceptación. [Encargo V7](reglas_negocio/comunas_post_auditoria_v7.md) · [Manifiesto V6](../manifiestos/hito2-1-comunas-v6.json)
+**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V7.** Candidata sobre desarrollo V6 `5d79744`, implementación `a6b04bc` y H1 aprobado `84c106d7`. Se cotejaron los binarios vigentes de Drive y Git antes de intervenir. [Reglas V7](reglas_negocio/comunas_post_auditoria_v7.md) · [Manifiesto](../manifiestos/hito2-1-comunas-v7.json)
 
+- **Aplicación en desarrollo.** 316 cambios AO. Doce ratificaciones LuzParral se retiraron por H=C, 280 transferencias se homologaron por cláusula y 17 falsas ausencias se retiraron después de verificar C del mismo episodio. Siete AO Manual se precisaron en HELSBY, LOS MOLLES y SAN JAVIER NIRIVILO. Se mantuvieron los 187 CO-03, las 127 fichas G2 y las 1.057 DXQ históricas.
+- **Cobertura y consultas.** Se retiraron 14 borradores CO-02 acreditados y se generaron 39 solicitudes de listado cuando se agotó H. Total 183 filas de gestión. Se conservaron aportes y se trasladaron los enlaces del maestro por ID. Se documentaron las 68 cláusulas topológicas históricas, incluidos los 11 C25 con una gestión Manual.
+- **Fichas y decisiones humanas.** 987 CO, 2.275 fichas de todos los ejes. CO-985 SAN JAVIER NIRIVILO, CO-986 VOLCAN y CO-987 SAN JOSÉ DE MAIPO se incorporaron con pregunta y fuente. Se conservan las reservas de titularidad, ubicación, propuestas y los casos de insuficiencia declarada. El informe contiene el alcance, fuentes y pregunta de cada caso. [Registro interno](../manifiestos/catalogo-comunas-v7.json)
+- **Verificado.** 7.656 C25, 122.496 fórmulas y soportes cotejados. Pasaron 25 pruebas focalizadas, incluida idempotencia con aportes humanos. Los siete archivos de Drive se descargaron y cotejaron por huella. La validación funcional en Excel de escritorio queda pendiente de aceptación. Próxima acción autorizada: auditoría independiente, prueba nativa en copias y conversación de los Manual. [Drive V7](https://drive.google.com/drive/folders/1t-k-txKPfDgJXg7552p99zUy_FMgYbtZ) · [Informe](../resultados/hito2-1-comunas-v7/Informe%20H2.1%20Comunas%20V7.md)
 
 ## Corte V6 confirmado
 
