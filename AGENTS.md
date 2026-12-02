@@ -28,6 +28,7 @@ Cuando el usuario solicite cerrar una versión:
 - Mantener 02A y 03 como libros comunes de desarrollo. Tras cada eje, cotejar por C25, conservar el valor anterior y publicar la versión operativa con el libro de gestión específico y la evidencia.
 - Mantener las cuatro columnas auxiliares por eje al final de 02A. Separar casuística, curso de tratamiento, aplicación binaria y literal original. El contrato de cada corte define las columnas admitidas y las excluye de la exportación al motor.
 - Conservar las columnas y hojas de gestión del maestro 03. Actualizar su Resultado automático y agregar sólo el catálogo del eje que se desarrolla. Preservar otros ejes, aportes humanos y navegación.
+- Preservar en los libros comunes los aportes humanos y las extensiones posteriores. Cotejar la copia vigente antes de aplicar y comprobar el flujo completo sobre su salida. Usar la prosa visible en Resultado automático y la proyección AV tipada y validada según el contrato V4 de Comunas.
 - Conciliar las escrituras, verificaciones sin escritura, reservas, consultas y cierres por sus distintas unidades. Un producto de ensayo requiere su posterior revisión. [Reglas H2.1](docs/reglas_negocio/comunas_tratamiento_automatico.md)
 
 ## Continuidad obligatoria del proyecto

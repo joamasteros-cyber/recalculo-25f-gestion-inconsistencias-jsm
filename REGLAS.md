@@ -1,5 +1,9 @@
 # Principios y reglas de negocio
 
+## H2.1 · Reglas vigentes después de auditoría
+
+Rige V4 para el eje Comunas. CO-08 actualiza la cobertura interna específica y retira la cláusula referencial de AO. Toda observación de sobra y las cláusulas genéricas CEN se gestionan fuera de AO. CO-06A conserva la causal y actualiza el texto cuando la fuente acredita no afectación y alcance temporal. CO-03 y CO-04 de V3 dejan de escribir sobrantes. Las excepciones y reservas se conservan por comuna, identidad y episodio. [Especificación V4](docs/reglas_negocio/comunas_post_auditoria_v4.md)
+
 ## Hito 2.1 · Tratamiento automático de Comunas
 
 La V3 del encargo rige la ejecución de Comunas sobre las copias de desarrollo. Se distinguen H habitual, E declarada en el evento y C acreditada de cálculo. G1 resuelve la falta de listado y gestiona aparte las diferencias pendientes. G3 ratifica, incorpora o sustituye respaldos por comuna y destino. G2 retira únicamente la cláusula histórica acreditada. La correspondencia especial se limita a los comentarios de Comunas y conserva reservas concretas. [Reglas y casos V3](docs/reglas_negocio/comunas_tratamiento_automatico.md)

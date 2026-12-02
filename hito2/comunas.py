@@ -139,6 +139,14 @@ def evidencia_respuesta(traza, rs):
 
 
 class Comunas:
+    leer_listado = staticmethod(leer_g1)
+
+    def alcance_especial(self, grupo, universo, declarados, comuna, respuestas):
+        return alcance_g3a(grupo,universo,self.filas,declarados,comuna,general=True)
+
+    def retractada(self, respuestas, comuna):
+        return False
+
     def __init__(self, canon, filas, fuentes, vinculos):
         self.canon = canon
         self.filas = filas
@@ -241,7 +249,7 @@ class Comunas:
         reservas = {c:'Identidad de cálculo fuera de la ficha emitida' for c in sorted(origen-destinos)}
         if t['ID consulta'] in EXCEPCIONES:
             return self.excepción(t,destinos,reservas)
-        h,e,ausencias,completo,fund,meta,reserva = leer_g1(t,self.catalogo,self.carta)
+        h,e,ausencias,completo,fund,meta,reserva = self.leer_listado(t,self.catalogo,self.carta)
         c = {norm_comuna(self.filas[i]['Z']) for i in destinos if self.filas[i].get('Z')}
         certeza_c = bool(destinos) and self.por_ficha[identidad_q]==destinos and c==set(t['C'])
         if q['Respuesta']!='Automático potencial' or not h or reserva:
@@ -307,7 +315,7 @@ class Comunas:
         rs = self.respuestas[t['DXQ']]
         afirmación = any(r.get('Afectación real') for r in rs)
         causales = {causal(r['literal']) for r in t['causales'] if r['clase']=='Automático potencial'}
-        aprobado = len(causales)==1 and None not in causales and q['recepción']=='Acreditada' and not afirmación
+        aprobado = len(causales)==1 and None not in causales and q['recepción']=='Acreditada' and not afirmación and not self.retractada(rs,c)
         tipo = next(iter(causales)) if aprobado else None
         regla = None
         if tipo and t['ID común'] in G3A:
@@ -321,7 +329,7 @@ class Comunas:
             declarados = {norm_comuna(x.strip()) for r in rs for f in r['Datos alineados']
                           if normalizar(f[0])=='comunas presentes en el calculo' and f[1] is not None
                           for x in re.split(r'[;,/]',str(f[1]))}
-            a = alcance_g3a(grupo & compuestos,self.por_ficha[nueva],self.filas,declarados,c,general=True)
+            a = self.alcance_especial(grupo & compuestos,self.por_ficha[nueva],declarados,c,rs)
             if a:
                 destinos |= a
                 for x in a:

@@ -1,5 +1,9 @@
 # Registro de decisiones
 
+## Sustituciones posteriores a la auditoría de Comunas
+
+La V4 sustituye los comentarios de sobrantes de V3 §7.3, §7.4, §8.5 y §12.2, y la explicación referencial de §8.4. Mantiene los antecedentes históricos y la gestión de diferencias. CO-06A de §8.1 admite una mejora sustentada, con escritura efectiva y trazabilidad. Se registran las referencias AV tipadas a fichas CO, GC histórico y gestión por C25. El maestro conserva G como prosa visible, renueva el catálogo y preserva aportes humanos. La cuarta planilla prepara las dos filas recibidas para decisión de ingeniería. [Especificación V4](docs/reglas_negocio/comunas_post_auditoria_v4.md)
+
 ## H2.1 · Base y maestro comunes, trazabilidad por eje
 
 La V3 autoriza modificar efectivamente el comentario de Comunas de la copia de desarrollo de 02A. Se usa una sola base y un solo maestro transversales. Las cuatro columnas CO de gestión registran código, curso, aplicación binaria y valor anterior íntegro. Un C25 aplicado se acredita por el par antes/después, aunque la reejecución no genere otra escritura. La falta de comentario es un valor literal vacío. Los códigos auxiliares y los borradores dejan intacto el universo persistente H1.

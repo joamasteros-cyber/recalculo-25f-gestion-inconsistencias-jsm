@@ -1,5 +1,9 @@
 # Gestión y cierre de inconsistencias del recálculo 25-F
 
+## H2.1 Comunas · Revisión V4 después de auditoría
+
+El corte vigente de desarrollo aplica las decisiones del encargo V4 y conserva el corte V3 en el historial. La 02A, el 03, el libro de consultas y la planilla de propuestas requieren una auditoría de aceptación antes de consolidarse. Para reproducir, extraer los resultados V3 desde el commit `65c38f7` a una ruta separada y usar `python -m hito2.ejecutar_comunas_v4 --h1 … --v3 … --vigente … --datos … --destino … --evidencia …`. El directorio vigente contiene las copias controladas de 02A, 03 y el libro de consultas. Para abrir los vínculos relativos, conservar juntos los cuatro libros V4, el ZIP técnico y el consolidado 01 de H1. [Especificación V4](docs/reglas_negocio/comunas_post_auditoria_v4.md) · [Manifiesto V4](manifiestos/hito2-1-comunas-v4.json)
+
 ## Hito 2.1 Comunas · Ejecución en desarrollo
 
 H2.1 utiliza la base aprobada H1 V8.2.1 para materializar comentarios de Comunas en la copia común 02A. El libro de consultas reúne el maestro habitual y los borradores, y el 03 común presenta el resultado por inconsistencia. H2.2 aborda Mecanismos, H2.3 aborda Alimentadores y la integración posterior verifica el efecto sobre el motor oficial. [Reglas V3](docs/reglas_negocio/comunas_tratamiento_automatico.md) · [Continuidad](docs/CONTINUIDAD_NEGOCIO_25F.md)

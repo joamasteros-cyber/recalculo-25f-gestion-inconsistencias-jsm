@@ -1,5 +1,9 @@
 # Fuentes e inventario de antecedentes
 
+## Corte vigente V4 y fuentes de auditoría
+
+La auditoría independiente del corte 65c38f7 se fijó mediante su [paquete de evidencias](https://drive.google.com/file/d/1ck23R4fKLiQTGzGu2XackBgPc1XP32T_/view). El maestro divergente queda preservado en el paquete técnico de la V4. AV es metadato de gestión con los tres tipos definidos en §6.3. El contrato V4 conserva los historiales de AO, AV y BB:BE, y el valor anterior anterior a la primera intervención. Los cuatro libros operativos se publican en el corte de desarrollo. [Manifiesto V4](manifiestos/hito2-1-comunas-v4.json) · [Especificación V4](docs/reglas_negocio/comunas_post_auditoria_v4.md)
+
 ## Diccionario del 02A común y evidencia H2.1
 
 La lectura del diccionario confirmó AO como comentario de Comunas y BA como C25. El 02 identificado conserva el homólogo BO. El esquema H2.1 agrega BB Casuística CO, BC Tratamiento CO, BD Aplicación CO y BE Valor anterior CO. La tabla y el filtro incluyen las cuatro columnas. El plan de ensayo y el nuevo preflight se vinculan a las huellas del canon y la base aprobados. Las columnas de gestión quedan excluidas de un eventual plan de exportación al motor. Los contratos históricos conservan su esquema.
