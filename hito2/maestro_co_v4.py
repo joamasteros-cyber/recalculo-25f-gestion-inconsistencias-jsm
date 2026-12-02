@@ -126,16 +126,22 @@ def narrar(trabajo,plan):
     return resultados
 
 
-def catalogar(plan,históricos,trabajo):
+def catalogar(plan,históricos,trabajo,version=4):
     w=Workbook()
     s=w.active
     s.title=CATALOGO
     s.append(['Grupo','Qué significa','Qué se hace','Ejemplo'])
-    for r in (
+    definiciones = (
         ('G1','Falta un listado habitual válido.','Actualizar la base interna y gestionar diferencias.','INDUSTRIAL'),
         ('G2','El cálculo contiene comunas fuera de la referencia habitual.','Registrar el antecedente interno y retirar la observación. Los consumos se conservan.','RED COIHUECO'),
         ('G3','Se consultó una comuna habitual ausente del cálculo.','Tratar el respaldo por comuna o mantener la reserva.','ROMERAL'),
-    ):
+    )
+    reglas_vigentes = {}
+    if version == 5:
+        from .maestro_co_v5 import DEFINICIONES, REGLAS_V5
+        definiciones = DEFINICIONES
+        reglas_vigentes = REGLAS_V5
+    for r in definiciones:
         s.append(r)
     s.append(['Código','Qué significa','Qué se hace','Ejemplo'])
     for code,grupo,title,cond,ejemplo,apartado in sorted(REGLAS,key=lambda r:(r[1],r[0])):
@@ -146,20 +152,30 @@ def catalogar(plan,históricos,trabajo):
             'CO-08':'Actualizar la declaración interna y retirar esa explicación de 02A. Preservar otros respaldos.',
             'CO-09':'Retirar toda observación de sobrantes y preservar su antecedente y los consumos.',
         }.get(code,cond)
-        s.append([grupo+' – '+code,title,cond,ejemplo])
+        s.append([grupo+' – '+code,title,reglas_vigentes.get(code,cond),ejemplo])
     s.append(['Casos especiales','Tipo','Criterio','Referencia'])
     for data in VARIANTES:
         s.append(data)
     s.append(['Distinción','CO-06A es tratamiento de la causal.','G3-A acredita identidad y alcance.','CO-001 identifica una ficha.'])
-    s.append(['Resultado','C25 con tratamiento',len(plan),EVIDENCIA])
+    s.append(['Resultado','C25 con gestión documentada',len(plan),EVIDENCIA])
     archivo=s.max_row
+    if version == 5:
+        for code, grupo, *_ in sorted(REGLAS,key=lambda r:(r[1],r[0])):
+            n=sum(any(a['código']==code for a in p['acciones']) for p in plan.values())
+            s.append([grupo+' – '+code,'C25 únicos con ese código',n,'Universo de 7.656 C25. Los grupos pueden coexistir.'])
+
     s.append(['Referencia','Origen y alcance','Actuación','C25'])
     base=s.max_row
     g2={r['Referencia']:r for r in trabajo.g2}
     ids={}
     for k,cs in sorted(históricos.items()):
         origen=g2[k]['Origen'] if k in g2 else '02A del corte auditado. Literal y fuente por C25 en el paquete.'
-        s.append([k,origen,'Gestión interna de la observación, sin consulta nueva.',', '.join(sorted(set(cs)))])
+        if version == 5 and k not in g2:
+            cambios = [a for a in plan[k]['acciones'] if a['acción'] in ('Retiro G2 de BO identificado','Reserva histórica')]
+            acción = ' · '.join(dict.fromkeys(a['acción'] for a in cambios))
+        else:
+            acción = 'Gestión interna de la observación, sin consulta nueva.'
+        s.append([k,origen,acción,', '.join(sorted(set(cs)))])
         ids[k]=s.max_row
     for i,v in zip('ABCD',(25,47,65,43)):
         s.column_dimensions[i].width=v
@@ -179,9 +195,14 @@ def catalogar(plan,históricos,trabajo):
     return doc,ids
 
 
-def escribir_maestro(vigente,salida,trabajo,plan,históricos):
-    m=narrar(trabajo,plan)
-    catálogo,técnicas=catalogar(plan,históricos,trabajo)
+def escribir_maestro(vigente,salida,trabajo,plan,históricos,version=4):
+    if version == 5:
+        from .maestro_co_v5 import explicaciones
+        m, tratamientos = explicaciones(trabajo,plan)
+    else:
+        m, tratamientos = narrar(trabajo,plan), {}
+    catálogo,técnicas=catalogar(plan,históricos,trabajo,version)
+
     with Libro(vigente) as l:
         p=l.hojas['Comunas']
         pcat=l.hojas[CATALOGO]
@@ -219,8 +240,12 @@ def escribir_maestro(vigente,salida,trabajo,plan,históricos):
             texto=m[id_]
             if len(texto)>32767:
                 raise ValueError(f'Prosa desbordada en {id_}')
+            cambios={}
             if l.valor(cx['G'])!=texto:
-                cambio_en(r,{'G':texto})
+                cambios['G']=texto
+            if id_ in tratamientos and l.valor(cx['E'])=='Automático':
+                cambios['E']=tratamientos[id_]
+            cambio_en(r,cambios)
             celdas(r)['G'].set('s',str(estilo))
             líneas=sum(max(1,len(wrap(t,width=48))) for t in texto.split('\n'))
             if 15*(líneas+1)>409:
@@ -238,7 +263,7 @@ def normalizar_elemento(x):
     return X.tostring(x,method='c14n')
 
 
-def verificar_maestro(ref,salida,consolidado,canon,prosa):
+def verificar_maestro(ref,salida,consolidado,canon,prosa,tratamientos=None):
     with Libro(ref) as a, Libro(salida) as b:
         h=a.hojas['Comunas']
         partes={h,a.hojas[CATALOGO],'xl/styles.xml'}
@@ -249,7 +274,12 @@ def verificar_maestro(ref,salida,consolidado,canon,prosa):
         for i,r in aa.items():
             x,y=celdas(r),celdas(bb[i])
             assert x.keys()==y.keys()
-            assert all(normalizar_elemento(x[k])==normalizar_elemento(y[k]) for k in x if i==1 or k!='G')
+            id_=a.valor(x.get('A'))
+            editables={'G'}
+            if tratamientos and id_ in tratamientos and a.valor(x.get('E'))=='Automático':
+                assert b.valor(y['E'])==tratamientos[id_]
+                editables.add('E')
+            assert all(normalizar_elemento(x[k])==normalizar_elemento(y[k]) for k in x if i==1 or k not in editables)
             if i>1:
                 assert b.valor(y['G'])==prosa[a.valor(x['A'])]
         assert not any(re.fullmatch(r'G\d+',e.get('ref','')) for e in b.parse(h).find(S+'hyperlinks'))
