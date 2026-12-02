@@ -1,6 +1,12 @@
 # Estado del proyecto
 
-## Estado vigente · H2.1 Comunas V7.2
+## Estado vigente · H2.1 Comunas V7.3
+
+La auditoría independiente de V7.2 confirmó los tratamientos automáticos. V7.3 reconstruye los 987 resultados de G de Comunas, con 1.026 ámbitos cotejados por identidad y episodio. Se conservan las 2.275 fichas transversales, 175 gestiones, ocho retiros archivados, diez fichas Manual y dos Insuficiente. El 02A, el 01, Consultas y las dos propuestas conservan las huellas V7.2. [Informe](resultados/hito2-1-comunas-v7-3/Informe%20H2.1%20Comunas%20V7.3.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3.json)
+
+La candidata queda para cotejo focalizado y aceptación funcional en Excel de escritorio. Cinco fichas distinguen diferencias respecto de la referencia habitual que quedan fuera de sus actuaciones acreditadas. EnS corregida **NO CALCULADO**.
+
+## H2.1 Comunas V7.2 · Corte auditado
 
 La auditoría independiente de V7.1 confirmó la implementación de negocio. V7.2 recompone G de cinco fichas, aclara la confirmación del artículo para CANADA y retira la pregunta territorial del seguimiento activo. Corrige el metadato local del filtro y reúne los siete archivos del corte. El 02A coincide byte por byte con V7.1. Permanecen 987 fichas CO, diez Manual, dos Insuficiente y 175 gestiones complementarias. [Informe](resultados/hito2-1-comunas-v7-2/Informe%20H2.1%20Comunas%20V7.2.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-2.json)
 

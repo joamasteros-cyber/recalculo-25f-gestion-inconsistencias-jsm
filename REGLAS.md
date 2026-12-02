@@ -1,5 +1,9 @@
 # Principios y reglas de negocio
 
+## H2.1 · Presentación del maestro de Comunas
+
+El resultado visible de G se reconstruye desde la evidencia acreditada de cada ficha, con casuística, caso, cobertura habitual, cálculo, diferencia y acción. Se separan la afectación del evento, las gestiones Manual o Insuficiente y los antecedentes archivados. El procedimiento V7.3 describe los tratamientos aprobados y registra sus fuentes conservando las reglas de negocio. [Contrato de presentación](docs/reglas_negocio/comunas_presentacion_maestro_v7_3.md)
+
 ## H2.1 · Regularización Comunas V7.1
 
 El BO/AO histórico atribuido sirve como antecedente mientras conserve sustento. Las correcciones se acreditan por distribuidora, alimentador o subalimentador y episodio. Las diferencias invalidadas se retiran por cláusula y por comuna de la gestión activa, conservando respaldos independientes, IDs y decisiones humanas. CO-11 registra correcciones históricas territoriales o de identidad expresamente aprobadas. La equivalencia del artículo en CANADA se limita a su ámbito y conserva la titularidad en Manual. [Encargo V7.1](docs/reglas_negocio/comunas_post_auditoria_v7_1.md)

@@ -2,6 +2,16 @@
 
 El desarrollo oficial se aloja en [davidrivasdos2/recalculo-25f-gestion-inconsistencias](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias), rama `desarrollo`. Para retomar el proyecto, sigue la [guía de instalación](docs/INSTALACION_25F.md), la [skill de inicio](.agents/skills/inicio-recalculo-25f/SKILL.md) y el [punto de reanudación](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación).
 
+## H2.1 Comunas V7.3
+
+El maestro presenta las 987 fichas desde el listado habitual, los registros del ámbito y su actuación acreditada. Los cuatro compañeros conservan el binario V7.2. El registro estructurado y la autoauditoría acompañan al maestro. [Informe](resultados/hito2-1-comunas-v7-3/Informe%20H2.1%20Comunas%20V7.3.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3.json)
+
+```sh
+python -m hito2.ejecutar_comunas_v7_3 --destino /ruta/V73 --evidencia /ruta/evidencia
+```
+
+El procedimiento usa V7.2 por defecto y genera los cinco libros y la evidencia. Conserva los nombres de los compañeros al revisar los enlaces del maestro en Excel de escritorio.
+
 ## H2.1 Comunas V7.2
 
 Candidata de cierre documental posterior a la auditoría independiente de V7.1. Se recompusieron cinco resultados del maestro y se incorporó el 01 exacto a la entrega. El 02A reutiliza el binario auditado V7.1. La aceptación funcional en Excel de escritorio sigue pendiente. [Informe](resultados/hito2-1-comunas-v7-2/Informe%20H2.1%20Comunas%20V7.2.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-2.json) · [Encargo](docs/reglas_negocio/comunas_regularizacion_documental_v7_2.md)

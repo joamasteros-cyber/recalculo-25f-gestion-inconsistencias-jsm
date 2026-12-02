@@ -11,6 +11,10 @@ El usuario estableció el [repositorio de la organización](https://github.com/d
 
 La autorización de esta sesión cubre la comprobación de continuidad y la publicación de documentación y configuración de inicio en `desarrollo`. La siguiente actividad autorizada es la auditoría independiente de Comunas V7. [Estado](ESTADO.md) · [Protocolo](AGENTS.md#ramas-y-publicación)
 
+## Presentación del resultado vigente en Comunas V7.3
+
+La auditoría independiente V7.2 confirmó los tratamientos automáticos de Comunas. El encargo V7.3 autoriza regenerar la presentación de G desde las fuentes y los C25 acreditados. Cada explicación distingue casuística, caso, cobertura habitual, cálculo, diferencia y actuación. Los binarios, los tratamientos de negocio, las gestiones y la aceptación funcional conservan sus estados. [Encargo V7.3](docs/reglas_negocio/comunas_presentacion_maestro_v7_3.md)
+
 ## Regularización documental V7.2 después de la auditoría V7.1
 
 La auditoría independiente confirmó las reglas y el tratamiento de AO aplicados en V7.1. Se acordó recomponer la presentación vigente de CANADA y mantener la decisión de titularidad en Manual. Se recalculan los recuentos de presentación por C25 frente a H1, se concilia el metadato del filtro y se incorpora el 01 binario exacto en la entrega. El alcance autoriza presentar la candidata para cotejo focalizado y aceptación en Excel. [Encargo V7.2](docs/reglas_negocio/comunas_regularizacion_documental_v7_2.md) · [Informe](resultados/hito2-1-comunas-v7-2/Informe%20H2.1%20Comunas%20V7.2.md)

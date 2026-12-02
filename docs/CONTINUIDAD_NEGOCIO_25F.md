@@ -2,6 +2,20 @@
 
 ## Estado vigente y punto de reanudación
 
+**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V7.3.** Candidata de presentación sobre `12658329`, V7.2 auditada. La auditoría independiente confirmó los tratamientos automáticos. [Encargo V7.3](reglas_negocio/comunas_presentacion_maestro_v7_3.md) · [Manifiesto](../manifiestos/hito2-1-comunas-v7-3.json)
+
+- **Presentación.** Se reconstruyeron las 987 celdas G desde el canon, el 01, V7.2 y las evidencias aprobadas. Se cotejaron 1.026 ámbitos, 1.057 DXQ y 18 archivos originales. El registro distingue diferencias fuera del alcance acreditado en cinco fichas. La titularidad de CANADA permanece en Manual.
+- **Conservación.** 7.656 C25, 122.496 fórmulas y 175 gestiones. Las hojas, la navegación y los campos humanos del maestro conservan su contenido. Los otros cuatro libros son copias exactas de V7.2.
+- **Siguiente acción.** Cotejo focalizado y aceptación funcional en copias de Excel de escritorio con los compañeros co-localizados. Se mantienen las diez fichas Manual y dos Insuficiente para revisión de ingeniería. La consolidación y el siguiente eje requieren una decisión posterior. EnS corregida **NO CALCULADO**. [Informe V7.3](../resultados/hito2-1-comunas-v7-3/Informe%20H2.1%20Comunas%20V7.3.md)
+
+- **Publicación.** Los siete productos de Drive V7.3 se descargaron y cotejaron por tamaño y SHA-256 con las copias Git. El 01 compañero está co-localizado con los demás libros. [Carpeta V7.3](https://drive.google.com/drive/folders/1nxCcLTJ3fp8gyxhLgjrF_cYZUwmLkb3X)
+
+### Bitácora V7.3
+
+El encargo autorizó reorganizar G para revisión de ingeniería. El generador relaciona C25 por identidad y episodio y separa contexto, actuación, respuesta original y gestión interna. La evidencia conserva la prosa anterior y las fuentes de cada explicación. Se comprobó la reproducción desde la referencia congelada y la segunda aplicación sobre el resultado generado.
+
+## Candidata V7.2 antes de la presentación del maestro
+
 **2 de diciembre de 2026, America/Santiago. H2.1 Comunas V7.2.** Candidata de cierre documental sobre V7.1 auditada en `5ad6fdc`. La auditoría independiente confirmó las decisiones de negocio. El 02A, las propuestas y el 01 compañero conservan sus huellas. [Encargo](reglas_negocio/comunas_regularizacion_documental_v7_2.md) · [Manifiesto](../manifiestos/hito2-1-comunas-v7-2.json)
 
 - **Presentación vigente.** CANADA expone la confirmación del artículo para esta identidad y mantiene la titularidad en Manual. La pregunta territorial salió del registro activo y quedó archivada como resuelta. Se cotejaron 857 contadores vigentes y se corrigieron CO-036 = 1, CO-337 = 4 y CO-378 = 5 AO distintos de H1. Se concilió el filtro de Comunas hasta CO-987.
