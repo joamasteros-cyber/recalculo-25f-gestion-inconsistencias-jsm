@@ -2,7 +2,7 @@
 
 ## Desarrollo H2.2 · Alcance de escritura del maestro
 
-La evaluación y composición se ejecutan sobre el corte H2.1 aprobado. La hoja Mecanismos del maestro usa H para Resultado automático y G para Estado. Está pendiente confirmar el alcance de escritura según los encabezados reales, dado que el encargo ubica el resultado en G y protege H:L. Los ensayos de esa adaptación se hacen en copias descartables. [Contrato ME](docs/reglas_negocio/mecanismos_hito2_2_v1.md)
+El usuario autorizó actualizar F (Tratamiento), G (Estado) y H (Resultado automático) de Mecanismos según los encabezados reales. La autorización conserva E, I:M, los aportes humanos, la navegación y los otros ejes. El único catálogo agregado es Casuísticas ME. Las referencias anteriores a letras de Comunas se entienden por función del encabezado. ME-0001 se explicó en el maestro publicado y la preservación del aporte sintético sigue registrada como ensayo descartable. [Contrato ME](docs/reglas_negocio/mecanismos_hito2_2_v1.md)
 
 ## Cierre acumulativo de Comunas V7.3 · 2 de diciembre de 2026
 

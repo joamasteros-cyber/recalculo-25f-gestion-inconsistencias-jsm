@@ -1,8 +1,10 @@
 # Estado del proyecto
 
-## H2.2 Mecanismos · Preparación en desarrollo
+## H2.2 Mecanismos V1 · Candidata para auditoría independiente
 
-Se implementaron la lectura de fuentes acreditadas, el dictamen por bloque, la composición por CLAVE y la escritura selectiva. El 02A, el libro de revisión y sus trazas están generados en una copia local. La actualización del maestro y la entrega acumulativa siguen pendientes de confirmar el alcance de escritura F/G/H de la hoja Mecanismos. [Contrato ME](docs/reglas_negocio/mecanismos_hito2_2_v1.md)
+La entrega acumulativa incluye 18 productos, índice y manifiesto. Se preservaron las 987 fichas de Comunas y se explicaron las 1.135 fichas ME. El 02A verifica 835 escrituras W, 844 AM y 16 AN. Se cotejaron los 7.656 C25 y las 122.496 fórmulas. El maestro conserva los aportes humanos y otros ejes. [Manifiesto](manifiestos/hito2-2-mecanismos-v1.json) · [Carpeta Drive](https://drive.google.com/drive/folders/1OiL12DPCxT4t1DPMJNGIfbpo4gkGA7b2)
+
+La conciliación documenta por C25 792 exclusiones de la composición V1 y 620 celdas cuyo literal ya coincidía. La simulación publica la identidad de 142 propuestas mediante diez claves completas y el total agregado para las otras 1.494. La aceptación de Excel de escritorio y las gestiones humanas siguen pendientes. EnS corregida **NO CALCULADO**.
 
 ## Transición acreditada a H2.2
 

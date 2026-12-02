@@ -2,9 +2,11 @@
 
 El desarrollo oficial se aloja en [davidrivasdos2/recalculo-25f-gestion-inconsistencias](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias), rama `desarrollo`. Para retomar el proyecto, sigue la [guía de instalación](docs/INSTALACION_25F.md), la [skill de inicio](.agents/skills/inicio-recalculo-25f/SKILL.md) y el [punto de reanudación](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación).
 
-## H2.2 Mecanismos de Recuperación
+## H2.2 Mecanismos de Recuperación V1
 
-El punto de partida es Comunas V7.3 aprobada, cotejada por descarga de sus quince productos e inventario. El desarrollo evalúa cada bloque con el archivo original y compone luego por CLAVE verificada. Para ejecutar la verificación local, usar `python -m hito2.ejecutar_mecanismos --help` y el XLSX de simulación identificado por huella. La publicación requiere el 02A y 03 comunes, los trece antecedentes heredados y los tres productos nuevos. [Reglas y contrato](docs/reglas_negocio/mecanismos_hito2_2_v1.md) · [Publicación aprobada H2.1](manifiestos/publicacion-hito2-1-comunas-v7-3.json)
+Candidata de `desarrollo` para auditoría independiente. Parte de Comunas V7.3 aprobada y conserva los trece productos heredados exactos. Reúne dos libros comunes actualizados, tres productos ME, el índice y el manifiesto. [Índice](resultados/hito2-2-mecanismos-v1/INDICE.md) · [Manifiesto](manifiestos/hito2-2-mecanismos-v1.json) · [Carpeta Drive](https://drive.google.com/drive/folders/1OiL12DPCxT4t1DPMJNGIfbpo4gkGA7b2)
+
+El diagnóstico por bloque y la composición por CLAVE se pueden reproducir con `python -m hito2.ejecutar_mecanismos --help`. Con el 02A y las trazas del punto de reanudación, `python -m hito2.cerrar_mecanismos --help` recompone únicamente los productos de cierre y la evidencia. [Reglas y contrato](docs/reglas_negocio/mecanismos_hito2_2_v1.md)
 
 ## Cierre acumulativo de H2.1 Comunas V7.3
 

@@ -2,6 +2,14 @@
 
 ## Estado vigente y punto de reanudación
 
+**2 de diciembre de 2026, America/Santiago. H2.2 Mecanismos V1 en desarrollo.** El usuario autorizó el cierre del maestro por sus encabezados reales. Se reutilizaron el 02A y las trazas cotejadas del punto de reanudación. [Manifiesto V1](../manifiestos/hito2-2-mecanismos-v1.json) · [Carpeta Drive](https://drive.google.com/drive/folders/1OiL12DPCxT4t1DPMJNGIfbpo4gkGA7b2)
+
+- **Resultado.** Se escribieron 1.135 explicaciones en H. Se actualizaron F/G según el tratamiento y estado. Se preservaron E, I:M, la navegación, las hojas ajenas y las 987 fichas CO. ME-0001 documenta M05 y C25-7367 con normalización de 20:54:59 a 21:27:00.
+- **Conciliación.** El 02A conserva 7.656 C25 y 122.496 fórmulas. Se verificaron 835 W, 844 AM y 16 AN. El ZIP acredita 792 destinos excluidos con su fundamento y 620 sin delta. El libro adversarial permite individualizar 142 de las 1.636 propuestas históricas. La identificación de las restantes requiere el detalle de la simulación.
+- **Siguiente paso.** Auditoría independiente de Mecanismos y revisión de la bandeja y reservas. La prueba funcional de Excel sigue pendiente. EnS corregida **NO CALCULADO**. El punto de partida de `main` es Comunas V7.3 aprobada. [Índice](../resultados/hito2-2-mecanismos-v1/INDICE.md)
+
+## Preparación verificada de H2.2
+
 **2 de diciembre de 2026, America/Santiago. Preparación de H2.2 en desarrollo.** La evaluación usa el corte de Comunas acumulado y aprobado en `7cada151f9dded208579afe3ae198dbc9cbe199d`. [Punto de reanudación ME](../manifiestos/preparacion-hito2-2-mecanismos-v1.json) · [Reglas ME](reglas_negocio/mecanismos_hito2_2_v1.md) · [Publicación de entrada](../manifiestos/publicacion-hito2-1-comunas-v7-3.json)
 
 - **Último resultado verificado.** Se evaluaron 1.135 consultas en 1.225 combinaciones consulta–C25 y se compusieron 150 CLAVE. El 02A de ensayo preserva los 7.656 C25, AX, los campos Comunas, las fórmulas y los soportes. La prueba con edición humana conserva sus literales y reserva los comentarios dependientes de una W bloqueada.

@@ -2,7 +2,7 @@
 
 ## H2.2 · Evaluación de Mecanismos de Recuperación
 
-La evaluación resuelve cada bloque de recuperación por separado. La composición integra los bloques y conserva las observaciones pendientes por CLAVE original. Las decisiones, las escrituras de desarrollo y el cierre operativo tienen estados independientes. [Casuísticas y contrato ME](docs/reglas_negocio/mecanismos_hito2_2_v1.md)
+La evaluación resuelve cada bloque de recuperación por separado. La composición integra los bloques y conserva las observaciones pendientes por CLAVE original. Las decisiones, las escrituras de desarrollo y el cierre operativo tienen estados independientes. El maestro identifica por encabezado Tratamiento, Estado y Resultado automático. [Casuísticas y contrato ME](docs/reglas_negocio/mecanismos_hito2_2_v1.md)
 
 ## H2.1 · Alcance del cierre acumulativo V7.3
 
