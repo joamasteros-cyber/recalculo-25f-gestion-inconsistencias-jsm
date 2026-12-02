@@ -1,8 +1,24 @@
 # Gestión y cierre de inconsistencias del recálculo 25-F
 
-## H2.1 Comunas V5
+## H2.1 Comunas V6
 
-La candidata de desarrollo utiliza Hito 1 V8.2.1. Se recompusieron los comentarios de Comunas por C25, preservando la evidencia técnica de la distribuidora. AV contiene los IDs CO acreditados. El maestro común conserva su navegación y su G visible. Los productos y sus pruebas corresponden a una entrega para auditoría independiente. [Reglas V5](docs/reglas_negocio/comunas_post_auditoria_v5.md) · [Carpeta V5](https://drive.google.com/drive/folders/1DpamSYRThGqu4tGTOBKO4j1qKxSQoBZd) · [Informe](resultados/hito2-1-comunas-v5/Informe%20H2.1%20Comunas%20V5.md) · [Manifiesto](manifiestos/hito2-1-comunas-v5.json)
+Candidata de desarrollo para auditoría independiente y prueba de Excel de escritorio. Los G2 internos tienen ID CO persistente, el maestro remite a su antecedente en el libro de consultas y los casos Manual incluyen una pregunta de ingeniería. [Reglas](docs/reglas_negocio/comunas_post_auditoria_v6.md) · [Informe](resultados/hito2-1-comunas-v6/Informe%20H2.1%20Comunas%20V6.md) · [Drive V6](https://drive.google.com/drive/folders/1wdXcRHsqd8nwMKv1N7YjAJCG35AGTzWN) · [Manifiesto](manifiestos/hito2-1-comunas-v6.json)
+
+Desde la raíz del repositorio, reproducir con los resultados H1 V8.2.1 y V5. La ruta `--vigente` acepta los tres libros operativos V5 conciliados o un corte V6 para la reejecución.
+
+```sh
+python -m hito2.ejecutar_comunas_v6 \
+  --h1 resultados/hito1-v8-2-1 --v5 resultados/hito2-1-comunas-v5 \
+  --vigente resultados/hito2-1-comunas-v5 --datos datos \
+  --destino /ruta/V6 --evidencia /ruta/evidencia --registro manifiestos/catalogo-comunas-v6.json
+python -m hito2.auditar_comunas_v6 \
+  --h1 resultados/hito1-v8-2-1 --v5 resultados/hito2-1-comunas-v5 \
+  --v6 /ruta/V6 --evidencia /ruta/evidencia --adjunto /ruta/Auditoria_V5_registros_observados.csv
+```
+
+## H2.1 Comunas V5 · Corte histórico
+
+La candidata V5 utilizó Hito 1 V8.2.1. Se recompusieron los comentarios de Comunas por C25, preservando la evidencia técnica de la distribuidora. AV contiene los IDs CO acreditados. El maestro común conserva su navegación y su G visible. Los productos y sus pruebas corresponden a una entrega para auditoría independiente. [Reglas V5](docs/reglas_negocio/comunas_post_auditoria_v5.md) · [Carpeta V5](https://drive.google.com/drive/folders/1DpamSYRThGqu4tGTOBKO4j1qKxSQoBZd) · [Informe](resultados/hito2-1-comunas-v5/Informe%20H2.1%20Comunas%20V5.md) · [Manifiesto](manifiestos/hito2-1-comunas-v5.json)
 
 Para reproducir, instalar `requirements-hito1.txt` y extraer los directorios de resultados de los cortes `65c38f7` y `ce19b175` por separado. Usar como vigente la copia V4 conciliada o ejecutar sobre la candidata V5 para la prueba de idempotencia.
 

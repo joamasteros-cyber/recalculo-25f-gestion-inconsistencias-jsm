@@ -2,10 +2,13 @@
 
 ## Estado vigente y punto de reanudación
 
-**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V6 en implementación.** Punto de partida verificado: `desarrollo` en `f5576ae`, H1 aprobado en `84c106d7`. Los binarios 02A, 03 y Consultas de Drive coinciden con Git. El CSV adjunto contiene 262 registros observados y se utiliza como evidencia de auditoría. [Encargo V6](reglas_negocio/comunas_post_auditoria_v6.md) · [Manifiesto V5](../manifiestos/hito2-1-comunas-v5.json)
+**2 de diciembre de 2026, America/Santiago. H2.1 Comunas V6.** La candidata para auditoría independiente parte de la V5 auditada `f5576ae`, con implementación `3f57104` y H1 aprobado `84c106d7`. Los tres binarios V5 vigentes de Drive coincidieron con Git antes de la intervención. [Reglas V6](reglas_negocio/comunas_post_auditoria_v6.md) · [Manifiesto V6](../manifiestos/hito2-1-comunas-v6.json)
 
-Las decisiones V6 incorporan G2 internos al maestro con ID CO real, distinguen curso Manual y estado Pendiente, autorizan 11 destinos G3 y tres exclusiones con verificación y exigen comparar las aplicaciones vigentes contra AO H1. Se reprodujeron 511 C25 con observación G2 original y 272 con antecedente histórico acreditado. La validación funcional exige Excel de escritorio. Siguiente acción: proyectar los casos desde sus fuentes, conciliar el maestro y verificar la estructura y la regresión.
+Se formalizaron 127 G2 internos en las fichas CO-858 a CO-984, con 82 DXI históricos reutilizados y 45 identidades adicionales. El alcance comprende 512 C25, 511 con observación G2 en BO H1 y un antecedente histórico ya sin comentario. Los 47 CEN G2 restantes fueron retirados por cláusula. HIJUELAS conserva NO APLICA y el nuevo ID CO-934 remite a GC-AF5D72D545. Las 1.057 DXQ históricas conservan su universo. [Registro de IDs](../manifiestos/catalogo-comunas-v6.json)
 
+Las reglas V6 distinguen Manual de Pendiente, el estado de avance, y miden BD frente a AO H1. Se verificaron 11 destinos y tres exclusiones G3. Se recuperaron siete vínculos de H1. HELSBY y LOS MOLLES conservan su referencia en Manual. Para EMELCA, el RE sin comuna física requiere gestión y los tres LD conservan la acreditación de CASABLANCA. SAN JAVIER NIRIVILO C25-6729 conserva el antecedente G1 y su pregunta en el catálogo, a falta de ficha histórica acreditada. La ampliación aprobada de filas del maestro corresponde a G2.
+
+Las 33 regresiones de cortes anteriores y las ocho pruebas V6 pasaron. Se verificaron los 7.656 C25, las 122.496 fórmulas de registros, la reejecución con aportes humanos y las descargas de los siete archivos de Drive. La aceptación funcional en Excel nativo sigue pendiente. El informe incluye la prueba en copias y la agenda Manual. Siguiente acción autorizada: auditoría independiente, conversación sobre los Manual y verificación de Excel. [Drive V6](https://drive.google.com/drive/folders/1wdXcRHsqd8nwMKv1N7YjAJCG35AGTzWN) · [Informe](../resultados/hito2-1-comunas-v6/Informe%20H2.1%20Comunas%20V6.md) · [Estado](../ESTADO.md)
 
 ## Corte histórico V5 y su auditoría
 

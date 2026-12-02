@@ -1,5 +1,12 @@
 # Registro de decisiones
 
+## Decisiones V6 de Comunas
+
+- Formalizar el G2 interno con ID CO y antecedente persistente. Reutilizar los DXI del inventario cuando corresponden. La gestión documental genera filas de sobrantes en el libro de consultas y mantiene las 1.057 DXQ emitidas.
+- Acreditar MALLERMO/PICHILEMU, CENTRAL/CHILLANCITO y ANCUL/NANCUL con su alcance eléctrico y documental. Excluir candidatos de contexto de PUERTO, CHALLAY y LONGOTOMA.
+- Distinguir tratamiento de estado. Las reversiones de intervenciones erróneas vuelven a NO APLICADO si resta el AO H1. Documentar cada caso Manual con pregunta y expediente.
+- Exigir apertura y recálculo en Excel nativo para la aceptación funcional. La verificación OOXML forma parte de la preservación estructural. [Encargo V6](docs/reglas_negocio/comunas_post_auditoria_v6.md)
+
 ## Decisiones V5 de Comunas
 
 - Mantener en AO la afectación excepcional acreditada CO-03 y la distinción H/E acreditada CO-04. Las observaciones administrativas se retiran por cláusula cuando la identidad, el alcance y la fuente se acreditan.

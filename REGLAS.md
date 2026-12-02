@@ -1,6 +1,12 @@
 # Principios y reglas de negocio
 
-## H2.1 · Reglas vigentes V5
+## H2.1 · Reglas vigentes V6
+
+CO-09 retira de AO sólo la observación interna histórica de comunas sobrantes. Cada ficha G2 interna se vincula mediante un ID CO al final de la serie y se registra como sobrante sin emisión. AO conserva los respaldos de la distribuidora, las otras cláusulas acreditadas y las cuestiones en revisión que siguen siendo pertinentes.
+
+El curso Manual implica una decisión humana visible en G y Pendiente es un estado de avance. Insuficiente se reserva para CO-187 y CO-209. BD acredita una corrección válida vigente de AO frente al comentario H1 conservado en BE. Una reversión pura corresponde a NO APLICADO. Los cambios G3 se limitan a las correspondencias acreditadas por Dx, S/E, barra, paño, episodio y cláusula en el encargo. [Reglas V6](docs/reglas_negocio/comunas_post_auditoria_v6.md)
+
+## H2.1 · Reglas históricas V5
 
 H identifica la cobertura habitual con evidencia de identidad y vigencia, E la afectación declarada del evento y C los registros de cálculo acreditados. Una E parcial sólo acredita sus afirmaciones explícitas. AO conserva el respaldo técnico acreditado, incluidas las afectaciones excepcionales CO-03 y ambos conjuntos declarados en CO-04. CO-08 rectifica la cobertura interna y retira la cláusula referencial acotada. CO-09 retira sólo el alcance acreditado de la observación histórica y preserva las otras cláusulas y los consumos.
 

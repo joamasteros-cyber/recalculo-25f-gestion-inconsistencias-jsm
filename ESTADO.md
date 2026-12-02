@@ -1,6 +1,12 @@
 # Estado del proyecto
 
-## Estado vigente · H2.1 Comunas V5 en desarrollo
+## Estado vigente · H2.1 Comunas V6
+
+La candidata V6 incorpora 127 fichas G2 internas con alcance en 512 C25 y 984 fichas CO vigentes. La aplicación G3 acredita 11 destinos y excluye tres candidatos de contexto. Se restituyeron siete IDs previos. Se retiraron 47 observaciones G2 de AO frente a V5 y se conservaron los respaldos técnicos. Hay nueve fichas Manual y dos con suficiencia Insuficiente para decisión humana, más un antecedente G1 sin ficha histórica en el catálogo. Los 7.656 C25, las 122.496 fórmulas de las filas C25 y el canon H1 se preservan.
+
+La validación funcional en Excel de escritorio está pendiente de aceptación del usuario. Siguiente acción autorizada: auditoría independiente, revisión de los Manual y prueba en copias XLSX. [V6](https://drive.google.com/drive/folders/1wdXcRHsqd8nwMKv1N7YjAJCG35AGTzWN) · [Informe](resultados/hito2-1-comunas-v6/Informe%20H2.1%20Comunas%20V6.md) · [Manifiesto](manifiestos/hito2-1-comunas-v6.json)
+
+## H2.1 Comunas V5 · Corte histórico auditado
 
 Se verificaron **7.656 C25**, **1.057 DXQ** y **857 fichas**. V5 ejecutó **312 escrituras de AO frente a V4** y recuperó los respaldos excepcionales de los **187 C25 Enel** auditados. Otros cambios comprenden el contraste completo de cobertura y afectación, y la restauración de observaciones históricas donde el retiro no quedó acreditado. Se conservaron las 39 relaciones G3-A y se conciliaron las 180 antiguas gestiones genéricas de AV y los 37 históricos G2 exclusivos.
 

@@ -1,5 +1,9 @@
 # Fuentes e inventario de antecedentes
 
+## Corte operativo H2.1 Comunas V6
+
+El encargo V6 y el inventario de 262 observaciones V5 se archivaron en el paquete técnico. Los originales de cálculo, la referencia BO y las consultas del canon H1 son la base de reconstrucción. AV se vincula con el registro persistente de casos internos G2. La candidata reutiliza la copia binaria de H1 del consolidado 01 para navegación y conserva la planilla de propuestas V5. [Encargo](docs/reglas_negocio/comunas_post_auditoria_v6.md) · [Drive V6](https://drive.google.com/drive/folders/1wdXcRHsqd8nwMKv1N7YjAJCG35AGTzWN) · [Manifiesto](manifiestos/hito2-1-comunas-v6.json) · [Registro de IDs](manifiestos/catalogo-comunas-v6.json)
+
 ## Corte operativo H2.1 Comunas V5
 
 La fuente del encargo y su paquete intacto se ubican en `datos/05_adjuntos_encargos/2.1 V5`. Los CSV se utilizan como evidencia de contraste. La producción parte del canon H1, las respuestas originales, y los cortes V3 y V4 fijados por huella. [Encargo](https://drive.google.com/file/d/17uok4hlwshOX46ot2EdT6kFf7qvJ3k6Z/view) · [Evidencias](https://drive.google.com/file/d/1QWW_9w4XjiACByMHmDkfi1pxiqRKwBBU/view) · [Manifiesto V5](manifiestos/hito2-1-comunas-v5.json)
