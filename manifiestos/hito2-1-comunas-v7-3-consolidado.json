@@ -1,0 +1,404 @@
+{
+  "fecha": "2026-12-02",
+  "zona": "America/Santiago",
+  "evento": "EAF 089-2025",
+  "interrupción": 2451,
+  "estado": "Entrega acumulativa candidata. Consolidación y publicación aprobada pendientes.",
+  "repositorio": "https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias",
+  "PR": null,
+  "main anterior": "84c106d7eb311364ddf44ef4464e80efbfb737eb",
+  "desarrollo V7.3": "013adfb17fb844016ec4f6eba5fa89c11f1fef47",
+  "implementación V7.3": "910f38f3e533d54c4dd586dd040f716c94f43cf4",
+  "decisión": "El encargo del 2 de diciembre de 2026 registra auditoría independiente favorable de V7.3 y autoriza el cierre sujeto a la prueba nativa o a una excepción expresa.",
+  "manifiestos de origen": [
+    "manifiestos/hito2-1-comunas-v7-3.json",
+    "manifiestos/hito1-v8-2-1.json"
+  ],
+  "copia histórica H1": "Los ocho productos heredados coinciden por descarga con Git. La divergencia histórica del maestro H1 está registrada en manifiestos/publicacion-hito1-v8-2-1.json y su copia no integra el corte vigente.",
+  "Excel de escritorio": {
+    "estado": "Pendiente de aceptación funcional en Excel de escritorio. Fusión condicionada a evidencia o excepción expresa.",
+    "prueba ejecutada": false,
+    "excepción expresa": null
+  },
+  "Drive aprobado": {
+    "carpeta base": "1xfGZ2nab1O8Lj8uOjrXjbFkcvprY6Y-p",
+    "carpeta prevista": "Hito 2.1 Comunas V7.3",
+    "cotejo": "Pendiente de fusión"
+  },
+  "completitud Git": {
+    "productos": 15,
+    "Excel": 11,
+    "Markdown": 2,
+    "ZIP": 2,
+    "faltantes": []
+  },
+  "pruebas ejecutadas": {
+    "Python 3.12 pip check": "Sin dependencias rotas",
+    "unittest discover -s tests -p test_h21_comunas*.py": {
+      "ejecutadas sin omisiones": 40,
+      "omitidas condicionales": 5,
+      "fallos": 0
+    },
+    "python -m hito2.auditar_comunas_v7_3": "Conforme",
+    "paridad de origen por descarga": "15/15 Git y Drive. Se cotejaron ruta de inventario, tamaño y SHA-256."
+  },
+  "indicadores cotejo V7.3": {
+    "G conformes": 987,
+    "C25 verificados": 7656,
+    "C25 con tratamiento CO": 4007,
+    "AO distintos de H1 sin cambios respecto de V7.2": 3934,
+    "ámbitos por ficha cotejados": 1026,
+    "CO": 987,
+    "fichas transversales": 2275,
+    "casos Manual/Insuficiente": [
+      "CO-002",
+      "CO-036",
+      "CO-054",
+      "CO-132",
+      "CO-187",
+      "CO-209",
+      "CO-255",
+      "CO-282",
+      "CO-285",
+      "CO-337",
+      "CO-378",
+      "CO-985"
+    ],
+    "DXQ CO históricas": 1057,
+    "respuestas originales por SHA-256": 18,
+    "observaciones fuentes": [],
+    "gestiones activas": 175,
+    "retiros archivados": 8,
+    "vínculos": {
+      "Internos": 19,
+      "01 Consolidado de respuestas.xlsx": 2167,
+      "Libro de nuevas consultas de Comunas.xlsx": 119,
+      "02A BD Consolidado de trabajo.xlsx": 11,
+      "Paquete técnico H2.1 Comunas.zip": 1,
+      "destinos agrupados dentro del 01": 90
+    },
+    "02A y compañeros": "Cuatro binarios exactos V7.2",
+    "Excel": "Validación funcional en Excel de escritorio pendiente de aceptación del usuario"
+  },
+  "integridad previa de V7.3": {
+    "fórmulas C25": 122496,
+    "diferencias sin nueva actuación": [
+      {
+        "CO": "CO-010",
+        "C25": [
+          "C25-7086",
+          "C25-7087",
+          "C25-7088",
+          "C25-7089"
+        ],
+        "comunas": [
+          "pichilemu"
+        ]
+      },
+      {
+        "CO": "CO-011",
+        "C25": [
+          "C25-1975",
+          "C25-1976",
+          "C25-1977",
+          "C25-1978"
+        ],
+        "comunas": [
+          "paredones"
+        ]
+      },
+      {
+        "CO": "CO-015",
+        "C25": [
+          "C25-0269",
+          "C25-0270"
+        ],
+        "comunas": [
+          "penco"
+        ]
+      },
+      {
+        "CO": "CO-087",
+        "C25": [
+          "C25-1194"
+        ],
+        "comunas": [
+          "los vilos"
+        ]
+      },
+      {
+        "CO": "CO-166",
+        "C25": [
+          "C25-6712"
+        ],
+        "comunas": [
+          "cauquenes",
+          "san javier"
+        ]
+      }
+    ]
+  },
+  "pruebas pendientes": [
+    "Excel de escritorio",
+    "Paridad por descarga de la publicación aprobada"
+  ],
+  "siguiente acción": "Acreditar Excel o registrar excepción expresa, fusionar el PR, verificar SHA remoto de main y alinear desarrollo. Copiar y cotejar la entrega aprobada y registrar su publicación antes de intervenir los libros comunes para H2.2.",
+  "EnS corregida": "NO CALCULADO",
+  "productos": [
+    {
+      "ruta relativa": "01 Consolidado de respuestas.xlsx",
+      "función": "Consolidado original H1 y compañero vigente del maestro",
+      "hito de origen": "H1 V8.2.1",
+      "estado de origen": "V7.3 H2.1 (auditado)",
+      "cambio respecto de H1": "Conservado",
+      "sha256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "bytes": 416711,
+      "ruta Git del origen": "resultados/hito2-1-comunas-v7-3/01 Consolidado de respuestas.xlsx",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/01 Consolidado de respuestas.xlsx",
+      "origen Drive": {
+        "id": "10bksgGGxcY7TytavPYxmAAeH7MwNinHj",
+        "url": "https://drive.google.com/file/d/10bksgGGxcY7TytavPYxmAAeH7MwNinHj/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "02 Base de cálculo identificada.xlsx",
+      "función": "Base identificada H1",
+      "hito de origen": "H1 V8.2.1",
+      "estado de origen": "V8.2.1 H1 (aprobado)",
+      "cambio respecto de H1": "Conservado",
+      "sha256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b",
+      "bytes": 4279790,
+      "ruta Git del origen": "resultados/hito1-v8-2-1/02 Base de cálculo identificada.xlsx",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/02 Base de cálculo identificada.xlsx",
+      "origen Drive": {
+        "id": "1mFeJcqmhb_LSCIlOY5j1bE9K63lAPxwI",
+        "url": "https://drive.google.com/file/d/1mFeJcqmhb_LSCIlOY5j1bE9K63lAPxwI/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "02A BD Consolidado de trabajo.xlsx",
+      "función": "Libro común vigente que sucede a su homónimo H1",
+      "hito de origen": "H2.1 Comunas V7.3",
+      "estado de origen": "V7.3 H2.1 (auditado)",
+      "cambio respecto de H1": "Sustituido",
+      "sha256": "911c60e4960b22d173038643146b064f2f89e0f1222726407eaae48788cd85e1",
+      "bytes": 4743959,
+      "ruta Git del origen": "resultados/hito2-1-comunas-v7-3/02A BD Consolidado de trabajo.xlsx",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/02A BD Consolidado de trabajo.xlsx",
+      "origen Drive": {
+        "id": "1ncY9OZt2h_FpNVbtE8tGDYNjaoe02Ter",
+        "url": "https://drive.google.com/file/d/1ncY9OZt2h_FpNVbtE8tGDYNjaoe02Ter/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "03 Libro maestro de gestión.xlsx",
+      "función": "Libro común vigente que sucede a su homónimo H1",
+      "hito de origen": "H2.1 Comunas V7.3",
+      "estado de origen": "V7.3 H2.1 (auditado)",
+      "cambio respecto de H1": "Sustituido",
+      "sha256": "9637dff15bff79b6b90fd24d0b8a7b055b5f061613638f7a9fc884cc22619261",
+      "bytes": 221866,
+      "ruta Git del origen": "resultados/hito2-1-comunas-v7-3/03 Libro maestro de gestión.xlsx",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/03 Libro maestro de gestión.xlsx",
+      "origen Drive": {
+        "id": "1vnqymmxpElCQGWWBX8l-2wVa0r_90ZFt",
+        "url": "https://drive.google.com/file/d/1vnqymmxpElCQGWWBX8l-2wVa0r_90ZFt/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "04 Reporte de estado de respuesta.xlsx",
+      "función": "Diagnóstico de respuestas H1",
+      "hito de origen": "H1 V8.2.1",
+      "estado de origen": "V8.2.1 H1 (aprobado)",
+      "cambio respecto de H1": "Conservado",
+      "sha256": "ba69c67e5d0850d55357106f715a7632a813546cf20fa271423b1c46e15a529e",
+      "bytes": 48574,
+      "ruta Git del origen": "resultados/hito1-v8-2-1/04 Reporte de estado de respuesta.xlsx",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/04 Reporte de estado de respuesta.xlsx",
+      "origen Drive": {
+        "id": "1QLTVOc-WkAr2LDbBEPGQ2sjFoVE3EiX5",
+        "url": "https://drive.google.com/file/d/1QLTVOc-WkAr2LDbBEPGQ2sjFoVE3EiX5/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "05 Análisis de sensibilidad mecanismos.xlsx",
+      "función": "Sensibilidad histórica H1",
+      "hito de origen": "H1 V8.2.1",
+      "estado de origen": "V8.2.1 H1 (aprobado)",
+      "cambio respecto de H1": "Conservado",
+      "sha256": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6",
+      "bytes": 221225,
+      "ruta Git del origen": "resultados/hito1-v8-2-1/05 Análisis de sensibilidad mecanismos.xlsx",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/05 Análisis de sensibilidad mecanismos.xlsx",
+      "origen Drive": {
+        "id": "166tBBxvDVBVaE_2dZL6lmGEb8tRjVueG",
+        "url": "https://drive.google.com/file/d/166tBBxvDVBVaE_2dZL6lmGEb8tRjVueG/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "06 Paquete técnico Hito 1 V8.2.1.zip",
+      "función": "Canon, contrato y evidencia H1",
+      "hito de origen": "H1 V8.2.1",
+      "estado de origen": "V8.2.1 H1 (aprobado)",
+      "cambio respecto de H1": "Conservado",
+      "sha256": "1d694aaa551ff4ffff51ebe8506006e17f3e54f4c9053a6dfc7d28046ee45f1d",
+      "bytes": 3874575,
+      "ruta Git del origen": "resultados/hito1-v8-2-1/06 Paquete técnico Hito 1 V8.2.1.zip",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/06 Paquete técnico Hito 1 V8.2.1.zip",
+      "origen Drive": {
+        "id": "1S45HpfcewtNnue6aTFpiXSJ87XbFmw7n",
+        "url": "https://drive.google.com/file/d/1S45HpfcewtNnue6aTFpiXSJ87XbFmw7n/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "función": "Antecedente histórico H1",
+      "hito de origen": "H1 V8.2.1",
+      "estado de origen": "V8.2.1 H1 (aprobado)",
+      "cambio respecto de H1": "Conservado",
+      "sha256": "c91f97c15918ec2a012d1b0e6bc13b2f1490b458a0a6e68ba63932bb686bfb2a",
+      "bytes": 103034,
+      "ruta Git del origen": "resultados/hito1-v8-2-1/Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "origen Drive": {
+        "id": "1X56usTJVnSbgGuYJZ00cuyYlj7tpfX2L",
+        "url": "https://drive.google.com/file/d/1X56usTJVnSbgGuYJZ00cuyYlj7tpfX2L/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "función": "Antecedente histórico H1",
+      "hito de origen": "H1 V8.2.1",
+      "estado de origen": "V8.2.1 H1 (aprobado)",
+      "cambio respecto de H1": "Conservado",
+      "sha256": "ddb121bb5ceee193576f4602e31d3e44a3cb7143ba310785210a3bf8f7eb4f5e",
+      "bytes": 18003,
+      "ruta Git del origen": "resultados/hito1-v8-2-1/Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "origen Drive": {
+        "id": "1wYySNh_-ZH81DdwuaXC9R6vXIp0vcRh1",
+        "url": "https://drive.google.com/file/d/1wYySNh_-ZH81DdwuaXC9R6vXIp0vcRh1/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "función": "Antecedente histórico H1",
+      "hito de origen": "H1 V8.2.1",
+      "estado de origen": "V8.2.1 H1 (aprobado)",
+      "cambio respecto de H1": "Conservado",
+      "sha256": "a16fd26603bb2b5acb25faa548adafb6e5a490b5b535e8043341791e155b8eb8",
+      "bytes": 18893,
+      "ruta Git del origen": "resultados/hito1-v8-2-1/Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "origen Drive": {
+        "id": "17sRUgGgz9ORj9Wm4OosorZuqIIBvgKsv",
+        "url": "https://drive.google.com/file/d/17sRUgGgz9ORj9Wm4OosorZuqIIBvgKsv/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "Informe H2.1 Comunas V7.3.md",
+      "función": "Resultado operativo H2.1",
+      "hito de origen": "H2.1 Comunas V7.3",
+      "estado de origen": "V7.3 H2.1 (auditado)",
+      "cambio respecto de H1": "Nuevo respecto de H1",
+      "sha256": "4feb151ec8cf53371d53f9e25b3dba0280d324d254e4d47f4dd1937632c9a783",
+      "bytes": 35426,
+      "ruta Git del origen": "resultados/hito2-1-comunas-v7-3/Informe H2.1 Comunas V7.3.md",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/Informe H2.1 Comunas V7.3.md",
+      "origen Drive": {
+        "id": "12xd4VNoEv17N3yRis6OpA9QAX3wtQfYL",
+        "url": "https://drive.google.com/file/d/12xd4VNoEv17N3yRis6OpA9QAX3wtQfYL/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "Informe de resultados Hito 1 V8.2.1.md",
+      "función": "Informe de diagnóstico H1",
+      "hito de origen": "H1 V8.2.1",
+      "estado de origen": "V8.2.1 H1 (aprobado)",
+      "cambio respecto de H1": "Conservado",
+      "sha256": "31adfcdff7c5aa8b673f315edf4fa00012ba2f2657aa78466304a4057fa67209",
+      "bytes": 5305,
+      "ruta Git del origen": "resultados/hito1-v8-2-1/Informe de resultados Hito 1 V8.2.1.md",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/Informe de resultados Hito 1 V8.2.1.md",
+      "origen Drive": {
+        "id": "1AqwtDbTSfOhzZyMfinrSqCI4wL8XepdS",
+        "url": "https://drive.google.com/file/d/1AqwtDbTSfOhzZyMfinrSqCI4wL8XepdS/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "Libro de nuevas consultas de Comunas.xlsx",
+      "función": "Resultado operativo H2.1",
+      "hito de origen": "H2.1 Comunas V7.3",
+      "estado de origen": "V7.3 H2.1 (auditado)",
+      "cambio respecto de H1": "Nuevo respecto de H1",
+      "sha256": "d367cc6b14f55621b8c3c9c2d90cbce2bcb408b08aa716635c108b3e858d611b",
+      "bytes": 290507,
+      "ruta Git del origen": "resultados/hito2-1-comunas-v7-3/Libro de nuevas consultas de Comunas.xlsx",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/Libro de nuevas consultas de Comunas.xlsx",
+      "origen Drive": {
+        "id": "16ePS0fh35aAznD9wGs5ewKNrlIK37INC",
+        "url": "https://drive.google.com/file/d/16ePS0fh35aAznD9wGs5ewKNrlIK37INC/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "Paquete técnico H2.1 Comunas.zip",
+      "función": "Resultado operativo H2.1",
+      "hito de origen": "H2.1 Comunas V7.3",
+      "estado de origen": "V7.3 H2.1 (auditado)",
+      "cambio respecto de H1": "Nuevo respecto de H1",
+      "sha256": "fa259c98477d7372405f16475abf0c551dfec6938d52c5af981a90572d331ccb",
+      "bytes": 706052,
+      "ruta Git del origen": "resultados/hito2-1-comunas-v7-3/Paquete técnico H2.1 Comunas.zip",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/Paquete técnico H2.1 Comunas.zip",
+      "origen Drive": {
+        "id": "1t2-SOX2NcAZaWeW4JMn4QABcounztxUW",
+        "url": "https://drive.google.com/file/d/1t2-SOX2NcAZaWeW4JMn4QABcounztxUW/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    },
+    {
+      "ruta relativa": "Planilla de registros propuestos para incorporación.xlsx",
+      "función": "Resultado operativo H2.1",
+      "hito de origen": "H2.1 Comunas V7.3",
+      "estado de origen": "V7.3 H2.1 (auditado)",
+      "cambio respecto de H1": "Nuevo respecto de H1",
+      "sha256": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336",
+      "bytes": 6840,
+      "ruta Git del origen": "resultados/hito2-1-comunas-v7-3/Planilla de registros propuestos para incorporación.xlsx",
+      "ruta Git de entrega": "resultados/hito2-1-comunas-v7-3-acumulado/Planilla de registros propuestos para incorporación.xlsx",
+      "origen Drive": {
+        "id": "1uvkDmrkj05f6NcyGvF2c0sv7aYbkobFH",
+        "url": "https://drive.google.com/file/d/1uvkDmrkj05f6NcyGvF2c0sv7aYbkobFH/view"
+      },
+      "copia aprobada Drive": null,
+      "cotejo del origen": "Igual a blob Git y copia acumulativa por descarga"
+    }
+  ]
+}

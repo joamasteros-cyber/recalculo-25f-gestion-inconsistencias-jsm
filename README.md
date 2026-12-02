@@ -2,6 +2,10 @@
 
 El desarrollo oficial se aloja en [davidrivasdos2/recalculo-25f-gestion-inconsistencias](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias), rama `desarrollo`. Para retomar el proyecto, sigue la [guía de instalación](docs/INSTALACION_25F.md), la [skill de inicio](.agents/skills/inicio-recalculo-25f/SKILL.md) y el [punto de reanudación](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación).
 
+## Cierre acumulativo de H2.1 Comunas V7.3
+
+La candidata de consolidación reúne los siete productos de V7.3 y ocho referencias de Hito 1 V8.2.1 en su estructura de uso. Cada entrega sucesora hereda el conjunto de resultados, conserva las huellas de los productos que corresponda mantener y reúne las sustituciones autorizadas y los productos nuevos. La carpeta de cada corte contiene una pareja vigente 02A/03 y sus compañeros. [Índice de la entrega](resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3-consolidado.json)
+
 ## H2.1 Comunas V7.3
 
 El maestro presenta las 987 fichas desde el listado habitual, los registros del ámbito y su actuación acreditada. Los cuatro compañeros conservan el binario V7.2. El registro estructurado y la autoauditoría acompañan al maestro. [Informe](resultados/hito2-1-comunas-v7-3/Informe%20H2.1%20Comunas%20V7.3.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3.json)

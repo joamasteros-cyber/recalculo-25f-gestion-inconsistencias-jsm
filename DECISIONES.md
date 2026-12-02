@@ -1,5 +1,11 @@
 # Registro de decisiones
 
+## Cierre acumulativo de Comunas V7.3 · 2 de diciembre de 2026
+
+El usuario autorizó por encargo la consolidación del automatismo de Comunas tras la auditoría independiente favorable de V7.3, sujeta a la condición de Excel de escritorio. Cuando se verifiquen el merge, la entrega aprobada y su paridad, se inicia H2.2 sobre esos libros comunes en `desarrollo`. La validación nativa sigue pendiente de evidencia o de una excepción expresa para consolidar. Las gestiones humanas siguen su curso de revisión de ingeniería. [Manifiesto de cierre](manifiestos/hito2-1-comunas-v7-3-consolidado.json)
+
+Cada corte entregado a auditoría o aprobado reúne todos los resultados operativos y antecedentes de resultado del corte precedente. Las sustituciones autorizadas, el origen y las huellas se documentan y se preservan los cortes históricos. [Índice de la entrega](resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md)
+
 ## Migración del repositorio
 
 El usuario estableció el [repositorio de la organización](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias) como sede oficial de desarrollo el 2 de diciembre de 2026. El [repositorio personal](https://github.com/davidrivasdos/recalculo-25f-gestion-inconsistencias) queda como respaldo histórico de solo lectura. Se preservan los enlaces a publicaciones, PR y decisiones anteriores y se usa el remoto de la organización para el trabajo vigente.

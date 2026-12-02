@@ -1,5 +1,9 @@
 # Principios y reglas de negocio
 
+## H2.1 · Alcance del cierre acumulativo V7.3
+
+Se preservan los tratamientos, las fichas, los C25, los campos CO y la evidencia del corte auditado. La entrega conserva la pareja 02A/03 de V7.3, el consolidado original 01 y las referencias de H1 consignadas en el inventario. Continúan abiertas las diez gestiones Manual y dos Insuficiente. Se conserva la condición de aceptación funcional de Excel de escritorio y se mantiene EnS corregida **NO CALCULADO**. [Manifiesto](manifiestos/hito2-1-comunas-v7-3-consolidado.json)
+
 ## H2.1 · Presentación del maestro de Comunas
 
 El resultado visible de G se reconstruye desde la evidencia acreditada de cada ficha, con casuística, caso, cobertura habitual, cálculo, diferencia y acción. Se separan la afectación del evento, las gestiones Manual o Insuficiente y los antecedentes archivados. El procedimiento V7.3 describe los tratamientos aprobados y registra sus fuentes conservando las reglas de negocio. [Contrato de presentación](docs/reglas_negocio/comunas_presentacion_maestro_v7_3.md)

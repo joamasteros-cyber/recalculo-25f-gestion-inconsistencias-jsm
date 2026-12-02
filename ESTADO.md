@@ -1,6 +1,10 @@
 # Estado del proyecto
 
-## Estado vigente · H2.1 Comunas V7.3
+## Estado vigente · Cierre acumulativo de H2.1 Comunas V7.3
+
+El encargo del 2 de diciembre registra una auditoría independiente favorable de V7.3 y autoriza la consolidación condicionada. Los 15 productos de la entrega acumulada se cotejaron con Git y con las copias de origen descargadas de Drive. La aceptación funcional en Excel de escritorio está pendiente. La fusión requiere esa evidencia o una excepción expresa del usuario. La publicación del corte aprobado y la transición a H2.2 dependen de verificar la fusión y la entrega aprobada. Se mantienen las diez fichas Manual y dos Insuficiente para ingeniería. EnS corregida **NO CALCULADO**. [Índice](resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3-consolidado.json)
+
+## H2.1 Comunas V7.3 · Candidata de presentación
 
 La auditoría independiente de V7.2 confirmó los tratamientos automáticos. V7.3 reconstruye los 987 resultados de G de Comunas, con 1.026 ámbitos cotejados por identidad y episodio. Se conservan las 2.275 fichas transversales, 175 gestiones, ocho retiros archivados, diez fichas Manual y dos Insuficiente. El 02A, el 01, Consultas y las dos propuestas conservan las huellas V7.2. [Informe](resultados/hito2-1-comunas-v7-3/Informe%20H2.1%20Comunas%20V7.3.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3.json)
 

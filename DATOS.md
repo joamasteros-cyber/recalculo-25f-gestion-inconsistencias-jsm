@@ -1,5 +1,9 @@
 # Fuentes e inventario de antecedentes
 
+## Entrega acumulativa de H2.1 Comunas V7.3
+
+Los quince productos coinciden por descarga con sus orígenes en Drive y con los blobs de Git. La entrega conserva el 01 original, la pareja 02A/03 de V7.3, sus compañeros y los ocho productos históricos de H1 en sus rutas relativas. El inventario identifica por archivo la función, el origen, la huella y el estado de la copia aprobada. En las entregas sucesoras se heredan los productos completos de resultado y se registran las sustituciones. [Índice](resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3-consolidado.json)
+
 ## Corte candidato H2.1 Comunas V7.3
 
 La presentación enlaza las 1.057 DXQ del canon y del 01 con las identidades y episodios de 02A. Se cotejaron los literales de las respuestas localizadas contra 18 archivos originales. El paquete conserva las huellas, el registro por CO y C25, el antes y después de G y las referencias a la evidencia histórica. [Manifiesto V7.3](manifiestos/hito2-1-comunas-v7-3.json) · [Informe](resultados/hito2-1-comunas-v7-3/Informe%20H2.1%20Comunas%20V7.3.md)
