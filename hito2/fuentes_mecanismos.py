@@ -14,7 +14,7 @@ LIGERA = '02A BD Consolidado de trabajo.xlsx'
 MAESTRO = '03 Libro maestro de gestión.xlsx'
 IDENTIFICADA = '02 Base de cálculo identificada.xlsx'
 PAQUETE_H1 = '06 Paquete técnico Hito 1 V8.2.1.zip'
-CLAVES = 'A B C D E G H I J U V W X AG AM AN AO AV AX BA BB BC BD BE'.split()
+CLAVES = 'A B C D E G H I J U V W X Z AG AM AN AO AV AX BA BB BC BD BE'.split()
 COLUMNAS_FUENTE = (
     'fecha y hora normalizacion de consumo corregida', 'mecanismo de recuperacion',
     'origen de la generacion local', 'comentarios adicionales mecanismo de recuperacion',
@@ -32,10 +32,10 @@ def entradas(entrega):
     if len(filas) != 7656 or len(dict(filas)) != len(filas) or set(dict(filas)) != set(canon['mapa C25']):
         raise ValueError('Universo C25 incompatible')
     with Libro(entrega/IDENTIFICADA) as h:
-        h1 = dict(h.stream('Consolidado',cols=set('A F G O P Q R S U W X AI AJ AK M'.split())))
-    if h1[4]['A'] != 'CLAVE':
-        raise ValueError('No se encontró la CLAVE original materializada')
-    directos = dict(zip('A B C D E G H I J'.split(),'F G O P R S U W X'.split()))
+        h1 = dict(h.stream('Consolidado',cols=set('A F G O P Q R S U W X AI AJ AK M BC'.split())))
+    if h1[4]['A'] != 'CLAVE' or h1[4]['BC'] != 'COMUNAS':
+        raise ValueError('No se encontraron la CLAVE y la comuna originales')
+    directos = dict(zip('A B C D E G H I J Z'.split(),'F G O P R S U W X BC'.split()))
     for c25, r in filas:
         f = h1[canon['mapa C25'][c25]]
         if any(r.get(x) != f.get(y) for x,y in directos.items()) or any(

@@ -96,6 +96,28 @@ def historial_celda(campo, valor):
     return {'campo':campo,'tipo':type(valor).__name__,'literal':str(valor) if isinstance(valor,Decimal) else valor}
 
 
+def tratamiento_individual(decisiones):
+    """El curso de gestión depende de la consulta propia y sus reservas."""
+    if all(q['preparación']=='Preparada' for q in decisiones):
+        return 'Automático'
+    if all(q['preparación']=='Insuficiente' for q in decisiones):
+        return 'Insuficiente'
+    return 'Manual'
+
+
+def metadatos_me(decisiones, efectos, replica=False):
+    reglas=sorted({q['dictamen']['regla'] for q in decisiones if q['dictamen']['regla']})
+    if not reglas and decisiones:
+        reglas.append('Revisión de ingeniería')
+    if replica:
+        reglas.append('T03 · Réplica contextual')
+    prev=json.dumps([e['anterior'] for e in efectos],ensure_ascii=False,separators=(',',':')) if efectos else None
+    if prev and len(prev)>32767:
+        raise ValueError('El original completo excede el límite de BI')
+    return (' | '.join(reglas),tratamiento_individual(decisiones),
+            'APLICADO' if efectos else 'NO APLICADO',prev)
+
+
 def aplicar(vigente, salida, plan, composiciones, decisiones, historial=None):
     """Aplica en una copia y reserva localmente las precondiciones incompatibles."""
     if Path(vigente).resolve()==Path(salida).resolve():
@@ -147,15 +169,10 @@ def aplicar(vigente, salida, plan, composiciones, decisiones, historial=None):
             qs=por_c.get(c,[])
             if not si and not qs:
                 continue
-            reglas=sorted({q['dictamen']['regla'] for q in qs if q['dictamen']['regla']})
-            if si and not qs:
-                reglas=['T03 · Réplica contextual']
-            curso='Automático' if si or qs and all(q['preparación']=='Preparada' for q in qs) else (
-                'Insuficiente' if qs and all(q['preparación']=='Insuficiente' for q in qs) else 'Manual')
-            prev=json.dumps([d['anterior'] for d in si],ensure_ascii=False,separators=(',',':')) if si else None
-            if prev and len(prev)>32767:
-                raise ValueError(f'El original completo de {c} excede el límite de BI')
-            meta=(' | '.join(reglas) if reglas else 'Revisión de ingeniería',curso,'APLICADO' if si else 'NO APLICADO',prev)
+            consultas={q['ID consulta'] for q in qs}
+            replica=(c,'AM') in resultados and any(e['campo']=='AM' for e in si) and (
+                not consultas or consultas.isdisjoint(plan[c,'AM']['consultas causales']))
+            meta=metadatos_me(qs,si,replica)
             cambio_en(r,dict(zip(METADATOS,meta)))
         if not extendida:
             cambio_en(filas(doc)[4],METADATOS)
@@ -213,3 +230,103 @@ def auditar(original, salida, plan, resultados):
         return {'C25 cotejados':len(idx_a),'escrituras verificadas':dict(found),
                 'diferencias en fórmulas, CO, otros ejes y soportes':0,'control X':tiempos,
                 'Excel de escritorio':'Pendiente. X cacheado conserva sus valores originales.'}
+
+
+def aplicar_v2(referencia, vigente, salida, mapa, comp, decisiones, efectos_v1, plan_v1):
+    """Materializa AM/BF:BI manteniendo el historial acumulado desde H2.1."""
+    if Path(vigente).resolve()==Path(salida).resolve():
+        raise ValueError('La materialización debe usar una salida separada')
+    consultas=defaultdict(list)
+    for q in decisiones:
+        if q['C25']:
+            consultas[q['C25']].append(q)
+    dependencias=defaultdict(set)
+    for (c,k),x in plan_v1.items():
+        if k=='W':
+            dependencias[x['CLAVE']].add(c)
+    for x in comp.values():
+        if digest({k:v for k,v in x.items() if k!='huella'})!=x['huella']:
+            raise ValueError(f'Huella de composición alterada: {x["CLAVE"]}')
+    registro={}
+    efectivos=dict(efectos_v1)
+    with Libro(referencia) as ref, Libro(vigente) as l:
+        ruta,rt,_,ext=localizar(l)
+        ruta_ref,_,_,ext_ref=localizar(ref)
+        if not ext or not ext_ref or ruta!=ruta_ref:
+            raise ValueError('Se requiere el esquema V1 hasta BI')
+        doc=l.parse(ruta)
+        nuevo=indexar(l,doc)
+        base=indexar(ref,ref.parse(ruta))
+        if list(nuevo)!=list(base) or not set(mapa)<=base.keys():
+            raise ValueError('Cambió la cobertura o el orden C25')
+        def v(libro,fila,col):
+            return libro.valor(celdas(fila).get(col))
+        # Cotejo exacto de la acción protegida y del primer anterior con la V1 sellada.
+        for (c,k),e in efectos_v1.items():
+            if e['estado']!='APLICADO' or historial_celda(k,v(ref,base[c],k))!=e['posterior']:
+                raise ValueError(f'Efecto V1 no acreditado: {c}/{k}')
+        for c,m in sorted(mapa.items()):
+            k=m['CLAVE']
+            co=comp[k]
+            fila=nuevo[c]
+            val=v(l,fila,'AM')
+            anterior=m['AM V1']
+            posterior=m['AM V2']
+            if v(ref,base[c],'AM')!=anterior or c not in co['destinos'] or m['lógico V2']!=co['texto']:
+                raise ValueError(f'Plan divergente en {c}/{k}')
+            if posterior!=anterior and (posterior!=co['texto'] or not isinstance(posterior,str)
+                                      or len(posterior)>32767 or m['destino V2'] not in
+                                      ('Réplica pertinente','Efecto propio acreditado')):
+                raise ValueError(f'Efecto AM no autorizado en {c}')
+            alguno_protegido=any(not celda_estable(v(l,fila,campo),v(ref,base[c],campo)) for campo in ('W','AN'))
+            causa=''
+            if not celda_estable(val,anterior) and not celda_estable(val,posterior):
+                causa='Edición concurrente AM. Se conserva el literal y su metadato.'
+            elif alguno_protegido:
+                causa='Edición concurrente W/AN. Se conserva el caso y se reserva su efecto dependiente.'
+            elif posterior!=anterior:
+                if any(not celda_estable(v(l,nuevo[d],'W'),v(ref,base[d],'W')) for d in dependencias[k]):
+                    causa='Cambió una W certificada del comentario conjunto. Se conserva el literal vigente.'
+            qs=consultas[c]
+            copia=efectivos.get((c,'AM'))
+            if not causa:
+                if posterior!=m['original H2.1']:
+                    if copia:
+                        efectos_me={**copia,'posterior':historial_celda('AM',posterior)}
+                    else:
+                        efectos_me={'C25':c,'campo':'AM','estado':'APLICADO','motivo':m['fundamento'],
+                                  'anterior':historial_celda('AM',m['original H2.1']),
+                                  'posterior':historial_celda('AM',posterior),'huella acción':co['huella']}
+                    if copia or not celda_estable(val,posterior):
+                        efectivos[c,'AM']=efectos_me
+                    else:
+                        causa='Convergencia sin autoría. Se conserva sin atribuir aplicación.'
+                else:
+                    efectivos.pop((c,'AM'),None)
+            efectivos_c=[efectivos[c,x] for x in CAMPOS if (c,x) in efectivos]
+            edición={}
+            if not causa and (qs or efectivos_c):
+                propias={q['ID consulta'] for q in qs}
+                causal=set(plan_v1.get((c,'AM'),{}).get('consultas causales',[]))
+                réplica=(c,'AM') in efectivos and (m['destino V2']=='Réplica pertinente' or propias.isdisjoint(causal))
+                edición=dict(zip(METADATOS,metadatos_me(qs,efectivos_c,réplica)))
+                actuales={x:v(l,fila,x) for x in METADATOS}
+                espera={x:v(ref,base[c],x) for x in METADATOS}
+                if any(actuales[x] not in (espera[x],edición[x]) for x in METADATOS):
+                    causa='Edición concurrente BF:BI. Se conserva la fila.'
+            if causa:
+                if copia:
+                    efectivos[c,'AM']=copia
+                else:
+                    efectivos.pop((c,'AM'),None)
+                registro[c]={'estado':'Reserva localizada','motivo':causa,'AM vigente':val}
+                continue
+            if not celda_estable(val,posterior):
+                edición['AM']=posterior
+            cambios={x:{'anterior':v(l,fila,x),'posterior':y} for x,y in edición.items()
+                     if not celda_estable(v(l,fila,x),y)}
+            if cambios:
+                cambio_en(fila,{x:a['posterior'] for x,a in cambios.items()})
+                registro[c]={'estado':'Actualizado','celdas':cambios}
+        reempaquetar(vigente,salida,{ruta:bytes_xml(doc)})
+    return registro,efectivos

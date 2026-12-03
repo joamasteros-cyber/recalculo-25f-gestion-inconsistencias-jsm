@@ -2,6 +2,10 @@
 
 ## Estado vigente y punto de reanudación
 
+**3 de diciembre de 2026, America/Santiago. Preparación de Mecanismos V2.** Se cotejaron los dos libros A/B descargados de su ubicación permanente y el corte V1 sellado. Las correcciones de metadata, atribución territorial, destinos y maestro se ejecutaron sobre copias. Los 14 conflictos de BG quedaron Manual con BH APLICADO. La verificación de V2 mantiene los efectos previos W, AM y AN. [Reglas V2](reglas_negocio/mecanismos_hito2_2_v2.md) · [Punto de reanudación](../manifiestos/preparacion-hito2-2-mecanismos-v2.json)
+
+## Publicación histórica de Mecanismos V1
+
 **2 de diciembre de 2026, America/Santiago. H2.2 Mecanismos V1 en desarrollo.** El usuario autorizó el cierre del maestro por sus encabezados reales. Se reutilizaron el 02A y las trazas cotejadas del punto de reanudación. [Manifiesto V1](../manifiestos/hito2-2-mecanismos-v1.json) · [Carpeta Drive](https://drive.google.com/drive/folders/1OiL12DPCxT4t1DPMJNGIfbpo4gkGA7b2)
 
 - **Resultado.** Se escribieron 1.135 explicaciones en H. Se actualizaron F/G según el tratamiento y estado. Se preservaron E, I:M, la navegación, las hojas ajenas y las 987 fichas CO. ME-0001 documenta M05 y C25-7367 con normalización de 20:54:59 a 21:27:00.

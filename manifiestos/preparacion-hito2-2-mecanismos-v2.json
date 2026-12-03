@@ -1,0 +1,150 @@
+{
+  "fecha": "2026-12-03",
+  "zona": "America/Santiago",
+  "desarrollo V1": "3828bddebc5d1bcc691837101260b1d8cb71d969",
+  "main": "7cada151f9dded208579afe3ae198dbc9cbe199d",
+  "estado": "Antecedentes exactos cotejados en Drive. Correcciones y candidata local verificada a la espera de publicación.",
+  "encargo Drive": "1W0rzOvC_Zq0uuM9c9SZ8GhGaGc_OUUJ8",
+  "auditoría Drive": "15Fy41L8R4x0r_4DGJ8-w23zuFlMHYX1q",
+  "referencias": [
+    {
+      "ruta Git": "datos/05_adjuntos_encargos/Hito 2.2 Mecanismos/Referencias/Validacion_casuisticas_mecanismos_25F_esteban (2)(1).xlsx",
+      "nombre": "Validacion_casuisticas_mecanismos_25F_esteban (2)(1).xlsx",
+      "sha256": "33fadbb24152fe70f1933e29907253f0e468ab846fc9656859db60eeaa7c4357",
+      "id Drive": "1q-ys7_QP-HnmTtoNBO08AsZEimcIdrD4",
+      "id carpeta Drive": "1i3EJwCXS_lurCbs8GZ8N-rydI7W7Lym2",
+      "Drive": "https://drive.google.com/file/d/1q-ys7_QP-HnmTtoNBO08AsZEimcIdrD4/view",
+      "lectura": [
+        {
+          "hoja": "Índice",
+          "filas no vacías": 24
+        },
+        {
+          "hoja": "01 Generación local",
+          "filas no vacías": 48
+        },
+        {
+          "hoja": "02 Traspaso de carga",
+          "filas no vacías": 33
+        },
+        {
+          "hoja": "03 Rectificación explícita",
+          "filas no vacías": 56
+        },
+        {
+          "hoja": "04 Hora en el comentario",
+          "filas no vacías": 46
+        },
+        {
+          "hoja": "05 Recuperación con barra",
+          "filas no vacías": 52
+        },
+        {
+          "hoja": "06 Grupos equivalentes",
+          "filas no vacías": 74
+        },
+        {
+          "hoja": "07 Corrección y disponibilidad",
+          "filas no vacías": 43
+        },
+        {
+          "hoja": "08 Mecanismo independiente",
+          "filas no vacías": 30
+        },
+        {
+          "hoja": "09 Recuperación parcial",
+          "filas no vacías": 34
+        },
+        {
+          "hoja": "10 Coincidencia al segundo",
+          "filas no vacías": 25
+        },
+        {
+          "hoja": "11 Comentarios por bloque",
+          "filas no vacías": 30
+        },
+        {
+          "hoja": "12 Bloques en varios registros",
+          "filas no vacías": 76
+        }
+      ],
+      "procedencia": "Referencias del ZIP de auditoría independiente V1",
+      "estado": "Antecedente histórico de validación. Conserva los estados de las fichas."
+    },
+    {
+      "ruta Git": "datos/05_adjuntos_encargos/Hito 2.2 Mecanismos/Referencias/Libro_validacion_automatismos_mecanismos_25F(1).xlsx",
+      "nombre": "Libro_validacion_automatismos_mecanismos_25F(1).xlsx",
+      "sha256": "d330652d81e7923d11b7ed0edd348d757da6841c2af1b7c52ccac7e1b066fcac",
+      "id Drive": "1D7EUxYcVSBCt3t05xDnIILyKLHwTr-GU",
+      "id carpeta Drive": "1i3EJwCXS_lurCbs8GZ8N-rydI7W7Lym2",
+      "Drive": "https://drive.google.com/file/d/1D7EUxYcVSBCt3t05xDnIILyKLHwTr-GU/view",
+      "lectura": [
+        {
+          "hoja": "Índice",
+          "filas no vacías": 44
+        },
+        {
+          "hoja": "01 Generación local",
+          "filas no vacías": 33
+        },
+        {
+          "hoja": "02 Traspaso de carga",
+          "filas no vacías": 26
+        },
+        {
+          "hoja": "03 Rectificación explícita",
+          "filas no vacías": 65
+        },
+        {
+          "hoja": "04 Comentario igual a barra",
+          "filas no vacías": 23
+        },
+        {
+          "hoja": "05 Recuperación con barra",
+          "filas no vacías": 68
+        },
+        {
+          "hoja": "06 Grupos equivalentes",
+          "filas no vacías": 88
+        },
+        {
+          "hoja": "07 Normalización declarada",
+          "filas no vacías": 26
+        },
+        {
+          "hoja": "08 Alcance parcial acreditado",
+          "filas no vacías": 22
+        },
+        {
+          "hoja": "09 Hora independiente de barra",
+          "filas no vacías": 27
+        },
+        {
+          "hoja": "10 Respaldo independiente",
+          "filas no vacías": 22
+        },
+        {
+          "hoja": "11 Verificación sin escritura",
+          "filas no vacías": 22
+        },
+        {
+          "hoja": "12 Comentarios compartidos",
+          "filas no vacías": 100
+        }
+      ],
+      "procedencia": "Referencias del ZIP de auditoría independiente V1",
+      "estado": "Antecedente histórico de validación. Conserva los estados de las fichas."
+    }
+  ],
+  "comprobación local": {
+    "metadatos BF": 21,
+    "cursos BG corregidos": 14,
+    "AM adicionales": 0,
+    "fichas ME": 1135,
+    "foco 234": {
+      "conservaciones justificadas": 228,
+      "reservas localizadas": 6
+    }
+  },
+  "siguiente acción": "Concluir contrapruebas adversarias, extraer el inventario final, publicar y cotejar los archivos de V2."
+}

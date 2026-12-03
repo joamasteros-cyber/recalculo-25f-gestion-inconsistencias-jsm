@@ -31,6 +31,8 @@ def aplicada(campo, c25, historial):
 
 
 def linea_pendiente(q, historial):
+    if 'tareas V2' in q:
+        return ' '.join(q['tareas V2'])
     d=q['dictamen']
     pendientes = [*q['reservas'],d['reserva_respaldo']]
     if d['curso']!='Automático':
@@ -45,6 +47,8 @@ def linea_pendiente(q, historial):
 
 
 def narrar(q, historial):
+    if 'presentación V2' in q:
+        return q['presentación V2']
     d=q['dictamen']
     c=q['C25']
     regla=d['regla']
@@ -273,9 +277,20 @@ def revisión(salida,decisiones,composiciones,historial,auditoría):
            for k,d in composiciones.items()),(20,80,85,25,55))
     b=w.create_sheet('Bandeja')
     pendientes=[(linea_pendiente(q,historial),q) for q in decisiones if linea_pendiente(q,historial)]
+    con_consulta={q['C25'] for q in decisiones}
+    contextos=set()
+    for clave,o in composiciones.items():
+        for cláusula in o['inventario']:
+            if cláusula['reserva'] and 'referentes candidatos' in cláusula:
+                contextos.update((cláusula['reserva'],clave,c) for c in
+                                 set(cláusula['alcance buscado']+cláusula['portadores'])-con_consulta)
+    lista_bandeja=[(motivo,q['ID consulta'],q['C25'],q['CLAVE'],vaciar_respuesta(q),q['preparación'])
+                  for motivo,q in sorted(pendientes,key=lambda a:(a[0],a[1]['ID consulta']))]
+    lista_bandeja.extend((motivo,'Sin consulta propia',c,clave,
+                          'Antecedente histórico en Comentarios conjuntos','Reserva de atribución')
+                         for motivo,clave,c in sorted(contextos))
     tabla(b,('Causa y tarea','Consulta','C25','CLAVE','Pronunciamiento recibido','Estado'),
-          ((motivo,q['ID consulta'],q['C25'],q['CLAVE'],vaciar_respuesta(q),q['preparación'])
-           for motivo,q in sorted(pendientes,key=lambda a:(a[0],a[1]['ID consulta']))),(65,20,20,20,88,20))
+          lista_bandeja,(65,20,20,20,88,20))
     d=w.create_sheet('Expedientes')
     tabla(d,('Consulta','C25','Comentario emitido','Mecanismo y respaldo vigentes','Fuente y cinco campos recibidos'),
           ((q['ID consulta'],q['C25'],'\n'.join(str(x) for x in q['emitido']),
@@ -300,3 +315,204 @@ def vaciar_respuesta(q):
             texto.append(f"{col} · {literal_visible(v)}")
         traza.append(f['respuesta']['origen']+'\n'+'\n'.join(texto))
     return '\n\n'.join(traza)
+
+
+def explicar_v2(q, ámbito, destino, composición, efectos):
+    """Presenta los hechos de la respuesta y distingue la réplica del dictamen propio."""
+    from hito1.diagnostico import normalizar
+    from .mecanismos import HORAS, neutro
+    d=q['dictamen']
+    regla=d['regla']
+    preparado=q['preparación']=='Preparada'
+    c=q['C25']
+    razones=list(q['reservas'])
+    antigua=q['normalización']
+    w=efectos.get((c,'W'))
+    an=efectos.get((c,'AN'))
+    am=efectos.get((c,'AM'))
+    d_alegada=d['disponibilidad_alegada']
+    respuestas={}
+    n_informadas=set()
+    observaciones=[]
+    for f in q['fuentes']:
+        campos=f['respuesta']['valores']
+        v,w_selector,x,y,z=campos
+        partes=[]
+        if not neutro(w_selector):
+            partes.append('Seleccionó «'+str(w_selector)+'»')
+        if not neutro(v):
+            n=segundo(v)
+            if n:
+                n_informadas.add(n)
+            partes.append('N′ '+(hora(v) if n else 'literal «'+str(v)+'»'))
+        if not neutro(x):
+            partes.append('Origen declarado «'+str(x)+'»')
+        for etiqueta,literal in (('Relato',y),('Detalle del origen o respaldo',z)):
+            if not neutro(literal):
+                observaciones.append(str(literal))
+                partes.append(f'{etiqueta} «{" ".join(str(literal).split())}»')
+        respuestas.setdefault(tuple(partes),[]).append(f['respuesta']['origen'].split(' · ')[-1])
+    recibidas=['; '.join(r) if r else 'Los cinco campos de alcance de la respuesta están vacíos.'
+               for r in respuestas]
+    if not recibidas:
+        recibidas=['Falta vincular un pronunciamiento a este C25 y a la consulta original.']
+    elif len(q['fuentes'])>1 and not preparado:
+        recibidas.insert(0,'Los literales siguientes corresponden a las respuestas candidatas del grupo. Su asignación sigue pendiente.')
+    if d_alegada:
+        recibidas.append('Hora de disponibilidad mencionada en el expediente: '+hora(d_alegada)+'.')
+    d_vigente=segundo(q['disponibilidad'])
+    n_original=segundo(antigua)
+    diferencia=d['motivo']
+    tarea_alternativa=''
+    relatos=normalizar(' '.join(observaciones))
+    horas=sorted({m[0] for y in observaciones for m in HORAS.finditer(y)})
+    if n_informadas and len(n_informadas)==1 and d_vigente:
+        n=n_informadas.copy().pop()
+        if n<d_vigente:
+            diferencia=f'N′ {hora(n)} es anterior a D vigente {hora(d_vigente)} y no resuelve por sí sola la observación.'
+            if d_alegada and segundo(d_alegada) and segundo(d_alegada)<n:
+                diferencia+=f' N′ es posterior a la D′ alegada {hora(d_alegada)}.'
+    if not preparado and regla=='M05':
+        diferencia='El selector de barra está registrado. '+(' '.join(razones) or diferencia)
+        if 'diez minutos' in normalizar(diferencia) and d_vigente and n_original:
+            diferencia+=f' Entre N y D del cálculo transcurren {int((d_vigente-n_original).total_seconds()//60)} minutos completos.'
+    elif w and regla=='M05':
+        diferencia=f'N original {hora(antigua)} es anterior a D {hora(q["disponibilidad"])}. El selector y sus antecedentes acreditan N igual a D.'
+    elif preparado and regla=='M06':
+        diferencia=f'N′ {hora(d["normalizacion"])} es compatible con D {hora(q["disponibilidad"])} y D′ {hora(d_alegada)}. La controversia sobre D permanece pendiente.'
+    elif preparado and regla=='M07':
+        diferencia=f'N {hora(antigua)} es anterior a D y D′ {hora(d_alegada)}. El respaldo acreditado corresponde al consumo de este bloque.'
+    elif w:
+        diferencia=f'N original {hora(antigua)} es anterior a D. La corrección acreditada a {hora(w["posterior"]["literal"])} es compatible con D {hora(q["disponibilidad"])}.'
+    if not preparado and not regla and not n_informadas:
+        if 'interrupcion' in relatos and any(t in relatos for t in ('dos eventos','segundo evento','primera normalizacion')):
+            diferencia='El relato distingue episodios de reposición. Falta acreditar que el inicio, la disponibilidad y la normalización correspondan al mismo episodio del C25.'
+            tarea_alternativa='Cruzar por fecha y secuencia las desconexiones y reposiciones de la distribuidora con la disponibilidad en cálculo para identificar el episodio del C25.'
+        elif 'barra' in relatos and horas and ('disponib' in relatos or 'recuperada barra' in relatos) and 'ratifica' not in relatos:
+            diferencia=f'El relato menciona la barra a {" / ".join(horas)}. No queda acreditada una nueva hora de normalización del consumo frente a D {hora(q["disponibilidad"])}.'
+            tarea_alternativa='Cotejar el registro de maniobras de la barra y localizar la normalización del consumo de este C25 en el mismo episodio.'
+    if w:
+        acción=f'W pasó de {hora(antigua)} a {hora(w["posterior"]["literal"])}. D se conserva.'
+    elif regla=='M09' and preparado:
+        acción='Se comprobó igualdad al segundo de N y D. Se conservan los seriales originales.'
+    else:
+        acción=f'Se conservan N {hora(antigua)} y D {hora(q["disponibilidad"])}.'
+    notas=[]
+    if am:
+        propias=[l for l in composición.get('inventario',[]) if c in l['resueltos']]
+        if propias:
+            notas.append('Se retiró la observación de recuperación anterior a la disponibilidad para este C25. El comentario mantiene los antecedentes y pendientes de los demás alcances.')
+        elif d['mecanismo'] and preparado:
+            notas.append('El comentario incorpora el mecanismo acreditado para este alcance: '+d['mecanismo']+'.')
+        else:
+            notas.append('Se materializó el comentario conjunto de la CLAVE. Esta réplica no implica una corrección propia de horario ni acredita un mecanismo para el bloque.')
+    elif not neutro(destino.get('AM V2',q['vigente AM'])):
+        notas.append('Se conserva el literal de su alcance: «'+str(destino.get('AM V2',q['vigente AM']))+'».')
+    else:
+        notas.append('Se conserva el comentario vigente de este alcance.')
+    if an:
+        notas.append('AN incorpora sólo para este C25 «'+str(an['posterior']['literal'])+'».')
+    else:
+        notas.append('El respaldo adicional AN se conserva.')
+    tareas=razones[:]
+    if not preparado:
+        if q['ID consulta']=='ME-1074-01':
+            tareas.append(f'Validar con el registro de maniobras si la barra estuvo disponible a {hora(d_alegada)}. Determinar si esa evidencia habilita reconsiderar la N′ {hora(next(iter(n_informadas),None))}.')
+        elif q['ID consulta']=='ME-1061-01':
+            tareas.append('Delimitar qué clientes, cobertura, potencia y duración del grupo de 175 kW en Carrizal Bajo corresponden al C25 consultado.')
+        elif not razones or d['curso']!='Automático':
+            tareas.append(tarea_alternativa or d['motivo'])
+    if preparado and d_alegada:
+        tareas.append(f'Contrastar D′ {hora(d_alegada)} con D vigente {hora(q["disponibilidad"])} en los registros de maniobra de la barra. La acción ME acreditada es independiente.')
+    if d['reserva_respaldo']:
+        tareas.append(d['reserva_respaldo'])
+    tareas.extend(r['tarea'] for r in destino.get('reservas',[]))
+    tareas=list(dict.fromkeys(tareas))
+    cab=(f'{regla} — {REGLAS[regla]}' if preparado and regla else
+         'M05 — Selección de recuperación con barra pendiente de conciliación' if regla=='M05' else
+         f'{regla} — Alcance reservado: {REGLAS[regla]}' if regla else 'Revisión de Mecanismos')
+    ámbito_visible=' · '.join(str(ámbito[k]) for k in ('tipo','comuna','cliente') if ámbito.get(k) not in (None,''))
+    salida=[cab,
+            f'Caso: {q["distribuidora V2"]} · {q["consumo"] or "alcance por conciliar"} · {", ".join(q["IDs ME"])} · {q["ID consulta"]} · {c or "C25 por conciliar"}.',
+            f'Bloque y alcance: {q["CLAVE"] or "CLAVE por conciliar"} · {ámbito_visible or "ámbito por conciliar"} · EAF 089-2025, interrupción 2451.',
+            f'Datos en cálculo: inicio {hora(q["inicio"])}; disponibilidad {hora(q["disponibilidad"])}; normalización original {hora(antigua)}.',
+            'Respuesta de la distribuidora: '+' | '.join(recibidas),
+            'Diferencia: '+diferencia,
+            'Acción horaria: '+acción,
+            'Acción sobre comentario y respaldo: '+' '.join(notas)]
+    if tareas:
+        salida.append('Acción manual pendiente: '+' '.join(tareas))
+    return '\n'.join(salida), tareas
+
+
+def agrupar_presentaciones(decisiones):
+    textos=list(dict.fromkeys(q['presentación V2'] for q in decisiones))
+    if len(textos)<=1:
+        return textos[0]
+    títulos=[]
+    campos=defaultdict(lambda:defaultdict(set))
+    for q in decisiones:
+        título,*líneas=q['presentación V2'].split('\n')
+        títulos.append(título)
+        for línea in líneas:
+            etiqueta,_,texto=línea.partition(': ')
+            campos[etiqueta][texto].add(q['C25'] or 'C25 por conciliar')
+    resultado=[' / '.join(dict.fromkeys(títulos))]
+    for etiqueta,v in campos.items():
+        alternativas=[]
+        for texto,casos in v.items():
+            marca=', '.join(sorted(casos))
+            alternativas.append(f'{texto} [{marca}]' if len(v)>1 and etiqueta!='Caso' else texto)
+        resultado.append(etiqueta+': '+' | '.join(alternativas))
+    if sum(len(r) for r in resultado)>2000:
+        ids=', '.join(sorted({q['ID consulta'] for q in decisiones}))
+        resultado.append(f'Consulta por bloque: libro de validación, hojas Casos y Expedientes, {ids}.')
+    return '\n'.join(resultado)
+
+
+def maestro_v2(referencia, vigente, salida, decisiones):
+    """Actualiza H sobre V1 y preserva una edición posterior por ficha."""
+    por_id=defaultdict(list)
+    for q in decisiones:
+        for ident in q['IDs ME']:
+            por_id[ident].append(q)
+    registros={}
+    with Libro(referencia) as b, Libro(vigente) as l:
+        if CATALOGO not in l.hojas or b.hojas!=l.hojas:
+            raise ValueError('El maestro V1 requiere sus hojas y el catálogo ME vigente')
+        ruta=l.hojas['Mecanismos']
+        doc=l.parse(ruta)
+        originales=filas(b.parse(ruta))
+        actual=filas(doc)
+        if list(originales)!=list(actual) or any(l.valor(celdas(actual[1]).get(c))!=k for c,k in ETIQUETAS.items()):
+            raise ValueError('Se alteró el esquema del maestro')
+        for n,fila in actual.items():
+            if n==1:
+                continue
+            c=celdas(fila)
+            p=celdas(originales[n])
+            ident=l.valor(c.get('A'))
+            if ident!=b.valor(p.get('A')) or ident in registros or ident not in por_id:
+                raise ValueError(f'Ficha fuera del corte {ident}')
+            nuevo=agrupar_presentaciones(por_id[ident])
+            if len(nuevo)>32767:
+                raise ValueError(f'La explicación íntegra de {ident} no cabe en H')
+            antes={k:b.valor(p.get(k)) for k in 'FGH'}
+            visto={k:l.valor(c.get(k)) for k in 'FGH'}
+            aportes=[k for k in 'FGH' if visto[k]!=antes[k] and not (k=='H' and visto[k]==nuevo)]
+            aportes.extend(k for k in 'IJKLM' if l.valor(c.get(k))!=b.valor(p.get(k)))
+            if aportes:
+                registros[ident]={'fila':n,'antes':antes,'después':visto,'estado':'Preservada',
+                                   'motivo':'Aportes posteriores en '+', '.join(aportes)}
+                continue
+            if visto['H']!=nuevo:
+                cambio_en(fila,{'H':nuevo})
+                fila.set('ht',str(min(409,max(30,15*(nuevo.count('\n')+len(nuevo)//76+1)))))
+                fila.set('customHeight','1')
+            registros[ident]={'fila':n,'antes':antes,'después':{**visto,'H':nuevo},'estado':'Explicada'}
+        if set(por_id)!=set(registros):
+            raise ValueError('El universo ME no coincide con las explicaciones')
+        with ZipFile(salida,'w',ZIP_DEFLATED,compresslevel=6) as z:
+            for parte in l.z.namelist():
+                z.writestr(parte,bytes_xml(doc) if parte==ruta else l.z.read(parte))
+    return registros
