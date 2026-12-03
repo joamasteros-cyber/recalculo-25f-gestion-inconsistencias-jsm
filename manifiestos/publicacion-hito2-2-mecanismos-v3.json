@@ -1,0 +1,163 @@
+{
+  "estado": "Publicada y verificada. Candidata para auditoría independiente.",
+  "fecha": "2026-12-03",
+  "zona": "America/Santiago",
+  "rama": "desarrollo",
+  "repositorio": "https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias",
+  "commit entrega": "aa77396c0359d6001157fa8d473ed14873442e01",
+  "main": "7cada151f9dded208579afe3ae198dbc9cbe199d",
+  "Drive V3": {
+    "id": "19yMMNRUCB-rnVcGt06cg3ypReUVTny_3",
+    "url": "https://drive.google.com/drive/folders/19yMMNRUCB-rnVcGt06cg3ypReUVTny_3",
+    "padre": "1M2KSPQAMrKwWliqLlSIAW2RLa1oX-Fit",
+    "Antecedentes comunas": "1QsoChMaf5g9TEGcmOdBPDCIJ_7KYKDfy",
+    "acceso": "Restringido. Roles comprobados en carpeta V3: propietario y dos lectores."
+  },
+  "productos cotejados": 18,
+  "documentos cotejados": 2,
+  "verificación": "Descarga por ID, inventario por carpeta y SHA-256 del binario en Drive, el blob de desarrollo y la copia local.",
+  "archivos": [
+    {
+      "name": "01 Consolidado de respuestas.xlsx",
+      "id": "1Ws7xwb0GUG-MqRDFA_ZGkOvHs81SGRKB",
+      "SHA-256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "bytes": 416711,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/01 Consolidado de respuestas.xlsx"
+    },
+    {
+      "name": "02 Base de cálculo identificada.xlsx",
+      "id": "1H7PP6K8aNr5va2w_B5L91ifGbwKqrOII",
+      "SHA-256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b",
+      "bytes": 4279790,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/02 Base de cálculo identificada.xlsx"
+    },
+    {
+      "name": "02A BD Consolidado de trabajo.xlsx",
+      "id": "1StTj5ZzPKyh68It8RPZgWu86xqN9wUIi",
+      "SHA-256": "311edd019fa5a3e2ba2e638a9aa60606a651cb20c8be9675d2164236f8d37749",
+      "bytes": 4802361,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/02A BD Consolidado de trabajo.xlsx"
+    },
+    {
+      "name": "03 Libro maestro de gestión.xlsx",
+      "id": "1zUckAqPG0AVibLE4bAR80wev-XBueKeU",
+      "SHA-256": "0a6c66821d00697f5dceaba60c034b339374c4ff2c34688c2b68e254fd1a5ed3",
+      "bytes": 260613,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/03 Libro maestro de gestión.xlsx"
+    },
+    {
+      "name": "04 Reporte de estado de respuesta.xlsx",
+      "id": "1b12Oaij_fK1vztBdQ4szFGY89zaE8oVi",
+      "SHA-256": "ba69c67e5d0850d55357106f715a7632a813546cf20fa271423b1c46e15a529e",
+      "bytes": 48574,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/04 Reporte de estado de respuesta.xlsx"
+    },
+    {
+      "name": "05 Análisis de sensibilidad mecanismos.xlsx",
+      "id": "1uq3QREQu7GGSuUZHGrDZk6nhb15WioS7",
+      "SHA-256": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6",
+      "bytes": 221225,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/05 Análisis de sensibilidad mecanismos.xlsx"
+    },
+    {
+      "name": "06 Paquete técnico Hito 1 V8.2.1.zip",
+      "id": "1zZwPEVEywvQtm0Pg8QkXfofgNvLqBXXa",
+      "SHA-256": "1d694aaa551ff4ffff51ebe8506006e17f3e54f4c9053a6dfc7d28046ee45f1d",
+      "bytes": 3874575,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/06 Paquete técnico Hito 1 V8.2.1.zip"
+    },
+    {
+      "name": "Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "id": "1MWK0erxPf1e0tYruYKua3UMCMPqDG7A3",
+      "SHA-256": "c91f97c15918ec2a012d1b0e6bc13b2f1490b458a0a6e68ba63932bb686bfb2a",
+      "bytes": 103034,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/Antecedentes comunas/01 Listado habitual consolidado.xlsx"
+    },
+    {
+      "name": "Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "id": "1LSOIDpJm7jn6AA032Wc_3Zp9qJQXTnOH",
+      "SHA-256": "ddb121bb5ceee193576f4602e31d3e44a3cb7143ba310785210a3bf8f7eb4f5e",
+      "bytes": 18003,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx"
+    },
+    {
+      "name": "Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "id": "1TJJbo3LobB4maF_xZfJznx9Y5ZG9eUql",
+      "SHA-256": "a16fd26603bb2b5acb25faa548adafb6e5a490b5b535e8043341791e155b8eb8",
+      "bytes": 18893,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx"
+    },
+    {
+      "name": "INDICE.md",
+      "id": "1tapHbLsKCw9VCbbancVl9TbbklbGlB4U",
+      "SHA-256": "c480c32eeb7e9b3f4eb0d3a75c5d601f8cc4094f24f9b938c06655552ea920ce",
+      "bytes": 4286,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/INDICE.md"
+    },
+    {
+      "name": "Informe H2.1 Comunas V7.3.md",
+      "id": "1d2H0joMi-WONi3UCQR7NnelVFI1xqW7k",
+      "SHA-256": "4feb151ec8cf53371d53f9e25b3dba0280d324d254e4d47f4dd1937632c9a783",
+      "bytes": 35426,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/Informe H2.1 Comunas V7.3.md"
+    },
+    {
+      "name": "Informe H2.2 Mecanismos V3.md",
+      "id": "1otl7oIeYKegS5HUNUE9AQjd4gVzNwadU",
+      "SHA-256": "81ddaebcaa9fc7189a08cd79556ff506969de61052f9e17c6e58de49f825883b",
+      "bytes": 37254,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/Informe H2.2 Mecanismos V3.md"
+    },
+    {
+      "name": "Informe de resultados Hito 1 V8.2.1.md",
+      "id": "1yp74bAfVuRvqT2hVvbecE0zXOgyTB-7R",
+      "SHA-256": "31adfcdff7c5aa8b673f315edf4fa00012ba2f2657aa78466304a4057fa67209",
+      "bytes": 5305,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/Informe de resultados Hito 1 V8.2.1.md"
+    },
+    {
+      "name": "Libro de nuevas consultas de Comunas.xlsx",
+      "id": "129og3dBEE_nMXRVnCa1zoeNfbWuJXMIL",
+      "SHA-256": "d367cc6b14f55621b8c3c9c2d90cbce2bcb408b08aa716635c108b3e858d611b",
+      "bytes": 290507,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/Libro de nuevas consultas de Comunas.xlsx"
+    },
+    {
+      "name": "Libro de validación y gestión de Mecanismos.xlsx",
+      "id": "1DnPguMtdzuQ9v5cjGNXgf-e1kYZ6VLLu",
+      "SHA-256": "a643794a5b6a60ec24c752977a61af5b3fc05fc63c87a6341d69392a6ee7f3aa",
+      "bytes": 331977,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/Libro de validación y gestión de Mecanismos.xlsx"
+    },
+    {
+      "name": "Paquete técnico H2.1 Comunas.zip",
+      "id": "1mhPL_L0KVoddnToq5tP6wpFm4mp7y7iI",
+      "SHA-256": "fa259c98477d7372405f16475abf0c551dfec6938d52c5af981a90572d331ccb",
+      "bytes": 706052,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/Paquete técnico H2.1 Comunas.zip"
+    },
+    {
+      "name": "Paquete técnico H2.2 Mecanismos.zip",
+      "id": "1Cm2W2vgIuwWP9ivuy47PmjwFYOGwboZC",
+      "SHA-256": "c56cd271693154a3a250ce73432f2980e80be7e13e428a91b70a6cb0f85857cb",
+      "bytes": 964571,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/Paquete técnico H2.2 Mecanismos.zip"
+    },
+    {
+      "name": "Planilla de registros propuestos para incorporación.xlsx",
+      "id": "1wJJUGUYBI6nvK0JWOppp2mkJWju4eiGx",
+      "SHA-256": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336",
+      "bytes": 6840,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/Planilla de registros propuestos para incorporación.xlsx"
+    },
+    {
+      "name": "hito2-2-mecanismos-v3.json",
+      "id": "1bNclac2l9bAUqLTASXrHghq10GUz9Ido",
+      "SHA-256": "dbace5aa81288c778bf0d796bf060f905c6988436d92bf44ab8d1650928840ca",
+      "bytes": 17552,
+      "ruta Git": "resultados/hito2-2-mecanismos-v3/hito2-2-mecanismos-v3.json"
+    }
+  ],
+  "Excel escritorio": "Pendiente",
+  "EnS corregida": "NO CALCULADO"
+}
