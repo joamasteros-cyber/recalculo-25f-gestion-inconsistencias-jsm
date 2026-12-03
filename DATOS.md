@@ -6,6 +6,11 @@ Se verificaron los quince productos de entrada de H2.1, el canon H1 V8.2.1, nuev
 
 La V1 conserva 13 archivos heredados y sustituye sólo los dos libros comunes. El paquete incluye el cotejo de las 1.135 fichas y la conciliación de 2.256 destinos AM por C25, con el límite documental de la referencia histórica. [Inventario V1](manifiestos/hito2-2-mecanismos-v1.json) · [Carpeta Drive](https://drive.google.com/drive/folders/1OiL12DPCxT4t1DPMJNGIfbpo4gkGA7b2)
 
+| Referencia histórica exacta | SHA-256 | Drive |
+| --- | --- | --- |
+| [Validacion_casuisticas_mecanismos_25F_esteban (2)(1).xlsx](datos/05_adjuntos_encargos/Hito%202.2%20Mecanismos/Referencias/Validacion_casuisticas_mecanismos_25F_esteban%20%282%29%281%29.xlsx) | `33fadbb24152fe70f1933e29907253f0e468ab846fc9656859db60eeaa7c4357` | [Original archivado](https://drive.google.com/file/d/1q-ys7_QP-HnmTtoNBO08AsZEimcIdrD4/view) |
+| [Libro_validacion_automatismos_mecanismos_25F(1).xlsx](datos/05_adjuntos_encargos/Hito%202.2%20Mecanismos/Referencias/Libro_validacion_automatismos_mecanismos_25F%281%29.xlsx) | `d330652d81e7923d11b7ed0edd348d757da6841c2af1b7c52ccac7e1b066fcac` | [Original archivado](https://drive.google.com/file/d/1D7EUxYcVSBCt3t05xDnIILyKLHwTr-GU/view) |
+
 ## Entrega acumulativa de H2.1 Comunas V7.3
 
 Los quince productos coinciden por descarga con sus orígenes en Drive y con los blobs de Git. La entrega conserva el 01 original, la pareja 02A/03 de V7.3, sus compañeros y los ocho productos históricos de H1 en sus rutas relativas. El inventario identifica por archivo la función, el origen, la huella y el estado de la copia aprobada. En las entregas sucesoras se heredan los productos completos de resultado y se registran las sustituciones. [Índice](resultados/hito2-1-comunas-v7-3-acumulado/INDICE.md) · [Manifiesto](manifiestos/hito2-1-comunas-v7-3-consolidado.json)

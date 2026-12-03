@@ -2,7 +2,9 @@
 
 ## Estado vigente y punto de reanudación
 
-**3 de diciembre de 2026, America/Santiago. Preparación de Mecanismos V2.** Se cotejaron los dos libros A/B descargados de su ubicación permanente y el corte V1 sellado. Las correcciones de metadata, atribución territorial, destinos y maestro se ejecutaron sobre copias. Los 14 conflictos de BG quedaron Manual con BH APLICADO. La verificación de V2 mantiene los efectos previos W, AM y AN. [Reglas V2](reglas_negocio/mecanismos_hito2_2_v2.md) · [Punto de reanudación](../manifiestos/preparacion-hito2-2-mecanismos-v2.json)
+**3 de diciembre de 2026, America/Santiago. Mecanismos V2 publicada.** La entrega de `desarrollo` en `df9235a58724daad193f7f3c06604111d3be5860` se verificó mediante las veinte descargas de Drive. Se cotejaron, además, las dos referencias históricas A/B en Git, Drive y el ZIP técnico. [Registro de publicación](../manifiestos/publicacion-hito2-2-mecanismos-v2.json)
+
+### Preparación de Mecanismos V2 Se cotejaron los dos libros A/B descargados de su ubicación permanente y el corte V1 sellado. Las correcciones de metadata, atribución territorial, destinos y maestro se ejecutaron sobre copias. Los 14 conflictos de BG quedaron Manual con BH APLICADO. La verificación de V2 mantiene los efectos previos W, AM y AN. [Reglas V2](reglas_negocio/mecanismos_hito2_2_v2.md) · [Punto de reanudación](../manifiestos/preparacion-hito2-2-mecanismos-v2.json)
 
 ### Resultado de Mecanismos V2
 
