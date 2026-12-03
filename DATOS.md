@@ -2,7 +2,7 @@
 
 ## Fuentes de H2.2 Mecanismos
 
-Se verificaron los quince productos de entrada de H2.1, el canon H1 V8.2.1, nueve formularios originales recibidos y el XLSX de simulación SHA-256 `75d943cb512a4100ec33b71b2c3eb391568e80698581264ef3e78ca10941b436`. Los dos libros históricos A/B y el paquete adversarial citados en el encargo siguen sin localizarse. Se conserva la referencia para investigar los alcances que requieran evidencia adicional. [Publicación de entrada](manifiestos/publicacion-hito2-1-comunas-v7-3.json) · [Contrato ME](docs/reglas_negocio/mecanismos_hito2_2_v1.md)
+Se verificaron los quince productos de entrada de H2.1, el canon H1 V8.2.1, nueve formularios originales recibidos y el XLSX de simulación SHA-256 `75d943cb512a4100ec33b71b2c3eb391568e80698581264ef3e78ca10941b436`. El ZIP de auditoría independiente V1 permitió recuperar los dos libros A/B exactos. Se archivaron en `datos/05_adjuntos_encargos/Hito 2.2 Mecanismos/Referencias/` y en el paquete técnico V2. El ZIP de la simulación adversaria histórica sigue sin localizarse. [Antecedentes A/B](https://drive.google.com/drive/folders/1i3EJwCXS_lurCbs8GZ8N-rydI7W7Lym2) · [Referencias, IDs y huellas](manifiestos/hito2-2-mecanismos-v2.json) [Publicación de entrada](manifiestos/publicacion-hito2-1-comunas-v7-3.json) · [Contrato ME](docs/reglas_negocio/mecanismos_hito2_2_v1.md)
 
 La V1 conserva 13 archivos heredados y sustituye sólo los dos libros comunes. El paquete incluye el cotejo de las 1.135 fichas y la conciliación de 2.256 destinos AM por C25, con el límite documental de la referencia histórica. [Inventario V1](manifiestos/hito2-2-mecanismos-v1.json) · [Carpeta Drive](https://drive.google.com/drive/folders/1OiL12DPCxT4t1DPMJNGIfbpo4gkGA7b2)
 

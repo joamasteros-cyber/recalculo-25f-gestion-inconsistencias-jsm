@@ -1,0 +1,399 @@
+{
+  "estado": "Candidata V2 para auditoría independiente focalizada",
+  "fecha": "2026-12-03",
+  "zona": "America/Santiago",
+  "rama": "desarrollo",
+  "implementación": "cfa0c15dec873693a16f5f9026c882b7741b3b65",
+  "V1 de partida": "3828bddebc5d1bcc691837101260b1d8cb71d969",
+  "main Comunas aprobada": "7cada151f9dded208579afe3ae198dbc9cbe199d",
+  "manifiesto V1": "manifiestos/hito2-2-mecanismos-v1.json",
+  "encargo": {
+    "id": "1W0rzOvC_Zq0uuM9c9SZ8GhGaGc_OUUJ8",
+    "sha256": "974d9faf81568e6419e8c22ab5b6ff65ffdfacff4ec4e0668545c0f661980a56"
+  },
+  "auditoría independiente V1": {
+    "id": "15Fy41L8R4x0r_4DGJ8-w23zuFlMHYX1q",
+    "sha256": "77532f474014de551da3e084e5c6c01f26e1bf199de6f69e03ebae812b4c6fc7"
+  },
+  "Drive V2": {
+    "id": "1CGXjSZnIJWKp-Argt63BJXkt9ouJ4Or1",
+    "url": "https://drive.google.com/drive/folders/1CGXjSZnIJWKp-Argt63BJXkt9ouJ4Or1",
+    "sub": "1l6tM0-NeFf7o6C0LReacESOAKNELkuO1"
+  },
+  "A/B exactos": [
+    {
+      "ruta Git": "datos/05_adjuntos_encargos/Hito 2.2 Mecanismos/Referencias/Validacion_casuisticas_mecanismos_25F_esteban (2)(1).xlsx",
+      "nombre": "Validacion_casuisticas_mecanismos_25F_esteban (2)(1).xlsx",
+      "sha256": "33fadbb24152fe70f1933e29907253f0e468ab846fc9656859db60eeaa7c4357",
+      "id Drive": "1q-ys7_QP-HnmTtoNBO08AsZEimcIdrD4",
+      "id carpeta Drive": "1i3EJwCXS_lurCbs8GZ8N-rydI7W7Lym2",
+      "Drive": "https://drive.google.com/file/d/1q-ys7_QP-HnmTtoNBO08AsZEimcIdrD4/view",
+      "lectura": [
+        {
+          "hoja": "Índice",
+          "filas no vacías": 24
+        },
+        {
+          "hoja": "01 Generación local",
+          "filas no vacías": 48
+        },
+        {
+          "hoja": "02 Traspaso de carga",
+          "filas no vacías": 33
+        },
+        {
+          "hoja": "03 Rectificación explícita",
+          "filas no vacías": 56
+        },
+        {
+          "hoja": "04 Hora en el comentario",
+          "filas no vacías": 46
+        },
+        {
+          "hoja": "05 Recuperación con barra",
+          "filas no vacías": 52
+        },
+        {
+          "hoja": "06 Grupos equivalentes",
+          "filas no vacías": 74
+        },
+        {
+          "hoja": "07 Corrección y disponibilidad",
+          "filas no vacías": 43
+        },
+        {
+          "hoja": "08 Mecanismo independiente",
+          "filas no vacías": 30
+        },
+        {
+          "hoja": "09 Recuperación parcial",
+          "filas no vacías": 34
+        },
+        {
+          "hoja": "10 Coincidencia al segundo",
+          "filas no vacías": 25
+        },
+        {
+          "hoja": "11 Comentarios por bloque",
+          "filas no vacías": 30
+        },
+        {
+          "hoja": "12 Bloques en varios registros",
+          "filas no vacías": 76
+        }
+      ],
+      "procedencia": "Referencias del ZIP de auditoría independiente V1",
+      "estado": "Antecedente histórico de validación. Conserva los estados de las fichas."
+    },
+    {
+      "ruta Git": "datos/05_adjuntos_encargos/Hito 2.2 Mecanismos/Referencias/Libro_validacion_automatismos_mecanismos_25F(1).xlsx",
+      "nombre": "Libro_validacion_automatismos_mecanismos_25F(1).xlsx",
+      "sha256": "d330652d81e7923d11b7ed0edd348d757da6841c2af1b7c52ccac7e1b066fcac",
+      "id Drive": "1D7EUxYcVSBCt3t05xDnIILyKLHwTr-GU",
+      "id carpeta Drive": "1i3EJwCXS_lurCbs8GZ8N-rydI7W7Lym2",
+      "Drive": "https://drive.google.com/file/d/1D7EUxYcVSBCt3t05xDnIILyKLHwTr-GU/view",
+      "lectura": [
+        {
+          "hoja": "Índice",
+          "filas no vacías": 44
+        },
+        {
+          "hoja": "01 Generación local",
+          "filas no vacías": 33
+        },
+        {
+          "hoja": "02 Traspaso de carga",
+          "filas no vacías": 26
+        },
+        {
+          "hoja": "03 Rectificación explícita",
+          "filas no vacías": 65
+        },
+        {
+          "hoja": "04 Comentario igual a barra",
+          "filas no vacías": 23
+        },
+        {
+          "hoja": "05 Recuperación con barra",
+          "filas no vacías": 68
+        },
+        {
+          "hoja": "06 Grupos equivalentes",
+          "filas no vacías": 88
+        },
+        {
+          "hoja": "07 Normalización declarada",
+          "filas no vacías": 26
+        },
+        {
+          "hoja": "08 Alcance parcial acreditado",
+          "filas no vacías": 22
+        },
+        {
+          "hoja": "09 Hora independiente de barra",
+          "filas no vacías": 27
+        },
+        {
+          "hoja": "10 Respaldo independiente",
+          "filas no vacías": 22
+        },
+        {
+          "hoja": "11 Verificación sin escritura",
+          "filas no vacías": 22
+        },
+        {
+          "hoja": "12 Comentarios compartidos",
+          "filas no vacías": 100
+        }
+      ],
+      "procedencia": "Referencias del ZIP de auditoría independiente V1",
+      "estado": "Antecedente histórico de validación. Conserva los estados de las fichas."
+    }
+  ],
+  "inventario": {
+    "productos": 18,
+    "heredados exactos": 13,
+    "actualizados": 5,
+    "extras requeridos": [
+      "INDICE.md",
+      "hito2-2-mecanismos-v2.json"
+    ]
+  },
+  "resultado": {
+    "02A": {
+      "fórmulas": 122496,
+      "W": 835,
+      "AM": 844,
+      "AN": 16
+    },
+    "03": {
+      "fichas ME": 1135,
+      "fichas CO idénticas": 987,
+      "navegación y hojas protegidas": "XML idéntico"
+    },
+    "delta V1 a V2": {
+      "BG": 14,
+      "BF": 21
+    },
+    "censo 234": {
+      "Conservación justificada": 228,
+      "Reserva localizada": 6
+    },
+    "censo 234 por literal": {
+      "Material": {
+        "Conservación justificada": 45,
+        "Reserva localizada": 6
+      },
+      "NO APLICA": {
+        "Conservación justificada": 183
+      }
+    },
+    "total C25": 2256,
+    "CLAVE": 150,
+    "evaluaciones consulta–C25": 1225,
+    "censo territorial": {
+      "multicomuna": 82,
+      "reserva": 34,
+      "cobertura conservada": 48,
+      "coexistencias": 5,
+      "incidencias previas": 15
+    }
+  },
+  "pruebas": {
+    "Python": "3.12.14 entorno del proyecto",
+    "pip check": "Sin dependencias rotas",
+    "ME unitarias": 16,
+    "CO regresiones": 26,
+    "contrapruebas adversarias y casos": 23,
+    "casos de protección y X adicionales": 7,
+    "fallidas de la ejecución final": 0,
+    "omitidas de las suites ejecutadas": 0,
+    "suite histórica no disponible": "ZIP de la simulación adversaria original",
+    "validación funcional": "Excel de escritorio pendiente"
+  },
+  "límite histórico AM": "142 de las 1.636 propuestas de la simulación individualizadas. Resto sin mapa individual publicado.",
+  "EnS corregida": "NO CALCULADO",
+  "productos": [
+    {
+      "ruta relativa": "01 Consolidado de respuestas.xlsx",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/01 Consolidado de respuestas.xlsx",
+      "tipo": "Heredado exacto",
+      "bytes": 416711,
+      "sha256": "37fde25294fa7f12c3fd3ac4cc66af8d019e6e949481bd219058694fb25c643c",
+      "id Drive": "1jb3dhkFfT-VYkGSYWJ433bix_D0ixV7u",
+      "Drive": "https://drive.google.com/file/d/1jb3dhkFfT-VYkGSYWJ433bix_D0ixV7u/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "02 Base de cálculo identificada.xlsx",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/02 Base de cálculo identificada.xlsx",
+      "tipo": "Heredado exacto",
+      "bytes": 4279790,
+      "sha256": "d3af050b85218714791de7a5cebf03e46814c6eecc8232f68ee25be75b9d2e8b",
+      "id Drive": "1jQHi22xlrCDKT_VE5p4TJC8ZypexfHwN",
+      "Drive": "https://drive.google.com/file/d/1jQHi22xlrCDKT_VE5p4TJC8ZypexfHwN/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "02A BD Consolidado de trabajo.xlsx",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/02A BD Consolidado de trabajo.xlsx",
+      "tipo": "V2",
+      "bytes": 4810385,
+      "sha256": "be013e733c516a029efc0ecde6f466d35707e5986edf995f0719a362b3a33a67",
+      "id Drive": "1TeSZFGzrp5S4ifLmqtqZ2YwYOeZ_Gd3z",
+      "Drive": "https://drive.google.com/file/d/1TeSZFGzrp5S4ifLmqtqZ2YwYOeZ_Gd3z/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "03 Libro maestro de gestión.xlsx",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/03 Libro maestro de gestión.xlsx",
+      "tipo": "V2",
+      "bytes": 282957,
+      "sha256": "1a15d93cf8f810ed06a1f90c028d4d44b1352d6eade27ed5fd5ec56378253fc7",
+      "id Drive": "16jffwZLTCkknyBXf0xnoDoKgg3fvea8d",
+      "Drive": "https://drive.google.com/file/d/16jffwZLTCkknyBXf0xnoDoKgg3fvea8d/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "04 Reporte de estado de respuesta.xlsx",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/04 Reporte de estado de respuesta.xlsx",
+      "tipo": "Heredado exacto",
+      "bytes": 48574,
+      "sha256": "ba69c67e5d0850d55357106f715a7632a813546cf20fa271423b1c46e15a529e",
+      "id Drive": "1ekhqB5_F2TgQpmRqOq7xHlR4JruC_OsM",
+      "Drive": "https://drive.google.com/file/d/1ekhqB5_F2TgQpmRqOq7xHlR4JruC_OsM/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "05 Análisis de sensibilidad mecanismos.xlsx",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/05 Análisis de sensibilidad mecanismos.xlsx",
+      "tipo": "Heredado exacto",
+      "bytes": 221225,
+      "sha256": "9a8e54706cf703b139b9818cc3ea7f3e466ac71f19ace39bc3412881483fc4d6",
+      "id Drive": "1GzGQa86oyhZXBS1eb7hGvsm990SI_Jk4",
+      "Drive": "https://drive.google.com/file/d/1GzGQa86oyhZXBS1eb7hGvsm990SI_Jk4/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "06 Paquete técnico Hito 1 V8.2.1.zip",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/06 Paquete técnico Hito 1 V8.2.1.zip",
+      "tipo": "Heredado exacto",
+      "bytes": 3874575,
+      "sha256": "1d694aaa551ff4ffff51ebe8506006e17f3e54f4c9053a6dfc7d28046ee45f1d",
+      "id Drive": "1p2dMDtnEpA-I2EhReiscsFHubKrFLoqj",
+      "Drive": "https://drive.google.com/file/d/1p2dMDtnEpA-I2EhReiscsFHubKrFLoqj/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/Antecedentes comunas/01 Listado habitual consolidado.xlsx",
+      "tipo": "Heredado exacto",
+      "bytes": 103034,
+      "sha256": "c91f97c15918ec2a012d1b0e6bc13b2f1490b458a0a6e68ba63932bb686bfb2a",
+      "id Drive": "1jgv5MZD1CZJh9eOFlTrfozN5bv0dyO2Q",
+      "Drive": "https://drive.google.com/file/d/1jgv5MZD1CZJh9eOFlTrfozN5bv0dyO2Q/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/Antecedentes comunas/02 Nuevas inconsistencias de comunas.xlsx",
+      "tipo": "Heredado exacto",
+      "bytes": 18003,
+      "sha256": "ddb121bb5ceee193576f4602e31d3e44a3cb7143ba310785210a3bf8f7eb4f5e",
+      "id Drive": "1axI4dFx9jXwgqubwBH8WeYiZAvbCLm2V",
+      "Drive": "https://drive.google.com/file/d/1axI4dFx9jXwgqubwBH8WeYiZAvbCLm2V/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/Antecedentes comunas/03 Diferencias sobrantes históricas.xlsx",
+      "tipo": "Heredado exacto",
+      "bytes": 18893,
+      "sha256": "a16fd26603bb2b5acb25faa548adafb6e5a490b5b535e8043341791e155b8eb8",
+      "id Drive": "12W-hCfuB_B0DwUBMddMtRVcIzbRzrzyV",
+      "Drive": "https://drive.google.com/file/d/12W-hCfuB_B0DwUBMddMtRVcIzbRzrzyV/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "Informe H2.1 Comunas V7.3.md",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/Informe H2.1 Comunas V7.3.md",
+      "tipo": "Heredado exacto",
+      "bytes": 35426,
+      "sha256": "4feb151ec8cf53371d53f9e25b3dba0280d324d254e4d47f4dd1937632c9a783",
+      "id Drive": "1_81Qj9rDUuA_0w81BQCRuOt6AIO1JnSp",
+      "Drive": "https://drive.google.com/file/d/1_81Qj9rDUuA_0w81BQCRuOt6AIO1JnSp/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "Informe H2.2 Mecanismos V2.md",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/Informe H2.2 Mecanismos V2.md",
+      "tipo": "V2",
+      "bytes": 2217,
+      "sha256": "a35ec58f97caec47b9e306ce7fb8dbb0bd0fd651ad297ab085a381c48c41da40",
+      "id Drive": "117shbObJEu8sVg4msl6srulSCxzMI8-q",
+      "Drive": "https://drive.google.com/file/d/117shbObJEu8sVg4msl6srulSCxzMI8-q/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "Informe de resultados Hito 1 V8.2.1.md",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/Informe de resultados Hito 1 V8.2.1.md",
+      "tipo": "Heredado exacto",
+      "bytes": 5305,
+      "sha256": "31adfcdff7c5aa8b673f315edf4fa00012ba2f2657aa78466304a4057fa67209",
+      "id Drive": "1711uIwA9ULU6LdUCzI3QnRU8nGfiuit2",
+      "Drive": "https://drive.google.com/file/d/1711uIwA9ULU6LdUCzI3QnRU8nGfiuit2/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "Libro de nuevas consultas de Comunas.xlsx",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/Libro de nuevas consultas de Comunas.xlsx",
+      "tipo": "Heredado exacto",
+      "bytes": 290507,
+      "sha256": "d367cc6b14f55621b8c3c9c2d90cbce2bcb408b08aa716635c108b3e858d611b",
+      "id Drive": "1KROagjodVOD1SGYxXrvHa05vJGIi5WAd",
+      "Drive": "https://drive.google.com/file/d/1KROagjodVOD1SGYxXrvHa05vJGIi5WAd/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "Libro de validación y gestión de Mecanismos.xlsx",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/Libro de validación y gestión de Mecanismos.xlsx",
+      "tipo": "V2",
+      "bytes": 195071,
+      "sha256": "c5e6c64dfb1b6f6c2354052a7a00a928e3693d653323455452ddfe6d43918da6",
+      "id Drive": "1yR8ci5nJlJ9l713ymMTILFKosn16P1sz",
+      "Drive": "https://drive.google.com/file/d/1yR8ci5nJlJ9l713ymMTILFKosn16P1sz/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "Paquete técnico H2.1 Comunas.zip",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/Paquete técnico H2.1 Comunas.zip",
+      "tipo": "Heredado exacto",
+      "bytes": 706052,
+      "sha256": "fa259c98477d7372405f16475abf0c551dfec6938d52c5af981a90572d331ccb",
+      "id Drive": "1Js6kUPR5Ac95YkXK2PrkY3ar67rqtm3u",
+      "Drive": "https://drive.google.com/file/d/1Js6kUPR5Ac95YkXK2PrkY3ar67rqtm3u/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "Paquete técnico H2.2 Mecanismos.zip",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/Paquete técnico H2.2 Mecanismos.zip",
+      "tipo": "V2",
+      "bytes": 1213837,
+      "sha256": "df7d050616fb0056fbbb0e2250ac23e9d0ccdcfc25c1a90aabb861de465c9221",
+      "id Drive": "14bRpVdz3lt5DnofblrVLQkegOl5YKQeT",
+      "Drive": "https://drive.google.com/file/d/14bRpVdz3lt5DnofblrVLQkegOl5YKQeT/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    },
+    {
+      "ruta relativa": "Planilla de registros propuestos para incorporación.xlsx",
+      "ruta Git": "resultados/hito2-2-mecanismos-v2/Planilla de registros propuestos para incorporación.xlsx",
+      "tipo": "Heredado exacto",
+      "bytes": 6840,
+      "sha256": "09b2a05f6ad62926c77e94cd29137c4a2f4335e30cb49bdfaf46389593cd6336",
+      "id Drive": "1zyyLfkbKaLiE7tlr9Xq-YctWpLW90ytj",
+      "Drive": "https://drive.google.com/file/d/1zyyLfkbKaLiE7tlr9Xq-YctWpLW90ytj/view",
+      "cotejo": "Descarga binaria idéntica a la salida para Git"
+    }
+  ],
+  "siguiente acción": "Auditoría independiente focalizada y aceptación de ingeniería."
+}

@@ -1,5 +1,9 @@
 # Registro de decisiones
 
+## Mecanismos V2 · Correcciones focalizadas
+
+La auditoría independiente validó la integridad física de V1 e identificó cuatro correcciones. El usuario autorizó desarrollar V2 y conservar los efectos W y AN, las decisiones por bloque y el desarrollo de Comunas. Las reservas territoriales se registraron como tareas de atribución. El examen de destinos conservó los 844 efectos AM previamente acreditados. Los libros A/B se incorporaron como antecedentes históricos. [Reglas V2](docs/reglas_negocio/mecanismos_hito2_2_v2.md) · [Manifiesto](manifiestos/hito2-2-mecanismos-v2.json)
+
 ## Desarrollo H2.2 · Alcance de escritura del maestro
 
 El usuario autorizó actualizar F (Tratamiento), G (Estado) y H (Resultado automático) de Mecanismos según los encabezados reales. La autorización conserva E, I:M, los aportes humanos, la navegación y los otros ejes. El único catálogo agregado es Casuísticas ME. Las referencias anteriores a letras de Comunas se entienden por función del encabezado. ME-0001 se explicó en el maestro publicado y la preservación del aporte sintético sigue registrada como ensayo descartable. [Contrato ME](docs/reglas_negocio/mecanismos_hito2_2_v1.md)

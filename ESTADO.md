@@ -1,5 +1,9 @@
 # Estado del proyecto
 
+## H2.2 Mecanismos V2 · Candidata para auditoría independiente focalizada
+
+Se corrigieron 14 cursos de tratamiento en BG y se identificó T03 en BF donde corresponde. Se cotejaron 82 cláusulas multicomuna, 150 CLAVE y 2.256 C25. Los 234 destinos focalizados se desglosan en 228 conservaciones justificadas y seis reservas localizadas. El 02A conserva los 835 W, 844 AM y 16 AN de V1 y las 122.496 fórmulas. El maestro presenta 1.135 explicaciones ME con la respuesta, diferencia y tarea. La prueba funcional en Excel de escritorio sigue pendiente. EnS corregida **NO CALCULADO**. [Manifiesto](manifiestos/hito2-2-mecanismos-v2.json) · [Carpeta V2](https://drive.google.com/drive/folders/1CGXjSZnIJWKp-Argt63BJXkt9ouJ4Or1)
+
 ## H2.2 Mecanismos V1 · Candidata para auditoría independiente
 
 La entrega acumulativa incluye 18 productos, índice y manifiesto. Se preservaron las 987 fichas de Comunas y se explicaron las 1.135 fichas ME. El 02A verifica 835 escrituras W, 844 AM y 16 AN. Se cotejaron los 7.656 C25 y las 122.496 fórmulas. El maestro conserva los aportes humanos y otros ejes. [Manifiesto](manifiestos/hito2-2-mecanismos-v1.json) · [Carpeta Drive](https://drive.google.com/drive/folders/1OiL12DPCxT4t1DPMJNGIfbpo4gkGA7b2)

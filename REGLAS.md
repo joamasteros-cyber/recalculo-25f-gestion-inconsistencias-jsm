@@ -1,5 +1,9 @@
 # Principios y reglas de negocio
 
+## H2.2 · Ajustes de auditoría V2
+
+BG se deriva de la evidencia propia del bloque. La materialización AM se registra con T03 y su traza de aplicación. El examen de alcance incorpora la comuna física y mantiene un único comentario lógico por CLAVE. El mapa físico identifica la cobertura, conservación justificada o reserva por C25. [Reglas V2](docs/reglas_negocio/mecanismos_hito2_2_v2.md)
+
 ## H2.2 · Evaluación de Mecanismos de Recuperación
 
 La evaluación resuelve cada bloque de recuperación por separado. La composición integra los bloques y conserva las observaciones pendientes por CLAVE original. Las decisiones, las escrituras de desarrollo y el cierre operativo tienen estados independientes. El maestro identifica por encabezado Tratamiento, Estado y Resultado automático. [Casuísticas y contrato ME](docs/reglas_negocio/mecanismos_hito2_2_v1.md)

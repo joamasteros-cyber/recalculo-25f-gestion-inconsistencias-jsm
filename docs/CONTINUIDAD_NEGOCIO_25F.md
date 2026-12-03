@@ -4,6 +4,12 @@
 
 **3 de diciembre de 2026, America/Santiago. Preparación de Mecanismos V2.** Se cotejaron los dos libros A/B descargados de su ubicación permanente y el corte V1 sellado. Las correcciones de metadata, atribución territorial, destinos y maestro se ejecutaron sobre copias. Los 14 conflictos de BG quedaron Manual con BH APLICADO. La verificación de V2 mantiene los efectos previos W, AM y AN. [Reglas V2](reglas_negocio/mecanismos_hito2_2_v2.md) · [Punto de reanudación](../manifiestos/preparacion-hito2-2-mecanismos-v2.json)
 
+### Resultado de Mecanismos V2
+
+El 3 de diciembre de 2026 se ejecutó la candidata desde V1 exacta. Se verificaron 7.656 C25, 122.496 fórmulas, las 987 fichas CO y los 851 efectos protegidos W/AN. Los 14 C25 observados quedaron Manual/APLICADO. Se conservaron los 844 efectos AM históricos. Se explicaron las 1.135 fichas ME y se incorporaron los dos libros A/B recuperados con su SHA-256. Las pruebas de reejecución y concurrencia fueron conformes. [Manifiesto V2](../manifiestos/hito2-2-mecanismos-v2.json) · [Carpeta V2](https://drive.google.com/drive/folders/1CGXjSZnIJWKp-Argt63BJXkt9ouJ4Or1)
+
+- **Siguiente paso.** Auditoría independiente focalizada y aceptación de ingeniería. La prueba de Excel de escritorio continúa pendiente. EnS corregida **NO CALCULADO**. [Índice](../resultados/hito2-2-mecanismos-v2/INDICE.md)
+
 ## Publicación histórica de Mecanismos V1
 
 **2 de diciembre de 2026, America/Santiago. H2.2 Mecanismos V1 en desarrollo.** El usuario autorizó el cierre del maestro por sus encabezados reales. Se reutilizaron el 02A y las trazas cotejadas del punto de reanudación. [Manifiesto V1](../manifiestos/hito2-2-mecanismos-v1.json) · [Carpeta Drive](https://drive.google.com/drive/folders/1OiL12DPCxT4t1DPMJNGIfbpo4gkGA7b2)

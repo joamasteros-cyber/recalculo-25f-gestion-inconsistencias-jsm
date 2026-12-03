@@ -2,6 +2,10 @@
 
 El desarrollo oficial se aloja en [davidrivasdos2/recalculo-25f-gestion-inconsistencias](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias), rama `desarrollo`. Para retomar el proyecto, sigue la [guía de instalación](docs/INSTALACION_25F.md), la [skill de inicio](.agents/skills/inicio-recalculo-25f/SKILL.md) y el [punto de reanudación](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación).
 
+## H2.2 Mecanismos de Recuperación V2
+
+Candidata para auditoría independiente focalizada. Reúne los 18 productos, el índice y el manifiesto. Documenta las correcciones de tratamiento, atribución histórica, materialización y presentación. Para reproducir el corte ejecutar `python -m hito2.ejecutar_mecanismos_v2 --help` con la V1 sellada y el ZIP de auditoría. [Reglas V2](docs/reglas_negocio/mecanismos_hito2_2_v2.md) · [Índice](resultados/hito2-2-mecanismos-v2/INDICE.md) · [Carpeta V2](https://drive.google.com/drive/folders/1CGXjSZnIJWKp-Argt63BJXkt9ouJ4Or1)
+
 ## H2.2 Mecanismos de Recuperación V1
 
 Candidata de `desarrollo` para auditoría independiente. Parte de Comunas V7.3 aprobada y conserva los trece productos heredados exactos. Reúne dos libros comunes actualizados, tres productos ME, el índice y el manifiesto. [Índice](resultados/hito2-2-mecanismos-v1/INDICE.md) · [Manifiesto](manifiestos/hito2-2-mecanismos-v1.json) · [Carpeta Drive](https://drive.google.com/drive/folders/1OiL12DPCxT4t1DPMJNGIfbpo4gkGA7b2)
