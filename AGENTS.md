@@ -28,7 +28,7 @@ Cuando el usuario solicite cerrar una versión:
 ## Desarrollo de automatismos por eje
 
 - Mantener 02A y 03 como libros comunes de desarrollo. Tras cada eje, cotejar por C25, conservar el valor anterior y publicar la versión operativa con el libro de gestión específico y la evidencia.
-- Mantener las cuatro columnas auxiliares por eje al final de 02A. Separar casuística, curso de tratamiento, aplicación binaria y literal original. El contrato de cada corte define las columnas admitidas y las excluye de la exportación al motor.
+- Conservar las columnas auxiliares al final de 02A según el contrato del eje. Comunas conserva cuatro en BB:BE. Mecanismos V3 usa cinco en BF:BJ, con BI para la normalización anterior numérica y BJ para el comentario original íntegro. El preflight excluye de la proyección al motor las extensiones de gestión reconocidas.
 - Conservar las columnas y hojas de gestión del maestro 03. Localizar Tratamiento, Estado y Resultado automático por los encabezados reales de la hoja de cada eje. Actualizar sólo los campos autorizados y agregar sólo el catálogo del eje que se desarrolla. Preservar otros ejes, aportes humanos y navegación.
 - Preservar en los libros comunes los aportes humanos y las extensiones posteriores. Cotejar la copia vigente antes de aplicar y comprobar el flujo completo sobre su salida. Usar la prosa visible en Resultado automático y la proyección de IDs CO reales en AV según el contrato V7, con casos internos persistentes y alcance de C25 comprobado.
 - Conciliar las escrituras, verificaciones sin escritura, reservas, consultas y cierres por sus distintas unidades. Un producto de ensayo requiere su posterior revisión. [Reglas H2.1 V7.1](docs/reglas_negocio/comunas_post_auditoria_v7_1.md)

@@ -1,5 +1,9 @@
 # Registro de decisiones
 
+## 3 de diciembre de 2026 · Tipificación de Mecanismos V3
+
+Se aprueba para la candidata la sintaxis breve de AM y la restitución de las 16 celdas AN. Se conserva el detalle de generación, traspaso, D′ y recuperación parcial en los expedientes. En M04a, `NO APLICA` representa la resolución de la observación propia. La composición conjunta conserva los mecanismos y pendientes acreditados de otros bloques. BI registra la normalización anterior numérica y BJ el comentario anterior literal, ambos desde H2.1. El maestro distingue la gestión del bloque propio del seguimiento independiente. [Contrato V3](docs/reglas_negocio/mecanismos_hito2_2_v3.md)
+
 ## Mecanismos V2 · Correcciones focalizadas
 
 La auditoría independiente validó la integridad física de V1 e identificó cuatro correcciones. El usuario autorizó desarrollar V2 y conservar los efectos W y AN, las decisiones por bloque y el desarrollo de Comunas. Las reservas territoriales se registraron como tareas de atribución. El examen de destinos conservó los 844 efectos AM previamente acreditados. Los libros A/B se incorporaron como antecedentes históricos. [Reglas V2](docs/reglas_negocio/mecanismos_hito2_2_v2.md) · [Manifiesto](manifiestos/hito2-2-mecanismos-v2.json)

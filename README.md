@@ -1,5 +1,9 @@
 # Gestión y cierre de inconsistencias del recálculo 25-F
 
+## H2.2 Mecanismos de Recuperación V3
+
+Candidata en desarrollo para auditoría independiente. La entrega acumulativa reúne los 18 productos, índice y manifiesto. Para reproducirla desde V2 publicada y H2.1 aprobada, ejecutar `python -m hito2.ejecutar_mecanismos_v3 --help`. [Reglas V3](docs/reglas_negocio/mecanismos_hito2_2_v3.md) · [Índice](resultados/hito2-2-mecanismos-v3/INDICE.md) · [Carpeta V3](https://drive.google.com/drive/folders/19yMMNRUCB-rnVcGt06cg3ypReUVTny_3)
+
 El desarrollo oficial se aloja en [davidrivasdos2/recalculo-25f-gestion-inconsistencias](https://github.com/davidrivasdos2/recalculo-25f-gestion-inconsistencias), rama `desarrollo`. Para retomar el proyecto, sigue la [guía de instalación](docs/INSTALACION_25F.md), la [skill de inicio](.agents/skills/inicio-recalculo-25f/SKILL.md) y el [punto de reanudación](docs/CONTINUIDAD_NEGOCIO_25F.md#estado-vigente-y-punto-de-reanudación).
 
 ## H2.2 Mecanismos de Recuperación V2

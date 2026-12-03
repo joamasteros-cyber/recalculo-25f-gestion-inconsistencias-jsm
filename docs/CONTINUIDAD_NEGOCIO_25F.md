@@ -2,6 +2,13 @@
 
 ## Estado vigente y punto de reanudación
 
+**3 de diciembre de 2026, America/Santiago. Mecanismos V3 para auditoría independiente.** La entrada es `42acdca40121bcfe8f2c1110d2fd1b51a487c287` de desarrollo. Se comprobaron por descarga los binarios de partida y los nueve originales de respuesta por su huella registrada en el canon. Se conserva el corte aprobado de Comunas. [Índice V3](../resultados/hito2-2-mecanismos-v3/INDICE.md) · [Carpeta V3](https://drive.google.com/drive/folders/19yMMNRUCB-rnVcGt06cg3ypReUVTny_3)
+
+- **Cotejo inicial.** Usar las huellas, el encargo y el manifiesto V2 incluidos en el paquete técnico. Los dos A/B conservan sus ubicaciones históricas.
+- **Implementación y ejecución.** El compositor almacena el inventario de cláusulas, certificados, reservas, propuesta y destino físico. Se preservan las 835 W y las 7.656 V. Los cambios V2 a V3 son 198 AM, 16 AN y la extensión de anteriores en BI/BJ. H contiene 1.135 explicaciones.
+- **Verificación.** Retomar desde el manifiesto y `autoauditoria-v3.json` del paquete. Los censos cubren 73 M04a, 26 registros de Santa Olga y 69 pronunciamientos de Chilquinta. Las contrapruebas guardan los aportes concurrentes y verifican una segunda ejecución sin escrituras.
+- **Siguiente actividad.** Auditoría independiente V3 y aceptación de ingeniería. Mantener las 35 reservas de consultas y las seis de Isla Quinchao. Excel de escritorio queda pendiente. EnS corregida **NO CALCULADO**. [Reglas V3](reglas_negocio/mecanismos_hito2_2_v3.md) · [Manifiesto V3](../manifiestos/hito2-2-mecanismos-v3.json)
+
 **3 de diciembre de 2026, America/Santiago. Mecanismos V2 publicada.** La entrega de `desarrollo` en `df9235a58724daad193f7f3c06604111d3be5860` se verificó mediante las veinte descargas de Drive. Se cotejaron, además, las dos referencias históricas A/B en Git, Drive y el ZIP técnico. [Registro de publicación](../manifiestos/publicacion-hito2-2-mecanismos-v2.json)
 
 ### Preparación de Mecanismos V2 Se cotejaron los dos libros A/B descargados de su ubicación permanente y el corte V1 sellado. Las correcciones de metadata, atribución territorial, destinos y maestro se ejecutaron sobre copias. Los 14 conflictos de BG quedaron Manual con BH APLICADO. La verificación de V2 mantiene los efectos previos W, AM y AN. [Reglas V2](reglas_negocio/mecanismos_hito2_2_v2.md) · [Punto de reanudación](../manifiestos/preparacion-hito2-2-mecanismos-v2.json)

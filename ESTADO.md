@@ -1,5 +1,9 @@
 # Estado del proyecto
 
+## H2.2 Mecanismos V3 · Candidata para auditoría independiente
+
+V3 conserva las 835 normalizaciones V2 y la disponibilidad de los 7.656 C25. Tipifica 198 comentarios AM, conserva las 646 salidas neutras de V2 y restituye 16 AN a `NO APLICA`. La ligera termina en BJ y el maestro orienta 1.135 fichas a la revisión de ingeniería. Quedan vigentes 35 reservas de consultas y seis reservas de Isla Quinchao. Excel de escritorio queda pendiente. EnS corregida **NO CALCULADO**. [Índice](resultados/hito2-2-mecanismos-v3/INDICE.md) · [Manifiesto](manifiestos/hito2-2-mecanismos-v3.json) · [Carpeta V3](https://drive.google.com/drive/folders/19yMMNRUCB-rnVcGt06cg3ypReUVTny_3)
+
 ## H2.2 Mecanismos V2 · Candidata para auditoría independiente focalizada
 
 Se corrigieron 14 cursos de tratamiento en BG y se identificó T03 en BF donde corresponde. Se cotejaron 82 cláusulas multicomuna, 150 CLAVE y 2.256 C25. Los 234 destinos focalizados se desglosan en 228 conservaciones justificadas y seis reservas localizadas. El 02A conserva los 835 W, 844 AM y 16 AN de V1 y las 122.496 fórmulas. El maestro presenta 1.135 explicaciones ME con la respuesta, diferencia y tarea. La prueba funcional en Excel de escritorio sigue pendiente. EnS corregida **NO CALCULADO**. [Manifiesto](manifiestos/hito2-2-mecanismos-v2.json) · [Carpeta V2](https://drive.google.com/drive/folders/1CGXjSZnIJWKp-Argt63BJXkt9ouJ4Or1)

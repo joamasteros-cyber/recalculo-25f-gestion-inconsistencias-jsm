@@ -104,6 +104,20 @@ class Entrada:
     comunes: tuple
 
 
+AUX_CO = ('Casuística CO', 'Tratamiento CO', 'Aplicación CO', 'Valor anterior CO')
+AUX_ME_V3 = ('Casuística ME', 'Tratamiento ME', 'Aplicación ME',
+             'Normalización anterior ME', 'Comentario anterior ME')
+
+
+def esquema_exportable(esquema):
+    """Proyecta únicamente las extensiones auxiliares reconocidas del corte."""
+    hoja, inicio, fin, columnas = esquema
+    auxiliares = {'BE': AUX_CO, 'BJ': AUX_CO + AUX_ME_V3}
+    if fin in auxiliares and columnas[53:] == tuple((n, None) for n in auxiliares[fin]):
+        return hoja, inicio, 'BA', columnas[:53]
+    return esquema
+
+
 def leer_bd(l):
     hoja,_,t=l.tablas['BD_Consolidado']
     cols=t.find(S+'tableColumns')
@@ -267,6 +281,7 @@ def preflight(motor,ref,candidato,contrato,plan,reglas=None):
         ea,aa,x=leer_bd(a)
         eb,bb,y=leer_bd(b)
         errores.extend(x+y)
+        ea, eb = esquema_exportable(ea), esquema_exportable(eb)
         if ea!=eb or tuple(c[0] for c in ea[-1][-6:])!=IDS:
             bloquear('Esquema de tabla incompatible')
         if set(a.hojas)!=set(b.hojas) or set(a.tablas)!=set(b.tablas):

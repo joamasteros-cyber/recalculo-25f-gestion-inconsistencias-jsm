@@ -1,5 +1,9 @@
 # Principios y reglas de negocio
 
+## Mecanismos H2.2 V3
+
+AM recupera la tipificación histórica. AN vuelve a `NO APLICA` en las 16 incorporaciones registradas y la evidencia mantiene las respuestas y los respaldos completos. Se conserva la disponibilidad de barra para todos los casos. La aplicación del comentario conjunto requiere un destino acreditado y mantiene independiente el tratamiento del bloque propio. [Reglas V3](docs/reglas_negocio/mecanismos_hito2_2_v3.md)
+
 ## H2.2 · Ajustes de auditoría V2
 
 BG se deriva de la evidencia propia del bloque. La materialización AM se registra con T03 y su traza de aplicación. El examen de alcance incorpora la comuna física y mantiene un único comentario lógico por CLAVE. El mapa físico identifica la cobertura, conservación justificada o reserva por C25. [Reglas V2](docs/reglas_negocio/mecanismos_hito2_2_v2.md)
